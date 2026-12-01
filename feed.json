@@ -1,6 +1,373 @@
 {
- "generated": "2026-11-30T17:29:30+00:00",
+ "generated": "2026-12-01T01:51:47+00:00",
  "days": [
+  {
+   "date": "2026-12-01",
+   "cards": [
+    {
+     "topic_key": "wald-survivorship-bias",
+     "category": "Mental Models",
+     "hook": "The bombers that came home hid the real answer",
+     "story": [
+      "1943: the US military asked mathematician Abraham Wald where to add armor to its bombers.",
+      "Returning planes were full of bullet holes in the wings and body, with few holes around the engines.",
+      "The officers wanted to armor the spots that were hit.",
+      "Wald said the opposite: armor the clean spots. Planes hit there never made it back.",
+      "The missing planes held the real data."
+     ],
+     "lesson": "Before trusting your data, ask who is missing from it.",
+     "use_it": "Your pipeline review only shows deals that stayed alive. Ask your BDMs about the developers who went silent, because that is where the lesson sits.",
+     "source_hint": "Abraham Wald, Statistical Research Group memos (1943); Mangel and Samaniego, Journal of the American Statistical Association (1984)",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M50 150 Q200 105 350 150 Q200 195 50 150Z' fill='#d8c39d'/><path d='M180 135 L140 60 L215 60 L245 132Z' fill='#c49a6c'/><path d='M180 165 L140 240 L215 240 L245 168Z' fill='#c49a6c'/><path d='M70 146 L45 100 L100 138Z' fill='#9c6b3f'/><path d='M70 154 L45 200 L100 162Z' fill='#9c6b3f'/><circle cx='322' cy='150' r='11' fill='#e9dcc3'/><circle cx='165' cy='85' r='5' fill='#b5442e'/><circle cx='190' cy='100' r='5' fill='#b5442e'/><circle cx='160' cy='215' r='5' fill='#b5442e'/><circle cx='200' cy='222' r='5' fill='#b5442e'/><circle cx='120' cy='148' r='5' fill='#b5442e'/><circle cx='150' cy='155' r='5' fill='#b5442e'/><circle cx='240' cy='150' r='5' fill='#e9dcc3'/><circle cx='275' cy='146' r='5' fill='#e9dcc3'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "concorde-fallacy",
+     "category": "Mental Models",
+     "hook": "Why two governments kept funding a plane that lost money",
+     "story": [
+      "1962: Britain and France agreed to build Concorde, a supersonic airliner.",
+      "Costs ran far above the early estimates, yet both governments kept paying.",
+      "Stopping felt like admitting the money already spent was wasted.",
+      "Concorde flew passengers from 1976 to 2003 and was never a commercial success for its backers.",
+      "Biologists Dawkins and Carlisle later named the trap the Concorde fallacy."
+     ],
+     "lesson": "Past spending is not a reason to keep spending.",
+     "use_it": "When a lead, a partnership or a BDM's pet campaign has eaten months with no traction, ask: would we start this today? If not, cut it.",
+     "source_hint": "Dawkins and Carlisle, Nature (1976); Arkes and Ayton, 'The Sunk Cost and Concorde Effects' (1999)",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M40 120 L300 105 L365 125 L300 140 L120 140Z' fill='#e9dcc3'/><path d='M230 118 L150 60 L195 60 L270 112Z' fill='#c49a6c'/><path d='M60 118 L40 70 L85 118Z' fill='#9c6b3f'/><circle cx='320' cy='123' r='4' fill='#3b2a1a'/><ellipse cx='120' cy='260' rx='40' ry='10' fill='#c49a6c'/><ellipse cx='120' cy='240' rx='40' ry='10' fill='#d8c39d'/><ellipse cx='120' cy='220' rx='40' ry='10' fill='#c49a6c'/><ellipse cx='270' cy='260' rx='40' ry='10' fill='#c49a6c'/><ellipse cx='270' cy='240' rx='40' ry='10' fill='#d8c39d'/><ellipse cx='270' cy='220' rx='40' ry='10' fill='#c49a6c'/><ellipse cx='270' cy='200' rx='40' ry='10' fill='#d8c39d'/><ellipse cx='270' cy='180' rx='40' ry='10' fill='#b5442e'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "ostrom-swiss-alpine-commons",
+     "category": "Economics",
+     "hook": "Swiss farmers solved the tragedy of the commons in 1224",
+     "story": [
+      "1968: Garrett Hardin argued that shared resources get overused until they collapse.",
+      "Elinor Ostrom went looking for real cases. In the Swiss village of Törbel, she found alpine meadows shared for centuries.",
+      "Records go back to 1224. Each household could send only as many cows to summer pasture as it could feed over winter.",
+      "Villagers monitored each other and fined cheaters.",
+      "Ostrom shared the 2009 Nobel Prize in Economics for showing that communities can manage commons without a boss or a market."
+     ],
+     "lesson": "Shared resources survive when the rules are local, visible and enforced.",
+     "use_it": "Shared lead pools between your BDMs get overgrazed fast. Set clear limits, make activity visible to the team, and apply consequences for hoarding.",
+     "source_hint": "Elinor Ostrom, Governing the Commons (1990); Garrett Hardin, Science (1968)",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M0 200 L110 60 L180 150 L240 90 L400 220 L400 300 L0 300Z' fill='#d8c39d'/><path d='M110 60 L85 95 L110 88 L130 100Z' fill='#e9dcc3'/><path d='M0 235 Q200 215 400 245 L400 300 L0 300Z' fill='#c49a6c'/><rect x='80' y='235' width='70' height='30' rx='8' fill='#e9dcc3'/><circle cx='155' cy='240' r='11' fill='#e9dcc3'/><path d='M90 265 V285 M140 265 V285'/><rect x='230' y='240' width='70' height='30' rx='8' fill='#e9dcc3'/><circle cx='305' cy='245' r='11' fill='#e9dcc3'/><path d='M240 270 V290 M290 270 V290'/><path d='M20 275 H60 M20 262 H60 M25 255 V285 M55 255 V285' stroke='#b5442e'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "voss-calibrated-questions",
+     "category": "Sales & Negotiation",
+     "hook": "An FBI negotiator's favorite reply to an unreasonable demand",
+     "story": [
+      "Chris Voss was the FBI's lead international kidnapping negotiator.",
+      "He found that a flat 'no' to a demand tends to dig both sides in.",
+      "His alternative: a calibrated question starting with 'how' or 'what'.",
+      "'How am I supposed to do that?' makes the other side solve your problem.",
+      "He wrote it up in Never Split the Difference with Tahl Raz."
+     ],
+     "lesson": "Ask 'how' and 'what' questions instead of saying no.",
+     "use_it": "When a developer demands a bigger discount or a faster rollout, reply with 'How would that work on our side?' and let them see the trade-offs.",
+     "source_hint": "Chris Voss with Tahl Raz, Never Split the Difference (2016)",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M30 50 H210 Q225 50 225 65 V135 Q225 150 210 150 H110 L70 190 V150 H45 Q30 150 30 135Z' fill='#e9dcc3'/><path d='M190 140 H355 Q370 140 370 155 V225 Q370 240 355 240 H335 V275 L300 240 H205 Q190 240 190 225Z' fill='#d8c39d'/><path d='M80 85 H175 M80 110 H150' stroke='#9c6b3f'/><path d='M235 175 Q245 160 262 172 Q275 182 262 195 L250 205 M250 222 V224' stroke='#b5442e'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "anchoring-wheel-of-fortune",
+     "category": "Persuasion & Behavior",
+     "hook": "A rigged wheel changed how people guessed about Africa",
+     "story": [
+      "1974: psychologists Amos Tversky and Daniel Kahneman spun a wheel in front of students.",
+      "It was rigged to stop on 10 or 65.",
+      "Students then guessed what percentage of UN members were African countries.",
+      "Those who saw 10 guessed a median of about 25. Those who saw 65 guessed about 45.",
+      "A number they knew was random still pulled their answer toward it."
+     ],
+     "lesson": "Whoever names the first number shapes the whole conversation.",
+     "use_it": "In pricing talks with developers or agencies, put your package figure on the table first, and treat their opening number as an anchor to reset, not accept.",
+     "source_hint": "Tversky and Kahneman, 'Judgment under Uncertainty: Heuristics and Biases', Science (1974)",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='200' cy='150' r='100' fill='#e9dcc3'/><circle cx='200' cy='150' r='20' fill='#9c6b3f'/><path d='M200 50 V130 M200 170 V250 M100 150 H180 M220 150 H300 M130 80 L186 136 M214 164 L270 220 M270 80 L214 136 M186 164 L130 220' stroke='#6b4a2b'/><path d='M200 50 L292 94 L270 80Z' fill='#d8c39d' stroke-width='0'/><path d='M200 30 L185 8 H215Z' fill='#b5442e'/><path d='M200 50 V30'/><path d='M130 80 A100 100 0 0 1 200 50 L200 150Z' fill='#c49a6c'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "ford-five-dollar-day",
+     "category": "Business History",
+     "hook": "Ford doubled pay and his profits kept growing",
+     "story": [
+      "1913: Ford's Highland Park plant had brutal turnover. Workers quit faster than the company could train them.",
+      "January 5, 1914: Ford announced a $5 workday, roughly double typical factory pay.",
+      "It came with conditions. Workers had to meet company standards on conduct and home life.",
+      "Quit rates fell sharply and absenteeism dropped.",
+      "Economists Raff and Summers later argued it was a smart efficiency wage, not just generosity."
+     ],
+     "lesson": "Paying more can cost less than constantly replacing people.",
+     "use_it": "When you hire BDMs, count the real cost of churn: ramp time, lost relationships, retraining. A stronger base or fairer commission can be the cheaper option.",
+     "source_hint": "Raff and Summers, 'Did Henry Ford Pay Efficiency Wages?', Journal of Labor Economics (1987)",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M30 200 V170 H100 L130 120 H240 L275 170 H350 V200Z' fill='#9c6b3f'/><path d='M112 170 L138 130 H180 V170Z M192 170 V130 H232 L262 170Z' fill='#e9dcc3'/><circle cx='110' cy='205' r='28' fill='#3b2a1a'/><circle cx='110' cy='205' r='12' fill='#d8c39d'/><circle cx='280' cy='205' r='28' fill='#3b2a1a'/><circle cx='280' cy='205' r='12' fill='#d8c39d'/><circle cx='80' cy='60' r='24' fill='#d8c39d'/><circle cx='80' cy='60' r='15' fill='none'/><circle cx='150' cy='45' r='24' fill='#d8c39d'/><circle cx='150' cy='45' r='15' fill='none'/><circle cx='320' cy='70' r='28' fill='#b5442e'/><path d='M320 55 V85 M312 62 Q320 52 328 62 Q312 72 328 82 Q320 90 312 80' stroke='#e9dcc3'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "dubai-port-before-towers",
+     "category": "Real Estate & Dubai",
+     "hook": "Dubai built ports before it built skylines",
+     "story": [
+      "In the early 1960s, Sheikh Rashid bin Saeed Al Maktoum had Dubai Creek dredged so larger ships could trade there.",
+      "Financing came from a loan from Kuwait.",
+      "Port Rashid opened in 1972. The much larger Jebel Ali port followed in 1979.",
+      "Trade brought merchants, companies and workers, and all of them needed somewhere to live and work.",
+      "Property demand followed the infrastructure."
+     ],
+     "lesson": "Real estate demand follows trade, jobs and infrastructure.",
+     "use_it": "When you pitch developers or agencies, lead with the demand drivers behind a location, such as jobs, connectivity and population growth, not only the building.",
+     "source_hint": "Jim Krane, City of Gold: Dubai and the Dream of Capitalism (2009); DP World, Jebel Ali history",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='250' y='90' width='30' height='120' fill='#d8c39d'/><rect x='285' y='60' width='34' height='150' fill='#c49a6c'/><rect x='324' y='110' width='40' height='100' fill='#d8c39d'/><path d='M30 210 V80 H90 V100 H60 V210Z' fill='#9c6b3f'/><path d='M30 80 H125 M110 80 V120' stroke='#6b4a2b'/><path d='M100 205 L120 245 H230 L255 195 H100Z' fill='#e9dcc3'/><path d='M175 195 V120 M175 125 L225 190 H175Z' fill='#d8c39d'/><rect x='150' y='170' width='15' height='25' fill='#b5442e'/><path d='M10 262 Q40 250 70 262 T130 262 T190 262 T250 262 T310 262 T370 262 T400 262' stroke='#6b4a2b'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "buffett-snowball-after-fifty",
+     "category": "Money & Investing",
+     "hook": "Most of Buffett's fortune came after his 50th birthday",
+     "story": [
+      "Warren Buffett was born in 1930 and started investing as a child.",
+      "He turned 50 in 1980.",
+      "By Morgan Housel's analysis, roughly 99 percent of his wealth was built after that birthday.",
+      "His annual returns were good, not magical. The decades did the heavy lifting.",
+      "Alice Schroeder titled his biography The Snowball for the same reason."
+     ],
+     "lesson": "Compounding rewards time more than talent.",
+     "use_it": "Treat every renewing developer subscription as a compounding asset, and keep your own investing steady and early rather than clever.",
+     "source_hint": "Morgan Housel, The Psychology of Money (2020); Alice Schroeder, The Snowball (2008)",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M0 120 Q200 150 400 270 V300 H0Z' fill='#e9dcc3'/><circle cx='50' cy='118' r='10' fill='#d8c39d'/><circle cx='100' cy='134' r='16' fill='#d8c39d'/><circle cx='165' cy='158' r='26' fill='#d8c39d'/><circle cx='255' cy='198' r='42' fill='#c49a6c'/><circle cx='345' cy='225' r='36' fill='#b5442e' stroke-width='0'/><circle cx='340' cy='215' r='60' fill='#d8c39d'/><path d='M310 200 Q330 185 350 195 M320 230 Q345 240 365 220' stroke='#9c6b3f'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "pygmalion-effect-rosenthal",
+     "category": "Leadership & Hiring",
+     "hook": "Teachers were told random kids were late bloomers",
+     "story": [
+      "1965: psychologist Robert Rosenthal and principal Lenore Jacobson ran a test at an elementary school in San Francisco.",
+      "Teachers were told some children were about to bloom intellectually.",
+      "Those children were picked at random.",
+      "By year end, the labeled children, especially in the youngest grades, showed bigger IQ gains.",
+      "Later replications were mixed and the effect is smaller than first claimed, but expectations still matter."
+     ],
+     "lesson": "What you expect from people quietly shapes what they deliver.",
+     "use_it": "Tell every new BDM you expect them to hit target, then back it with coaching and good leads. Low expectations will show up in your body language long before your words.",
+     "source_hint": "Rosenthal and Jacobson, Pygmalion in the Classroom (1968)",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='90' cy='150' r='24' fill='#e9dcc3'/><path d='M60 260 V200 Q90 175 120 200 V260Z' fill='#c49a6c'/><circle cx='200' cy='130' r='28' fill='#e9dcc3'/><path d='M165 260 V190 Q200 160 235 190 V260Z' fill='#9c6b3f'/><circle cx='310' cy='150' r='24' fill='#e9dcc3'/><path d='M280 260 V200 Q310 175 340 200 V260Z' fill='#c49a6c'/><path d='M200 90 L206 74 L222 74 L209 64 L214 48 L200 58 L186 48 L191 64 L178 74 L194 74Z' fill='#b5442e'/><path d='M40 270 H360'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "oxford-older-than-aztecs",
+     "category": "History's Surprises",
+     "hook": "Oxford was teaching before the Aztec capital existed",
+     "story": [
+      "Teaching was already happening at Oxford by 1096, according to the university itself.",
+      "The Aztecs founded their capital, Tenochtitlan, around 1325.",
+      "So Oxford was a going university for more than two centuries before that city existed.",
+      "Oxford was also still teaching when Cortés arrived in 1519.",
+      "Our mental timelines flatten the past into one blur."
+     ],
+     "lesson": "Check the dates. Your gut sense of 'old' is often wrong.",
+     "use_it": "When a developer or agency says it is the established name, ask for handover history and track record rather than letting age stand in for proof.",
+     "source_hint": "University of Oxford, 'History of the University'; Michael E. Smith, The Aztecs (3rd ed., 2012)",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='25' y='110' width='60' height='150' fill='#d8c39d'/><path d='M20 110 H90 L55 70Z' fill='#9c6b3f'/><path d='M45 260 V215 Q55 195 65 215 V260Z' fill='#6b4a2b'/><rect x='38' y='140' width='10' height='25' fill='#e9dcc3'/><rect x='62' y='140' width='10' height='25' fill='#e9dcc3'/><rect x='85' y='230' width='60' height='30' fill='#c49a6c'/><rect x='215' y='230' width='160' height='30' fill='#d8c39d'/><rect x='235' y='200' width='120' height='30' fill='#c49a6c'/><rect x='255' y='170' width='80' height='30' fill='#d8c39d'/><rect x='275' y='140' width='40' height='30' fill='#c49a6c'/><rect x='285' y='115' width='20' height='25' fill='#b5442e'/><path d='M0 260 H400'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "coase-lighthouse-public-good",
+     "category": "Economics",
+     "hook": "Economists said lighthouses had to be public. Coase checked.",
+     "story": [
+      "For a century, economists from John Stuart Mill to Paul Samuelson used the lighthouse as a textbook case of a service only government could supply.",
+      "Their logic: a light helps every passing ship, so no ship would ever pay for it.",
+      "In 1974, Ronald Coase dug into British history and found something awkward.",
+      "Many English lighthouses were built and run by private owners under royal patents, before Trinity House bought them out in the 1800s.",
+      "Owners earned their money through light dues, collected from ships at the nearby ports.",
+      "The state still backed the system, but the payment link was the clever part."
+     ],
+     "lesson": "Before calling something impossible to charge for, find the choke point where payment is easy.",
+     "use_it": "When a service benefits everyone who touches it, such as Broker Hub exposure for developers, attach payment to a clear gate like a package or a listing. Free riders disappear when the toll booth sits at the port.",
+     "source_hint": "Ronald Coase, 'The Lighthouse in Economics', Journal of Law and Economics (1974)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' fill='none'><path d='M15 262 Q55 246 95 262 T175 262 T255 262 T335 262 T390 258'/><path d='M130 285 L270 285 L255 262 L145 262 Z' fill='#9c6b3f'/><polygon points='168,262 232,262 216,112 184,112' fill='#e9dcc3'/><polygon points='176,205 224,205 220,172 180,172' fill='#b5442e'/><rect x='176' y='98' width='48' height='14' fill='#6b4a2b'/><rect x='188' y='68' width='24' height='30' fill='#d8c39d'/><polygon points='182,68 218,68 200,48' fill='#9c6b3f'/><path d='M178 82 L120 70 M178 90 L115 96 M222 82 L280 70 M222 90 L285 96'/><path d='M300 240 L360 240 L345 258 L312 258 Z' fill='#9c6b3f'/><path d='M330 240 L330 196'/><polygon points='330,200 330,236 358,236' fill='#e9dcc3'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "nobody-fired-for-buying-ibm",
+     "category": "Sales & Negotiation",
+     "hook": "Why corporate buyers kept choosing IBM out of fear",
+     "story": [
+      "From the 1970s, a saying circulated among corporate technology buyers: nobody ever got fired for buying IBM.",
+      "IBM was not always the best or the cheapest option for a given job.",
+      "But a manager who picked it could point at the market leader if things went wrong.",
+      "A manager who picked a smaller upstart carried the blame alone.",
+      "The real competitor was never only a rival vendor. It was the buyer's fear of being the one at fault."
+     ],
+     "lesson": "Buyers protect their careers first. Make yes the safe, defensible choice.",
+     "use_it": "Developers and agency heads fear a bad call in front of their boss or partners. Hand your champion proof they can repeat internally: references, a clear process and a small first step.",
+     "source_hint": "Widely cited corporate buying maxim; see Geoffrey Moore, Crossing the Chasm (1991) on risk and safe choices",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' fill='none'><rect x='100' y='70' width='200' height='180' rx='8' fill='#d8c39d'/><rect x='118' y='88' width='164' height='80' rx='6' fill='#e9dcc3'/><circle cx='158' cy='128' r='26' fill='#9c6b3f'/><circle cx='158' cy='128' r='8' fill='#e9dcc3'/><circle cx='242' cy='128' r='26' fill='#9c6b3f'/><circle cx='242' cy='128' r='8' fill='#e9dcc3'/><path d='M184 128 Q200 108 216 128'/><rect x='118' y='184' width='164' height='46' rx='4' fill='#c49a6c'/><circle cx='142' cy='207' r='6' fill='#b5442e'/><circle cx='166' cy='207' r='6' fill='#e9dcc3'/><circle cx='190' cy='207' r='6' fill='#e9dcc3'/><path d='M222 207 L270 207'/><path d='M120 250 L120 270 M280 250 L280 270'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "rackham-skilled-negotiators",
+     "category": "Sales & Negotiation",
+     "hook": "Great negotiators did less arguing and more asking",
+     "story": [
+      "In the 1970s, psychologist Neil Rackham and colleagues at Huthwaite studied real negotiations, not classroom role plays.",
+      "They compared negotiators with strong track records against average ones.",
+      "The skilled group asked more questions and checked their understanding by summarising what they heard.",
+      "They also avoided irritators, such as calling their own offer 'generous', which tends to annoy the other side.",
+      "And they gave fewer reasons for their position, not more. Piling on arguments gave the other side more to attack."
+     ],
+     "lesson": "Ask more, argue less, and never call your own offer generous.",
+     "use_it": "In developer or agency calls, cut your pitch to one reason and spend the time on questions and a clear summary. Coach your BDMs to say 'here is what I heard' before they present terms.",
+     "source_hint": "Neil Rackham and John Carlisle, 'The Effective Negotiator', Journal of European Industrial Training (1978)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' fill='none'><path d='M55 220 Q55 150 90 150 Q125 150 125 220 Z' fill='#9c6b3f'/><circle cx='90' cy='112' r='24' fill='#e9dcc3'/><path d='M275 220 Q275 150 310 150 Q345 150 345 220 Z' fill='#6b4a2b'/><circle cx='310' cy='112' r='24' fill='#e9dcc3'/><rect x='40' y='220' width='320' height='18' fill='#c49a6c'/><path d='M70 238 L70 280 M330 238 L330 280'/><rect x='180' y='204' width='40' height='16' fill='#e9dcc3'/><ellipse cx='150' cy='58' rx='38' ry='26' fill='#e9dcc3'/><path d='M120 76 L112 92 L134 82'/><path d='M140 50 Q150 36 160 50 Q160 58 150 62' stroke='#b5442e'/><path d='M150 71 L150 72' stroke='#b5442e'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "langer-copy-machine-because",
+     "category": "Persuasion & Behavior",
+     "hook": "One word made strangers let someone cut the copy line",
+     "story": [
+      "In 1978, psychologist Ellen Langer ran an experiment at a university library copy machine.",
+      "A researcher asked people in the queue: 'Excuse me, I have five pages. May I use the machine?'",
+      "Roughly 60 percent let them go ahead.",
+      "When the request added 'because I'm in a rush', compliance jumped to about 94 percent.",
+      "It also rose to about 93 percent with 'because I have to make copies', a reason that says nothing at all.",
+      "For a bigger ask of 20 pages, the empty reason stopped working."
+     ],
+     "lesson": "For small asks, any 'because' helps. For big asks, you need a real reason.",
+     "use_it": "When asking a developer contact for a quick call, attach a true reason: 'because we are finalising the agency list this Friday'. For larger asks like exclusivity, bring genuine substance.",
+     "source_hint": "Ellen Langer, Blank and Chanowitz, 'The Mindlessness of Ostensibly Thoughtful Action', Journal of Personality and Social Psychology (1978)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' fill='none'><path d='M25 270 Q25 200 55 200 Q85 200 85 270 Z' fill='#9c6b3f'/><circle cx='55' cy='168' r='20' fill='#e9dcc3'/><path d='M105 160 L295 160 L275 130 L125 130 Z' fill='#d8c39d'/><rect x='105' y='160' width='190' height='80' rx='6' fill='#c49a6c'/><rect x='125' y='178' width='60' height='14' fill='#e9dcc3'/><circle cx='255' cy='185' r='9' fill='#b5442e'/><polygon points='130,232 190,232 200,212 140,212' fill='#e9dcc3'/><path d='M105 240 L105 270 M295 240 L295 270'/><ellipse cx='110' cy='80' rx='42' ry='26' fill='#e9dcc3'/><path d='M82 98 L74 114 L98 104'/><path d='M95 78 L125 78 M95 88 L115 88'/><rect x='320' y='200' width='50' height='70' fill='#e9dcc3'/><path d='M330 215 L360 215 M330 230 L360 230 M330 245 L350 245'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "mclean-shipping-container",
+     "category": "Business History",
+     "hook": "A truck driver's long wait at the docks reshaped world trade",
+     "story": [
+      "Malcom McLean ran a trucking firm in North Carolina and hated watching his drivers wait for cargo to be unloaded by hand at the docks.",
+      "In the 1950s, loading a ship meant lifting crates, sacks and barrels piece by piece.",
+      "McLean's idea: stop handling goods at all. Lift the whole truck body, or a box like it, onto the ship.",
+      "On 26 April 1956, his converted tanker Ideal X sailed from Newark to Houston carrying 58 containers.",
+      "Ports, railways and factories reorganised around the box over the following decades."
+     ],
+     "lesson": "Fix the boring step everyone accepts as unavoidable, and you can move a whole industry.",
+     "use_it": "Map where Invespy deals stall in dull steps: paperwork, approvals, onboarding. Removing one slow handoff for a developer or agency can be a bigger edge than a new feature.",
+     "source_hint": "Marc Levinson, The Box (2006)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' fill='none'><polygon points='40,215 360,215 320,255 80,255' fill='#6b4a2b'/><rect x='70' y='185' width='50' height='30' fill='#c49a6c'/><rect x='120' y='185' width='50' height='30' fill='#d8c39d'/><rect x='170' y='185' width='50' height='30' fill='#9c6b3f'/><rect x='220' y='185' width='50' height='30' fill='#c49a6c'/><rect x='120' y='155' width='50' height='30' fill='#9c6b3f'/><rect x='170' y='155' width='50' height='30' fill='#e9dcc3'/><rect x='282' y='170' width='52' height='45' fill='#e9dcc3'/><path d='M292 185 L324 185'/><path d='M60 215 L60 100 L150 100 M60 100 L40 120'/><path d='M135 100 L135 128'/><rect x='110' y='128' width='50' height='26' fill='#b5442e'/><path d='M15 270 Q55 254 95 270 T175 270 T255 270 T335 270 T390 266'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "dubai-metro-9-9-09",
+     "category": "Real Estate & Dubai",
+     "hook": "Dubai opened its metro at 9:09:09 pm on 9/9/09",
+     "story": [
+      "Dubai Metro's Red Line opened on 9 September 2009, a date picked for its repeating nines.",
+      "The ceremony started at 9:09:09 in the evening. It was the first urban rail network in the Arabian Peninsula.",
+      "The Roads and Transport Authority built it to link major corridors, business districts and the airport.",
+      "Today, access to a station is one of the first things renters and buyers ask about in many Dubai neighbourhoods.",
+      "Transport lines do not just move people. They quietly redraw which areas feel convenient."
+     ],
+     "lesson": "Infrastructure shapes demand. Watch where the next line, road or station is planned.",
+     "use_it": "When talking to developers and agencies, ask how transport and planned infrastructure shape their buyer story for a location. It shows market depth and gives you better questions than price talk.",
+     "source_hint": "Dubai Roads and Transport Authority (RTA), Dubai Metro history; contemporary Gulf News coverage, September 2009",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' fill='none'><rect x='35' y='125' width='42' height='130' fill='#d8c39d'/><rect x='88' y='90' width='36' height='165' fill='#c49a6c'/><rect x='135' y='70' width='28' height='185' fill='#e9dcc3'/><path d='M149 70 L149 38'/><rect x='174' y='110' width='46' height='145' fill='#d8c39d'/><rect x='230' y='135' width='40' height='120' fill='#c49a6c'/><rect x='280' y='100' width='36' height='155' fill='#e9dcc3'/><rect x='60' y='186' width='270' height='56' rx='20' fill='#d8c39d'/><rect x='90' y='199' width='36' height='22' fill='#e9dcc3'/><rect x='140' y='199' width='36' height='22' fill='#e9dcc3'/><rect x='190' y='199' width='36' height='22' fill='#e9dcc3'/><rect x='240' y='199' width='36' height='22' fill='#e9dcc3'/><path d='M62 231 L328 231' stroke='#b5442e'/><circle cx='115' cy='250' r='8' fill='#6b4a2b'/><circle cx='275' cy='250' r='8' fill='#6b4a2b'/><path d='M15 262 L385 262 M40 262 L40 280 M120 262 L120 280 M200 262 L200 280 M280 262 L280 280 M360 262 L360 280'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "newton-south-sea-bubble",
+     "category": "Money & Investing",
+     "hook": "Isaac Newton lost a fortune in a stock bubble",
+     "story": [
+      "In 1720, shares in Britain's South Sea Company soared on promises of trade and a plan to take on government debt.",
+      "Isaac Newton, then Master of the Royal Mint, bought in early and sold for a profit.",
+      "Then he watched the price keep climbing, jumped back in near the top, and the bubble burst.",
+      "He reportedly lost around £20,000, a fortune at the time.",
+      "A famous line says he could calculate the motion of stars but not the madness of people. That quote is probably legend, not documented."
+     ],
+     "lesson": "Being clever does not protect you. Regret and crowd excitement push everyone to buy high.",
+     "use_it": "Set entry and exit rules before a deal feels hot, and write them down. When a launch is oversubscribed and everyone is talking about it, that is the moment to slow down and check the fundamentals.",
+     "source_hint": "Andrew Odlyzko, 'Newton's financial misadventures in the South Sea Bubble', Notes and Records of the Royal Society (2019)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' fill='none'><circle cx='200' cy='130' r='85' fill='#e9dcc3'/><path d='M145 95 Q165 70 195 65'/><ellipse cx='175' cy='152' rx='16' ry='14' fill='#c49a6c'/><ellipse cx='218' cy='135' rx='16' ry='14' fill='#c49a6c'/><ellipse cx='200' cy='172' rx='16' ry='14' fill='#d8c39d'/><path d='M262 78 L288 56 M272 104 L300 98 M252 58 L260 32' stroke='#b5442e'/><rect x='45' y='250' width='56' height='12' fill='#c49a6c'/><rect x='45' y='238' width='56' height='12' fill='#d8c39d'/><rect x='45' y='226' width='56' height='12' fill='#c49a6c'/><circle cx='320' cy='248' r='22' fill='#b5442e'/><path d='M320 226 Q322 212 334 206'/><path d='M326 214 Q338 204 346 212 Q336 220 326 214' fill='#9c6b3f'/><path d='M20 270 L380 270'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "blind-orchestra-auditions",
+     "category": "Leadership & Hiring",
+     "hook": "A curtain changed who got hired into top orchestras",
+     "story": [
+      "From the 1970s, major US orchestras began holding auditions behind a screen, so judges heard music without seeing the player.",
+      "Economists Claudia Goldin and Cecilia Rouse studied audition records from several orchestras.",
+      "Their 2000 paper found that the screen helped women advance in preliminary rounds, and that more women joined orchestras over time.",
+      "Later critics have questioned how big the effect really was, but the core idea stuck: hide what should not matter.",
+      "When judges only get the signal that counts, the signal gets judged."
+     ],
+     "lesson": "To hire on skill, remove what is not skill from the first round.",
+     "use_it": "When hiring BDMs, score a recorded role-play pitch against a fixed rubric before anyone sees the CV, school or name. Then use interviews to check the gaps.",
+     "source_hint": "Claudia Goldin and Cecilia Rouse, 'Orchestrating Impartiality', American Economic Review (2000)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' fill='none'><rect x='182' y='45' width='36' height='215' fill='#9c6b3f'/><path d='M194 45 L194 260 M206 45 L206 260'/><path d='M40 250 Q40 170 85 170 Q130 170 130 250 Z' fill='#6b4a2b'/><circle cx='85' cy='132' r='24' fill='#e9dcc3'/><rect x='30' y='222' width='110' height='12' fill='#c49a6c'/><rect x='55' y='208' width='36' height='14' fill='#e9dcc3'/><ellipse cx='310' cy='205' rx='36' ry='30' fill='#c49a6c'/><ellipse cx='310' cy='150' rx='27' ry='24' fill='#c49a6c'/><rect x='305' y='62' width='10' height='70' fill='#6b4a2b'/><circle cx='310' cy='54' r='9' fill='#9c6b3f'/><path d='M296 200 L296 218 M324 200 L324 218'/><path d='M255 255 L385 125' stroke='#b5442e'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "boston-great-molasses-flood",
+     "category": "History's Surprises",
+     "hook": "A wave of molasses once swept through Boston",
+     "story": [
+      "On 15 January 1919, a giant steel tank of molasses burst in Boston's North End.",
+      "It held roughly 2.3 million gallons, owned by a subsidiary of the United States Industrial Alcohol company.",
+      "A wave of thick syrup, reportedly several metres high, ripped through streets at high speed.",
+      "Twenty one people died and around 150 were injured.",
+      "The tank had leaked for years, and the company reportedly painted it brown to hide the leaks. A court later held the company responsible."
+     ],
+     "lesson": "Hiding a warning sign is not fixing it. Small leaks are data.",
+     "use_it": "When a BDM's pipeline keeps 'leaking' deals, do not let the report be painted brown. Ask for the real numbers early, and treat small slips as signals to dig into, not to cover.",
+     "source_hint": "Stephen Puleo, Dark Tide: The Great Boston Molasses Flood of 1919 (2003)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' fill='none'><rect x='285' y='170' width='60' height='60' fill='#e9dcc3'/><polygon points='278,170 352,170 315,138' fill='#9c6b3f'/><rect x='40' y='70' width='90' height='160' fill='#d8c39d'/><path d='M40 110 L130 110 M40 150 L130 150 M40 190 L130 190'/><polygon points='34,70 136,70 85,44' fill='#9c6b3f'/><path d='M130 118 L116 140 L130 162' stroke='#b5442e'/><path d='M130 140 Q190 80 245 120 Q285 92 320 150 Q352 150 378 230 L130 230 Z' fill='#6b4a2b'/><path d='M20 230 L390 230'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "schoenfeld-light-vs-heavy-loads",
+     "category": "Science & Fitness",
+     "hook": "Light weights built as much muscle as heavy ones",
+     "story": [
+      "In 2015, Brad Schoenfeld and colleagues trained 18 men for 8 weeks, three days a week.",
+      "One group lifted heavy for 8 to 12 reps. The other lifted much lighter for 25 to 35 reps.",
+      "Both groups took every set to failure, or very close to it.",
+      "Muscle growth came out similar in both groups, while the heavy group gained more strength.",
+      "The takeaway: close to failure matters more for growth than the weight on the bar, as long as the load is not trivially light."
+     ],
+     "lesson": "For size, effort near failure counts. Heavy loads still win for max strength.",
+     "use_it": "Keep your heavy compounds on push, pull and legs for strength, and use lighter, higher rep sets near failure on isolation work like lateral raises or leg extensions to spare joints.",
+     "source_hint": "Schoenfeld et al., Journal of Strength and Conditioning Research (2015); Schoenfeld et al. review (2017)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' fill='none'><path d='M30 150 L370 150'/><rect x='66' y='86' width='16' height='128' rx='3' fill='#b5442e'/><rect x='84' y='104' width='12' height='92' rx='3' fill='#9c6b3f'/><rect x='98' y='142' width='12' height='16' fill='#6b4a2b'/><rect x='318' y='86' width='16' height='128' rx='3' fill='#b5442e'/><rect x='304' y='104' width='12' height='92' rx='3' fill='#9c6b3f'/><rect x='290' y='142' width='12' height='16' fill='#6b4a2b'/><path d='M150 255 L250 255'/><rect x='128' y='234' width='22' height='42' rx='4' fill='#d8c39d'/><rect x='250' y='234' width='22' height='42' rx='4' fill='#d8c39d'/><path d='M180 60 Q200 40 220 60'/></g></svg>"
+     }
+    }
+   ]
+  },
   {
    "date": "2026-11-30",
    "cards": [
