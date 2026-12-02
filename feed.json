@@ -1,6 +1,372 @@
 {
- "generated": "2026-12-01T01:51:47+00:00",
+ "generated": "2026-12-02T01:51:36+00:00",
  "days": [
+  {
+   "date": "2026-12-02",
+   "cards": [
+    {
+     "topic_key": "jacobi-munger-inversion",
+     "category": "Mental Models",
+     "hook": "Munger solved problems by thinking backwards",
+     "story": [
+      "The mathematician Carl Jacobi is credited with a habit: invert, always invert.",
+      "He attacked hard problems by flipping them and asking the opposite question.",
+      "Charlie Munger made the idea famous in investing talks and quoted it often.",
+      "Instead of asking how to succeed, ask what would guarantee failure. Then avoid exactly that.",
+      "Munger joked that he just wanted to know where he would die, so he would never go there."
+     ],
+     "lesson": "To win a hard problem, first work out how you would lose it.",
+     "use_it": "List the ways a developer deal dies, such as no decision-maker on the call or silence after the demo. Then build a check against each one into your BDMs' pipeline reviews.",
+     "source_hint": "Charlie Munger, 'A Lesson on Elementary Worldly Wisdom' (1994); Poor Charlie's Almanack (2005)",
+     "art": {
+      "scene": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\" fill=\"none\" stroke=\"#3b2a1a\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M60 150 L140 50 L220 150 Z\" fill=\"#d8c39d\"/><path d=\"M60 170 L140 270 L220 170 Z\" fill=\"#c49a6c\"/><path d=\"M140 50 V22 L168 34 L140 46\" fill=\"#b5442e\"/><path d=\"M50 160 H232\" stroke-dasharray=\"6 8\"/><path d=\"M285 90 C355 90 355 210 285 210\"/><path d=\"M299 197 L286 210 L305 219\"/><path d=\"M110 120 L140 85 L170 120\" stroke-width=\"2\"/><path d=\"M110 200 L140 235 L170 200\" stroke-width=\"2\"/></svg>"
+     }
+    },
+    {
+     "topic_key": "klein-pre-mortem",
+     "category": "Mental Models",
+     "hook": "Imagine the project already failed. Now explain why.",
+     "story": [
+      "Psychologist Gary Klein popularised the 'pre-mortem' in a 2007 Harvard Business Review article.",
+      "Before launch, the team imagines the plan has failed badly, then writes down what went wrong.",
+      "It builds on a 1989 study by Mitchell, Russo and Pennington on 'prospective hindsight'.",
+      "They found that imagining an event as already happened helped people name roughly 30 percent more reasons for it.",
+      "It works because doubt becomes a team task, not a risk to your reputation."
+     ],
+     "lesson": "Make doubts safe to say out loud before launch, not after the failure.",
+     "use_it": "Before a developer campaign or a new territory plan, give the team ten minutes to write why it failed. Collect the answers anonymously and fix the top three before you start.",
+     "source_hint": "Gary Klein, 'Performing a Project Premortem', Harvard Business Review (2007)",
+     "art": {
+      "scene": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\" fill=\"none\" stroke=\"#3b2a1a\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M20 250 H380\"/><path d=\"M140 250 V130 A60 60 0 0 1 260 130 V250 Z\" fill=\"#d8c39d\"/><path d=\"M200 100 V160 M175 125 H225\" stroke-width=\"4\"/><path d=\"M170 200 H230 M180 220 H220\" stroke-width=\"2\"/><path d=\"M290 250 C290 220 300 210 300 190\"/><circle cx=\"300\" cy=\"182\" r=\"10\" fill=\"#b5442e\"/><path d=\"M60 250 C60 230 70 225 70 210\"/><circle cx=\"70\" cy=\"203\" r=\"8\" fill=\"#c49a6c\"/><path d=\"M90 70 L110 90 M110 70 L90 90\" stroke-width=\"2\"/></svg>"
+     }
+    },
+    {
+     "topic_key": "akerlof-market-for-lemons",
+     "category": "Economics",
+     "hook": "An economist explained why buyers distrust used cars",
+     "story": [
+      "In 1970 George Akerlof published 'The Market for Lemons', a paper about used cars.",
+      "Sellers know whether a car is a lemon. Buyers cannot tell, so they only offer an average price.",
+      "At that price, owners of good cars walk away, and the market fills up with lemons.",
+      "By his own account, several journals rejected the paper before the Quarterly Journal of Economics ran it.",
+      "He shared the 2001 Nobel Prize in economics, partly for this idea."
+     ],
+     "lesson": "When buyers cannot judge quality, trust signals decide who survives.",
+     "use_it": "Off-plan buyers and brokers cannot easily verify a developer, so good developers need visible proof. Push verified profiles, delivery track records and transparent escrow information in every Invespy pitch.",
+     "source_hint": "George Akerlof, 'The Market for Lemons', Quarterly Journal of Economics (1970)",
+     "art": {
+      "scene": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\" fill=\"none\" stroke=\"#3b2a1a\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M20 240 H380\"/><path d=\"M40 220 V185 Q40 175 52 173 L100 168 L130 135 Q138 128 150 128 H210 Q222 128 230 138 L255 168 L285 173 Q295 175 295 185 V220 Z\" fill=\"#c49a6c\"/><path d=\"M140 140 H205 L228 168 H120 Z\" fill=\"#e9dcc3\"/><circle cx=\"90\" cy=\"222\" r=\"22\" fill=\"#6b4a2b\"/><circle cx=\"90\" cy=\"222\" r=\"7\" fill=\"#e9dcc3\"/><circle cx=\"245\" cy=\"222\" r=\"22\" fill=\"#6b4a2b\"/><circle cx=\"245\" cy=\"222\" r=\"7\" fill=\"#e9dcc3\"/><path d=\"M310 150 C310 110 360 105 372 140 C384 175 340 200 318 185 C310 178 310 160 310 150 Z\" fill=\"#d8c39d\"/><path d=\"M372 140 C384 132 390 128 392 124\"/><path d=\"M335 118 C340 100 355 95 362 100 C355 110 348 114 335 118\" fill=\"#9c6b3f\"/><path d=\"M325 150 q8 10 18 5\" stroke=\"#b5442e\"/></svg>"
+     }
+    },
+    {
+     "topic_key": "challenger-sale-ceb",
+     "category": "Sales & Negotiation",
+     "hook": "The friendliest sales reps were not the top performers",
+     "story": [
+      "In 2011 the Corporate Executive Board studied thousands of B2B sales reps. The work became The Challenger Sale.",
+      "They sorted reps into five profiles, including Hard Workers, Relationship Builders and Challengers.",
+      "Challengers teach the buyer something new, tailor the message, and push gently on the buyer's thinking.",
+      "In complex sales, Challengers made up roughly four in ten of the top performers.",
+      "Relationship Builders, the nicest profile, were the least likely to be stars in those deals."
+     ],
+     "lesson": "In complex deals, being likeable is not enough. Teach the buyer something.",
+     "use_it": "Coach your BDMs to open developer calls with an insight about how brokers and buyers behave, not a check-in. A fresh, specific observation earns the second meeting.",
+     "source_hint": "Matthew Dixon and Brent Adamson, The Challenger Sale (2011)",
+     "art": {
+      "scene": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\" fill=\"none\" stroke=\"#3b2a1a\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"200\" cy=\"85\" r=\"40\" fill=\"#e9dcc3\"/><path d=\"M185 125 H215 V140 H185 Z\" fill=\"#9c6b3f\"/><path d=\"M188 70 Q200 55 212 70 M200 70 V100\" stroke-width=\"2\"/><path d=\"M200 25 V12 M150 40 L140 30 M250 40 L260 30 M135 85 H120 M265 85 H280\" stroke=\"#b5442e\"/><circle cx=\"200\" cy=\"205\" r=\"22\" fill=\"#d8c39d\"/><path d=\"M155 275 Q155 232 200 232 Q245 232 245 275 Z\" fill=\"#c49a6c\"/><path d=\"M200 232 V275\"/><path d=\"M238 245 L270 215\"/><path d=\"M20 280 H380\"/></svg>"
+     }
+    },
+    {
+     "topic_key": "foot-in-the-door-freedman-fraser",
+     "category": "Persuasion & Behavior",
+     "hook": "A tiny sign request made homeowners accept a giant one",
+     "story": [
+      "In 1966 Stanford psychologists Jonathan Freedman and Scott Fraser went door to door in California.",
+      "They asked homeowners to put a huge, ugly 'Drive Carefully' sign on their front lawns.",
+      "Only about one in six agreed.",
+      "Another group had first been asked to display a small sign for the same cause, and most had said yes.",
+      "When asked later about the huge sign, roughly three in four of them agreed.",
+      "A small yes had changed how they saw themselves."
+     ],
+     "lesson": "Small agreements make big agreements feel consistent.",
+     "use_it": "Do not open with the full package. Ask a developer for a small step first, such as a 15 minute call or a trial listing, then build toward the larger commitment. Teach your BDMs the same ladder.",
+     "source_hint": "Freedman and Fraser, 'Compliance Without Pressure: The Foot-in-the-Door Technique', Journal of Personality and Social Psychology (1966)",
+     "art": {
+      "scene": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\" fill=\"none\" stroke=\"#3b2a1a\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M10 260 H390\"/><path d=\"M170 260 V140 H330 V260\" fill=\"#d8c39d\"/><path d=\"M150 142 L250 70 L350 142 Z\" fill=\"#9c6b3f\"/><path d=\"M235 260 V190 H275 V260 Z\" fill=\"#6b4a2b\"/><rect x=\"185\" y=\"165\" width=\"32\" height=\"30\" fill=\"#e9dcc3\"/><path d=\"M290 165 H315 V190 H290 Z\" fill=\"#e9dcc3\"/><path d=\"M100 260 V200\"/><path d=\"M80 200 H120 V225 H80 Z\" fill=\"#e9dcc3\"/><path d=\"M88 212 H112\" stroke=\"#b5442e\" stroke-width=\"4\"/><path d=\"M40 260 V140\"/><path d=\"M20 100 H80 V150 H20 Z\" fill=\"#e9dcc3\" stroke-dasharray=\"8 6\"/></svg>"
+     }
+    },
+    {
+     "topic_key": "nintendo-hanafuda-origins",
+     "category": "Business History",
+     "hook": "Nintendo started in 1889 selling playing cards",
+     "story": [
+      "Nintendo was founded in Kyoto in 1889 by Fusajiro Yamauchi to make hanafuda, traditional Japanese playing cards.",
+      "In 1959 it reportedly struck a deal to print Disney characters on cards, and sales jumped.",
+      "In the 1960s, under Hiroshi Yamauchi, it tried a taxi company, instant rice and other side businesses. Most flopped.",
+      "Cards had hit a ceiling, so it moved into toys, then electronic games.",
+      "The old card maker became one of the biggest names in video games."
+     ],
+     "lesson": "A company's real asset is often its capability, not its first product.",
+     "use_it": "Ask what Invespy's lasting asset really is: trusted access between developers, agencies and brokers. New products should be built on that strength, not just chase trends.",
+     "source_hint": "David Sheff, Game Over (1993); Nintendo corporate history",
+     "art": {
+      "scene": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\" fill=\"none\" stroke=\"#3b2a1a\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><g transform=\"rotate(-25 200 250)\"><rect x=\"150\" y=\"80\" width=\"90\" height=\"150\" rx=\"8\" fill=\"#d8c39d\"/></g><g transform=\"rotate(-8 200 250)\"><rect x=\"155\" y=\"70\" width=\"90\" height=\"150\" rx=\"8\" fill=\"#c49a6c\"/><path d=\"M180 150 Q200 110 220 150 Q200 180 180 150\" fill=\"#9c6b3f\"/></g><g transform=\"rotate(12 200 250)\"><rect x=\"160\" y=\"65\" width=\"90\" height=\"150\" rx=\"8\" fill=\"#e9dcc3\"/><circle cx=\"205\" cy=\"140\" r=\"28\" fill=\"#b5442e\"/><path d=\"M175 100 H190 M220 180 H235\" stroke-width=\"2\"/></g><path d=\"M40 270 H360\"/></svg>"
+     }
+    },
+    {
+     "topic_key": "dubai-fateh-oil-1966",
+     "category": "Real Estate & Dubai",
+     "hook": "Dubai found oil in 1966, but not enough to relax",
+     "story": [
+      "Oil was discovered offshore in the Fateh field in 1966, and exports began in 1969.",
+      "Dubai's reserves were modest compared with those of its neighbour Abu Dhabi.",
+      "Sheikh Rashid bin Saeed Al Maktoum put the income into infrastructure meant to outlast the oil.",
+      "Official figures now show oil is only a small share of Dubai's economy.",
+      "Trade, tourism, logistics, finance and property carry much more of the weight."
+     ],
+     "lesson": "Dubai's property market rests on a diversified economy, not on an oil cheque.",
+     "use_it": "When a developer or investor asks about market resilience, explain this history and point to Dubai Statistics Center data. It is a credible, non-hype talking point that stays factual.",
+     "source_hint": "Dubai Statistics Center; Christopher Davidson, Dubai: The Vulnerability of Success (2008)",
+     "art": {
+      "scene": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\" fill=\"none\" stroke=\"#3b2a1a\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M10 255 H390\"/><path d=\"M60 255 L90 70 L120 255\" fill=\"#d8c39d\"/><path d=\"M68 200 H112 M74 150 H106 M80 105 H100 M68 200 L106 150 L74 150 L112 200 M74 150 L100 105\" stroke-width=\"2\"/><path d=\"M90 70 V50 M70 50 H110\"/><path d=\"M90 255 V290\" stroke-width=\"2\"/><circle cx=\"90\" cy=\"270\" r=\"8\" fill=\"#3b2a1a\"/><rect x=\"190\" y=\"170\" width=\"40\" height=\"85\" fill=\"#c49a6c\"/><rect x=\"240\" y=\"120\" width=\"36\" height=\"135\" fill=\"#9c6b3f\"/><rect x=\"286\" y=\"150\" width=\"40\" height=\"105\" fill=\"#d8c39d\"/><path d=\"M340 255 V90 L352 255\" fill=\"#e9dcc3\"/><path d=\"M340 90 V70\"/><circle cx=\"340\" cy=\"62\" r=\"7\" fill=\"#b5442e\"/><path d=\"M200 190 H220 M200 215 H220 M250 145 H266 M250 175 H266 M296 175 H316\" stroke-width=\"2\"/></svg>"
+     }
+    },
+    {
+     "topic_key": "ronald-read-janitor-millionaire",
+     "category": "Money & Investing",
+     "hook": "A janitor quietly left behind roughly 8 million dollars",
+     "story": [
+      "Ronald Read died in 2014 in Brattleboro, Vermont, at the age of 92.",
+      "He had worked as a gas station attendant and later as a janitor at a JC Penney.",
+      "Neighbours knew him as frugal. Reports say he even mended his coat with a safety pin.",
+      "For decades he bought shares in solid companies, held on, and reinvested the dividends.",
+      "His estate was reported at roughly 8 million dollars, and most of it went to the local hospital and library."
+     ],
+     "lesson": "Patience and time in the market beat income and cleverness.",
+     "use_it": "Treat your own investing as boring and automatic. Route a fixed share of every commission payout into long-term holdings the day it lands, and share the habit with your BDMs.",
+     "source_hint": "Morgan Housel, The Psychology of Money (2020); US press coverage of Ronald Read's estate (2015)",
+     "art": {
+      "scene": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\" fill=\"none\" stroke=\"#3b2a1a\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M20 265 H380\"/><path d=\"M70 60 L130 240\"/><path d=\"M100 215 L170 235 L150 262 L100 250 Z\" fill=\"#c49a6c\"/><path d=\"M112 225 L150 250 M124 222 L160 245\" stroke-width=\"2\"/><ellipse cx=\"270\" cy=\"250\" rx=\"45\" ry=\"12\" fill=\"#d8c39d\"/><path d=\"M225 250 V225 A45 12 0 0 0 315 225 V250\" fill=\"#d8c39d\"/><ellipse cx=\"270\" cy=\"225\" rx=\"45\" ry=\"12\" fill=\"#e9dcc3\"/><ellipse cx=\"270\" cy=\"200\" rx=\"45\" ry=\"12\" fill=\"#d8c39d\"/><path d=\"M225 225 V200 M315 225 V200\"/><ellipse cx=\"270\" cy=\"175\" rx=\"45\" ry=\"12\" fill=\"#e9dcc3\"/><path d=\"M225 200 V175 M315 200 V175\"/><ellipse cx=\"270\" cy=\"150\" rx=\"45\" ry=\"12\" fill=\"#b5442e\"/><path d=\"M225 175 V150 M315 175 V150\"/><path d=\"M270 120 V90 M255 105 L270 90 L285 105\"/></svg>"
+     }
+    },
+    {
+     "topic_key": "peter-principle-sales-managers",
+     "category": "Leadership & Hiring",
+     "hook": "Promoting your best salesperson can backfire",
+     "story": [
+      "In 1969 Laurence Peter and Raymond Hull proposed that people rise until they reach a job they cannot do well.",
+      "It began as satire, but later data lent it support.",
+      "In 2019 economists Alan Benson, Danielle Li and Kelly Shue studied sales workers at over 200 US firms.",
+      "Firms promoted the best sellers into management.",
+      "Those new managers were, on average, worse at managing, as judged by their teams' results."
+     ],
+     "lesson": "Top performance in one role is a weak signal of fitness for the next one.",
+     "use_it": "Before you make your best BDM a team lead, run a trial and test for coaching skill. Offer a senior seller track with matching pay, so stars can grow without managing.",
+     "source_hint": "Benson, Li and Shue, 'Promotions and the Peter Principle', Quarterly Journal of Economics (2019); Peter and Hull, The Peter Principle (1969)",
+     "art": {
+      "scene": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\" fill=\"none\" stroke=\"#3b2a1a\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M20 275 H380\"/><path d=\"M140 275 L175 70 M240 275 L205 70\"/><path d=\"M146 240 H234 M152 205 H228 M158 170 H222 M164 135 H216 M170 100 H210\" stroke-width=\"3\"/><circle cx=\"190\" cy=\"35\" r=\"16\" fill=\"#e9dcc3\"/><path d=\"M190 51 V85 M190 62 L165 45 M190 62 L218 45 M190 85 L180 100 M190 85 L202 100\" stroke-width=\"3\"/><path d=\"M240 40 L262 30 M244 58 L270 58 M240 76 L262 86\" stroke=\"#b5442e\"/><path d=\"M290 275 L330 275 L320 240 L300 240 Z\" fill=\"#c49a6c\"/></svg>"
+     }
+    },
+    {
+     "topic_key": "dancing-plague-strasbourg-1518",
+     "category": "History's Surprises",
+     "hook": "A town in 1518 danced for days and could not stop",
+     "story": [
+      "In July 1518 in Strasbourg, a woman known as Frau Troffea began dancing in the street.",
+      "Within a week dozens had joined her, and within a month it may have been hundreds, according to city records.",
+      "Local physicians reportedly blamed 'hot blood' and not a curse, and prescribed more dancing.",
+      "Authorities cleared guild halls, hired musicians and built a stage.",
+      "Historians still debate the cause, and many suspect mass psychogenic illness driven by stress."
+     ],
+     "lesson": "A wrong diagnosis makes the cure feed the problem.",
+     "use_it": "When a pipeline stalls, diagnose before adding activity. Doubling outreach volume to a badly targeted list is just more dancing, so check the list and the message first.",
+     "source_hint": "John Waller, A Time to Dance, a Time to Die: The Extraordinary Story of the Dancing Plague of 1518 (2008)",
+     "art": {
+      "scene": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\" fill=\"none\" stroke=\"#3b2a1a\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M40 270 H360\"/><rect x=\"90\" y=\"250\" width=\"220\" height=\"20\" fill=\"#9c6b3f\"/><circle cx=\"200\" cy=\"80\" r=\"20\" fill=\"#e9dcc3\"/><path d=\"M200 100 V175\"/><path d=\"M200 120 L155 85 M200 120 L248 150\"/><path d=\"M200 175 L165 230 L180 250 M200 175 L250 205 L262 250\"/><path d=\"M175 70 Q200 45 225 70\" fill=\"#6b4a2b\"/><circle cx=\"100\" cy=\"110\" r=\"9\" fill=\"#b5442e\"/><path d=\"M109 110 V70 L125 78\"/><circle cx=\"305\" cy=\"90\" r=\"9\" fill=\"#d8c39d\"/><path d=\"M314 90 V50 L330 58\"/><path d=\"M130 160 q-15 10 0 25 M275 125 q15 10 0 25\" stroke-width=\"2\"/></svg>"
+     }
+    },
+    {
+     "topic_key": "chicken-tax-1964",
+     "category": "Economics",
+     "hook": "A 1960s fight over chicken still shapes American pickup trucks",
+     "story": [
+      "In the early 1960s, Europe raised tariffs on American chicken, and U.S. poultry exporters lost a big market.",
+      "President Lyndon Johnson wanted to hit back in 1964.",
+      "He put a 25 percent tariff on imported light trucks, plus a few other goods, and aimed it at German vans.",
+      "The other goods were dropped over the years. The truck tariff never was.",
+      "It is still in force, which is one reason foreign carmakers build pickups inside the U.S."
+     ],
+     "lesson": "Temporary retaliation can become permanent protection once an industry learns to love it.",
+     "use_it": "When a developer or agency asks for a 'temporary' concession, ask what the exit condition is in writing. Otherwise your short-term discount becomes their permanent price.",
+     "source_hint": "Douglas Irwin, 'Peddling Protectionism: Smoot-Hawley' context; USITC and U.S. Customs documentation on the 1964 Chicken War",
+     "art": {
+      "scene": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><g stroke=\"#3b2a1a\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><ellipse cx=\"110\" cy=\"150\" rx=\"60\" ry=\"46\" fill=\"#e9dcc3\"/><circle cx=\"160\" cy=\"100\" r=\"22\" fill=\"#e9dcc3\"/><path d=\"M180 100l22 6-22 8z\" fill=\"#c49a6c\"/><path d=\"M150 80q8-20 18-4q8-14 12 6\" fill=\"#b5442e\"/><circle cx=\"166\" cy=\"96\" r=\"2\" fill=\"#3b2a1a\"/><path d=\"M95 196v36M125 196v36M85 232h20M115 232h20\" fill=\"none\"/><path d=\"M60 140q-30-20-34 10q14 10 34 0\" fill=\"#d8c39d\"/><rect x=\"230\" y=\"170\" width=\"70\" height=\"50\" fill=\"#c49a6c\"/><rect x=\"300\" y=\"150\" width=\"60\" height=\"70\" fill=\"#9c6b3f\"/><path d=\"M310 160h36v26h-36z\" fill=\"#e9dcc3\"/><circle cx=\"260\" cy=\"228\" r=\"16\" fill=\"#6b4a2b\"/><circle cx=\"335\" cy=\"228\" r=\"16\" fill=\"#6b4a2b\"/><path d=\"M225 120h60\" fill=\"none\"/><path d=\"M240 105l-15 15l15 15\" fill=\"none\"/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "ncr-patterson-sales-script",
+     "category": "Sales & Negotiation",
+     "hook": "The cash register boss who invented the sales script",
+     "story": [
+      "John H. Patterson bought National Cash Register in 1884, when selling its machines was an uphill struggle.",
+      "He trained his reps, gave them exclusive territories and set sales quotas.",
+      "In the late 1880s NCR published a written sales manual, the 'Primer', with a word-for-word pitch.",
+      "Reps went through a training school in Dayton, Ohio, which was unusual then.",
+      "Many later sales leaders came out of NCR, and the company became a sales powerhouse."
+     ],
+     "lesson": "Selling is a craft you can teach, script and measure, not just a gift.",
+     "use_it": "Write down the pitch your best BDM uses on developers and agencies, then train the rest of the team on it. Review call recordings together so the craft spreads.",
+     "source_hint": "Walter Friedman, 'Birth of a Salesman' (2004); Samuel Crowther, 'John H. Patterson: Pioneer in Industrial Welfare' (1923)",
+     "art": {
+      "scene": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><g stroke=\"#3b2a1a\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"90\" y=\"150\" width=\"220\" height=\"100\" rx=\"6\" fill=\"#c49a6c\"/><rect x=\"110\" y=\"60\" width=\"180\" height=\"60\" fill=\"#e9dcc3\"/><path d=\"M120 120l-20 30h200l-20-30z\" fill=\"#d8c39d\"/><rect x=\"135\" y=\"72\" width=\"130\" height=\"34\" fill=\"#e9dcc3\"/><path d=\"M150 90h30M200 90h40\" fill=\"none\"/><circle cx=\"130\" cy=\"170\" r=\"10\" fill=\"#e9dcc3\"/><circle cx=\"165\" cy=\"170\" r=\"10\" fill=\"#e9dcc3\"/><circle cx=\"200\" cy=\"170\" r=\"10\" fill=\"#e9dcc3\"/><circle cx=\"235\" cy=\"170\" r=\"10\" fill=\"#b5442e\"/><circle cx=\"270\" cy=\"170\" r=\"10\" fill=\"#e9dcc3\"/><rect x=\"120\" y=\"200\" width=\"160\" height=\"36\" rx=\"4\" fill=\"#9c6b3f\"/><circle cx=\"200\" cy=\"218\" r=\"7\" fill=\"#e9dcc3\"/><circle cx=\"200\" cy=\"40\" r=\"14\" fill=\"#d8c39d\"/><path d=\"M200 54v6\" fill=\"none\"/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "batna-getting-to-yes",
+     "category": "Sales & Negotiation",
+     "hook": "Your power in a deal depends on what happens if you walk",
+     "story": [
+      "In 1981, Roger Fisher and William Ury published 'Getting to Yes' from the Harvard Negotiation Project.",
+      "They coined a term: BATNA, the Best Alternative To a Negotiated Agreement.",
+      "Their point: you cannot judge a deal without knowing your fallback if it fails.",
+      "A party with a strong BATNA can calmly say no. One with none will accept almost anything.",
+      "They also advised exploring the other side's BATNA, because that is where their real leverage sits."
+     ],
+     "lesson": "Know your walk-away option before you sit down, and improve it before you negotiate.",
+     "use_it": "Before a pricing or exclusivity talk with a developer, list your two best alternatives, such as other developers or agency channels. Keep the pipeline full so you never negotiate from need.",
+     "source_hint": "Roger Fisher and William Ury, 'Getting to Yes' (1981)",
+     "art": {
+      "scene": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><g stroke=\"#3b2a1a\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"40\" y=\"190\" width=\"190\" height=\"16\" fill=\"#9c6b3f\"/><path d=\"M60 206v50M210 206v50\" fill=\"none\"/><circle cx=\"80\" cy=\"120\" r=\"22\" fill=\"#e9dcc3\"/><path d=\"M60 190q0-46 20-46t20 46z\" fill=\"#c49a6c\"/><circle cx=\"190\" cy=\"120\" r=\"22\" fill=\"#e9dcc3\"/><path d=\"M170 190q0-46 20-46t20 46z\" fill=\"#d8c39d\"/><rect x=\"290\" y=\"90\" width=\"80\" height=\"166\" fill=\"#6b4a2b\"/><path d=\"M290 90l-26 14v166l26-14z\" fill=\"#9c6b3f\"/><circle cx=\"352\" cy=\"176\" r=\"4\" fill=\"#e9dcc3\"/><path d=\"M240 60h40m-14-14l14 14l-14 14\" fill=\"none\" stroke=\"#b5442e\"/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "ikea-effect-norton-ariely",
+     "category": "Persuasion & Behavior",
+     "hook": "Why people overvalue the furniture they built themselves",
+     "story": [
+      "Michael Norton, Daniel Mochon and Dan Ariely ran experiments on this, published in 2012.",
+      "Volunteers assembled IKEA boxes, then were asked what they would pay for them.",
+      "They bid more for their own boxes than other people bid for identical, pre-built ones.",
+      "The same happened with origami: builders loved their wobbly creations.",
+      "The effect needed completed effort. People who built something and then had it taken apart showed far less of it."
+     ],
+     "lesson": "People value what they helped build, so let your customer do part of the work.",
+     "use_it": "Let a developer or agency co-design their package on a call, picking the options themselves. Buyers who shaped the proposal defend it internally.",
+     "source_hint": "Norton, Mochon and Ariely, 'The IKEA effect: When labor leads to love', Journal of Consumer Psychology (2012)",
+     "art": {
+      "scene": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><g stroke=\"#3b2a1a\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M40 220l60-24l70 10v40l-70 14l-60-14z\" fill=\"#d8c39d\"/><path d=\"M100 196v58M40 220l60 30\" fill=\"none\"/><path d=\"M60 205l20-18\" fill=\"none\"/><path d=\"M250 100h90v14h-90zM256 114v110M334 114v110M256 170h78\" fill=\"#c49a6c\"/><path d=\"M256 224h78v10h-78z\" fill=\"#9c6b3f\"/><rect x=\"270\" y=\"126\" width=\"22\" height=\"44\" fill=\"#e9dcc3\"/><path d=\"M300 150l20-10-6-10\" fill=\"none\"/><path d=\"M190 70l8 18l18 2l-14 12l4 18l-16-10l-16 10l4-18l-14-12l18-2z\" fill=\"#b5442e\"/><path d=\"M180 250h40\" fill=\"none\"/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "netflix-blockbuster-offer-2000",
+     "category": "Business History",
+     "hook": "Netflix once offered itself to Blockbuster. The answer was no.",
+     "story": [
+      "In 2000, Netflix was losing money mailing DVDs, and its founders met Blockbuster's CEO, John Antioco.",
+      "By cofounder Marc Randolph's account, they proposed selling Netflix for roughly 50 million dollars.",
+      "Blockbuster passed. Randolph says they were close to being laughed out of the room, though Blockbuster has disputed the details.",
+      "Netflix moved into streaming. Blockbuster filed for bankruptcy in 2010.",
+      "Blockbuster had relied heavily on late fees, which made it slow to copy a model without them."
+     ],
+     "lesson": "The business model you profit from can blind you to the one replacing it.",
+     "use_it": "Ask what your best-paying customers might stop needing in three years. For Invespy, test how developers and agencies would work if today's biggest revenue line vanished.",
+     "source_hint": "Marc Randolph, 'That Will Never Work' (2019); Blockbuster bankruptcy filing, September 2010",
+     "art": {
+      "scene": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><g stroke=\"#3b2a1a\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"40\" y=\"110\" width=\"180\" height=\"120\" fill=\"#e9dcc3\"/><path d=\"M40 110l90 66l90-66\" fill=\"none\"/><rect x=\"70\" y=\"60\" width=\"120\" height=\"8\" fill=\"#d8c39d\" stroke=\"none\"/><circle cx=\"300\" cy=\"150\" r=\"62\" fill=\"#c49a6c\"/><circle cx=\"300\" cy=\"150\" r=\"40\" fill=\"#d8c39d\"/><circle cx=\"300\" cy=\"150\" r=\"12\" fill=\"#e9dcc3\"/><path d=\"M262 112q16-22 46-22\" fill=\"none\" stroke=\"#e9dcc3\"/><rect x=\"98\" y=\"156\" width=\"44\" height=\"26\" fill=\"#b5442e\"/><path d=\"M240 240h120\" fill=\"none\"/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "dubai-jointly-owned-property-law-2007",
+     "category": "Real Estate & Dubai",
+     "hook": "How Dubai wrote the rulebook for owning a flat in a tower",
+     "story": [
+      "As Dubai's skyline grew, thousands of buyers owned units inside shared buildings.",
+      "A unit owner holds an apartment, but also shares lifts, lobbies, pools and structure with neighbours.",
+      "Dubai Law No. 27 of 2007 set rules for jointly owned property: what is private, what is common and who looks after it.",
+      "It also covers owners' associations and how common-area costs are shared.",
+      "Without clear rules like these, shared buildings tend to end up in disputes and neglect."
+     ],
+     "lesson": "Ownership only works at scale when the shared parts have clear rules and a clear manager.",
+     "use_it": "When agents pitch off-plan or ready units, they should explain what the buyer owns and what is shared. Brokers who explain this clearly win trust from international buyers.",
+     "source_hint": "Dubai Law No. 27 of 2007 Concerning Ownership of Jointly Owned Properties; Dubai Land Department (dubailand.gov.ae)",
+     "art": {
+      "scene": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><g stroke=\"#3b2a1a\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"60\" y=\"50\" width=\"90\" height=\"190\" fill=\"#d8c39d\"/><rect x=\"250\" y=\"80\" width=\"90\" height=\"160\" fill=\"#c49a6c\"/><rect x=\"150\" y=\"190\" width=\"100\" height=\"50\" fill=\"#e9dcc3\"/><path d=\"M80 80h16M110 80h16M80 110h16M110 110h16M80 140h16M110 140h16M80 170h16M110 170h16M270 110h16M300 110h16M270 140h16M300 140h16M270 170h16M300 170h16\" fill=\"none\"/><path d=\"M170 220q10-10 20 0t20 0t20 0\" fill=\"none\" stroke=\"#b5442e\"/><path d=\"M40 240h320\" fill=\"none\"/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "ltcm-collapse-1998",
+     "category": "Money & Investing",
+     "hook": "Two Nobel winners ran a fund that nearly broke Wall Street",
+     "story": [
+      "Long-Term Capital Management launched in 1994 with star traders and economists Robert Merton and Myron Scholes.",
+      "Merton and Scholes shared the 1997 Nobel Prize in economics.",
+      "The fund used heavy borrowing to magnify tiny price gaps between bonds.",
+      "After Russia defaulted in August 1998, markets moved in ways its models treated as near impossible.",
+      "The New York Fed convened banks, and in September 1998 a group of 14 firms put in roughly 3.6 billion dollars to rescue it."
+     ],
+     "lesson": "Leverage turns a rare bad day from a bruise into a funeral.",
+     "use_it": "Never size a property deal or an investment so that one bad quarter forces you to sell. Keep a cash buffer, whatever the model says.",
+     "source_hint": "Roger Lowenstein, 'When Genius Failed' (2000); Federal Reserve Bank of New York records, 1998",
+     "art": {
+      "scene": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><g stroke=\"#3b2a1a\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M170 250l30-70l30 70z\" fill=\"#9c6b3f\"/><path d=\"M40 150l320 -40\" fill=\"none\" stroke-width=\"5\"/><circle cx=\"90\" cy=\"215\" r=\"22\" fill=\"#d8c39d\"/><path d=\"M80 215h20M90 205v20\" fill=\"none\"/><circle cx=\"335\" cy=\"72\" r=\"40\" fill=\"#b5442e\"/><path d=\"M40 150l-10 44h120z\" fill=\"none\" opacity=\"0\"/><path d=\"M335 112v40\" fill=\"none\" stroke-dasharray=\"4 6\"/><path d=\"M60 250h280\" fill=\"none\"/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "zappos-the-offer",
+     "category": "Leadership & Hiring",
+     "hook": "Zappos paid new hires to quit, and that was the point",
+     "story": [
+      "After training, new Zappos staff were offered cash to leave on the spot. The company called it 'The Offer'.",
+      "CEO Tony Hsieh described it in his 2010 book 'Delivering Happiness'.",
+      "The idea was to filter out people who were there only for a paycheck.",
+      "Hsieh said very few took it, and those who stayed had actively chosen the culture.",
+      "Amazon, which bought Zappos in 2009, later kept a similar 'Pay to Quit' program."
+     ],
+     "lesson": "Make people choose your culture again after they join. Commitment you tested is worth more than commitment you assumed.",
+     "use_it": "Give new BDMs a real check-in at week four: do they want this job, this pitch and this targets model? An honest exit early costs far less than a slow one later.",
+     "source_hint": "Tony Hsieh, 'Delivering Happiness' (2010); Jeff Bezos, Amazon shareholder letter (2014)",
+     "art": {
+      "scene": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><g stroke=\"#3b2a1a\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M50 200q0-60 30-70l40 20q30 10 70 20q30 10 30 30v20h-170z\" fill=\"#c49a6c\"/><path d=\"M50 220h170\" fill=\"none\"/><path d=\"M95 150l12 18M115 160l12 18\" fill=\"none\"/><rect x=\"250\" y=\"90\" width=\"100\" height=\"46\" fill=\"#d8c39d\" transform=\"rotate(-8 300 113)\"/><circle cx=\"300\" cy=\"113\" r=\"12\" fill=\"#e9dcc3\" transform=\"rotate(-8 300 113)\"/><rect x=\"250\" y=\"170\" width=\"100\" height=\"46\" fill=\"#e9dcc3\" transform=\"rotate(6 300 193)\"/><circle cx=\"300\" cy=\"193\" r=\"12\" fill=\"#b5442e\" transform=\"rotate(6 300 193)\"/><path d=\"M40 250h320\" fill=\"none\"/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "great-stink-london-1858",
+     "category": "History's Surprises",
+     "hook": "A smell so bad it made Parliament finally fix London",
+     "story": [
+      "In the hot summer of 1858, the River Thames, full of the city's sewage, gave off a terrible stench.",
+      "It was so bad that curtains at the Houses of Parliament were soaked in chloride of lime.",
+      "MPs had ignored sewer plans for years, but the smell reached them personally.",
+      "Parliament passed a bill within weeks, and engineer Joseph Bazalgette built a new sewer network over the next years.",
+      "It protected the city's water and is still in use today."
+     ],
+     "lesson": "Big fixes often wait until the problem hits the decision makers personally.",
+     "use_it": "When you pitch a problem to a developer, make it visible in their numbers or their daily work. Show the cost they feel, not just the market trend.",
+     "source_hint": "Stephen Halliday, 'The Great Stink of London' (1999); Museum of London and London Metropolitan Archives records",
+     "art": {
+      "scene": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><g stroke=\"#3b2a1a\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"280\" y=\"60\" width=\"50\" height=\"140\" fill=\"#d8c39d\"/><path d=\"M275 60l30-40l30 40z\" fill=\"#9c6b3f\"/><circle cx=\"305\" cy=\"96\" r=\"12\" fill=\"#e9dcc3\"/><path d=\"M305 90v6l5 3\" fill=\"none\"/><path d=\"M20 220q25-14 50 0t50 0t50 0t50 0t50 0t50 0t50 0\" fill=\"#c49a6c\"/><path d=\"M20 250q25-14 50 0t50 0t50 0t50 0t50 0t50 0t50 0\" fill=\"none\"/><path d=\"M90 190q-18-20 0-36t0-34\" fill=\"none\" stroke=\"#b5442e\"/><path d=\"M140 190q-18-20 0-36t0-34\" fill=\"none\" stroke=\"#b5442e\"/><path d=\"M190 190q-18-20 0-36t0-34\" fill=\"none\" stroke=\"#b5442e\"/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "muscle-memory-myonuclei",
+     "category": "Science & Fitness",
+     "hook": "Your muscles may remember training you did years ago",
+     "story": [
+      "Muscle fibres are huge cells that gain extra nuclei, called myonuclei, as they grow with training.",
+      "In a 2010 mouse study, Kristian Gundersen's team found these added nuclei stuck around even after the muscle shrank.",
+      "The extra nuclei appeared to help the muscle regrow faster later.",
+      "Research in humans is still developing, but it fits what lifters report when they return after a break.",
+      "The idea is a leading explanation for 'muscle memory', not a settled fact."
+     ],
+     "lesson": "Muscle you build may be easier to rebuild, so a break does not erase your work.",
+     "use_it": "If travel or a busy deal week pulls you out of your push/pull/legs split, restart at slightly lighter loads without guilt. Rebuild within a few weeks, then progress again.",
+     "source_hint": "Bruusgaard et al., 'Myonuclei acquired by overload exercise precede hypertrophy and are not lost on detraining', PNAS (2010)",
+     "art": {
+      "scene": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><g stroke=\"#3b2a1a\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><ellipse cx=\"200\" cy=\"110\" rx=\"130\" ry=\"50\" fill=\"#c49a6c\"/><circle cx=\"130\" cy=\"100\" r=\"7\" fill=\"#3b2a1a\"/><circle cx=\"175\" cy=\"125\" r=\"7\" fill=\"#3b2a1a\"/><circle cx=\"220\" cy=\"95\" r=\"7\" fill=\"#3b2a1a\"/><circle cx=\"265\" cy=\"122\" r=\"7\" fill=\"#b5442e\"/><path d=\"M90 105q40-20 80 0M230 105q40-20 70 5\" fill=\"none\"/><path d=\"M110 230h180\" stroke-width=\"5\" fill=\"none\"/><rect x=\"92\" y=\"200\" width=\"18\" height=\"60\" rx=\"4\" fill=\"#6b4a2b\"/><rect x=\"290\" y=\"200\" width=\"18\" height=\"60\" rx=\"4\" fill=\"#6b4a2b\"/><rect x=\"72\" y=\"212\" width=\"16\" height=\"36\" rx=\"4\" fill=\"#9c6b3f\"/><rect x=\"312\" y=\"212\" width=\"16\" height=\"36\" rx=\"4\" fill=\"#9c6b3f\"/></g></svg>"
+     }
+    }
+   ]
+  },
   {
    "date": "2026-12-01",
    "cards": [
