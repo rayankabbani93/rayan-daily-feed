@@ -1,6 +1,367 @@
 {
- "generated": "2026-12-03T01:57:47+00:00",
+ "generated": "2026-12-04T01:57:51+00:00",
  "days": [
+  {
+   "date": "2026-12-04",
+   "cards": [
+    {
+     "topic_key": "opera-house-planning-fallacy",
+     "category": "Mental Models",
+     "hook": "The Sydney Opera House finished ten years late",
+     "story": [
+      "In 1957 Jørn Utzon won the contest to design the Sydney Opera House.",
+      "The first estimate was roughly 7 million Australian dollars, with an opening planned for 1963.",
+      "It opened in 1973 at roughly 102 million dollars. Utzon had quit the project in 1966.",
+      "Kahneman and Tversky named this habit the planning fallacy in 1979: we plan for the best case.",
+      "In a 1994 study, students guessed about 34 days to finish a thesis. It took them roughly 56."
+     ],
+     "lesson": "Your best-case plan is the least likely outcome. Add the buffer.",
+     "use_it": "When a BDM says a developer will sign in 30 days, ask how long similar past deals actually took and plan from that. Do the same with your own commission forecasts.",
+     "source_hint": "Kahneman and Tversky (1979); Buehler, Griffin and Ross, Journal of Personality and Social Psychology (1994); Sydney Opera House official history",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='40' y='222' width='320' height='24' fill='#9c6b3f'/><path d='M70 222 Q90 120 170 95 Q150 160 165 222 Z' fill='#e9dcc3'/><path d='M150 222 Q170 90 255 65 Q232 150 245 222 Z' fill='#d8c39d'/><path d='M235 222 Q262 125 330 118 Q305 170 312 222 Z' fill='#e9dcc3'/><path d='M30 272 q20 -14 40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0'/><circle cx='345' cy='55' r='28' fill='#b5442e'/><path d='M345 55 V38 M345 55 L358 62'/></svg>"
+     }
+    },
+    {
+     "topic_key": "korzybski-map-territory",
+     "category": "Mental Models",
+     "hook": "A 1931 talk gave us 'the map is not the territory'",
+     "story": [
+      "Alfred Korzybski was a Polish-American engineer who turned to the study of language and thought.",
+      "In December 1931 he told a mathematics conference in New Orleans: a map is not the territory.",
+      "His point: words, models and numbers describe reality. They are never reality itself.",
+      "A map leaves things out on purpose. That is useful, until you forget it and drive into the lake.",
+      "He built a whole field around this idea, general semantics, in his 1933 book Science and Sanity."
+     ],
+     "lesson": "Your dashboard is a map. Visit the territory before you decide.",
+     "use_it": "A CRM stage or a developer saying 'we are interested' is a map. Before forecasting, ask your BDMs what they actually saw: meetings held, decision-maker met, budget confirmed.",
+     "source_hint": "Alfred Korzybski, Science and Sanity (1933)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M20 245 H385'/><path d='M40 90 L130 70 L210 95 L210 235 L130 215 L40 240 Z' fill='#e9dcc3'/><path d='M130 70 V215'/><path d='M60 150 Q85 125 110 150 Q85 170 60 150 Z'/><path d='M150 130 Q175 110 190 140'/><path d='M55 205 Q100 170 150 190 T195 150' stroke='#b5442e' stroke-dasharray='6 8'/><path d='M240 240 L310 110 L345 170 L365 140 L395 240 Z' fill='#c49a6c'/><path d='M290 145 L310 110 L328 140 L312 135 L300 150 Z' fill='#e9dcc3'/><path d='M255 240 V215'/><circle cx='255' cy='203' r='13' fill='#9c6b3f'/></svg>"
+     }
+    },
+    {
+     "topic_key": "baumol-cost-disease-quartet",
+     "category": "Economics",
+     "hook": "Why a string quartet never got cheaper to play",
+     "story": [
+      "A Beethoven string quartet needs four musicians and roughly the same time to play today as in the 1800s.",
+      "Factories kept getting more productive, and wages rose across the whole economy.",
+      "So orchestras had to raise pay too, without making any extra music per hour.",
+      "In 1966 economists William Baumol and William Bowen described this as the cost disease.",
+      "It helps explain why live arts, teaching and haircuts keep getting pricier next to TVs and phones."
+     ],
+     "lesson": "Work that needs human hours gets expensive. Leverage is the escape.",
+     "use_it": "A BDM can only make so many calls a day, so hours do not scale. Use events, content and the platform to reach many developers per hour of your team's time.",
+     "source_hint": "William Baumol and William Bowen, Performing Arts: The Economic Dilemma (1966)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><ellipse cx='120' cy='215' rx='48' ry='40' fill='#c49a6c'/><ellipse cx='120' cy='155' rx='34' ry='30' fill='#c49a6c'/><rect x='113' y='45' width='14' height='95' fill='#6b4a2b'/><circle cx='120' cy='60' r='10' fill='#9c6b3f'/><path d='M105 215 q15 -12 30 0 M120 205 V235'/><path d='M60 250 L190 140'/><circle cx='300' cy='170' r='45' fill='#d8c39d'/><circle cx='300' cy='170' r='16' fill='#e9dcc3'/><path d='M300 112 V125 M300 215 V228 M242 170 H255 M345 170 H358 M259 129 L268 138 M332 202 L341 211 M259 211 L268 202 M332 138 L341 129'/><path d='M250 80 L310 40 M310 40 H290 M310 40 V58' stroke='#b5442e' stroke-width='4'/></svg>"
+     }
+    },
+    {
+     "topic_key": "mehrabian-7-38-55-myth",
+     "category": "Sales & Negotiation",
+     "hook": "The 7-38-55 rule is mostly a myth",
+     "story": [
+      "You may have heard that communication is 7 percent words, 38 percent tone and 55 percent face.",
+      "It comes from two small 1967 studies by psychologist Albert Mehrabian at UCLA.",
+      "People heard single spoken words in different tones and judged how the speaker felt.",
+      "That tested mixed signals about feelings, not whole conversations or sales pitches.",
+      "Mehrabian himself says the numbers do not apply to ordinary talk about facts."
+     ],
+     "lesson": "Words carry far more than 7 percent. Do not skip your content.",
+     "use_it": "Do not coach BDMs that 'it is all tone'. Prepare facts and a clear ask for every developer call, then match your tone to the message.",
+     "source_hint": "Mehrabian and Wiener (1967); Mehrabian and Ferris (1967); Albert Mehrabian's own website notes on misuse",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='120' cy='170' r='70' fill='#e9dcc3'/><circle cx='98' cy='155' r='6' fill='#3b2a1a'/><circle cx='142' cy='155' r='6' fill='#3b2a1a'/><path d='M88 138 Q98 130 108 136 M132 136 Q142 130 152 138' stroke='#b5442e'/><path d='M95 195 Q120 215 145 195'/><path d='M200 170 q10 12 0 24 M213 162 q16 20 0 40'/><path d='M245 60 H365 Q380 60 380 75 V125 Q380 140 365 140 H300 L272 168 L278 140 H245 Q230 140 230 125 V75 Q230 60 245 60 Z' fill='#d8c39d'/><path d='M255 85 H365 M255 102 H345 M255 119 H325'/></svg>"
+     }
+    },
+    {
+     "topic_key": "pratfall-effect-aronson",
+     "category": "Persuasion & Behavior",
+     "hook": "A spilled coffee made a brilliant man more likable",
+     "story": [
+      "In 1966 psychologist Elliot Aronson played people a tape of a contestant answering quiz questions.",
+      "One contestant was a star who got about 92 percent right. Another got about 30 percent right.",
+      "In some versions, the contestant clumsily spilled coffee over his suit at the end.",
+      "The star who spilled was rated the most likable of all. The weaker contestant who spilled fell lower.",
+      "A small flaw can humanize someone, but only if people already see them as competent."
+     ],
+     "lesson": "Competence first. Then a small flaw makes you easier to trust.",
+     "use_it": "When pitching a developer, show strong results first, then name one honest limit of what you offer. It reads as candid, not weak.",
+     "source_hint": "Aronson, Willerman and Floyd, Psychonomic Science (1966)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M50 250 Q55 160 130 150 Q205 160 210 250 Z' fill='#6b4a2b'/><path d='M110 152 L130 190 L150 152' fill='#e9dcc3'/><path d='M130 190 L120 215 L130 240 L140 215 Z' fill='#b5442e'/><circle cx='130' cy='100' r='42' fill='#e9dcc3'/><circle cx='116' cy='95' r='4' fill='#3b2a1a'/><circle cx='144' cy='95' r='4' fill='#3b2a1a'/><path d='M112 112 Q130 128 148 112'/><path d='M250 215 L320 190 L330 235 L262 255 Z' fill='#d8c39d'/><path d='M326 205 q30 5 20 30 q-5 8 -16 5'/><path d='M255 245 Q230 265 270 272 Q330 282 360 264 Q340 252 300 254 Z' fill='#6b4a2b'/></svg>"
+     }
+    },
+    {
+     "topic_key": "xerox-914-lease",
+     "category": "Business History",
+     "hook": "Xerox leased its copier because few could buy one",
+     "story": [
+      "Chester Carlson invented xerography in 1938. Many big companies passed on it.",
+      "The small Haloid company, later Xerox, launched the 914 copier in 1959.",
+      "It cost a fortune, roughly 29,500 dollars to buy, so most offices could not afford it.",
+      "So Xerox leased it for roughly 95 dollars a month, with about 2,000 copies included and a few cents per extra copy.",
+      "Offices copied far more than they expected, and every extra page became revenue for Xerox."
+     ],
+     "lesson": "Lower the entry cost, and let usage pay the bill.",
+     "use_it": "When a developer hesitates at a big package, offer a smaller starting subscription with a clear path to scale as leads arrive. Let their own results justify the upsell.",
+     "source_hint": "David Owen, Copies in Seconds (2004); Xerox company history",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M90 115 L120 65 H220 L245 115 Z' fill='#e9dcc3'/><rect x='60' y='140' width='200' height='100' rx='8' fill='#c49a6c'/><rect x='50' y='115' width='220' height='30' rx='6' fill='#9c6b3f'/><rect x='80' y='160' width='80' height='50' fill='#e9dcc3'/><circle cx='215' cy='185' r='14' fill='#b5442e'/><path d='M80 240 V265 M240 240 V265'/><rect x='290' y='240' width='80' height='14' fill='#e9dcc3'/><rect x='285' y='226' width='80' height='14' fill='#e9dcc3'/><rect x='292' y='212' width='80' height='14' fill='#e9dcc3'/><path d='M260 175 H300'/></svg>"
+     }
+    },
+    {
+     "topic_key": "dubai-oqood-interim-register",
+     "category": "Real Estate & Dubai",
+     "hook": "In Dubai, an off-plan sale is recorded before the building exists",
+     "story": [
+      "In Dubai you can buy an apartment in a building that is still a plan on paper.",
+      "Law No. 13 of 2008 created an Interim Real Estate Register for exactly this stage.",
+      "Off-plan sale contracts are recorded with the Dubai Land Department in a system called Oqood.",
+      "The word means 'contracts' in Arabic. The buyer gets an official record before any title deed exists.",
+      "The final title deed follows only after the building is completed and registered."
+     ],
+     "lesson": "Trust in a market comes from official records, not promises.",
+     "use_it": "Help your BDMs explain the registration step plainly to agencies, so brokers can reassure buyers. Always point to the Dubai Land Department for current rules.",
+     "source_hint": "Dubai Law No. 13 of 2008; Dubai Land Department (dubailand.gov.ae)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M30 250 H380'/><rect x='60' y='120' width='100' height='130' fill='#e9dcc3'/><path d='M60 160 H160 M60 200 H160 M110 120 V250'/><path d='M200 250 V50 M200 50 H320 M200 50 L170 80 M320 50 V100'/><rect x='312' y='100' width='16' height='14' fill='#9c6b3f'/><rect x='230' y='165' width='140' height='85' rx='6' fill='#d8c39d'/><path d='M245 188 H345 M245 206 H345 M245 224 H295'/><circle cx='338' cy='230' r='14' fill='#b5442e'/></svg>"
+     }
+    },
+    {
+     "topic_key": "rule-of-72-pacioli",
+     "category": "Money & Investing",
+     "hook": "A 1494 shortcut tells you when your money doubles",
+     "story": [
+      "In 1494 Italian mathematician Luca Pacioli printed an arithmetic book for merchants.",
+      "It mentions a shortcut: divide 72 by the yearly growth rate to estimate years to double.",
+      "At 6 percent, money doubles in roughly 12 years. At 8 percent, roughly 9. At 12 percent, roughly 6.",
+      "It cuts both ways: at 3 percent inflation, purchasing power halves in roughly 24 years.",
+      "People often credit Einstein for it. That is a legend, with no solid evidence behind it."
+     ],
+     "lesson": "Divide 72 by the rate. Small rate gaps become big gaps over time.",
+     "use_it": "Use it to compare options in seconds. A 1 percent yearly fee difference on a fund can add years to your doubling time.",
+     "source_hint": "Luca Pacioli, Summa de arithmetica (1494)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='90' cy='150' r='50' fill='#c49a6c'/><circle cx='90' cy='150' r='34' fill='#d8c39d'/><path d='M90 132 V168'/><path d='M155 150 H215 M200 135 L218 150 L200 165' stroke='#b5442e' stroke-width='4'/><circle cx='290' cy='95' r='38' fill='#c49a6c'/><circle cx='290' cy='95' r='24' fill='#d8c39d'/><circle cx='325' cy='205' r='38' fill='#c49a6c'/><circle cx='325' cy='205' r='24' fill='#d8c39d'/></svg>"
+     }
+    },
+    {
+     "topic_key": "moltke-auftragstaktik",
+     "category": "Leadership & Hiring",
+     "hook": "Prussia taught officers to follow the goal, not the order",
+     "story": [
+      "In 1806 Napoleon crushed the rigid Prussian army at Jena and Auerstedt.",
+      "Reformers rebuilt it around officers who could think, not just obey.",
+      "Helmuth von Moltke the Elder, army chief from 1857 to 1888, pushed the idea further.",
+      "Orders stated the goal and its purpose, then left the method to the officer on the spot.",
+      "He is also paraphrased as saying no plan survives first contact with the enemy. That is not his exact wording."
+     ],
+     "lesson": "Give the goal and the why. Let people choose the how.",
+     "use_it": "Brief each BDM on the outcome you want from a developer meeting, such as a decision-maker meeting booked, then let them choose the route. Review results, not scripts.",
+     "source_hint": "Martin van Creveld, Command in War (1985); Moltke, Military Works",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M110 190 Q110 90 200 90 Q290 90 290 190 Z' fill='#9c6b3f'/><path d='M190 90 H210 L200 52 Z' fill='#d8c39d'/><path d='M100 190 H300 Q310 190 310 200 V210 H90 V200 Q90 190 100 190 Z' fill='#6b4a2b'/><path d='M90 210 Q60 220 70 238 Q120 226 160 232'/><circle cx='200' cy='145' r='20' fill='#d8c39d'/><circle cx='345' cy='90' r='34' fill='#e9dcc3'/><path d='M345 66 L355 92 L345 114 L335 92 Z' fill='#b5442e'/></svg>"
+     }
+    },
+    {
+     "topic_key": "operation-mincemeat-1943",
+     "category": "History's Surprises",
+     "hook": "A dead man fooled Hitler about where the Allies would land",
+     "story": [
+      "In April 1943 a British submarine released a body into the sea off Huelva, Spain.",
+      "He was dressed as Royal Marines Major William Martin and chained to a briefcase of secret papers.",
+      "The man never existed. The body was Glyndwr Michael, a Welshman who had died from rat poison.",
+      "Planners added love letters, a fiancée's photo, theatre ticket stubs and an overdraft notice.",
+      "Spain shared the papers with Germany, which shifted some forces toward Greece and Sardinia before the Allies landed in Sicily."
+     ],
+     "lesson": "Believable small details beat big claims.",
+     "use_it": "Specific, true details make a pitch credible. Use real dates, real event outcomes and real partner types in your outreach, and never invent any.",
+     "source_hint": "Ben Macintyre, Operation Mincemeat (2010); UK National Archives",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='70' cy='60' r='24' fill='#e9dcc3'/><rect x='110' y='140' width='110' height='60' rx='8' fill='#9c6b3f'/><path d='M145 140 V125 H185 V140'/><rect x='160' y='160' width='10' height='14' fill='#e9dcc3'/><path d='M220 172 q25 15 40 0 q15 -15 30 0' stroke='#b5442e' stroke-dasharray='6 5'/><rect x='322' y='110' width='16' height='95' fill='#6b4a2b'/><rect x='296' y='108' width='34' height='14' fill='#6b4a2b'/><path d='M20 205 q20 -14 40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0'/><path d='M20 250 q20 -14 40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0'/></svg>"
+     }
+    },
+    {
+     "topic_key": "gresham-law-bad-money",
+     "category": "Economics",
+     "hook": "Why people hoard good money and spend the bad",
+     "story": [
+      "Old coins held real silver or gold. Rulers often shaved the metal but kept the same face value.",
+      "Thomas Gresham, an English financier, warned Queen Elizabeth I about debased coin in 1558.",
+      "People spent the cheap coins and quietly stashed the full-weight ones. The good money vanished from daily trade.",
+      "Gresham did not name the rule. Economist Henry Dunning Macleod labelled it Gresham's law in 1858."
+     ],
+     "lesson": "When two things are priced the same, people keep the better one and pass on the worse.",
+     "use_it": "If a weak lead and a strong developer lead count the same in the CRM, BDMs will chase the easy ones and the best accounts will sit untouched. Weight your lead scoring so quality is not driven out by volume.",
+     "source_hint": "Henry Dunning Macleod, The Elements of Political Economy (1858); Gresham's 1558 letter to Elizabeth I",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='130' cy='140' r='62' fill='#c49a6c'/><circle cx='130' cy='140' r='42' fill='#e9dcc3'/><path d='M130 118v44M108 140h44'/><circle cx='275' cy='175' r='52' fill='#d8c39d'/><path d='M243 148l9 7-7 9 9 7M300 132l-4 10 9 5'/><circle cx='275' cy='175' r='34'/><path d='M60 250h280'/><path d='M190 95q40-40 80 0' stroke='#b5442e'/><path d='M262 88l10 6-5 10' stroke='#b5442e'/></svg>"
+     }
+    },
+    {
+     "topic_key": "costco-rotisserie-chicken-price",
+     "category": "Sales & Negotiation",
+     "hook": "Costco refuses to raise the price of its chicken",
+     "story": [
+      "Costco has sold its cooked rotisserie chicken for 4.99 dollars since 2009, through years of rising food costs.",
+      "Reporting says the bird is a loss leader. Costco sells it in huge numbers anyway.",
+      "Former CEO Jim Sinegal reportedly made clear to his successor, Craig Jelinek, that the price must not move.",
+      "The chicken pulls members through the door, and they fill a cart and keep paying for the membership."
+     ],
+     "lesson": "One visibly fair price can buy trust that pays for the whole relationship.",
+     "use_it": "Pick one entry offer for developers or agencies that stays clear and stable, such as a small pilot. Let it earn trust first, then sell the larger subscription on the back of it.",
+     "source_hint": "Bloomberg Businessweek reporting on Costco's rotisserie chicken (2015); Craig Jelinek interviews",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><ellipse cx='200' cy='225' rx='160' ry='38' fill='#e9dcc3'/><ellipse cx='200' cy='165' rx='90' ry='62' fill='#c49a6c'/><ellipse cx='135' cy='205' rx='26' ry='14' fill='#9c6b3f' transform='rotate(-20 135 205)'/><ellipse cx='265' cy='205' rx='26' ry='14' fill='#9c6b3f' transform='rotate(20 265 205)'/><path d='M150 140q25-20 50-5M210 130q25-10 45 8M165 175q35 15 70 0'/><path d='M285 55h55l22 25-22 25h-55z' fill='#b5442e'/><circle cx='298' cy='80' r='5' fill='#e9dcc3'/><path d='M312 80h30'/></svg>"
+     }
+    },
+    {
+     "topic_key": "hbr-lead-response-time",
+     "category": "Sales & Negotiation",
+     "hook": "Calling a lead within an hour changed the odds",
+     "story": [
+      "In 2011 researchers studied how more than 2,000 US companies followed up on online sales leads.",
+      "Most firms were slow. The typical reply took well over a day.",
+      "Firms that contacted a lead within an hour were roughly seven times as likely to qualify it as firms that waited even one more hour.",
+      "The gap came from speed, not from a cleverer script."
+     ],
+     "lesson": "Every hour of silence after someone shows interest quietly cuts your chance to close.",
+     "use_it": "Set a response target for inbound developer and agency enquiries, such as under one hour in Dubai working hours. Have each BDM report their average response time weekly.",
+     "source_hint": "James Oldroyd, Kristina McElheran and David Elkington, 'The Short Life of Online Sales Leads', Harvard Business Review (March 2011)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='140' cy='140' r='80' fill='#e9dcc3'/><path d='M140 140V60A80 80 0 0 1 220 140z' fill='#b5442e'/><circle cx='140' cy='140' r='80'/><path d='M140 66v10M214 140h-10M140 214v-10M66 140h10'/><path d='M140 140V88M140 140l34 20'/><circle cx='140' cy='140' r='5' fill='#3b2a1a'/><rect x='250' y='175' width='115' height='78' rx='4' fill='#d8c39d'/><path d='M250 175l57 42 58-42'/></svg>"
+     }
+    },
+    {
+     "topic_key": "door-in-the-face-cialdini-1975",
+     "category": "Persuasion & Behavior",
+     "hook": "Ask for too much first, then watch the yes",
+     "story": [
+      "In 1975 Robert Cialdini's team approached students on a university campus.",
+      "One group was asked to volunteer as a counsellor for juvenile offenders for two years. Nearly everyone refused.",
+      "Then came a smaller ask: chaperone a group of children on a single trip to the zoo.",
+      "About half said yes. Among students asked only about the zoo trip, roughly one in six agreed.",
+      "The big refusal made the smaller request feel like a fair compromise."
+     ],
+     "lesson": "A big ask that gets declined makes the next, smaller ask feel like a gift.",
+     "use_it": "In a package negotiation, open with the full growth package, then step down to a smaller one only in exchange for something, such as speed or an introduction. Keep the first ask credible, not absurd.",
+     "source_hint": "Cialdini et al., 'Reciprocal concessions procedure for inducing compliance: the door-in-the-face technique', Journal of Personality and Social Psychology (1975)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='40' y='50' width='140' height='200' fill='#9c6b3f'/><rect x='60' y='72' width='100' height='72' fill='#c49a6c'/><rect x='60' y='160' width='100' height='72' fill='#c49a6c'/><circle cx='160' cy='155' r='8' fill='#e9dcc3'/><rect x='250' y='150' width='90' height='100' fill='#d8c39d'/><rect x='264' y='166' width='62' height='34' fill='#e9dcc3'/><circle cx='328' cy='205' r='5' fill='#9c6b3f'/><path d='M195 105q40-35 70 25' stroke='#b5442e'/><path d='M252 118l14 14 7-18' stroke='#b5442e'/><path d='M20 250h360'/></svg>"
+     }
+    },
+    {
+     "topic_key": "voc-first-public-shares-1602",
+     "category": "Business History",
+     "hook": "One 1602 company let ordinary people own a piece",
+     "story": [
+      "In 1602 the Dutch merged rival spice-trading ventures into one firm, the Dutch East India Company, known as the VOC.",
+      "Instead of one rich backer per voyage, anyone could buy shares in the whole company.",
+      "Shares could be resold, and trading in them grew in Amsterdam, which many historians call the first real stock market.",
+      "Investors could lose their stake but not more, so risky voyages attracted money no single merchant could supply."
+     ],
+     "lesson": "Slicing a huge risk into small shares turns a scary bet into something thousands will fund.",
+     "use_it": "Structure partner deals so each agency carries a small, clear slice of the risk while the upside is shared. Smaller exposure makes it easier for agencies to say yes to a new developer.",
+     "source_hint": "Lodewijk Petram, The World's First Stock Exchange (2014); Oscar Gelderblom and Joost Jonker on the VOC",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M60 190h280l-35 50H95z' fill='#9c6b3f'/><path d='M150 190V50M232 190V70'/><path d='M108 60q42 12 84 0v62q-42 12-84 0z' fill='#e9dcc3'/><path d='M192 80q40 10 78 0v50q-38 10-78 0z' fill='#e9dcc3'/><path d='M150 48l32 8-32 12z' fill='#b5442e'/><path d='M20 258q20-14 40 0t40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0'/></svg>"
+     }
+    },
+    {
+     "topic_key": "dubai-free-port-1901",
+     "category": "Real Estate & Dubai",
+     "hook": "In 1901 Dubai's ruler bet on being the easiest place to trade",
+     "story": [
+      "In the early 1900s Dubai was a small creek town living on pearls and trade.",
+      "In 1901 Sheikh Maktoum bin Hashar Al Maktoum made Dubai a free port, with no import or export duties for foreign merchants.",
+      "Traders from the Persian coast, where customs rules had tightened, moved their business across the water.",
+      "When the pearl market collapsed in the 1930s, the habit of trade kept the town alive.",
+      "Open, easy dealing was Dubai's edge long before any towers."
+     ],
+     "lesson": "Dubai's advantage began as a simple promise: be the easiest place to do business.",
+     "use_it": "When talking to international developers and agencies, frame Dubai's pull as a century-old choice for openness and clear rules, not just views. It explains why capital keeps coming back.",
+     "source_hint": "Frauke Heard-Bey, From Trucial States to United Arab Emirates (1982); Dubai government heritage sources",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='320' cy='70' r='24' fill='#b5442e'/><path d='M60 210q140 40 280 0l-30-32H90z' fill='#9c6b3f'/><path d='M192 178V48'/><path d='M192 52L305 176H192z' fill='#e9dcc3'/><path d='M192 100l-55 76h55'/><path d='M20 258q20-14 40 0t40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0'/></svg>"
+     }
+    },
+    {
+     "topic_key": "templeton-sub-dollar-stocks-1939",
+     "category": "Money & Investing",
+     "hook": "He bought every stock under a dollar in 1939",
+     "story": [
+      "In 1939, as war broke out in Europe, young investor John Templeton made a bold bet.",
+      "He borrowed roughly 10,000 dollars and bought 100 shares of each US-listed stock trading under one dollar.",
+      "That was about a hundred companies, and around a third were already bankrupt.",
+      "He held for roughly four years. Many of the survivors rebounded as the wartime economy lifted the market.",
+      "He reportedly multiplied his stake several times over."
+     ],
+     "lesson": "Peak pessimism is where prices are lowest and the odds quietly favour patient buyers.",
+     "use_it": "Treat slow market phases as the time to build partnerships with developers and agencies while rivals pull back. Spread your effort across many accounts, as Templeton spread his money, rather than betting on one.",
+     "source_hint": "Lauren Templeton and Scott Phillips, Investing the Templeton Way (2008)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='80' y='100' width='150' height='110' fill='#e9dcc3' transform='rotate(-8 155 155)'/><rect x='140' y='90' width='150' height='110' fill='#d8c39d' transform='rotate(6 215 145)'/><path d='M165 120h90M165 142h90M165 164h60'/><circle cx='215' cy='150' r='22' stroke='#b5442e'/><circle cx='310' cy='220' r='36' fill='#c49a6c'/><circle cx='310' cy='220' r='22'/><path d='M310 208v24'/><path d='M40 255h320'/></svg>"
+     }
+    },
+    {
+     "topic_key": "ringelmann-rope-effect",
+     "category": "Leadership & Hiring",
+     "hook": "Pulling in a group made people pull less",
+     "story": [
+      "French agricultural engineer Max Ringelmann ran rope-pulling tests in the 1880s and published them in 1913.",
+      "He measured individuals first, then groups of growing size.",
+      "As the group grew, each person's average pull fell. The team produced less than the sum of its parts.",
+      "Part of the drop was poor coordination. Later work by Bibb Latané in 1979 showed part was lower effort, called social loafing.",
+      "It shows up most when nobody can see who did what."
+     ],
+     "lesson": "When individual effort is invisible, people ease off without meaning to.",
+     "use_it": "Give every BDM clear personal numbers, such as meetings booked and proposals sent, even inside team campaigns. Visible contribution keeps effort high.",
+     "source_hint": "Max Ringelmann (1913); Latané, Williams and Harkins, 'Many Hands Make Light the Work', Journal of Personality and Social Psychology (1979)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M50 160H350' stroke-width='5'/><path d='M40 160v-26l22 8-22 8z' fill='#b5442e'/><g><circle cx='110' cy='105' r='13' fill='#d8c39d'/><path d='M115 120L135 185M135 185L110 245M135 185L170 245M122 140L98 160M128 150L102 160'/></g><g transform='translate(95 0)'><circle cx='110' cy='105' r='13' fill='#c49a6c'/><path d='M115 120L135 185M135 185L110 245M135 185L170 245M122 140L98 160M128 150L102 160'/></g><g transform='translate(190 0)'><circle cx='110' cy='105' r='13' fill='#9c6b3f'/><path d='M115 120L135 185M135 185L110 245M135 185L170 245M122 140L98 160M128 150L102 160'/></g><path d='M20 247h360'/></svg>"
+     }
+    },
+    {
+     "topic_key": "petrov-false-alarm-1983",
+     "category": "History's Surprises",
+     "hook": "One officer trusted his gut over the alarm",
+     "story": [
+      "On 26 September 1983 Soviet officer Stanislav Petrov was on duty at the Oko early-warning centre near Moscow.",
+      "The system reported a US missile launch, then more.",
+      "Protocol pointed toward reporting it up the chain, which could have triggered a counterstrike.",
+      "Petrov judged it a false alarm: a real attack would involve far more missiles, and nothing was confirmed.",
+      "He was right. Sunlight glinting off high clouds had fooled the satellites."
+     ],
+     "lesson": "A system's output is data, not a verdict. Good judgment checks it against reality.",
+     "use_it": "When a CRM dashboard or a prospect's enthusiastic yes looks too good, or too bad, verify it with a real call before acting. Teach BDMs to confirm signals in the field.",
+     "source_hint": "BBC News profile of Stanislav Petrov by Pavel Aksenov (2013)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='70' y='35' width='260' height='205' rx='20' fill='#9c6b3f'/><circle cx='200' cy='138' r='80' fill='#e9dcc3'/><circle cx='200' cy='138' r='52'/><circle cx='200' cy='138' r='26'/><path d='M200 138L262 88'/><circle cx='238' cy='112' r='6' fill='#b5442e'/><circle cx='252' cy='132' r='6' fill='#b5442e'/><circle cx='226' cy='96' r='6' fill='#b5442e'/><circle cx='170' cy='100' r='6' fill='#b5442e'/><circle cx='160' cy='160' r='6' fill='#b5442e'/><path d='M170 240v28M230 240v28M135 268h130'/></svg>"
+     }
+    },
+    {
+     "topic_key": "lengthened-partials-pedrosa-2022",
+     "category": "Science & Fitness",
+     "hook": "Half reps at the stretch rivalled full reps for legs",
+     "story": [
+      "In 2022 a Brazilian research team compared three ways of training the quadriceps with leg extensions.",
+      "One group used full range. Another did partial reps only in the stretched part of the movement.",
+      "The stretched-position partials built muscle at least as well as full range, and by some measures better.",
+      "Partials at the shortened end were less effective.",
+      "Muscle seems to respond strongly to tension while it is lengthened. One study is not final, but it fits other work on stretched positions."
+     ],
+     "lesson": "Load the stretched position hard and do not rush out of the bottom.",
+     "use_it": "On leg day, pause in the bottom of squats and Romanian deadlifts. On push day, favour overhead triceps work, and on pull day use a full stretch on rows, always controlled and never bouncing.",
+     "source_hint": "Pedrosa et al., 'Partial range of motion training elicits favorable improvements in muscular adaptations when carried out at long muscle lengths', European Journal of Sport Science (2022)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M40 140H360' stroke-width='5'/><rect x='70' y='80' width='26' height='120' rx='4' fill='#6b4a2b'/><rect x='100' y='98' width='20' height='84' rx='4' fill='#9c6b3f'/><rect x='304' y='80' width='26' height='120' rx='4' fill='#6b4a2b'/><rect x='280' y='98' width='20' height='84' rx='4' fill='#9c6b3f'/><rect x='170' y='128' width='60' height='24' rx='6' fill='#d8c39d'/><path d='M150 215q50 50 100 0' stroke='#b5442e'/><path d='M158 232l-10-18 20 2' stroke='#b5442e'/></svg>"
+     }
+    }
+   ]
+  },
   {
    "date": "2026-12-03",
    "cards": [
