@@ -1,6 +1,371 @@
 {
- "generated": "2026-12-04T01:57:51+00:00",
+ "generated": "2026-12-05T01:59:43+00:00",
  "days": [
+  {
+   "date": "2026-12-05",
+   "cards": [
+    {
+     "topic_key": "streisand-effect-2003",
+     "category": "Mental Models",
+     "hook": "A lawsuit to hide one photo made it go viral",
+     "story": [
+      "In 2003, photographer Kenneth Adelman shot thousands of California coast photos to document erosion.",
+      "One aerial shot happened to include Barbra Streisand's Malibu home. It had been viewed only a handful of times.",
+      "She sued him for 50 million dollars to have it removed.",
+      "The lawsuit made headlines, and roughly 420,000 people visited his site the following month.",
+      "The court dismissed the case. In 2005, writer Mike Masnick gave the backlash a name: the Streisand effect."
+     ],
+     "lesson": "Loudly trying to hide something can be the best advertising it ever gets.",
+     "use_it": "If a rumour about Invespy or a competitor's jab appears in the market, answer once, calmly and factually, instead of escalating. Teach your BDMs the same: a quiet correction beats a public fight.",
+     "source_hint": "Wikipedia and Techdirt (Mike Masnick, 2005); Adelman v. Streisand, California Superior Court (2003)",
+     "art": {
+      "scene": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\" fill=\"none\" stroke=\"#3b2a1a\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M0 215 Q90 205 160 175 L270 175 Q340 205 400 225 L400 300 L0 300Z\" fill=\"#d8c39d\"/><path d=\"M20 265 Q60 250 100 265 T180 265 T260 265 T340 265\"/><rect x=\"175\" y=\"120\" width=\"85\" height=\"55\" fill=\"#e9dcc3\"/><path d=\"M165 122 L217 76 L270 122Z\" fill=\"#9c6b3f\"/><rect x=\"208\" y=\"145\" width=\"20\" height=\"30\" fill=\"#6b4a2b\"/><rect x=\"30\" y=\"50\" width=\"85\" height=\"55\" rx=\"8\" fill=\"#6b4a2b\"/><circle cx=\"72\" cy=\"78\" r=\"17\" fill=\"#e9dcc3\"/><circle cx=\"72\" cy=\"78\" r=\"7\" fill=\"#3b2a1a\"/><path d=\"M50 50 L58 38 L86 38 L94 50\" fill=\"#9c6b3f\"/><path d=\"M125 62 L165 95\" stroke=\"#b5442e\" stroke-dasharray=\"6 7\"/><path d=\"M300 60 L320 40 M320 75 L350 70 M300 90 L330 100\" stroke=\"#b5442e\"/></svg>"
+     }
+    },
+    {
+     "topic_key": "luchins-water-jars-einstellung",
+     "category": "Mental Models",
+     "hook": "A winning method can blind you to a simpler one",
+     "story": [
+      "In 1942, psychologist Abraham Luchins gave people water jar puzzles: measure out an exact amount using three jars.",
+      "One group first solved several problems that all needed the same long, three-jar method.",
+      "Then came problems with a much simpler solution. Most of that group kept using the long method anyway.",
+      "A control group never trained on the long method and went straight to the simple answer.",
+      "On a final problem only the simple method could solve, many trained people got stuck."
+     ],
+     "lesson": "The method that worked last time can hide the better one in front of you.",
+     "use_it": "When a BDM keeps running the same pitch on every developer, ask what the simplest route to a yes is for this one. Do the same with your own deal playbook every quarter.",
+     "source_hint": "Abraham Luchins, Mechanization in Problem Solving: The Effect of Einstellung, Psychological Monographs (1942)",
+     "art": {
+      "scene": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\" fill=\"none\" stroke=\"#3b2a1a\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M50 70 L50 140 Q50 150 60 150 L90 150 Q100 150 100 140 L100 70\" fill=\"#e9dcc3\"/><path d=\"M52 100 L98 100 L98 140 Q98 148 90 148 L60 148 Q52 148 52 140Z\" fill=\"#c49a6c\"/><path d=\"M140 40 L140 140 Q140 150 150 150 L190 150 Q200 150 200 140 L200 40\" fill=\"#e9dcc3\"/><path d=\"M142 80 L198 80 L198 140 Q198 148 190 148 L150 148 Q142 148 142 140Z\" fill=\"#c49a6c\"/><path d=\"M240 90 L240 140 Q240 150 250 150 L270 150 Q280 150 280 140 L280 90\" fill=\"#e9dcc3\"/><path d=\"M242 120 L278 120 L278 140 Q278 148 270 148 L250 148 Q242 148 242 140Z\" fill=\"#c49a6c\"/><path d=\"M40 200 C100 170 120 260 180 230 C230 205 250 270 310 240 C340 225 350 245 360 250\" stroke=\"#9c6b3f\"/><path d=\"M40 285 L350 285\" stroke=\"#b5442e\"/><path d=\"M335 273 L352 285 L335 297\" stroke=\"#b5442e\"/></svg>"
+     }
+    },
+    {
+     "topic_key": "big-mac-index-1986",
+     "category": "Economics",
+     "hook": "A joke about burgers became a currency tool",
+     "story": [
+      "In 1986, The Economist, with journalist Pam Woodall, published the first Big Mac index.",
+      "It was meant as a light-hearted guide to whether currencies were at the right level.",
+      "The idea builds on purchasing power parity: the same basket of goods should cost about the same everywhere.",
+      "A Big Mac is made in nearly the same way in many countries, so its price makes an easy yardstick.",
+      "It stuck. Academics now study it, and it still appears in the magazine every year."
+     ],
+     "lesson": "One simple, comparable product can reveal what a whole currency is worth.",
+     "use_it": "Build your own simple yardstick when comparing markets or developers, such as price per square foot or time to first booking. Use it to open a conversation, not to replace the full analysis.",
+     "source_hint": "The Economist, 'Big MacCurrencies' (September 1986); the Big Mac index methodology page",
+     "art": {
+      "scene": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\" fill=\"none\" stroke=\"#3b2a1a\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M110 130 Q110 60 200 60 Q290 60 290 130Z\" fill=\"#c49a6c\"/><path d=\"M160 90 L164 86 M200 82 L204 78 M236 94 L240 90\"/><path d=\"M100 145 Q125 130 150 145 T200 145 T250 145 T300 145\" fill=\"#d8c39d\"/><rect x=\"105\" y=\"156\" width=\"190\" height=\"26\" rx=\"13\" fill=\"#6b4a2b\"/><path d=\"M100 195 Q125 182 150 195 T200 195 T250 195 T300 195\" fill=\"#e9dcc3\"/><path d=\"M110 205 L290 205 Q290 240 250 240 L150 240 Q110 240 110 205Z\" fill=\"#c49a6c\"/><circle cx=\"60\" cy=\"250\" r=\"22\" fill=\"#d8c39d\"/><circle cx=\"60\" cy=\"250\" r=\"11\"/><circle cx=\"345\" cy=\"250\" r=\"22\" fill=\"#d8c39d\"/><path d=\"M335 250 L355 250 M345 240 L345 260\" stroke=\"#b5442e\"/><path d=\"M40 40 L90 40 M70 25 L90 40 L70 55\"/><path d=\"M360 40 L310 40 M330 25 L310 40 L330 55\"/></svg>"
+     }
+    },
+    {
+     "topic_key": "rackham-spin-selling",
+     "category": "Sales & Negotiation",
+     "hook": "12 years of sales calls found closing tricks backfire",
+     "story": [
+      "In the 1970s and 80s, researcher Neil Rackham and Huthwaite studied roughly 35,000 real sales calls across many countries.",
+      "They wanted to know what top performers did differently in big, complex sales.",
+      "Aggressive closing techniques worked in small sales but tended to hurt in large ones.",
+      "Winners asked questions in a pattern: Situation, Problem, Implication, Need-payoff, or SPIN.",
+      "The implication question was key: it made the buyer feel the cost of the problem, not the seller."
+     ],
+     "lesson": "In big deals, the buyer who describes the pain sells you better than you ever could.",
+     "use_it": "Before pitching a developer, prepare two implication questions, such as what a slow quarter of off-plan sales costs them. Coach your BDMs to ask those before presenting any package.",
+     "source_hint": "Neil Rackham, SPIN Selling (McGraw-Hill, 1988)",
+     "art": {
+      "scene": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\" fill=\"none\" stroke=\"#3b2a1a\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"90\" cy=\"150\" r=\"24\" fill=\"#d8c39d\"/><path d=\"M55 250 Q55 190 90 185 Q125 190 125 250Z\" fill=\"#6b4a2b\"/><circle cx=\"310\" cy=\"150\" r=\"24\" fill=\"#e9dcc3\"/><path d=\"M275 250 Q275 190 310 185 Q345 190 345 250Z\" fill=\"#9c6b3f\"/><path d=\"M30 250 L370 250\"/><path d=\"M60 250 L60 280 M340 250 L340 280\"/><path d=\"M140 40 Q140 20 200 20 Q260 20 260 60 Q260 95 200 95 L175 115 L180 93 Q140 88 140 60Z\" fill=\"#e9dcc3\"/><path d=\"M188 45 Q188 33 200 33 Q214 33 214 45 Q214 53 200 58 L200 66\" stroke=\"#b5442e\"/><circle cx=\"200\" cy=\"77\" r=\"2\" stroke=\"#b5442e\"/></svg>"
+     }
+    },
+    {
+     "topic_key": "asch-conformity-1951",
+     "category": "Persuasion & Behavior",
+     "hook": "Three in four people denied what they could see",
+     "story": [
+      "In 1951, psychologist Solomon Asch showed students a line and three comparison lines. One clearly matched.",
+      "Each student sat with several actors who had been told to give the same wrong answer on certain rounds.",
+      "On those rounds, roughly one third of the real participants' answers went along with the wrong group.",
+      "About three quarters conformed at least once. In a control with no group, errors were almost zero.",
+      "One ally who gave the right answer cut the conformity sharply."
+     ],
+     "lesson": "One dissenting voice can free everyone else to say what they see.",
+     "use_it": "In a team meeting, ask for written opinions before anyone speaks, so BDMs do not just follow the loudest voice. In negotiations, a single credible reference client can be that ally for a cautious buyer.",
+     "source_hint": "Solomon Asch, 'Effects of group pressure upon the modification and distortion of judgments' (1951); Asch, Scientific American (1955)",
+     "art": {
+      "scene": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\" fill=\"none\" stroke=\"#3b2a1a\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"100\" y=\"20\" width=\"200\" height=\"90\" rx=\"6\" fill=\"#e9dcc3\"/><path d=\"M150 85 L150 40 M200 85 L200 55 M250 85 L250 70\" stroke-width=\"5\"/><circle cx=\"50\" cy=\"190\" r=\"20\" fill=\"#d8c39d\"/><path d=\"M25 270 Q25 220 50 215 Q75 220 75 270Z\" fill=\"#9c6b3f\"/><circle cx=\"120\" cy=\"190\" r=\"20\" fill=\"#d8c39d\"/><path d=\"M95 270 Q95 220 120 215 Q145 220 145 270Z\" fill=\"#9c6b3f\"/><circle cx=\"190\" cy=\"190\" r=\"20\" fill=\"#d8c39d\"/><path d=\"M165 270 Q165 220 190 215 Q215 220 215 270Z\" fill=\"#9c6b3f\"/><circle cx=\"260\" cy=\"190\" r=\"20\" fill=\"#d8c39d\"/><path d=\"M235 270 Q235 220 260 215 Q285 220 285 270Z\" fill=\"#9c6b3f\"/><circle cx=\"345\" cy=\"190\" r=\"20\" fill=\"#e9dcc3\"/><path d=\"M320 270 Q320 220 345 215 Q370 220 370 270Z\" fill=\"#b5442e\"/></svg>"
+     }
+    },
+    {
+     "topic_key": "nokia-pulp-mill-1865",
+     "category": "Business History",
+     "hook": "Nokia began as a paper mill, not a phone maker",
+     "story": [
+      "In 1865, engineer Fredrik Idestam opened a wood pulp mill in Tampere, Finland, to make paper.",
+      "A few years later he built a second mill on the banks of the Nokianvirta river, and the company took its name from it.",
+      "Over the next century it grew into rubber products and cables, including the Finnish Rubber Works and Finnish Cable Works.",
+      "In 1967 those businesses merged to form Nokia Corporation.",
+      "Electronics and then mobile phones came much later, built on a century of reinventing itself."
+     ],
+     "lesson": "Companies that last often survive by changing what they sell, not who they are.",
+     "use_it": "Treat Invespy's current offer as one chapter, not the identity. When developers or agencies shift strategy, look for the adjacent problem you can solve for them next.",
+     "source_hint": "Nokia corporate history; Encyclopaedia Britannica, 'Nokia Corporation'",
+     "art": {
+      "scene": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\" fill=\"none\" stroke=\"#3b2a1a\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"110\" y=\"130\" width=\"170\" height=\"90\" fill=\"#d8c39d\"/><path d=\"M100 132 L195 85 L290 132Z\" fill=\"#9c6b3f\"/><rect x=\"290\" y=\"70\" width=\"30\" height=\"150\" fill=\"#c49a6c\"/><path d=\"M300 60 Q285 40 305 28 Q325 15 315 0\" stroke=\"#9c6b3f\"/><rect x=\"135\" y=\"165\" width=\"30\" height=\"55\" fill=\"#6b4a2b\"/><rect x=\"215\" y=\"155\" width=\"40\" height=\"30\" fill=\"#e9dcc3\"/><path d=\"M0 245 Q50 232 100 245 T200 245 T300 245 T400 245\"/><path d=\"M0 275 Q50 262 100 275 T200 275 T300 275 T400 275\"/><ellipse cx=\"50\" cy=\"205\" rx=\"38\" ry=\"12\" fill=\"#c49a6c\"/><ellipse cx=\"50\" cy=\"190\" rx=\"38\" ry=\"12\" fill=\"#c49a6c\"/><circle cx=\"12\" cy=\"198\" r=\"4\" fill=\"#e9dcc3\"/><circle cx=\"350\" cy=\"150\" r=\"10\" fill=\"#b5442e\"/></svg>"
+     }
+    },
+    {
+     "topic_key": "dubai-property-cycle-2009",
+     "category": "Real Estate & Dubai",
+     "hook": "Dubai property fell hard in 2009, then recovered",
+     "story": [
+      "After years of rapid growth, the global financial crisis hit Dubai's property market in 2008 and 2009.",
+      "Prices fell sharply and many off-plan projects were delayed or cancelled.",
+      "In November 2009, Dubai World asked creditors for a standstill on its debt, shaking global markets.",
+      "In December 2009, Abu Dhabi stepped in with a 10 billion dollar support package.",
+      "The market later recovered, and the episode is still the reference point when people talk about cycles in Dubai."
+     ],
+     "lesson": "Real estate moves in cycles, and the buyers who understand that stay calm in both directions.",
+     "use_it": "When a developer or agency asks about timing, talk about cycles and how past dips played out, with no price promises. Use the history to position Invespy as the steady partner for slower quarters too.",
+     "source_hint": "Reuters and Financial Times coverage of Dubai World standstill (25 Nov 2009) and Abu Dhabi support (14 Dec 2009)",
+     "art": {
+      "scene": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\" fill=\"none\" stroke=\"#3b2a1a\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M10 270 L390 270\"/><rect x=\"30\" y=\"150\" width=\"50\" height=\"120\" fill=\"#d8c39d\"/><rect x=\"90\" y=\"100\" width=\"55\" height=\"170\" fill=\"#c49a6c\"/><rect x=\"155\" y=\"170\" width=\"50\" height=\"100\" fill=\"#e9dcc3\"/><rect x=\"215\" y=\"125\" width=\"55\" height=\"145\" fill=\"#9c6b3f\"/><path d=\"M285 270 L285 130 L350 130 M285 140 L340 140\"/><path d=\"M350 130 L350 175\"/><path d=\"M345 175 L355 175 L355 190 L345 190Z\" fill=\"#6b4a2b\"/><path d=\"M45 175 L65 175 M45 200 L65 200 M105 125 L130 125 M105 150 L130 150 M105 175 L130 175 M230 150 L255 150 M230 175 L255 175\"/><path d=\"M40 40 Q120 30 160 70 T290 100\" stroke=\"#b5442e\" stroke-width=\"4\"/><path d=\"M265 75 L292 100 L257 108\" stroke=\"#b5442e\" stroke-width=\"4\"/></svg>"
+     }
+    },
+    {
+     "topic_key": "markowitz-fifty-fifty",
+     "category": "Money & Investing",
+     "hook": "A Nobel winner in portfolios split his own money 50/50",
+     "story": [
+      "Harry Markowitz won the 1990 Nobel Prize in economics for modern portfolio theory, the math of diversifying risk.",
+      "When he chose how to invest his own retirement savings, he did not run his formulas.",
+      "By his own later account, he split his contributions evenly between stocks and bonds.",
+      "His reason was regret: he pictured how he would feel if markets soared without him, or crashed with him fully in.",
+      "He told journalist Jason Zweig about it, and the story became a classic reminder that investors are human."
+     ],
+     "lesson": "The best plan is the one you can stick with when emotions are loud.",
+     "use_it": "When you invest your commissions, pick a simple split you can hold through a bad quarter, and automate it. When advising clients, favour allocations they will actually keep over perfect ones.",
+     "source_hint": "Jason Zweig, 'Mix and Match', Money magazine (1998); Nobel Prize in Economic Sciences 1990",
+     "art": {
+      "scene": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\" fill=\"none\" stroke=\"#3b2a1a\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M200 60 L200 255\"/><path d=\"M150 265 L250 265 L235 250 L165 250Z\" fill=\"#9c6b3f\"/><path d=\"M60 80 L340 80\" stroke-width=\"4\"/><circle cx=\"200\" cy=\"60\" r=\"10\" fill=\"#c49a6c\"/><path d=\"M60 80 L30 170 M60 80 L90 170 M340 80 L310 170 M340 80 L370 170\"/><path d=\"M20 170 L100 170 Q95 205 60 205 Q25 205 20 170Z\" fill=\"#d8c39d\"/><path d=\"M300 170 L380 170 Q375 205 340 205 Q305 205 300 170Z\" fill=\"#d8c39d\"/><ellipse cx=\"45\" cy=\"160\" rx=\"16\" ry=\"6\" fill=\"#e9dcc3\"/><ellipse cx=\"45\" cy=\"150\" rx=\"16\" ry=\"6\" fill=\"#e9dcc3\"/><ellipse cx=\"75\" cy=\"160\" rx=\"16\" ry=\"6\" fill=\"#e9dcc3\"/><path d=\"M315 160 L330 140 L345 152 L362 125\" stroke=\"#b5442e\"/><path d=\"M315 160 L362 160\"/></svg>"
+     }
+    },
+    {
+     "topic_key": "shackleton-endurance-crew",
+     "category": "Leadership & Hiring",
+     "hook": "Shackleton asked a scientist if he could sing",
+     "story": [
+      "In 1914, Ernest Shackleton was recruiting for the Endurance expedition to cross Antarctica.",
+      "Physicist Reginald James has recounted that Shackleton briefly interviewed him and asked if he could sing.",
+      "James said not really, and was hired anyway. Shackleton seemed to care about temperament and morale as much as skills.",
+      "The famous ad, 'Men wanted for hazardous journey', is most likely a legend. No original copy has been found.",
+      "When the ship was crushed by ice, the crew survived nearly two years, and every man came home."
+     ],
+     "lesson": "Skills can be taught. Resilience and team fit decide who survives the hard stretch.",
+     "use_it": "When hiring BDMs, add one question that tests how they handle a bad month, such as asking about their worst quarter and what they did next. Weigh that as seriously as their deal history.",
+     "source_hint": "Alfred Lansing, Endurance (1959); Caroline Alexander, The Endurance (1998); Reginald James's account in the Scott Polar Research Institute archive",
+     "art": {
+      "scene": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\" fill=\"none\" stroke=\"#3b2a1a\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M0 245 L60 225 L120 250 L190 228 L260 252 L330 230 L400 250 L400 300 L0 300Z\" fill=\"#e9dcc3\"/><path d=\"M80 200 L320 200 L290 245 L110 245Z\" fill=\"#9c6b3f\"/><path d=\"M140 200 L140 80 M200 200 L200 60 M260 200 L260 90\" stroke-width=\"4\"/><path d=\"M140 85 L195 100 L195 150 L140 160Z\" fill=\"#d8c39d\"/><path d=\"M205 65 L255 90 L255 150 L205 160Z\" fill=\"#d8c39d\"/><path d=\"M80 200 L40 175 M320 200 L360 185\"/><path d=\"M330 60 L330 30 L355 24 L355 54\" stroke=\"#b5442e\"/><ellipse cx=\"322\" cy=\"62\" rx=\"9\" ry=\"6\" fill=\"#b5442e\" stroke=\"#b5442e\"/><ellipse cx=\"347\" cy=\"56\" rx=\"9\" ry=\"6\" fill=\"#b5442e\" stroke=\"#b5442e\"/></svg>"
+     }
+    },
+    {
+     "topic_key": "anglo-zanzibar-war-1896",
+     "category": "History's Surprises",
+     "hook": "The shortest war in history lasted under an hour",
+     "story": [
+      "On 25 August 1896, Sultan Hamad bin Thuwaini of Zanzibar died, and his cousin Khalid bin Barghash seized the palace.",
+      "Britain wanted a ruler who would cooperate and gave Khalid an ultimatum to step down.",
+      "The ultimatum expired at 9 am on 27 August. Royal Navy ships opened fire on the palace.",
+      "Khalid fled, and the shelling stopped after roughly 38 to 45 minutes, depending on the source.",
+      "It is usually called the shortest war on record, and Britain installed a more cooperative sultan."
+     ],
+     "lesson": "When the power gap is huge and the deadline is clear, the deal is over before the clock does.",
+     "use_it": "In negotiation, a clear deadline backed by real alternatives ends talks fast. Use it carefully with developers: only set a deadline you can honestly stand behind.",
+     "source_hint": "Encyclopaedia Britannica, 'Anglo-Zanzibar War'; Ian Hernon, Britain's Forgotten Wars (2003)",
+     "art": {
+      "scene": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\" fill=\"none\" stroke=\"#3b2a1a\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M0 235 Q50 222 100 235 T200 235 T300 235 T400 235 L400 300 L0 300Z\" fill=\"#d8c39d\"/><path d=\"M20 215 L190 215 L170 245 L40 245Z\" fill=\"#6b4a2b\"/><rect x=\"70\" y=\"170\" width=\"70\" height=\"45\" fill=\"#9c6b3f\"/><rect x=\"90\" y=\"140\" width=\"12\" height=\"30\" fill=\"#c49a6c\"/><path d=\"M190 205 L235 195\" stroke-width=\"5\"/><circle cx=\"250\" cy=\"192\" r=\"10\" fill=\"#b5442e\"/><path d=\"M265 175 L285 165 M268 195 L292 195\" stroke=\"#b5442e\"/><rect x=\"300\" y=\"120\" width=\"80\" height=\"115\" fill=\"#e9dcc3\"/><path d=\"M290 122 L340 85 L390 122Z\" fill=\"#9c6b3f\"/><rect x=\"325\" y=\"185\" width=\"28\" height=\"50\" fill=\"#6b4a2b\"/><circle cx=\"200\" cy=\"70\" r=\"38\" fill=\"#e9dcc3\"/><path d=\"M200 70 L200 42 M200 70 L222 82\"/></svg>"
+     }
+    },
+    {
+     "topic_key": "bastiat-broken-window",
+     "category": "Economics",
+     "hook": "A smashed window seemed good for business. Bastiat disagreed.",
+     "story": [
+      "In 1850, French economist Frederic Bastiat told a parable about a shopkeeper's careless son.",
+      "The boy breaks a window. Onlookers say it is lucky: the glazier gets paid and money circulates.",
+      "Bastiat answered that the six francs would otherwise have bought the shopkeeper a new pair of shoes.",
+      "The glazier's gain is seen. The shoemaker's lost sale is never seen, so destruction looks like a benefit.",
+      "The essay was titled 'What Is Seen and What Is Not Seen'."
+     ],
+     "lesson": "Always count the unseen alternative that the money could have bought.",
+     "use_it": "When a BDM proposes a costly event or tool, ask what the same budget and hours would have produced elsewhere. Judge every Invespy spend against the next best use, not against doing nothing.",
+     "source_hint": "Frederic Bastiat, Ce qu'on voit et ce qu'on ne voit pas (1850)",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='120' y='30' width='170' height='210' fill='#d8c39d'/><rect x='134' y='44' width='64' height='86' fill='#e9dcc3'/><rect x='134' y='142' width='64' height='86' fill='#e9dcc3'/><rect x='212' y='142' width='64' height='86' fill='#e9dcc3'/><path d='M212 44 L276 44 L276 130 L252 112 L244 130 L228 96 L240 80 L212 70Z' fill='#e9dcc3'/><path d='M228 96 L212 70 M240 80 L252 60 M252 112 L276 100' fill='none'/><path d='M60 120 L100 150 L80 175Z' fill='#c49a6c'/><path d='M280 245 L310 262 L292 276Z' fill='#e9dcc3'/><path d='M310 250 L336 240 L330 268Z' fill='#e9dcc3'/><ellipse cx='56' cy='190' rx='26' ry='18' fill='#9c6b3f'/><path d='M60 120 L130 100' fill='none' stroke-dasharray='6 8'/><circle cx='340' cy='120' r='22' fill='#b5442e'/><circle cx='340' cy='120' r='12' fill='none'/><path d='M20 262 L110 262 M150 262 L270 262' fill='none'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "galinsky-first-offer-anchor",
+     "category": "Sales & Negotiation",
+     "hook": "Whoever names the first number tends to pull the deal their way",
+     "story": [
+      "In 2001, Adam Galinsky and Thomas Mussweiler ran negotiation experiments with business students.",
+      "Some negotiators were told to make the first offer. Others were told to wait.",
+      "First offers strongly predicted the final price, and first movers tended to end up better off.",
+      "The anchor weakened when negotiators focused on the other side's walk-away point and constraints.",
+      "So the edge came from naming a number and from knowing the other side's limits."
+     ],
+     "lesson": "Do your homework on their limits, then name a well-grounded first number.",
+     "use_it": "Before a pricing talk with a developer or agency, work out what their alternatives look like and open with the first, defensible package number. Coach your BDMs to anchor first, then justify it.",
+     "source_hint": "Galinsky & Mussweiler, 'First offers as anchors', Journal of Personality and Social Psychology (2001)",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M20 220 Q50 200 80 220 T140 220 T200 220 T260 220 T320 220 T380 220' fill='none'/><circle cx='200' cy='60' r='16' fill='#e9dcc3'/><path d='M200 76 L200 220' fill='none' stroke-width='6'/><path d='M165 110 L235 110' fill='none' stroke-width='6'/><path d='M110 160 Q130 250 200 240 Q270 250 290 160' fill='none' stroke-width='6'/><path d='M110 160 L96 182 L128 178Z' fill='#9c6b3f'/><path d='M290 160 L304 182 L272 178Z' fill='#9c6b3f'/><rect x='290' y='36' width='80' height='46' rx='6' fill='#d8c39d'/><circle cx='304' cy='59' r='6' fill='#b5442e'/><path d='M318 52 L356 52 M318 66 L346 66' fill='none'/><path d='M290 59 L216 62' fill='none' stroke-dasharray='5 7'/><path d='M40 150 L80 150 M60 130 L60 170' fill='none' stroke-width='2'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "ogilvy-rolls-royce-clock",
+     "category": "Sales & Negotiation",
+     "hook": "One clock sentence sold Rolls-Royces",
+     "story": [
+      "In 1958, adman David Ogilvy wrote a Rolls-Royce ad for the American market.",
+      "The headline read: 'At 60 miles an hour the loudest noise in this new Rolls-Royce comes from the electric clock.'",
+      "Ogilvy took the detail from a road test by a technical editor at The Motor magazine.",
+      "There were no adjectives like luxury or finest. Just one specific fact a buyer could picture.",
+      "It became one of the most quoted headlines in advertising history."
+     ],
+     "lesson": "A specific, checkable fact persuades better than a big claim.",
+     "use_it": "Replace 'great exposure for your project' with one concrete detail, such as how a developer's launch was presented to brokers. In pitches to agencies, lead with one provable fact, not an adjective.",
+     "source_hint": "David Ogilvy, Confessions of an Advertising Man (1963)",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M40 220 L40 180 Q60 170 100 165 L140 130 Q200 120 250 130 L300 165 Q350 170 365 190 L365 220Z' fill='#c49a6c'/><path d='M150 138 L130 165 L215 165 L215 135Z' fill='#e9dcc3'/><path d='M225 135 L225 165 L290 165 L262 138Z' fill='#e9dcc3'/><circle cx='110' cy='225' r='28' fill='#6b4a2b'/><circle cx='110' cy='225' r='10' fill='#d8c39d'/><circle cx='305' cy='225' r='28' fill='#6b4a2b'/><circle cx='305' cy='225' r='10' fill='#d8c39d'/><path d='M365 195 L380 195' fill='none'/><circle cx='200' cy='65' r='42' fill='#e9dcc3'/><circle cx='200' cy='65' r='32' fill='none' stroke-width='2'/><path d='M200 65 L200 42 M200 65 L220 74' fill='none' stroke-width='4'/><circle cx='200' cy='65' r='4' fill='#b5442e'/><path d='M200 107 L200 125' fill='none' stroke-dasharray='4 6'/><path d='M20 262 L380 262' fill='none'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "iyengar-lepper-jam-study",
+     "category": "Persuasion & Behavior",
+     "hook": "24 jams drew crowds, but six jams sold more",
+     "story": [
+      "In 2000, Sheena Iyengar and Mark Lepper set up a tasting table in an upscale California grocery store.",
+      "Some hours it displayed 24 flavors of jam. Other hours it showed just six.",
+      "The big display pulled in more passers-by, roughly 60 percent stopped versus 40 percent.",
+      "But only about 3 percent of the big-display visitors bought, against roughly 30 percent at the small table.",
+      "Later studies show the effect varies, but too many options can freeze a buyer."
+     ],
+     "lesson": "More options attract attention but can kill the decision.",
+     "use_it": "When presenting Invespy subscription packages to a developer, show two or three clear tiers with a recommended one. Do not walk an agency through every add-on in the first meeting.",
+     "source_hint": "Iyengar & Lepper, 'When Choice is Demotivating', Journal of Personality and Social Psychology (2000)",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M20 200 L380 200 L380 225 L20 225Z' fill='#9c6b3f'/><path d='M50 225 L50 275 M350 225 L350 275' fill='none'/><g fill='#c49a6c'><rect x='34' y='150' width='34' height='50' rx='6'/><rect x='80' y='150' width='34' height='50' rx='6'/><rect x='126' y='150' width='34' height='50' rx='6'/><rect x='172' y='150' width='34' height='50' rx='6'/><rect x='218' y='150' width='34' height='50' rx='6'/><rect x='264' y='150' width='34' height='50' rx='6'/><rect x='310' y='150' width='34' height='50' rx='6'/></g><g fill='#6b4a2b'><rect x='34' y='140' width='34' height='10'/><rect x='80' y='140' width='34' height='10'/><rect x='126' y='140' width='34' height='10'/><rect x='172' y='140' width='34' height='10'/><rect x='218' y='140' width='34' height='10'/><rect x='264' y='140' width='34' height='10'/><rect x='310' y='140' width='34' height='10'/></g><rect x='172' y='150' width='34' height='50' rx='6' fill='#b5442e'/><circle cx='200' cy='80' r='26' fill='#e9dcc3'/><path d='M178 70 Q200 40 222 70' fill='#d8c39d'/><path d='M193 80 L193 82 M207 80 L207 82' fill='none'/><path d='M190 94 Q200 100 210 94' fill='none'/><path d='M200 106 L200 135' fill='none'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "post-it-failed-glue-1968",
+     "category": "Business History",
+     "hook": "A failed glue became the Post-it note",
+     "story": [
+      "In 1968, 3M chemist Spencer Silver was chasing a super strong adhesive and made a weak one instead.",
+      "It stuck lightly and peeled off clean. For years nobody knew what it was for.",
+      "Around 1974, colleague Art Fry kept losing his bookmarks in his church choir hymnal.",
+      "He remembered Silver's glue and tried it on paper slips. The marker stayed put without damaging the page.",
+      "After test marketing in the late 1970s, 3M launched Post-it notes across the US in 1980."
+     ],
+     "lesson": "A 'failed' product can be a solution still waiting for its problem.",
+     "use_it": "Review features or leads your team dismissed as weak, such as small agencies or niche developers, and ask which problem they solve. Ask BDMs to log odd objections, because they often reveal a different use case.",
+     "source_hint": "3M corporate history, Post-it Brand origin story; Art Fry and Spencer Silver interviews",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M50 90 L200 110 L350 90 L350 240 L200 260 L50 240Z' fill='#9c6b3f'/><path d='M200 110 L200 260' fill='none'/><path d='M62 98 L196 118 L196 248 L62 230Z' fill='#e9dcc3'/><path d='M204 118 L338 98 L338 230 L204 248Z' fill='#e9dcc3'/><path d='M80 140 L170 152 M80 164 L170 176 M80 188 L150 198' fill='none' stroke-width='2'/><path d='M230 150 L300 140 M230 172 L300 162' fill='none' stroke-width='2'/><path d='M240 40 L330 40 L330 120 L260 120 L240 100Z' fill='#d8c39d'/><path d='M240 100 L260 120 L260 100Z' fill='#c49a6c'/><path d='M256 62 L312 62 M256 78 L300 78' fill='none' stroke-width='2'/><circle cx='100' cy='60' r='24' fill='#b5442e'/><path d='M88 60 L112 60' fill='none'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "dubai-pearl-trade-collapse",
+     "category": "Real Estate & Dubai",
+     "hook": "Dubai's early fortune came from oysters, then collapsed",
+     "story": [
+      "Before oil, pearls were a main business on the Gulf coast, and Dubai Creek was a busy pearling port.",
+      "Boats sailed out each summer while divers worked on a single breath of air.",
+      "In the early 1900s, Japan's cultured pearls began flooding the market with cheaper, uniform gems.",
+      "The Great Depression then crushed demand for luxury goods, and the Gulf pearl trade collapsed in the 1930s.",
+      "Dubai's merchants leaned harder on trade and re-export, the habit that later shaped the city's economy."
+     ],
+     "lesson": "A city that depends on one product learns to survive by trade and adaptation.",
+     "use_it": "Use it as a reminder when talking to developers about concentration risk: Dubai's story is diversification. Avoid relying on one agency, channel or developer for most of your pipeline.",
+     "source_hint": "Frauke Heard-Bey, From Trucial States to United Arab Emirates (1982); Dubai Museum and Al Fahidi history records",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M20 200 Q50 185 80 200 T140 200 T200 200 T260 200 T320 200 T380 200' fill='none'/><path d='M60 150 L330 150 Q320 195 280 205 L110 205 Q75 195 60 150Z' fill='#9c6b3f'/><path d='M60 150 L40 130' fill='none'/><path d='M190 150 L190 40' fill='none' stroke-width='4'/><path d='M190 44 L290 140 L190 140Z' fill='#e9dcc3'/><path d='M190 56 L150 140 L190 140Z' fill='#d8c39d'/><path d='M20 235 Q50 222 80 235 T140 235 T200 235' fill='none'/><path d='M240 250 Q290 215 340 250 L340 262 L240 262Z' fill='#c49a6c'/><path d='M240 250 Q290 280 340 250' fill='#d8c39d'/><circle cx='290' cy='244' r='9' fill='#b5442e'/><path d='M270 232 L270 250 M290 226 L290 236 M310 232 L310 250' fill='none' stroke-width='2'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "barber-odean-trading-hazardous",
+     "category": "Money & Investing",
+     "hook": "The most active retail traders earned less",
+     "story": [
+      "In 2000, finance professors Brad Barber and Terrance Odean studied tens of thousands of US brokerage accounts.",
+      "The data covered households trading through a discount broker in the early 1990s.",
+      "The most active traders earned clearly less than the market once costs were counted.",
+      "Before costs, their picks roughly matched the market. Fees and constant churning did the damage.",
+      "The paper was titled 'Trading Is Hazardous to Your Wealth'."
+     ],
+     "lesson": "Every extra trade has a cost, and activity is not the same as skill.",
+     "use_it": "Before shuffling your own investments, ask whether the move beats its costs and taxes. Apply the same thinking to your team: more activity and calls do not equal results unless they are well aimed.",
+     "source_hint": "Barber & Odean, 'Trading Is Hazardous to Your Wealth', Journal of Finance (2000)",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M40 30 L40 250 L370 250' fill='none'/><path d='M50 200 L90 140 L120 190 L160 100 L195 170 L235 90 L270 160 L310 110' fill='none' stroke-width='4'/><path d='M50 150 L370 120' fill='none' stroke-dasharray='6 8' stroke-width='2'/><path d='M310 110 L292 112 M310 110 L304 127' fill='none' stroke-width='4'/><g fill='#d8c39d'><ellipse cx='90' cy='275' rx='26' ry='8'/><ellipse cx='90' cy='266' rx='26' ry='8'/><ellipse cx='90' cy='257' rx='26' ry='8'/></g><ellipse cx='200' cy='275' rx='26' ry='8' fill='#d8c39d'/><ellipse cx='320' cy='275' rx='26' ry='8' fill='#b5442e'/><circle cx='160' cy='100' r='6' fill='#e9dcc3'/><circle cx='235' cy='90' r='6' fill='#e9dcc3'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "kahneman-army-interviews",
+     "category": "Leadership & Hiring",
+     "hook": "A young Kahneman fixed army interviews by delaying gut feel",
+     "story": [
+      "In the 1950s, Daniel Kahneman served in the Israeli army and had to improve how recruits were assessed.",
+      "Interviewers trusted their overall impression, which predicted later performance poorly.",
+      "He had them score six separate traits one at a time, using factual questions.",
+      "Only afterwards were interviewers told to close their eyes and give an overall gut rating.",
+      "The structured scores predicted performance much better, and the final gut rating added value too."
+     ],
+     "lesson": "Score the facts first, then use your gut as one input, not the verdict.",
+     "use_it": "When hiring BDMs, write four or five traits, such as resilience, follow-up discipline and coachability. Score each from standard questions or a role-play before you discuss overall feelings.",
+     "source_hint": "Daniel Kahneman, Thinking, Fast and Slow (2011), chapter 'Intuitions vs. Formulas'",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='40' y='40' width='170' height='230' rx='8' fill='#d8c39d'/><rect x='95' y='28' width='60' height='24' rx='6' fill='#6b4a2b'/><rect x='56' y='66' width='138' height='190' fill='#e9dcc3'/><path d='M70 100 L82 112 L100 90 M112 100 L180 100' fill='none'/><path d='M70 140 L82 152 L100 130 M112 140 L180 140' fill='none'/><path d='M70 180 L82 192 L100 170 M112 180 L180 180' fill='none'/><path d='M70 220 L82 232 L100 210 M112 220 L180 220' fill='none'/><path d='M240 150 Q300 190 360 150' fill='none' stroke-width='4'/><path d='M255 168 L248 188 M300 180 L300 204 M345 168 L352 188' fill='none'/><path d='M240 120 Q300 70 360 120' fill='none' stroke-dasharray='6 8'/><circle cx='300' cy='60' r='22' fill='#b5442e'/><path d='M290 60 L296 68 L312 50' fill='none' stroke='#e9dcc3'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "christmas-truce-1914",
+     "category": "History's Surprises",
+     "hook": "Soldiers put down their rifles on Christmas 1914",
+     "story": [
+      "In December 1914, months into World War I, British and German troops faced each other across frozen mud.",
+      "On Christmas Eve, German trenches glowed with candles and rang with carols. British soldiers sang back.",
+      "On Christmas Day, men met in no man's land, swapped gifts and buried their dead together.",
+      "Letters describe kickabouts with a ball, though how widespread the football was is debated by historians.",
+      "Commanders later forbade it, and nothing like it happened at that scale again."
+     ],
+     "lesson": "People on opposite sides can find common ground fast when they meet face to face.",
+     "use_it": "When a developer or agency talks past you on email, move to a call or coffee. In team conflicts, bring the two people into the same room before escalating.",
+     "source_hint": "Stanley Weintraub, Silent Night (2001); Malcolm Brown & Shirley Seaton, Christmas Truce (1984)",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M10 230 Q100 215 200 230 T390 230 L390 280 L10 280Z' fill='#d8c39d'/><path d='M60 170 Q60 110 110 110 Q160 110 160 170Z' fill='#9c6b3f'/><path d='M60 170 L170 170 L170 180 L50 180Z' fill='#6b4a2b'/><path d='M250 170 Q250 110 300 110 Q350 110 350 170Z' fill='#6b4a2b'/><path d='M300 110 L300 80' fill='none' stroke-width='5'/><path d='M240 170 L360 170 L360 180 L240 180Z' fill='#3b2a1a'/><circle cx='205' cy='205' r='20' fill='#e9dcc3'/><path d='M205 191 L215 203 L210 217 L198 217 L194 203Z' fill='#3b2a1a' stroke-width='2'/><path d='M205 40 L205 80 M185 60 L225 60' fill='none' stroke-width='2'/><circle cx='205' cy='40' r='8' fill='#b5442e'/><path d='M110 150 L100 160 M300 150 L310 160' fill='none' stroke-width='2'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "morton-protein-meta-analysis-2018",
+     "category": "Science & Fitness",
+     "hook": "More protein stops helping at around 1.6 g per kg",
+     "story": [
+      "In 2018, Robert Morton and colleagues pooled 49 studies and 1,863 people doing resistance training.",
+      "Extra protein boosted muscle gains, but only up to roughly 1.6 grams per kilogram of bodyweight per day.",
+      "Beyond that point, the average benefit flattened out.",
+      "The authors noted that for some people the upper range of uncertainty reached about 2.2 g/kg.",
+      "Past that, extra protein mostly adds calories and cost, not size."
+     ],
+     "lesson": "Hit about 1.6 g/kg of protein daily, then spend your effort on training and sleep.",
+     "use_it": "On push, pull and legs days, work out your daily target at 1.6 to 2.2 g per kg and plan three or four protein feeds. Stop adding powder once you reach it and focus on progressive overload.",
+     "source_hint": "Morton et al., British Journal of Sports Medicine (2018), 'A systematic review, meta-analysis and meta-regression of the effect of protein supplementation'",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M60 90 L340 90' fill='none' stroke-width='7'/><rect x='40' y='50' width='26' height='80' rx='5' fill='#6b4a2b'/><rect x='66' y='62' width='20' height='56' rx='4' fill='#9c6b3f'/><rect x='334' y='50' width='26' height='80' rx='5' fill='#6b4a2b'/><rect x='314' y='62' width='20' height='56' rx='4' fill='#9c6b3f'/><path d='M120 220 Q110 160 170 165 Q230 170 235 215 Q238 250 200 258 Q150 266 120 220Z' fill='#c49a6c'/><path d='M225 225 L290 255' fill='none' stroke-width='6'/><circle cx='298' cy='245' r='10' fill='#e9dcc3'/><circle cx='298' cy='264' r='10' fill='#e9dcc3'/><path d='M150 195 Q170 185 190 200' fill='none' stroke-width='2'/><circle cx='345' cy='210' r='20' fill='#b5442e'/><path d='M336 210 L342 217 L355 202' fill='none' stroke='#e9dcc3'/></g></svg>"
+     }
+    }
+   ]
+  },
   {
    "date": "2026-12-04",
    "cards": [
