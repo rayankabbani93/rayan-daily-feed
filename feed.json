@@ -1,6 +1,366 @@
 {
- "generated": "2026-12-05T01:59:43+00:00",
+ "generated": "2026-12-06T01:57:29+00:00",
  "days": [
+  {
+   "date": "2026-12-06",
+   "cards": [
+    {
+     "topic_key": "lindy-effect",
+     "category": "Mental Models",
+     "hook": "Why a 100 year old book may outlast this week's bestseller",
+     "story": [
+      "In 1964, writer Albert Goldman described comedians who hung around Lindy's, a New York deli.",
+      "His observation: a comic's future career was likely to be about as long as the career they had already had.",
+      "Benoit Mandelbrot later gave the idea a mathematical form, and Nassim Taleb popularized it for ideas and technologies.",
+      "The rough rule: for things that do not age like bodies do, every extra year survived suggests more years to come.",
+      "A book still in print after a century may well be read for another century. This week's bestseller may not."
+     ],
+     "lesson": "For ideas and tools, survival so far is evidence of survival ahead.",
+     "use_it": "When choosing sales methods for your BDMs, anchor on playbooks that have survived decades and test the trendy ones on the side. Treat a developer with a long record of deliveries as a steadier bet than a flashy newcomer.",
+     "source_hint": "Albert Goldman, 'Lindy's Law', The New Republic (1964); Benoit Mandelbrot, The Fractal Geometry of Nature (1982); Nassim Taleb, Antifragile (2012)",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg'><g fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M20 250 H380'/><rect x='60' y='90' width='50' height='160' fill='#d8c39d'/><rect x='48' y='74' width='74' height='16' fill='#c49a6c'/><path d='M72 100 V250 M85 100 V250 M98 100 V250' stroke-width='2'/><path d='M66 150 L80 165 L72 185' stroke-width='2'/><rect x='170' y='225' width='130' height='25' fill='#9c6b3f'/><rect x='182' y='200' width='106' height='25' fill='#b5442e'/><rect x='176' y='175' width='112' height='25' fill='#e9dcc3'/><path d='M200 225 V250 M215 200 V225 M230 175 V200' stroke-width='2'/><path d='M345 250 V205'/><path d='M345 220 C325 215 322 200 330 195 C345 195 348 210 345 220 Z' fill='#d8c39d'/><path d='M345 208 C365 205 368 190 360 185 C348 185 343 198 345 208 Z' fill='#c49a6c'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "ulysses-precommitment",
+     "category": "Mental Models",
+     "hook": "Ulysses tied himself to the mast on purpose",
+     "story": [
+      "In Homer's Odyssey, the sorceress Circe warns Odysseus that the Sirens' song lures sailors onto the rocks.",
+      "His fix was not willpower. He had his crew plug their ears with wax and tie him to the mast.",
+      "He ordered them to ignore any command to free him until the ship was safely past.",
+      "He heard the song, begged to be released, and the ropes held.",
+      "Philosopher Jon Elster used the story in Ulysses and the Sirens (1979) to explain precommitment."
+     ],
+     "lesson": "Build the constraint before the temptation arrives, because willpower fails in the moment.",
+     "use_it": "Set your walk-away terms and discount floor before a negotiation starts, and agree that anything below needs a second sign-off. Do the same with your training: book the session and the partner before you feel tired.",
+     "source_hint": "Homer, The Odyssey, Book 12; Jon Elster, Ulysses and the Sirens (1979)",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg'><g fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M60 190 H340 L310 235 H100 Z' fill='#9c6b3f'/><path d='M210 190 V40'/><path d='M210 55 C275 80 275 135 210 160 Z' fill='#e9dcc3'/><circle cx='175' cy='150' r='10' fill='#e9dcc3'/><path d='M175 160 V190'/><path d='M170 170 H215 M170 180 H215' stroke='#b5442e'/><path d='M20 255 q20 -15 40 0 t40 0 t40 0 t40 0 t40 0 t40 0'/><path d='M320 235 L345 140 L372 185 L395 235 Z' fill='#6b4a2b'/><path d='M300 100 q10 -12 20 0 q10 -12 20 0'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "nordhaus-price-of-light",
+     "category": "Economics",
+     "hook": "The price of light fell so far that inflation stats missed it",
+     "story": [
+      "In the 1990s, economist William Nordhaus traced the cost of light across thousands of years.",
+      "He compared oil lamps, candles, gas lamps and electric bulbs by price per unit of light, not price per device.",
+      "The cost of light collapsed by orders of magnitude, mostly after electric lighting arrived.",
+      "Traditional price indexes tracked the price of lamps and bulbs, so they missed most of that gain.",
+      "His point: when quality changes, headline price numbers can hide huge progress."
+     ],
+     "lesson": "Measure the outcome people actually buy, not the price of the object that delivers it.",
+     "use_it": "When pitching developers, frame Invespy around cost per qualified buyer conversation, not the price of a package. Judge your BDMs the same way: by outcomes created, not by calls logged.",
+     "source_hint": "William D. Nordhaus, 'Do Real-Output and Real-Wage Measures Capture Reality? The History of Lighting Suggests Not' (1996)",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg'><g fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M20 250 H380'/><path d='M55 250 H135 L125 205 H65 Z' fill='#c49a6c'/><path d='M95 205 C75 180 100 172 94 148 C118 170 116 190 95 205 Z' fill='#b5442e'/><path d='M135 232 C155 232 155 215 140 215'/><circle cx='285' cy='120' r='48' fill='#e9dcc3'/><path d='M268 118 C275 140 295 140 302 118 M285 140 V168' stroke-width='2'/><rect x='265' y='168' width='40' height='30' fill='#9c6b3f'/><path d='M265 198 H305 V215 H265 Z' fill='#6b4a2b'/><path d='M285 50 V30 M335 70 L350 55 M235 70 L220 55 M345 120 H368 M225 120 H202' stroke-width='3'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "ury-go-to-the-balcony",
+     "category": "Sales & Negotiation",
+     "hook": "Negotiators are told to go to the balcony. Here is why.",
+     "story": [
+      "William Ury, co-author of Getting to Yes, saw that heated talks fail when people react instead of think.",
+      "In Getting Past No (1991), his first step is a mental move he calls going to the balcony.",
+      "You step back from the stage, watch the conflict like an observer, and notice your own reaction.",
+      "Pause, buy time, and resist the urge to hit back or give in just to end the tension.",
+      "Only then do you choose your next move on purpose."
+     ],
+     "lesson": "When the pressure rises, step back first and respond second.",
+     "use_it": "When a developer pushes hard on fees or exclusivity, say you want to think it over and take ten minutes before answering. Teach your BDMs to name their own reaction before replying to an aggressive objection.",
+     "source_hint": "William Ury, Getting Past No (1991)",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg'><g fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='200' cy='38' r='11' fill='#e9dcc3'/><path d='M200 49 V100'/><path d='M100 100 V62 H300 V100 M140 100 V62 M180 100 V62 M220 100 V62 M260 100 V62'/><rect x='90' y='100' width='220' height='14' fill='#9c6b3f'/><path d='M20 275 H380'/><circle cx='95' cy='205' r='13' fill='#d8c39d'/><path d='M95 218 V250 L80 275 M95 250 L110 275 M95 228 L130 225'/><circle cx='305' cy='205' r='13' fill='#c49a6c'/><path d='M305 218 V250 L290 275 M305 250 L320 275 M305 228 L270 225'/><path d='M150 222 L170 210 L190 234 L210 210 L230 234 L250 222' stroke='#b5442e'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "johnson-goldstein-defaults",
+     "category": "Persuasion & Behavior",
+     "hook": "One checkbox default decided who became an organ donor",
+     "story": [
+      "Austria and Germany have similar cultures, yet their organ donor numbers looked very different.",
+      "In 2003, Eric Johnson and Daniel Goldstein compared European countries in the journal Science.",
+      "Where people had to opt in, consent rates were low. In Germany, roughly 12 percent.",
+      "Where people were donors unless they opted out, as in Austria, rates were close to 100 percent.",
+      "Same values, different default. The form design moved the outcome more than opinions did."
+     ],
+     "lesson": "Most people never change the default, so design it as carefully as the offer.",
+     "use_it": "Make the next step the pre-filled one: book the follow-up meeting before the first call ends, and set your agency onboarding to include the recommended package by default. Keep every default honest and easy to change.",
+     "source_hint": "Eric J. Johnson and Daniel Goldstein, 'Do Defaults Save Lives?', Science (2003)",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg'><g fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M120 235 C55 195 45 135 85 122 C108 116 120 130 120 140 C120 130 132 116 155 122 C195 135 185 195 120 235 Z' fill='#b5442e'/><rect x='250' y='80' width='70' height='70' fill='#e9dcc3'/><path d='M265 115 L280 130 L308 95' stroke-width='5'/><rect x='250' y='170' width='70' height='70' fill='#e9dcc3'/><path d='M335 115 H375 M335 205 H375' stroke-width='2'/><path d='M20 265 H380'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "apple-microsoft-1997",
+     "category": "Business History",
+     "hook": "Apple's 1997 rescue came from its biggest rival",
+     "story": [
+      "In August 1997, Apple was struggling and Steve Jobs had recently returned to the company.",
+      "At Macworld Boston, Jobs announced that Microsoft would invest 150 million dollars in Apple.",
+      "The shares were non-voting, and Microsoft committed to keep building Office for the Mac.",
+      "The deal also settled a long running patent dispute between the two companies.",
+      "The crowd booed when Bill Gates appeared on a giant screen, but Apple gained cash, credibility and a key software partner."
+     ],
+     "lesson": "Sometimes your rival is the partner whose signature rebuilds trust.",
+     "use_it": "Look for partners who are also competitors for the same agency attention, such as portals or other proptech tools, and find the narrow deal where both gain. Bundle the signal of a big name with a specific commitment.",
+     "source_hint": "Apple and Microsoft joint press release, 6 August 1997; Walter Isaacson, Steve Jobs (2011)",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg'><g fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M110 120 C70 110 55 170 85 215 C100 238 115 232 125 228 C135 232 150 238 165 215 C195 170 180 110 140 120 C130 124 120 124 110 120 Z' fill='#e9dcc3'/><path d='M125 118 C125 95 140 85 155 85 C155 105 140 115 125 118 Z' fill='#9c6b3f'/><circle cx='205' cy='165' r='16' fill='#c49a6c'/><path d='M205 157 V173 M199 160 H210 M199 170 H210' stroke-width='2'/><path d='M178 165 H186 M224 165 H232' stroke='#b5442e'/><rect x='245' y='100' width='50' height='50' fill='#d8c39d'/><rect x='300' y='100' width='50' height='50' fill='#b5442e'/><rect x='245' y='155' width='50' height='50' fill='#c49a6c'/><rect x='300' y='155' width='50' height='50' fill='#e9dcc3'/><path d='M20 255 H380'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "dubai-ejari-tenancy-register",
+     "category": "Real Estate & Dubai",
+     "hook": "Dubai rents are meant to be registered on a system called Ejari",
+     "story": [
+      "In Dubai, tenancy contracts are meant to be registered on Ejari, which means 'my rent' in Arabic.",
+      "The system sits with the Real Estate Regulatory Agency, part of the Dubai Land Department.",
+      "It was introduced around 2010 to bring rental contracts into one official record.",
+      "A registered contract gives landlords and tenants a documented basis if a dispute arises.",
+      "The same record is also commonly needed for things like utility connections and some visa procedures."
+     ],
+     "lesson": "A shared official record turns a handshake into something both sides can prove.",
+     "use_it": "When agencies pitch rental yield to investors, ask how the rental income is evidenced and whether tenancies are registered. Use that question to show your agency partners how documented data builds buyer trust.",
+     "source_hint": "Dubai Land Department and Real Estate Regulatory Agency (RERA) public guidance on Ejari tenancy registration",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg'><g fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M15 255 H385'/><path d='M50 140 L150 65 L250 140 Z' fill='#c49a6c'/><rect x='65' y='140' width='170' height='115' fill='#e9dcc3'/><rect x='135' y='195' width='30' height='60' fill='#9c6b3f'/><rect x='80' y='160' width='35' height='30' fill='#d8c39d'/><rect x='185' y='160' width='35' height='30' fill='#d8c39d'/><rect x='270' y='95' width='100' height='145' fill='#e9dcc3'/><path d='M285 125 H355 M285 145 H355 M285 165 H340' stroke-width='2'/><circle cx='325' cy='205' r='16' stroke='#b5442e'/><path d='M317 205 L323 211 L334 198' stroke='#b5442e'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "franklin-bequest-1790",
+     "category": "Money & Investing",
+     "hook": "Franklin left two cities 1,000 pounds each to grow for 200 years",
+     "story": [
+      "When Benjamin Franklin died in 1790, his will left 1,000 pounds each to Boston and Philadelphia.",
+      "The money was to be lent to young tradesmen at interest and left to compound.",
+      "The will set a first checkpoint after 100 years and a final one after 200, with rules on what could be spent.",
+      "Franklin forecast millions of pounds. Defaulted loans and costs meant the real result was smaller.",
+      "Even so, the funds grew to millions of dollars by the 1990s, and the money went to civic projects."
+     ],
+     "lesson": "Compounding rewards patience far more than it rewards a perfect starting amount.",
+     "use_it": "Treat your commissions the same way: set aside a fixed share each time a deal closes and leave it invested. When you sell to agencies, show them how steady reinvestment beats a one-off campaign.",
+     "source_hint": "Benjamin Franklin's will and codicil (1789); histories from the Franklin Institute and the Boston Foundation",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg'><g fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M20 255 H380'/><rect x='50' y='235' width='60' height='20' fill='#c49a6c'/><rect x='50' y='215' width='60' height='20' fill='#d8c39d'/><rect x='150' y='235' width='60' height='20' fill='#c49a6c'/><rect x='150' y='215' width='60' height='20' fill='#d8c39d'/><rect x='150' y='195' width='60' height='20' fill='#c49a6c'/><rect x='150' y='175' width='60' height='20' fill='#d8c39d'/><rect x='250' y='235' width='60' height='20' fill='#c49a6c'/><rect x='250' y='215' width='60' height='20' fill='#d8c39d'/><rect x='250' y='195' width='60' height='20' fill='#c49a6c'/><rect x='250' y='175' width='60' height='20' fill='#d8c39d'/><rect x='250' y='155' width='60' height='20' fill='#c49a6c'/><rect x='250' y='135' width='60' height='20' fill='#d8c39d'/><rect x='250' y='115' width='60' height='20' fill='#c49a6c'/><path d='M60 180 L200 120 L340 50' stroke='#b5442e'/><path d='M315 50 H340 V75' stroke='#b5442e'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "rickover-chair-interview",
+     "category": "Leadership & Hiring",
+     "hook": "Rickover made recruits sit on a chair with short legs",
+     "story": [
+      "Admiral Hyman Rickover ran the US Navy's nuclear submarine program from the 1950s.",
+      "He personally interviewed thousands of officer candidates.",
+      "Accounts, including Jimmy Carter's, say some candidates sat on a chair with shortened front legs so they felt off balance.",
+      "Carter wrote that Rickover asked whether he had always done his best at the Naval Academy, and he had to admit he had not.",
+      "Carter later named his 1975 book Why Not the Best? and linked the title to that interview."
+     ],
+     "lesson": "Test candidates under pressure and honesty, not only on rehearsed answers.",
+     "use_it": "In BDM interviews, run a live role play of a tough developer call and ask about a deal they lost and why. Watch how they react when the script breaks, which tells you more than their polished pitch.",
+     "source_hint": "Jimmy Carter, Why Not the Best? (1975); Francis Duncan, Rickover: The Struggle for Excellence (2001)",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg'><g fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M30 262 H370'/><path d='M95 205 V262 M115 208 V262'/><path d='M235 175 V262 M255 172 V262'/><path d='M90 200 L255 168 L262 182 L97 214 Z' fill='#b5442e'/><path d='M258 172 L268 70 M240 168 L248 75'/><rect x='240' y='62' width='36' height='24' fill='#c49a6c'/><path d='M255 100 H272 M254 118 H271' stroke-width='2'/><circle cx='330' cy='130' r='16' fill='#e9dcc3'/><path d='M330 146 V200 M330 160 L305 185 M330 200 L315 240 M330 200 L345 240' stroke-width='3'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "sweden-dagen-h-1967",
+     "category": "History's Surprises",
+     "hook": "Sweden switched sides of the road overnight in 1967",
+     "story": [
+      "Sweden drove on the left for decades, even though most cars were left-hand drive and its neighbors drove on the right.",
+      "A 1955 referendum rejected a switch by a huge margin, but the government later went ahead anyway.",
+      "At 5 am on Sunday 3 September 1967, called Dagen H, all traffic moved to the right.",
+      "Non-essential traffic was kept off the roads for hours, and the country was flooded with publicity and new signs.",
+      "Accidents dropped at first, then drifted back to normal levels within a couple of years."
+     ],
+     "lesson": "Big changes can land smoothly with heavy preparation, but attention fades faster than rules.",
+     "use_it": "When you roll out a new CRM process to your BDMs, plan a clear launch day with checks and support. Then add follow-up reviews a few weeks later, because the early discipline will fade.",
+     "source_hint": "Swedish Transport Administration history of Dagen H; Swedish national archives on the 1955 referendum",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg'><g fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='20' y='120' width='360' height='110' fill='#d8c39d'/><path d='M20 175 H380' stroke-dasharray='14 12'/><rect x='60' y='132' width='100' height='30' rx='8' fill='#9c6b3f'/><path d='M80 132 L95 114 H130 L145 132'/><circle cx='85' cy='165' r='9' fill='#e9dcc3'/><circle cx='140' cy='165' r='9' fill='#e9dcc3'/><rect x='240' y='188' width='100' height='30' rx='8' fill='#c49a6c'/><path d='M260 188 L275 170 H310 L325 188'/><circle cx='265' cy='221' r='9' fill='#e9dcc3'/><circle cx='320' cy='221' r='9' fill='#e9dcc3'/><path d='M120 95 C190 45 270 45 330 95' stroke='#b5442e'/><path d='M310 78 L332 96 L305 104' stroke='#b5442e'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "diamond-water-paradox",
+     "category": "Economics",
+     "hook": "Why water costs pennies and diamonds cost a fortune",
+     "story": [
+      "In 1776 Adam Smith spotted a puzzle: water keeps you alive, yet it is cheap. Diamonds are nearly useless, yet they are precious.",
+      "Economists argued over this paradox for roughly a century. Total usefulness could not explain price.",
+      "In the early 1870s Jevons, Menger and Walras each cracked it, working separately.",
+      "Price depends on the value of one more unit. Where water is plentiful, one more glass is worth very little.",
+      "A diamond is the opposite: one more is hard to get and badly wanted."
+     ],
+     "lesson": "Price follows the next unit, not the total usefulness.",
+     "use_it": "Developers value the next qualified buyer meeting, not your whole feature list. Pitch and price around the marginal result they will feel, and ask what one more serious lead is worth to them.",
+     "source_hint": "Adam Smith, The Wealth of Nations (1776), Book I, ch. 4; Jevons, Theory of Political Economy (1871); Menger, Principles of Economics (1871)",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' fill='none'><path d='M60 70 L85 235 Q87 252 105 252 L145 252 Q163 252 165 235 L190 70 Z' fill='#e9dcc3'/><path d='M69 125 Q95 112 125 125 T181 125 L165 235 Q163 252 145 252 L105 252 Q87 252 85 235 Z' fill='#c49a6c'/><path d='M250 130 L282 92 L338 92 L370 130 L310 220 Z' fill='#b5442e'/><path d='M250 130 H370 M282 92 L298 130 L310 220 M338 92 L322 130 L310 220 M298 130 L310 92 L322 130'/><path d='M120 30 Q127 44 120 52 Q113 44 120 30 Z' fill='#d8c39d'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "gartner-buying-group-consensus",
+     "category": "Sales & Negotiation",
+     "hook": "Most B2B deals are decided by a group, not one person",
+     "story": [
+      "Researchers at CEB, now part of Gartner, studied how companies buy. Their findings fed The Challenger Customer (2015).",
+      "A typical B2B purchase involved roughly five or more people, and Gartner's later work puts the number higher.",
+      "The surprise: many deals stalled not because buyers preferred a rival, but because the group could not agree.",
+      "The best reps stopped selling to one champion. They helped the whole group reach a shared view."
+     ],
+     "lesson": "Win the room: help the buying group agree, not just one champion.",
+     "use_it": "Ask your BDMs to name every role that weighs in on a developer deal, such as sales head, marketing, finance and the founder. Then give the champion a one page summary they can forward to the others.",
+     "source_hint": "Brent Adamson, Matthew Dixon, Pat Spenner, Nick Toman, The Challenger Customer (2015); Gartner B2B buying research",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' fill='none'><ellipse cx='200' cy='160' rx='95' ry='42' fill='#c49a6c'/><circle cx='110' cy='85' r='22' fill='#e9dcc3'/><circle cx='200' cy='62' r='22' fill='#e9dcc3'/><circle cx='290' cy='85' r='22' fill='#b5442e'/><circle cx='110' cy='235' r='22' fill='#e9dcc3'/><circle cx='200' cy='255' r='22' fill='#e9dcc3'/><circle cx='290' cy='235' r='22' fill='#e9dcc3'/><path d='M80 135 Q95 112 125 112 M170 100 Q200 88 230 100 M275 112 Q305 112 320 135 M80 185 Q95 208 125 208 M170 220 Q200 232 230 220 M275 208 Q305 208 320 185'/><path d='M170 150 L230 170 M170 170 L230 150' stroke-width='2'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "lowball-cialdini-1978",
+     "category": "Sales & Negotiation",
+     "hook": "Students agreed first, then learned the catch. Most still came.",
+     "story": [
+      "In 1978 Robert Cialdini's team phoned students and asked them to join a psychology study.",
+      "One group heard the catch upfront: the session started at 7 am. Another group was asked to agree first, and heard the time after.",
+      "The second group could still back out. Even so, roughly half turned up at dawn, versus about a quarter of the upfront group.",
+      "They had already said yes, so the choice felt like theirs. Car dealers know the move as lowballing."
+     ],
+     "lesson": "An early yes sticks, even after the terms change.",
+     "use_it": "Never win a developer on a soft headline and add the real terms later. State scope, term and obligations in the first call, and watch for counterparties who try the lowball on you.",
+     "source_hint": "Cialdini, Cacioppo, Bassett and Miller, 'Low-ball procedure for producing compliance', Journal of Personality and Social Psychology (1978)",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' fill='none'><path d='M30 244 H380'/><path d='M50 215 L50 185 Q50 170 70 168 L100 140 Q112 128 135 128 L225 128 Q250 128 262 145 L285 168 Q335 172 335 195 L335 215 Z' fill='#d8c39d'/><path d='M108 168 L128 142 L170 142 L170 168 Z M182 142 L225 142 L245 168 L182 168 Z' fill='#e9dcc3'/><circle cx='110' cy='218' r='26' fill='#6b4a2b'/><circle cx='110' cy='218' r='9' fill='#e9dcc3'/><circle cx='270' cy='218' r='26' fill='#6b4a2b'/><circle cx='270' cy='218' r='9' fill='#e9dcc3'/><path d='M60 40 L110 40 L125 62 L110 84 L60 84 Z' fill='#b5442e'/><circle cx='72' cy='62' r='4' fill='#e9dcc3'/><path d='M125 62 Q175 60 185 128'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "milgram-crowd-looking-up",
+     "category": "Persuasion & Behavior",
+     "hook": "One person staring at a window made few look. Fifteen made most.",
+     "story": [
+      "In 1968 Stanley Milgram and colleagues staged a test on a busy New York street.",
+      "Actors stopped on the pavement and stared up at a sixth floor window. There was nothing special to see.",
+      "One staring actor got only a few passers-by to look up.",
+      "Fifteen staring actors got most passers-by to look, and many stopped to join in.",
+      "Nobody was told to look. The crowd was the message."
+     ],
+     "lesson": "People copy what they see other people doing.",
+     "use_it": "Make real activity visible: who is attending the next Invespy Broker Hub, who is active on the platform. Cite only true, consented examples, because visible action persuades faster than claims.",
+     "source_hint": "Milgram, Bickman and Berkowitz, 'Note on the drawing power of crowds of different size', Journal of Personality and Social Psychology (1969)",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' fill='none'><rect x='265' y='25' width='100' height='230' fill='#d8c39d'/><path d='M285 55 H310 V80 H285 Z M320 55 H345 V80 H320 Z M285 100 H310 V125 H285 Z M320 100 H345 V125 H320 Z M285 145 H310 V170 H285 Z' fill='#e9dcc3'/><rect x='320' y='145' width='25' height='25' fill='#b5442e'/><path d='M20 255 H380'/><path d='M32 255 Q32 218 50 215 Q68 218 68 255 Z' fill='#9c6b3f'/><path d='M87 255 Q87 218 105 215 Q123 218 123 255 Z' fill='#9c6b3f'/><path d='M142 255 Q142 218 160 215 Q178 218 178 255 Z' fill='#9c6b3f'/><path d='M197 255 Q197 218 215 215 Q233 218 233 255 Z' fill='#9c6b3f'/><circle cx='50' cy='198' r='15' fill='#e9dcc3'/><circle cx='105' cy='198' r='15' fill='#e9dcc3'/><circle cx='160' cy='198' r='15' fill='#e9dcc3'/><circle cx='215' cy='198' r='15' fill='#e9dcc3'/><path d='M70 185 L262 50 M225 185 L300 120' stroke-dasharray='6 8' stroke-width='2'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "wrigley-free-gum-mailing-1915",
+     "category": "Business History",
+     "hook": "A gum maker mailed free samples to everyone in the phone book",
+     "story": [
+      "In 1915 William Wrigley Jr. mailed four sticks of gum to every address in the US phone books.",
+      "That reached roughly 1.5 million people, many of whom had never tried his brand.",
+      "Gum was cheap and optional. He bet that a taste would do more than any slogan.",
+      "Sampling like this is widely credited with helping make Wrigley the leading gum brand in America."
+     ],
+     "lesson": "A free, low risk first taste can beat any pitch.",
+     "use_it": "Offer developers and agencies a small, safe first step, such as a pilot listing or a short trial, so results do the selling. Make the first yes cheap and the proof easy to see.",
+     "source_hint": "Wrigley company history; Wm. Wrigley Jr. Company archives; Britannica, 'William Wrigley Jr.'",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' fill='none'><g transform='rotate(-14 130 110)'><rect x='110' y='40' width='36' height='110' fill='#d8c39d'/><path d='M110 62 H146 M110 128 H146'/></g><g transform='rotate(4 200 110)'><rect x='180' y='30' width='36' height='110' fill='#e9dcc3'/><path d='M180 52 H216 M180 118 H216'/></g><g transform='rotate(18 280 110)'><rect x='255' y='40' width='36' height='110' fill='#b5442e'/><path d='M255 62 H291 M255 128 H291'/></g><rect x='70' y='130' width='260' height='130' fill='#e9dcc3'/><path d='M70 130 L200 215 L330 130'/><rect x='285' y='222' width='32' height='26' fill='#c49a6c'/><path d='M95 235 H190' stroke-width='2'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "dubai-palm-jumeirah-reclamation",
+     "category": "Real Estate & Dubai",
+     "hook": "Dubai built a palm tree island out of sand from the sea",
+     "story": [
+      "Palm Jumeirah was built by the developer Nakheel, with work starting in 2001.",
+      "The land did not exist before. Dredgers sprayed sand from the Gulf floor into shape, and quarried rock was piled on to hold it.",
+      "The design is a palm trunk, 16 fronds and a crescent breakwater that shelters the whole island.",
+      "Land that is made rather than found can be released in phases, so supply is partly a planning choice."
+     ],
+     "lesson": "Where land is manufactured, supply is a planning decision.",
+     "use_it": "When agencies talk about waterfront scarcity, ask developers about master plan phases and what is released next. Position supply honestly instead of promising that it is rare.",
+     "source_hint": "Nakheel project documentation; Britannica, 'Palm Islands'; Dubai Media Office",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' fill='none'><path d='M40 160 Q200 -80 360 160'/><path d='M188 255 L192 90 L208 90 L212 255 Z' fill='#9c6b3f'/><ellipse cx='200' cy='100' rx='13' ry='30' fill='#b5442e'/><ellipse cx='150' cy='135' rx='38' ry='12' fill='#d8c39d' transform='rotate(-25 150 135)'/><ellipse cx='150' cy='175' rx='40' ry='12' fill='#d8c39d' transform='rotate(-10 150 175)'/><ellipse cx='150' cy='215' rx='38' ry='12' fill='#d8c39d' transform='rotate(10 150 215)'/><ellipse cx='250' cy='135' rx='38' ry='12' fill='#d8c39d' transform='rotate(25 250 135)'/><ellipse cx='250' cy='175' rx='40' ry='12' fill='#d8c39d' transform='rotate(10 250 175)'/><ellipse cx='250' cy='215' rx='38' ry='12' fill='#d8c39d' transform='rotate(-10 250 215)'/><path d='M30 275 Q50 263 70 275 T110 275 T150 275 M250 275 Q270 263 290 275 T330 275 T370 275' stroke-width='2'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "morningstar-investor-return-gap",
+     "category": "Money & Investing",
+     "hook": "Funds did fine. The investors in them earned less.",
+     "story": [
+      "Every year Morningstar compares two numbers for US funds: what the funds returned, and what investors in them actually earned.",
+      "Investor returns reflect when people put money in and pulled it out.",
+      "The gap is usually negative, often by around a percentage point a year or more, though it varies by year and fund type.",
+      "The reason is timing: money floods in after rallies and flees after drops, so people tend to buy high and sell low.",
+      "The funds did their job. The timing did the damage."
+     ],
+     "lesson": "Your timing can cost more than your fund fees.",
+     "use_it": "Set your investing rules in advance: fixed monthly contributions, a written rebalance date, and no trades on a bad news day. Decide while calm, then let the plan act for you.",
+     "source_hint": "Morningstar, 'Mind the Gap' annual investor returns report (Russel Kinnel)",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' fill='none'><path d='M50 40 V250 H370'/><path d='M60 220 L130 190 L200 150 L270 110 L340 70' stroke-width='4'/><path d='M60 220 L110 200 L150 165 L180 215 L220 185 L250 130 L290 200 L330 155 L340 160' stroke='#b5442e' stroke-width='4'/><path d='M355 70 V160 M349 70 H361 M349 160 H361' stroke-width='2'/><circle cx='95' cy='85' r='20' fill='#d8c39d'/><circle cx='95' cy='85' r='10' fill='#c49a6c'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "edmondson-nurse-error-reports",
+     "category": "Leadership & Hiring",
+     "hook": "The best hospital teams reported the most mistakes",
+     "story": [
+      "In the 1990s Harvard's Amy Edmondson studied hospital teams, expecting better teams to make fewer medication errors.",
+      "The data showed the opposite: the best rated teams reported more errors.",
+      "Nurses on well led units felt safe to admit mistakes. On other units they stayed quiet.",
+      "Edmondson called it psychological safety. Her 1999 paper made it a core idea in management research."
+     ],
+     "lesson": "A quiet team is not always a flawless one.",
+     "use_it": "If your BDMs never report lost deals or hard objections, suspect silence rather than perfection. Open the pipeline review with 'which deal worries you most?' and thank anyone who answers honestly.",
+     "source_hint": "Amy Edmondson, 'Psychological Safety and Learning Behavior in Work Teams', Administrative Science Quarterly (1999)",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' fill='none'><rect x='110' y='50' width='180' height='220' rx='12' fill='#d8c39d'/><rect x='128' y='72' width='144' height='184' fill='#e9dcc3'/><rect x='160' y='36' width='80' height='36' rx='8' fill='#9c6b3f'/><path d='M150 112 H250 M150 152 H250 M150 192 H250 M150 228 H205'/><path d='M136 108 L141 114 L149 100 M136 148 L141 154 L149 140 M136 188 L141 194 L149 180' stroke-width='2'/><path d='M236 216 V240 M224 228 H248' stroke='#b5442e' stroke-width='5'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "cadaver-synod-897",
+     "category": "History's Surprises",
+     "hook": "A pope put his dead predecessor on trial",
+     "story": [
+      "In January 897 Pope Stephen VI had the body of his predecessor Formosus dug up, roughly nine months after Formosus died.",
+      "The corpse was dressed in papal robes, seated on a throne and put on trial in Rome.",
+      "A deacon was appointed to answer for the body. Formosus was found guilty.",
+      "The three fingers used for blessings were cut off, and the body was thrown in the Tiber.",
+      "Rome turned against Stephen. He was jailed and died later that year, reportedly strangled, and later popes annulled the trial."
+     ],
+     "lesson": "Revenge without process creates the next backlash.",
+     "use_it": "When you inherit a BDM's accounts or a stalled developer relationship, audit the facts and keep blame out of it. Trashing the previous owner costs you trust with the client and the team.",
+     "source_hint": "Encyclopaedia Britannica, entries on Pope Formosus and Pope Stephen VI; Horace K. Mann, The Lives of the Popes in the Early Middle Ages",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' fill='none'><path d='M130 270 V70 Q130 40 160 40 H240 Q270 40 270 70 V270 Z' fill='#9c6b3f'/><path d='M200 125 V200 M170 145 Q200 135 230 145 M168 165 Q200 155 232 165 M172 185 Q200 175 228 185'/><path d='M170 140 L140 190 M230 140 L260 190'/><rect x='110' y='200' width='180' height='30' fill='#6b4a2b'/><circle cx='200' cy='95' r='30' fill='#e9dcc3'/><circle cx='189' cy='92' r='6' fill='#3b2a1a'/><circle cx='211' cy='92' r='6' fill='#3b2a1a'/><path d='M188 112 H212 M194 108 V118 M200 108 V118 M206 108 V118' stroke-width='2'/><path d='M170 70 L200 15 L230 70 Z' fill='#b5442e'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "schoenfeld-attentional-focus-2018",
+     "category": "Science & Fitness",
+     "hook": "Thinking about your biceps may help them grow more",
+     "story": [
+      "In 2018 Brad Schoenfeld's team trained young men for eight weeks on curls and leg extensions.",
+      "One group was told to think about squeezing the working muscle. The other was told to think about moving the weight.",
+      "Biceps growth was larger in the muscle focus group.",
+      "Thigh growth was similar either way, so the effect may depend on the exercise.",
+      "Other research suggests an inner focus helps most on isolation lifts at light to moderate loads."
+     ],
+     "lesson": "On isolation lifts, think muscle. On heavy lifts, think bar.",
+     "use_it": "On pull day, slow your curls and rear delt work and picture the target muscle squeezing. On heavy squats and rows, keep your focus on driving the bar along its path.",
+     "source_hint": "Schoenfeld, Vigotsky, Contreras et al., 'Differential effects of attentional focus strategies during long-term resistance training', European Journal of Sport Science (2018)",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' fill='none'><path d='M60 105 Q120 85 135 100 M265 100 Q300 85 340 105 M60 155 Q120 175 135 160 M265 160 Q300 175 340 155'/><ellipse cx='200' cy='130' rx='72' ry='46' fill='#d8c39d'/><path d='M150 120 Q200 80 250 120' stroke-width='2'/><path d='M200 62 V40 M158 70 L146 52 M242 70 L254 52' stroke='#b5442e' stroke-width='4'/><path d='M120 235 H280' stroke-width='6'/><rect x='85' y='205' width='20' height='60' rx='5' fill='#6b4a2b'/><rect x='105' y='215' width='15' height='40' fill='#9c6b3f'/><rect x='295' y='205' width='20' height='60' rx='5' fill='#6b4a2b'/><rect x='280' y='215' width='15' height='40' fill='#9c6b3f'/></g></svg>"
+     }
+    }
+   ]
+  },
   {
    "date": "2026-12-05",
    "cards": [
