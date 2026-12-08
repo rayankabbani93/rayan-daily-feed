@@ -1,6 +1,371 @@
 {
- "generated": "2026-12-07T01:54:03+00:00",
+ "generated": "2026-12-08T01:56:16+00:00",
  "days": [
+  {
+   "date": "2026-12-08",
+   "cards": [
+    {
+     "topic_key": "gall-law-simple-system",
+     "category": "Mental Models",
+     "hook": "Big systems that work started as small ones that worked",
+     "story": [
+      "John Gall, a pediatrician, wrote a cranky book about failing systems called Systemantics in 1975.",
+      "One of his rules: a complex system that works is found to have evolved from a simple system that worked.",
+      "The flip side: a complex system designed from scratch never works, and you cannot patch it into working.",
+      "A famous example: the US HealthCare.gov site launched in October 2013 as one huge build, and many users could not enrol at first.",
+      "Compare that with firms that ship a small version first, then add what real users ask for."
+     ],
+     "lesson": "Start with the smallest version that works, then grow it.",
+     "use_it": "Launching a new partner programme or BDM playbook? Pilot it with two developers and three agencies first, then scale only what actually works.",
+     "source_hint": "John Gall, Systemantics (1975)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M20 250H380'/><rect x='40' y='180' width='90' height='70' fill='#d8c39d'/><path d='M30 180L85 135L140 180Z' fill='#c49a6c'/><rect x='70' y='210' width='26' height='40' fill='#9c6b3f'/><path d='M150 215H195M182 203L195 215L182 227'/><rect x='225' y='70' width='130' height='180' fill='#e9dcc3'/><path d='M245 95H275M300 95H335M245 135H275M300 135H335M245 175H275M300 175H335M245 215H275'/><path d='M290 70L278 110L302 145L284 190L296 250' stroke='#b5442e' stroke-width='4'/></svg>"
+     }
+    },
+    {
+     "topic_key": "buffett-circle-of-competence",
+     "category": "Mental Models",
+     "hook": "Buffett says the size of your circle matters less than its edge",
+     "story": [
+      "In his 1996 letter to Berkshire Hathaway shareholders, Warren Buffett described a 'circle of competence'.",
+      "His point: you do not need a big circle. You need to know exactly where it ends.",
+      "He famously sat out the late 1990s dot com boom because he did not feel he understood those businesses.",
+      "The skill is not knowing everything. It is being honest about what you do not know and passing on it."
+     ],
+     "lesson": "Know where your knowledge ends, and say no past that line.",
+     "use_it": "Be clear which developers and deal types your team truly understands, such as off-plan launches. Train BDMs to decline or escalate when a prospect sits outside that circle.",
+     "source_hint": "Berkshire Hathaway shareholder letter (1996)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='200' cy='150' r='120' fill='#e9dcc3' stroke-dasharray='8 8'/><circle cx='200' cy='150' r='60' fill='#d8c39d'/><circle cx='200' cy='128' r='14' fill='#9c6b3f'/><path d='M200 142V182M200 154L180 170M200 154L220 170M200 182L186 212M200 182L214 212'/><path d='M335 75L355 40M355 75L335 40' stroke='#b5442e' stroke-width='4'/></svg>"
+     }
+    },
+    {
+     "topic_key": "hotelling-ice-cream-vendors",
+     "category": "Economics",
+     "hook": "Two ice cream sellers explain why rivals copy each other",
+     "story": [
+      "In 1929 economist Harold Hotelling modelled sellers on a straight line, now usually told as two ice cream carts on a beach.",
+      "Customers walk to the nearest cart. Each seller can move and wants the most customers.",
+      "Every step toward the middle steals buyers from the rival, so both carts end up side by side at the centre.",
+      "The beach as a whole is worse off, because people at the far ends now walk much farther.",
+      "It is a simplified model, but it helps explain why rival shops, products and even parties often look alike."
+     ],
+     "lesson": "Copying the leader to chase the middle can leave everyone, customers included, worse off.",
+     "use_it": "If your pitch sounds like every other proptech's, move away from the middle. Pick one clear promise for developers, such as reach or speed, and own it.",
+     "source_hint": "Harold Hotelling, 'Stability in Competition', Economic Journal (1929)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='335' cy='55' r='25' fill='#d8c39d'/><path d='M20 250H380'/><path d='M135 190Q167 150 200 190Z' fill='#c49a6c'/><rect x='140' y='190' width='60' height='40' fill='#d8c39d'/><circle cx='155' cy='240' r='10' fill='#9c6b3f'/><circle cx='188' cy='240' r='10' fill='#9c6b3f'/><path d='M200 190Q232 150 265 190Z' fill='#b5442e'/><rect x='205' y='190' width='60' height='40' fill='#e9dcc3'/><circle cx='220' cy='240' r='10' fill='#9c6b3f'/><circle cx='253' cy='240' r='10' fill='#9c6b3f'/><circle cx='45' cy='215' r='9' fill='#c49a6c'/><path d='M45 224V245M345 224V245'/><circle cx='345' cy='215' r='9' fill='#c49a6c'/><path d='M60 275H120M110 267L120 275L110 283M340 275H280M290 267L280 275L290 283'/></svg>"
+     }
+    },
+    {
+     "topic_key": "meso-multiple-equivalent-offers",
+     "category": "Sales & Negotiation",
+     "hook": "Offer three deals at once instead of one",
+     "story": [
+      "Making the first offer can help, but a single number risks anchoring too high or too low.",
+      "In 2019, researchers including Geoffrey Leonardelli, Victoria Medvec and Adam Galinsky tested a fix.",
+      "It is called MESO: multiple equivalent simultaneous offers.",
+      "You present two or three packages that are all equally good for you, but shaped differently.",
+      "The other side's choice reveals what they value, and it softened the usual downsides of going first."
+     ],
+     "lesson": "Offer packages that are equal to you, and let their choice reveal what they value.",
+     "use_it": "In a developer subscription talk, bring three bundles of similar value to Invespy, such as more visibility, more events or a longer term. Watch which one they pull toward.",
+     "source_hint": "Leonardelli et al., Social Psychological and Personality Science (2019)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M20 250H380'/><rect x='35' y='160' width='95' height='90' fill='#d8c39d'/><path d='M82 160V250M35 205H130'/><rect x='152' y='160' width='95' height='90' fill='#c49a6c'/><path d='M199 160V250M152 205H247'/><rect x='270' y='160' width='95' height='90' fill='#e9dcc3'/><path d='M317 160V250M270 205H365' stroke='#b5442e' stroke-width='4'/><path d='M82 160Q60 125 82 135Q82 150 82 160M82 160Q104 125 82 135'/><path d='M199 160Q177 125 199 135M199 160Q221 125 199 135'/><path d='M317 160Q295 125 317 135M317 160Q339 125 317 135'/></svg>"
+     }
+    },
+    {
+     "topic_key": "gollwitzer-implementation-intentions",
+     "category": "Persuasion & Behavior",
+     "hook": "Saying when and where more than doubled follow through",
+     "story": [
+      "In 1997 psychologists Peter Gollwitzer and Veronika Brandstätter asked students to write a report on how they spent Christmas Eve.",
+      "It was due within 48 hours. One group also stated exactly when and where they would write it.",
+      "Roughly seven in ten of them finished, against about three in ten of the others.",
+      "This is an implementation intention: an if-then plan, like 'When I sit at my desk on Monday at nine, I write it.'",
+      "Later research suggests such plans help across many goals, though the size of the effect varies."
+     ],
+     "lesson": "A plan with a time and a place beats a good intention.",
+     "use_it": "Have each BDM set if-then follow-ups, such as 'After every developer meeting, I send the recap before my next call.' Then check the plans, not just the targets.",
+     "source_hint": "Gollwitzer and Brandstätter, Journal of Personality and Social Psychology (1997)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='60' y='60' width='150' height='170' rx='8' fill='#e9dcc3'/><rect x='60' y='60' width='150' height='35' rx='8' fill='#c49a6c'/><path d='M95 45V75M175 45V75M80 125H190M80 160H190M80 195H190M110 105V215M160 105V215'/><ellipse cx='135' cy='142' rx='22' ry='16' stroke='#b5442e' stroke-width='4'/><circle cx='300' cy='170' r='55' fill='#d8c39d'/><path d='M300 170V135M300 170L325 185M300 120V128M300 212V220M250 170H258M342 170H350'/></svg>"
+     }
+    },
+    {
+     "topic_key": "lego-2004-turnaround",
+     "category": "Business History",
+     "hook": "Lego nearly went bust by making too many pieces",
+     "story": [
+      "Lego began in 1932 as a Danish carpenter's workshop. Its name comes from 'leg godt', meaning play well.",
+      "By the early 2000s it had chased growth with a flood of themes and unique brick shapes and colours.",
+      "It lost heavily, and around 2003 and 2004 the family firm was in serious financial trouble.",
+      "In 2004 Jørgen Vig Knudstorp, a former consultant in his mid thirties who had worked in Lego strategy, became CEO.",
+      "He cut the range, reduced the number of unique elements and refocused on the core brick.",
+      "The company recovered and later became one of the largest toy makers in the world."
+     ],
+     "lesson": "Growth by adding more can hide a business that has lost its core.",
+     "use_it": "Audit what Invespy offers developers and agencies. Park anything that blurs the pitch, so every BDM can explain the core product in one minute.",
+     "source_hint": "David Robertson, Brick by Brick (2013)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M20 250H380'/><rect x='90' y='170' width='220' height='80' fill='#c49a6c'/><rect x='108' y='155' width='30' height='15' rx='4' fill='#c49a6c'/><rect x='158' y='155' width='30' height='15' rx='4' fill='#c49a6c'/><rect x='208' y='155' width='30' height='15' rx='4' fill='#c49a6c'/><rect x='258' y='155' width='30' height='15' rx='4' fill='#c49a6c'/><rect x='140' y='105' width='120' height='65' fill='#b5442e'/><rect x='155' y='90' width='30' height='15' rx='4' fill='#b5442e'/><rect x='215' y='90' width='30' height='15' rx='4' fill='#b5442e'/></svg>"
+     }
+    },
+    {
+     "topic_key": "dubai-trakheesi-ad-permit",
+     "category": "Real Estate & Dubai",
+     "hook": "Dubai property ads need a permit number, not just a photo",
+     "story": [
+      "In Dubai, real estate advertising is regulated by RERA, part of the Dubai Land Department.",
+      "Brokers and firms advertising property need a permit, and the permit number is meant to appear on the ad.",
+      "Permits are issued through an official system called Trakheesi.",
+      "The aim is simple: buyers can check that a listing is genuine and that the advertiser is licensed.",
+      "Rules and procedures change, so always confirm current requirements with the Dubai Land Department."
+     ],
+     "lesson": "In a regulated market, trust is built into the paperwork, so show it.",
+     "use_it": "Pitch permit-compliant listings to agencies as protection for their brand and their buyers. Ask each prospect whether their ads and permits are in order.",
+     "source_hint": "Dubai Land Department and RERA, advertising permit guidance (dubailand.gov.ae)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M20 255H380'/><rect x='55' y='60' width='100' height='195' fill='#d8c39d'/><path d='M75 90H100M115 90H140M75 130H100M115 130H140M75 170H100M115 170H140M75 210H100M115 210H140'/><rect x='220' y='90' width='135' height='165' rx='6' fill='#e9dcc3'/><path d='M240 125H335M240 150H335M240 175H300'/><circle cx='320' cy='220' r='22' stroke='#b5442e' stroke-width='4'/><path d='M309 220L317 229L331 211' stroke='#b5442e' stroke-width='4'/></svg>"
+     }
+    },
+    {
+     "topic_key": "thaler-house-money-effect",
+     "category": "Money & Investing",
+     "hook": "People take bigger risks with money they just won",
+     "story": [
+      "In 1990, economists Richard Thaler and Eric Johnson studied how people choose bets after a win or a loss.",
+      "After a prior gain, people were more willing to take risky bets, as if the winnings were the casino's money.",
+      "They called it the house money effect.",
+      "After a loss, people were drawn to bets that offered a chance to break even, but not to other risky ones.",
+      "In both cases it is the same money. Only the mental label changed."
+     ],
+     "lesson": "Money has no memory, so treat winnings like any other capital.",
+     "use_it": "After a big commission, do not loosen your standards on the next investment or deal. Judge each new bet as if it were funded from your savings.",
+     "source_hint": "Thaler and Johnson, 'Gambling with the House Money and Trying to Break Even', Management Science (1990)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M20 260H380'/><rect x='60' y='222' width='100' height='18' fill='#d8c39d'/><ellipse cx='110' cy='222' rx='50' ry='12' fill='#d8c39d'/><rect x='60' y='204' width='100' height='18' fill='#c49a6c'/><ellipse cx='110' cy='204' rx='50' ry='12' fill='#c49a6c'/><ellipse cx='110' cy='186' rx='50' ry='12' fill='#b5442e'/><rect x='235' y='240' width='100' height='18' fill='#d8c39d'/><ellipse cx='285' cy='240' rx='50' ry='12' fill='#d8c39d'/><rect x='235' y='204' width='100' height='36' fill='#c49a6c'/><ellipse cx='285' cy='204' rx='50' ry='12' fill='#c49a6c'/><rect x='235' y='168' width='100' height='36' fill='#d8c39d'/><ellipse cx='285' cy='168' rx='50' ry='12' fill='#d8c39d'/><rect x='235' y='132' width='100' height='36' fill='#c49a6c'/><ellipse cx='285' cy='132' rx='50' ry='12' fill='#b5442e'/></svg>"
+     }
+    },
+    {
+     "topic_key": "bezos-disagree-and-commit",
+     "category": "Leadership & Hiring",
+     "hook": "Bezos asks people to disagree, then commit",
+     "story": [
+      "In his 2016 letter to Amazon shareholders, Jeff Bezos described a habit he called 'disagree and commit'.",
+      "When a team cannot reach full agreement, someone can say they disagree but will fully back the decision.",
+      "He gave an example from Amazon Studios: he doubted a project, said so, and then backed it anyway.",
+      "His point was speed. Waiting for everyone to agree is slow, and slow decisions are costly.",
+      "The rule only works if the disagreement is aired first. Debate hard, then pull in one direction."
+     ],
+     "lesson": "Argue until the decision is made, then back it as if it were your own.",
+     "use_it": "In team meetings, let BDMs challenge a call openly, then expect full effort once you decide. Apply the same rule when a partner's terms are settled.",
+     "source_hint": "Jeff Bezos, Amazon shareholder letter (2016)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='60' cy='95' r='22' fill='#d8c39d'/><circle cx='60' cy='205' r='22' fill='#c49a6c'/><path d='M86 105L180 150M86 195L180 150'/><path d='M180 150H300M285 138L300 150L285 162'/><path d='M340 240V80'/><path d='M340 80L388 100L340 120Z' fill='#b5442e'/><path d='M50 90Q60 100 70 90M50 200Q60 192 70 200'/></svg>"
+     }
+    },
+    {
+     "topic_key": "great-moon-hoax-1835",
+     "category": "History's Surprises",
+     "hook": "A newspaper once said bat people lived on the Moon",
+     "story": [
+      "In August 1835 the New York Sun began a series of articles about astronomer Sir John Herschel.",
+      "They claimed his giant telescope at the Cape of Good Hope had found life on the Moon, including bat winged humanoids.",
+      "None of it was true. The articles are usually credited to Sun writer Richard Adams Locke.",
+      "Readers rushed to buy the paper, and its circulation jumped.",
+      "Herschel was reportedly both amused and annoyed, and the Sun later admitted the story was a hoax."
+     ],
+     "lesson": "A bold story sells fast, and the cost of a lie arrives later.",
+     "use_it": "Never stretch numbers or pipeline claims to win attention from developers. One verified fact, like real event turnout, beats a dramatic exaggeration.",
+     "source_hint": "The Sun (New York), August 1835; Matthew Goodman, The Sun and the Moon (2008)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='270' cy='100' r='70' fill='#e9dcc3'/><circle cx='310' cy='70' r='10' fill='#d8c39d'/><circle cx='235' cy='140' r='13' fill='#d8c39d'/><circle cx='305' cy='135' r='8' fill='#d8c39d'/><ellipse cx='272' cy='100' rx='6' ry='13' fill='#b5442e'/><path d='M266 97Q245 75 240 100Q252 95 262 108M278 97Q299 75 304 100Q292 95 282 108'/><path d='M60 230L165 150L182 172L78 252Z' fill='#c49a6c'/><path d='M110 215L85 275M135 200L155 275M20 280H380'/></svg>"
+     }
+    },
+    {
+     "topic_key": "read-i-pencil-1958",
+     "category": "Economics",
+     "hook": "No one on Earth knows how to make a pencil",
+     "story": [
+      "In 1958, Leonard Read published an essay called I, Pencil, told from the point of view of the pencil itself.",
+      "A plain pencil needs wood, graphite, clay, metal, rubber and paint, gathered by many people in many places.",
+      "Read argued that no single person knows how to make one, yet millions get made every year.",
+      "Nobody planned it. Prices told thousands of strangers what to supply, and how much.",
+      "Milton Friedman later made the essay famous by quoting it in his TV series Free to Choose."
+     ],
+     "lesson": "Prices let strangers cooperate without anyone running the whole show.",
+     "use_it": "Invespy links developers, agencies and brokers without anyone directing each deal, so clear pricing and visible signals matter. With your BDMs, share what is working and why, instead of scripting every step.",
+     "source_hint": "Leonard E. Read, I, Pencil, The Freeman (December 1958)",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' fill='none'><circle cx='60' cy='60' r='34' fill='#e9dcc3'/><path d='M26 60H94M60 26C40 45 40 75 60 94M60 26C80 45 80 75 60 94'/><g transform='rotate(-25 200 150)'><rect x='70' y='130' width='210' height='40' fill='#c49a6c'/><path d='M70 150H280'/><rect x='40' y='130' width='30' height='40' fill='#9c6b3f'/><rect x='12' y='130' width='28' height='40' rx='8' fill='#b5442e'/><path d='M280 130L345 150L280 170Z' fill='#e9dcc3'/><path d='M325 143L345 150L325 157Z' fill='#3b2a1a'/></g><path d='M20 272H380'/><path d='M350 272V238'/><circle cx='350' cy='215' r='28' fill='#9c6b3f'/><path d='M300 272V250'/><circle cx='300' cy='234' r='20' fill='#c49a6c'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "buffett-nebraska-furniture-mart-handshake",
+     "category": "Sales & Negotiation",
+     "hook": "Buffett bought a company with a handshake and no audit",
+     "story": [
+      "In 1983, Warren Buffett wanted Nebraska Furniture Mart, run by Rose Blumkin, known to everyone as Mrs. B.",
+      "Berkshire Hathaway paid roughly 55 million dollars for about 90 percent of the business.",
+      "Buffett has described the deal as done without an audit and without an inventory count.",
+      "Mrs. B had built the store from a basement shop in Omaha, and her reputation for fair dealing was well known.",
+      "Decades of trust meant the deal could be fast, simple and cheap to close."
+     ],
+     "lesson": "A trusted reputation is a shortcut that makes deals faster and cheaper.",
+     "use_it": "Developers and agencies move faster with people whose word has held up. Keep every small promise, like a call back at the agreed time, so big contract talks need less proof.",
+     "source_hint": "Berkshire Hathaway Chairman's Letter for 1983; Warren Buffett shareholder letters on Nebraska Furniture Mart",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' fill='none'><rect x='160' y='25' width='80' height='70' fill='#e9dcc3'/><path d='M175 45H225M175 60H215'/><path d='M165 30L235 90M235 30L165 90' stroke='#b5442e'/><path d='M10 150L120 125L210 155L200 205L110 195L10 205Z' fill='#d8c39d'/><path d='M390 150L280 125L190 155L200 205L290 195L390 205Z' fill='#9c6b3f'/><rect x='150' y='135' width='100' height='70' rx='30' fill='#e9dcc3'/><path d='M175 145V195M200 140V200M225 145V195'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "fixed-pie-bias-bazerman-neale",
+     "category": "Sales & Negotiation",
+     "hook": "Most negotiators wrongly assume the pie is fixed",
+     "story": [
+      "In the 1980s, researchers Max Bazerman and Margaret Neale studied how people negotiate in lab simulations.",
+      "Many negotiators assumed the other side wanted exactly what they wanted, so every gain felt like a loss for the other party.",
+      "In fact the two sides often valued issues differently, which made trades possible: you take this, I take that.",
+      "Negotiators who never asked about priorities tended to split the difference and leave shared value unclaimed.",
+      "Later work by Leigh Thompson and Reid Hastie found this fixed-pie belief shows up again and again."
+     ],
+     "lesson": "Before you haggle over price, find out what each side values differently.",
+     "use_it": "In a developer deal, ask what matters beyond the fee: exclusivity, launch timing, lead quality, visibility. Trading something cheap for you and valuable to them beats cutting your price.",
+     "source_hint": "Bazerman and Neale on negotiator cognition (1980s); Thompson and Hastie, Social Perception in Negotiation (1990)",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' fill='none'><circle cx='200' cy='150' r='115' fill='#e9dcc3' stroke-dasharray='8 8'/><circle cx='200' cy='150' r='70' fill='#d8c39d'/><path d='M200 80A70 70 0 0 0 200 220Z' fill='#c49a6c'/><path d='M200 80V220'/><circle cx='238' cy='122' r='9' fill='#b5442e'/><path d='M60 150H125M105 133L125 150L105 167'/><path d='M340 150H275M295 133L275 150L295 167'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "peak-end-rule-colonoscopy",
+     "category": "Persuasion & Behavior",
+     "hook": "A longer, painful procedure felt better because of its ending",
+     "story": [
+      "In a 2003 study led by Donald Redelmeier and Daniel Kahneman, patients underwent a colonoscopy.",
+      "Half had the standard procedure. The others had the same one, plus an extra minute with the scope left still, which was milder.",
+      "The extra time meant more total discomfort, yet that group rated the whole experience as less unpleasant.",
+      "They also tended to be more willing to come back for follow-up screening.",
+      "Memory leans on the most intense moment and the ending, not on total length."
+     ],
+     "lesson": "People remember peaks and endings, so design both on purpose.",
+     "use_it": "End every call, onboarding and negotiation on a clear win and a next step. After a tough developer meeting, close with a warm recap so the last thing they feel is progress.",
+     "source_hint": "Redelmeier, Katz and Kahneman, Memories of colonoscopy, Pain (2003); Redelmeier and Kahneman (1996)",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' fill='none'><path d='M50 230L100 180L140 70L180 150L230 180L290 200L350 215V250H50Z' fill='#e9dcc3'/><path d='M50 250H365M50 250V35'/><path d='M50 230L100 180L140 70L180 150L230 180L290 200L350 215'/><circle cx='140' cy='70' r='9' fill='#b5442e'/><circle cx='350' cy='215' r='9' fill='#9c6b3f'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "slack-from-glitch-2012",
+     "category": "Business History",
+     "hook": "A dead video game became Slack",
+     "story": [
+      "Stewart Butterfield's company Tiny Speck spent years building Glitch, a quirky online game that launched in 2011.",
+      "It never found enough players, and the team shut the game down in late 2012.",
+      "Along the way they had built an internal chat tool, because the team worked in different places.",
+      "They realised it beat anything they could buy, and turned it into a product.",
+      "Slack launched publicly in 2014, and Salesforce agreed to buy it in 2020."
+     ],
+     "lesson": "Your best product may be the tool you built to survive.",
+     "use_it": "Look at the trackers, scripts and templates your BDMs built for themselves. If one fixes a daily pain, make it the team standard, or ask what developers wish they had.",
+     "source_hint": "Stewart Butterfield's memo We Don't Sell Saddles Here (2014); contemporary coverage of the Glitch shutdown and the 2020 Salesforce announcement",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' fill='none'><rect x='25' y='120' width='140' height='80' rx='36' fill='#c49a6c'/><path d='M65 145V175M50 160H80'/><circle cx='120' cy='150' r='8' fill='#b5442e'/><circle cx='143' cy='170' r='8' fill='#e9dcc3'/><path d='M180 160H220M205 145L220 160L205 175'/><path d='M245 90H365Q380 90 380 105V185Q380 200 365 200H300L270 235V200H260Q245 200 245 185V105Q245 90 260 90Z' fill='#e9dcc3'/><path d='M295 118L287 172M335 118L327 172M270 136H350M265 156H345'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "dubai-population-growth-census",
+     "category": "Real Estate & Dubai",
+     "hook": "Dubai had roughly 183,000 people in 1975",
+     "story": [
+      "Dubai's 1975 census counted roughly 183,000 residents.",
+      "By the end of the 2010s, official Dubai Statistics Center figures put the emirate above 3 million.",
+      "That is more than fifteen times as many people in about four decades.",
+      "Every new resident needs somewhere to live, so population sits underneath property demand.",
+      "But demand also swings with jobs, visas and confidence, so headcount shows direction, not timing."
+     ],
+     "lesson": "Property follows people, so track population and jobs before price charts.",
+     "use_it": "With developers and agencies, frame demand around who is arriving and why, not launch hype. Ask which buyer groups a developer is really building for.",
+     "source_hint": "Dubai Statistics Center population series and census records",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' fill='none'><rect x='30' y='120' width='45' height='130' fill='#d8c39d'/><rect x='85' y='60' width='40' height='190' fill='#c49a6c'/><rect x='135' y='100' width='50' height='150' fill='#9c6b3f'/><rect x='195' y='40' width='35' height='210' fill='#d8c39d'/><rect x='240' y='90' width='55' height='160' fill='#c49a6c'/><path d='M45 140H60M45 165H60M100 90H112M100 120H112M100 150H112M210 70H220M210 100H220M210 130H220'/><path d='M335 250V70M335 70H385M335 70L305 95M380 70V105'/><path d='M10 250H390'/><circle cx='50' cy='266' r='6' fill='#e9dcc3'/><circle cx='95' cy='266' r='6' fill='#e9dcc3'/><circle cx='140' cy='266' r='6' fill='#e9dcc3'/><circle cx='185' cy='266' r='6' fill='#b5442e'/><circle cx='230' cy='266' r='6' fill='#e9dcc3'/><circle cx='275' cy='266' r='6' fill='#e9dcc3'/><circle cx='320' cy='266' r='6' fill='#e9dcc3'/><path d='M50 272V290M95 272V290M140 272V290M185 272V290M230 272V290M275 272V290M320 272V290'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "ellis-losers-game-1975",
+     "category": "Money & Investing",
+     "hook": "Amateur tennis is won by whoever errs less",
+     "story": [
+      "Engineer Simon Ramo studied tennis and noticed a split between pros and amateurs.",
+      "Pros win points with strong shots. Amateurs mostly lose points by hitting the ball into the net or out.",
+      "In 1975, Charles Ellis borrowed the idea for an essay called The Loser's Game.",
+      "He argued that investing results are also driven by mistakes, high costs and bad timing, more than by brilliance.",
+      "So the better plan is to make fewer errors, not more fancy moves."
+     ],
+     "lesson": "When most players lose by mistakes, the winning move is to avoid them.",
+     "use_it": "In outreach, unforced errors like the wrong contact, a late follow-up or a missed callback lose more deals than a weak pitch. Fix basics first with your BDMs, and keep costs and panic low in your own investing.",
+     "source_hint": "Charles D. Ellis, The Loser's Game, Financial Analysts Journal (1975); Simon Ramo, Extraordinary Tennis for the Ordinary Tennis Player (1970)",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' fill='none'><g transform='rotate(-20 150 120)'><rect x='145' y='185' width='10' height='70' rx='4' fill='#9c6b3f'/><ellipse cx='150' cy='120' rx='55' ry='70' fill='#e9dcc3'/><path d='M150 50V190M120 70V170M180 70V170M100 120H200M110 90H190M110 150H190'/></g><path d='M240 185V265M365 185V265M240 195H365M240 215H365M240 235H365M265 195V255M290 195V255M315 195V255M340 195V255'/><circle cx='295' cy='160' r='16' fill='#b5442e'/><path d='M284 150Q296 160 284 170'/><path d='M185 70Q270 40 295 135' stroke-dasharray='6 8'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "abrashoff-uss-benfold-1997",
+     "category": "Leadership & Hiring",
+     "hook": "A Navy captain asked every sailor for ideas",
+     "story": [
+      "In 1997, Michael Abrashoff took command of USS Benfold, a US Navy destroyer with a crew of roughly 300.",
+      "He sat down with each sailor and asked what they would change and what frustrated them.",
+      "He acted on many of the ideas and gave junior sailors more responsibility.",
+      "He reports that morale, readiness and re-enlistment all improved.",
+      "He later wrote It's Your Ship (2002) about the approach."
+     ],
+     "lesson": "Ask the people closest to the work. They already know what is broken.",
+     "use_it": "Hold a short one-to-one with each BDM and ask what slows them down most. Fix the top two items within a month, so they see their input gets acted on.",
+     "source_hint": "D. Michael Abrashoff, It's Your Ship (2002)",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' fill='none'><path d='M40 190H340L310 235H80Z' fill='#9c6b3f'/><rect x='140' y='150' width='110' height='40' fill='#d8c39d'/><rect x='170' y='120' width='50' height='30' fill='#e9dcc3'/><path d='M195 120V65M180 82H210'/><path d='M195 65L228 74L195 85Z' fill='#b5442e'/><path d='M180 135H190M200 135H210M155 170H235'/><path d='M255 172H310'/><circle cx='70' cy='176' r='6' fill='#e9dcc3'/><circle cx='95' cy='176' r='6' fill='#e9dcc3'/><circle cx='120' cy='176' r='6' fill='#e9dcc3'/><path d='M70 182V190M95 182V190M120 182V190'/><path d='M10 235Q40 220 70 235T130 235T190 235T250 235T310 235T370 235T400 235'/><path d='M10 262Q40 247 70 262T130 262T190 262T250 262T310 262T370 262'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "chicago-raised-streets-1850s",
+     "category": "History's Surprises",
+     "hook": "Chicago lifted whole buildings to escape the mud",
+     "story": [
+      "In the 1850s Chicago sat nearly flat and so low that streets turned to mud and sewage had nowhere to drain.",
+      "Engineer Ellis Chesbrough designed a new sewer system, but it only worked if the city sat higher.",
+      "So the city raised its street level by several feet, and owners had to raise their buildings too.",
+      "Crews used jackscrews to lift whole brick blocks, sometimes while shops and hotels kept operating.",
+      "A young George Pullman worked in this trade, before he built his famous railway sleeping cars."
+     ],
+     "lesson": "Sometimes fixing a system means raising the foundation, not patching the surface.",
+     "use_it": "If your pipeline is leaking, patching individual leads will not help. Fix the stage definitions and handoffs underneath first, then train the team on the new base.",
+     "source_hint": "Encyclopedia of Chicago, entries on sewers and the raising of the city; Chicago History Museum",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' fill='none'><path d='M10 255H390'/><rect x='120' y='50' width='160' height='140' fill='#d8c39d'/><rect x='140' y='70' width='30' height='30' fill='#e9dcc3'/><rect x='185' y='70' width='30' height='30' fill='#e9dcc3'/><rect x='230' y='70' width='30' height='30' fill='#e9dcc3'/><rect x='140' y='115' width='30' height='30' fill='#e9dcc3'/><rect x='230' y='115' width='30' height='30' fill='#e9dcc3'/><rect x='185' y='145' width='30' height='45' fill='#b5442e'/><rect x='133' y='190' width='14' height='65' fill='#9c6b3f'/><rect x='193' y='190' width='14' height='65' fill='#9c6b3f'/><rect x='253' y='190' width='14' height='65' fill='#9c6b3f'/><path d='M120 220H160M180 220H220M240 220H280'/><circle cx='55' cy='225' r='7' fill='#e9dcc3'/><path d='M55 232V252M55 240L75 225M55 240L38 225'/><circle cx='345' cy='225' r='7' fill='#e9dcc3'/><path d='M345 232V252M345 240L325 225M345 240L362 225'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "schoenfeld-weekly-volume-2017",
+     "category": "Science & Fitness",
+     "hook": "More weekly sets built more muscle, up to a point",
+     "story": [
+      "In 2017, Brad Schoenfeld and colleagues pooled studies on weekly training volume.",
+      "They counted hard sets per muscle per week and compared the groups.",
+      "Fewer than five sets built the least. Five to nine did better. Ten or more did best.",
+      "Muscle size gains were roughly 5, 7 and 10 percent across those three groups.",
+      "It was a dose-response curve, not a magic number, and your recovery sets the ceiling."
+     ],
+     "lesson": "Count hard sets per muscle each week, and aim for ten or more if you can recover.",
+     "use_it": "On push, pull, legs, add up weekly hard sets per muscle: chest across all your push sessions, quads across your leg days. If a muscle sits below ten, add a few sets there before swapping exercises.",
+     "source_hint": "Schoenfeld, Ogborn and Krieger, Dose-response relationship between weekly resistance training volume and increases in muscle mass, Journal of Sports Sciences (2017)",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' fill='none'><path d='M20 140H380'/><rect x='70' y='70' width='24' height='140' rx='6' fill='#6b4a2b'/><rect x='98' y='85' width='20' height='110' rx='6' fill='#9c6b3f'/><rect x='306' y='70' width='24' height='140' rx='6' fill='#6b4a2b'/><rect x='282' y='85' width='20' height='110' rx='6' fill='#9c6b3f'/><rect x='122' y='128' width='10' height='24' fill='#c49a6c'/><rect x='268' y='128' width='10' height='24' fill='#c49a6c'/><path d='M120 240V275M140 240V275M160 240V275M180 240V275'/><path d='M108 262L192 252' stroke='#b5442e'/><path d='M230 240V275M250 240V275M270 240V275'/></g></svg>"
+     }
+    }
+   ]
+  },
   {
    "date": "2026-12-07",
    "cards": [
