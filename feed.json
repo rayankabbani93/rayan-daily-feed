@@ -1,6 +1,371 @@
 {
- "generated": "2026-12-08T01:56:16+00:00",
+ "generated": "2026-12-09T01:55:15+00:00",
  "days": [
+  {
+   "date": "2026-12-09",
+   "cards": [
+    {
+     "topic_key": "streetlight-effect-kaplan",
+     "category": "Mental Models",
+     "hook": "A drunk searches under a lamp for keys lost elsewhere",
+     "story": [
+      "An old joke: a drunk searches for his keys under a streetlight.",
+      "A police officer asks if he dropped them there. No, he says, but the light is better here.",
+      "Philosopher Abraham Kaplan used this very story in 1964 to describe researchers who study what is easy to reach.",
+      "The joke itself is folklore, not a recorded event, but the pattern is real and common.",
+      "Science writer David Freedman called it the streetlight effect in 2010: we study what is easy to measure."
+     ],
+     "lesson": "We search where the light is good, not where the answer is.",
+     "use_it": "Your CRM shows what is easy to log, like calls and emails. Ask what actually predicts a developer signing, and track that, even if it is harder to count.",
+     "source_hint": "Abraham Kaplan, The Conduct of Inquiry (1964); David H. Freedman, Discover magazine (2010)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'><g fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M255 70L150 270H360Z' fill='#e9dcc3'/><path d='M20 270H380'/><path d='M200 270V70Q200 54 220 54H245' stroke-width='4'/><path d='M240 54H272L264 70H248Z' fill='#c49a6c'/><circle cx='240' cy='205' r='10' fill='#d8c39d'/><path d='M244 215L255 250M247 225L275 258M255 250L242 270M255 250L270 270'/><circle cx='60' cy='258' r='8' fill='#b5442e'/><path d='M68 258H92M86 258V266M92 258V266'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "tetlock-foxes-hedgehogs",
+     "category": "Mental Models",
+     "hook": "Expert forecasters barely beat chance. Foxes beat hedgehogs.",
+     "story": [
+      "In 1984 psychologist Philip Tetlock began collecting political and economic forecasts from about 280 experts.",
+      "Over roughly twenty years he gathered tens of thousands of predictions and scored them against reality.",
+      "Most experts did only a little better than chance, and the most famous ones tended to do worse.",
+      "Borrowing Isaiah Berlin's image, he split thinkers: hedgehogs know one big thing, foxes know many small things.",
+      "Foxes, who mixed ideas and updated often, forecast better. The 'dart-throwing chimp' line is a popular paraphrase."
+     ],
+     "lesson": "Be a fox: use many models and update when the facts change.",
+     "use_it": "When forecasting Dubai demand or your team's quarterly pipeline, blend several views and write down what evidence would change your mind. Distrust the loudest single-theory pundit.",
+     "source_hint": "Philip E. Tetlock, Expert Political Judgment (2005)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'><g fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M20 270H380'/><ellipse cx='110' cy='220' rx='60' ry='40' fill='#9c6b3f'/><path d='M60 205L68 160L84 190L95 150L110 185L125 148L135 185L152 158L158 195L170 185L168 215Z' fill='#6b4a2b'/><path d='M52 225L34 232L54 238Z' fill='#e9dcc3'/><circle cx='66' cy='218' r='3' fill='#3b2a1a'/><path d='M90 255V270M130 255V270'/><path d='M245 225Q200 190 215 150Q250 180 255 220Z' fill='#b5442e'/><ellipse cx='295' cy='225' rx='55' ry='28' fill='#c49a6c'/><circle cx='348' cy='190' r='20' fill='#c49a6c'/><path d='M336 175L338 150L352 170M354 170L364 150L366 178'/><path d='M362 195L388 204L362 208Z' fill='#e9dcc3'/><path d='M270 250V270M315 250V270'/><circle cx='350' cy='188' r='3' fill='#3b2a1a'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "gneezy-daycare-fine",
+     "category": "Economics",
+     "hook": "A fine for late parents made more parents late",
+     "story": [
+      "In the late 1990s, Uri Gneezy and Aldo Rustichini studied ten daycare centres in Haifa, Israel.",
+      "Some parents arrived late, so teachers had to stay. Six centres then introduced a small fine for lateness.",
+      "Late pickups did not fall. They roughly doubled.",
+      "Parents seemed to read the fine as a fee: pay a little, feel no guilt.",
+      "When the fine was later removed, lateness stayed high. The guilt did not come back."
+     ],
+     "lesson": "Putting a price on a duty can kill the sense of duty.",
+     "use_it": "If BDMs skip CRM updates, a small penalty may turn a duty into a price they are happy to pay. Build clear norms and visible team standards instead.",
+     "source_hint": "Uri Gneezy and Aldo Rustichini, 'A Fine Is a Price', Journal of Legal Studies (2000)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'><g fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M20 270H380'/><circle cx='140' cy='145' r='80' fill='#e9dcc3'/><circle cx='140' cy='145' r='64'/><path d='M140 145V98M140 145L178 165' stroke-width='4'/><path d='M140 88V96M140 194V202M78 145H86M194 145H202'/><circle cx='140' cy='145' r='5' fill='#3b2a1a'/><circle cx='290' cy='215' r='45' fill='#c49a6c'/><circle cx='290' cy='215' r='32'/><circle cx='290' cy='215' r='14' fill='#b5442e'/><path d='M250 270Q290 250 330 270' fill='#d8c39d'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "morris-schmooze-or-lose-2002",
+     "category": "Sales & Negotiation",
+     "hook": "A little small talk made email negotiations fail less often",
+     "story": [
+      "In 2002, Michael Morris and colleagues studied pairs of business students negotiating by email.",
+      "Some pairs started haggling straight away. Others first had a short getting-acquainted phone chat.",
+      "The pairs who chatted first reached a deadlock far less often.",
+      "The paper's title says it all: 'Schmooze or Lose'. Text hides tone, so trust has to be built first.",
+      "It is a lab result with students, not a law, but it matches what most dealmakers feel."
+     ],
+     "lesson": "Build the relationship before the numbers arrive.",
+     "use_it": "Before sending a long proposal email to a developer's sales director, book a short call first. A real conversation lowers the odds of a negotiation stalling.",
+     "source_hint": "Morris, Nadler, Kurtzberg and Thompson, 'Schmooze or Lose', Group Dynamics (2002)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'><g fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M40 70H190Q205 70 205 85V135Q205 150 190 150H120L90 180L95 150H55Q40 150 40 135V85Q40 70 55 70Z' fill='#e9dcc3'/><path d='M215 130H345Q360 130 360 145V195Q360 210 345 210H320L330 240L295 210H230Q215 210 215 195V145Q215 130 230 130Z' fill='#d8c39d'/><circle cx='95' cy='110' r='5' fill='#3b2a1a'/><circle cx='122' cy='110' r='5' fill='#3b2a1a'/><circle cx='149' cy='110' r='5' fill='#3b2a1a'/><circle cx='260' cy='170' r='5' fill='#b5442e'/><circle cx='287' cy='170' r='5' fill='#b5442e'/><circle cx='314' cy='170' r='5' fill='#b5442e'/><rect x='50' y='215' width='100' height='60' fill='#c49a6c'/><path d='M50 215L100 250L150 215'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "zero-price-effect-ariely",
+     "category": "Persuasion & Behavior",
+     "hook": "Free beat a tiny discount, and it was not close",
+     "story": [
+      "In 2007, Dan Ariely and colleagues offered shoppers a Lindt truffle or a Hershey's Kiss.",
+      "At 15 cents for the truffle and 1 cent for the Kiss, most people chose the truffle.",
+      "Then both prices fell by one cent: the truffle 14 cents, the Kiss free.",
+      "Now most people took the free Kiss. The gap between the two had not changed. Zero had.",
+      "The authors argued that free carries an emotional pull a tiny price simply does not."
+     ],
+     "lesson": "Free is not just very cheap. It is a different kind of price.",
+     "use_it": "A free first step, such as a no-cost pilot listing or a free place at a Broker Hub event, may pull in more people than a small discount. Test free entry before cutting a package price.",
+     "source_hint": "Shampanier, Mazar and Ariely, 'Zero as a Special Price', Marketing Science (2007)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'><g fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M20 270H380'/><circle cx='110' cy='215' r='45' fill='#6b4a2b'/><path d='M65 215L40 200V230ZM155 215L180 200V230Z' fill='#c49a6c'/><path d='M85 190Q100 200 90 210' stroke='#e9dcc3'/><path d='M260 270Q215 270 225 225Q232 180 270 140Q305 180 312 225Q320 270 260 270Z' fill='#9c6b3f'/><path d='M270 140V112L286 120'/><path d='M262 60H322L338 82L322 104H262Z' fill='#e9dcc3'/><ellipse cx='312' cy='82' rx='8' ry='13' stroke='#b5442e'/><path d='M262 82L240 100' stroke-width='2'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "mcdonalds-real-estate-sonneborn",
+     "category": "Business History",
+     "hook": "McDonald's got rich owning the land under burger stands",
+     "story": [
+      "Ray Kroc began franchising McDonald's in 1954, but franchise fees alone kept the company short of cash.",
+      "In 1956 finance chief Harry Sonneborn set up a company to lease sites and sublease them to franchisees.",
+      "The rent carried a markup, so McDonald's earned steady income on top of burger royalties.",
+      "Franchisees got the brand. McDonald's got control of the land under every restaurant.",
+      "Sonneborn is often quoted saying it was a real estate business. The exact words are retold, so treat them as folklore."
+     ],
+     "lesson": "The steady asset under the product can be the real business.",
+     "use_it": "Ask what recurring asset sits under your sales. For Invespy, the broker network and relationships that developers keep paying to reach may matter more than any single deal.",
+     "source_hint": "Ray Kroc with Robert Anderson, Grinding It Out (1977); John F. Love, McDonald's: Behind the Arches (1986)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'><g fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M55 230V150Q55 85 110 85Q165 85 165 150V230H137V150Q137 112 110 112Q83 112 83 150V230Z' fill='#b5442e'/><path d='M55 230V150Q55 85 110 85Q165 85 165 150V230H137V150Q137 112 110 112Q83 112 83 150V230Z' transform='translate(100 0)' fill='#b5442e'/><path d='M30 230H370V268H30Z' fill='#c49a6c'/><path d='M100 230V268M170 230V268M240 230V268M310 230V268'/><path d='M45 250H85M255 250H295' stroke-width='2'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "manhattan-24-dollars-legend",
+     "category": "Money & Investing",
+     "hook": "The famous 24 dollar Manhattan deal is mostly legend",
+     "story": [
+      "The legend: in 1626 Peter Minuit bought Manhattan from local Native Americans for trinkets worth 24 dollars.",
+      "The only 1626 record is a Dutch letter saying the island was bought for 60 guilders.",
+      "The 24 dollar figure came from a 19th century historian's conversion, and its modern meaning is debated.",
+      "Historians also doubt the sellers saw it as a sale of land forever, as the Dutch did.",
+      "Compounding that 24 dollars for 400 years is a famous party trick, but the answer swings wildly with the rate you pick."
+     ],
+     "lesson": "Compounding stories flatter. Check the assumption doing the work.",
+     "use_it": "When a developer or investor shows a long-run return, ask which rate, which costs and which years were assumed. Small changes in the rate swing the result enormously.",
+     "source_hint": "Schaghen letter (1626); Edwin G. Burrows and Mike Wallace, Gotham (1999)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'><g fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M80 205H260L235 240H105Z' fill='#9c6b3f'/><path d='M170 205V85' stroke-width='4'/><path d='M172 95Q240 130 172 192Z' fill='#e9dcc3'/><path d='M168 100Q105 130 168 188Z' fill='#d8c39d'/><path d='M170 85L202 96L170 107Z' fill='#b5442e'/><path d='M20 262Q40 250 60 262T100 262T140 262T180 262T220 262T260 262T300 262T340 262T380 262'/><path d='M310 245Q290 215 320 195Q350 215 335 245Z' fill='#c49a6c'/><path d='M310 245H335'/><circle cx='360' cy='235' r='14' fill='#d8c39d'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "moneyball-oakland-2002",
+     "category": "Leadership & Hiring",
+     "hook": "Oakland won 103 games by valuing what rivals ignored",
+     "story": [
+      "In 2002 the Oakland A's had one of baseball's smallest payrolls, far below rivals like the Yankees.",
+      "General manager Billy Beane's team saw that on-base percentage was undervalued by the market.",
+      "They signed players others dismissed, who reached base cheaply.",
+      "Oakland won 103 games in 2002 and reached the playoffs.",
+      "Rivals copied the idea, and the edge shrank. Hidden value lasts only until everyone sees it."
+     ],
+     "lesson": "Hire for what predicts results, not for what impresses in the room.",
+     "use_it": "When recruiting BDMs, look past polish and big logos. Score candidates on follow-up discipline and curiosity, and test them with a real prospecting task.",
+     "source_hint": "Michael Lewis, Moneyball (2003)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'><g fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M20 275H380'/><circle cx='250' cy='140' r='60' fill='#e9dcc3'/><path d='M215 98Q240 140 215 182M285 98Q260 140 285 182'/><path d='M222 112L232 108M226 130L238 128M226 150L238 152M222 168L232 172M278 112L268 108M274 130L262 128M274 150L262 152M278 168L268 172' stroke-width='2'/><path d='M45 252L62 268L200 160Q215 140 195 128Q175 122 160 138Z' fill='#c49a6c'/><path d='M330 235L355 257L330 279L305 257Z' fill='#b5442e'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "dubai-harris-master-plan-1960",
+     "category": "Real Estate & Dubai",
+     "hook": "Dubai had a master plan in 1960, long before the skyline",
+     "story": [
+      "Around 1960 the Dubai government, under Sheikh Rashid bin Saeed Al Maktoum, commissioned British planner John Harris.",
+      "Dubai was then a small trading town built around the Creek.",
+      "Harris drew up a plan for roads, land use and how the town could grow around the Creek.",
+      "He produced updated plans in the early 1970s as the city grew.",
+      "Planning ahead of demand became a Dubai habit. Details of the original plan are best read in urban history sources."
+     ],
+     "lesson": "Places that plan before demand arrives get to choose their shape.",
+     "use_it": "With developers and agencies, talk about an area's infrastructure and master plan, not just units. It shows you understand why a location holds its value over time.",
+     "source_hint": "Yasser Elsheshtawy, Dubai: Behind an Urban Spectacle (2010); Dubai Municipality planning history",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'><g fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M40 40H360V260H40Z' fill='#e9dcc3'/><path d='M80 40V140M140 40V128M200 40V150M260 40V145M320 40V125M40 85H360M40 112H360' stroke-width='2'/><path d='M40 170Q130 120 200 160T360 130V175Q290 195 200 205T40 215Z' fill='#d8c39d'/><path d='M100 215V260M200 205V260M300 190V260' stroke-width='2'/><rect x='215' y='55' width='28' height='24' fill='#b5442e'/><rect x='95' y='55' width='28' height='24' fill='#c49a6c'/><rect x='275' y='225' width='28' height='24' fill='#c49a6c'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "pony-express-1860",
+     "category": "History's Surprises",
+     "hook": "The Pony Express was killed by the telegraph in 18 months",
+     "story": [
+      "In April 1860 the Pony Express began carrying mail between Missouri and California in roughly ten days.",
+      "Riders swapped horses at relay stations, and the service became a legend of the American West.",
+      "The company behind it, Russell, Majors and Waddell, lost money and was never a sound business.",
+      "In October 1861 the transcontinental telegraph was completed, and the Pony Express shut within days.",
+      "It ran about 18 months. Messages that took ten days now took seconds."
+     ],
+     "lesson": "A heroic business model can still lose to a quiet technology.",
+     "use_it": "Ask what quiet technology could replace your main way of reaching brokers and developers, such as search shifting to AI answers. Run a small test of it now, not later.",
+     "source_hint": "Christopher Corbett, Orphans Preferred (2003); Library of Congress, Pony Express records",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'><g fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M20 268H380'/><path d='M335 268V70M305 92H365'/><path d='M305 92Q200 125 20 100' stroke-width='2'/><circle cx='305' cy='92' r='5' fill='#b5442e'/><circle cx='365' cy='92' r='5' fill='#b5442e'/><ellipse cx='150' cy='195' rx='55' ry='28' fill='#9c6b3f'/><path d='M195 180L225 140L248 150L228 200Z' fill='#9c6b3f'/><path d='M225 140L256 146L262 164L238 164Z' fill='#c49a6c'/><path d='M115 215L85 255M132 220L122 258M180 220L215 248M195 210L238 232'/><path d='M100 185Q60 175 55 212'/><rect x='125' y='165' width='32' height='16' fill='#c49a6c'/><path d='M150 165L160 125M160 135L205 152'/><circle cx='162' cy='112' r='12' fill='#d8c39d'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "laffer-curve-napkin-1974",
+     "category": "Economics",
+     "hook": "A napkin sketch gave tax policy its famous curve",
+     "story": [
+      "Dinner in Washington, 1974. Economist Arthur Laffer sketched a curve linking tax rates to tax revenue.",
+      "At a 0 percent rate the government raises nothing. At 100 percent it also raises nothing, because work stops.",
+      "So somewhere in between sits a rate that raises the most. Finding it is the hard part.",
+      "The napkin detail comes from journalist Jude Wanniski. Laffer says he does not recall it that way, so treat it as partly legend.",
+      "The logic is older than Laffer. He cited Ibn Khaldun and Keynes making similar points."
+     ],
+     "lesson": "Pushing a price or rate higher stops paying at some point, and nobody knows exactly where.",
+     "use_it": "Before raising a subscription tier or a commission, test where demand drops, because the revenue peak sits below the highest price. Trial any change on one segment of agencies first.",
+     "source_hint": "Jude Wanniski, The Way the World Works (1978); Arthur Laffer, The Laffer Curve: Past, Present, and Future (2004)",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M70 60 L330 45 L345 235 L85 255 Z' fill='#e9dcc3'/><path d='M110 215 L110 90 M110 215 L305 208'/><path d='M110 210 C150 90 200 80 230 100 C260 120 285 170 298 207' stroke='#b5442e' stroke-width='4'/><circle cx='205' cy='88' r='6' fill='#b5442e'/><path d='M300 250 L360 120 L372 126 L312 256 Z' fill='#c49a6c'/><path d='M300 250 L305 266 L316 258 Z' fill='#3b2a1a'/></svg>"
+     }
+    },
+    {
+     "topic_key": "dropbox-referral-program-2010",
+     "category": "Sales & Negotiation",
+     "hook": "Dropbox grew by paying customers in free storage",
+     "story": [
+      "By 2008, paid search ads cost Dropbox hundreds of dollars per customer for a product priced around 99 dollars a year.",
+      "So the team built a referral program where both the inviter and the invited friend got extra free storage.",
+      "The reward was the product itself, so it cost little and made people use Dropbox more.",
+      "Dropbox reportedly went from about 100,000 to 4 million users in roughly 15 months.",
+      "The lesson was not the freebie. It was rewarding both sides of the introduction."
+     ],
+     "lesson": "Reward both sides of a referral with something that makes your product more valuable.",
+     "use_it": "Offer developers or agencies who refer a peer an Invespy perk that deepens platform use, not a cash bounty. Make sure the referred partner gets a benefit too.",
+     "source_hint": "Drew Houston's startup talks (2010 to 2011); Sean Ellis and Morgan Brown, Hacking Growth (2017)",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M150 100 L200 75 L250 100 L250 160 L200 185 L150 160 Z' fill='#c49a6c'/><path d='M150 100 L200 125 L250 100 M200 125 L200 185'/><path d='M40 215 L90 215 L90 265 L40 265 Z' fill='#d8c39d'/><path d='M310 215 L360 215 L360 265 L310 265 Z' fill='#d8c39d'/><circle cx='65' cy='185' r='14' fill='#e9dcc3'/><circle cx='335' cy='185' r='14' fill='#e9dcc3'/><path d='M150 140 C110 140 80 160 68 205' stroke='#b5442e' stroke-width='4'/><path d='M58 193 L68 207 L80 196' stroke='#b5442e' stroke-width='4'/><path d='M250 140 C290 140 320 160 332 205' stroke='#b5442e' stroke-width='4'/><path d='M342 193 L332 207 L320 196' stroke='#b5442e' stroke-width='4'/></svg>"
+     }
+    },
+    {
+     "topic_key": "babcock-women-dont-ask-2003",
+     "category": "Sales & Negotiation",
+     "hook": "Most grads never asked for more. The few who did earned more",
+     "story": [
+      "Economist Linda Babcock studied master's graduates at Carnegie Mellon and their first job offers.",
+      "Only about 7 percent of the women negotiated their salary, against roughly 57 percent of the men.",
+      "Those who asked got starting salaries roughly 7 percent higher on average. Raises compound on that base.",
+      "Babcock's point: many people do not see a situation as negotiable, so they never start.",
+      "She wrote it up with Sara Laschever in Women Don't Ask, published in 2003."
+     ],
+     "lesson": "The cheapest edge in any deal is simply starting the conversation.",
+     "use_it": "Coach BDMs to ask for the next step, the intro to the decision maker and better terms every time, instead of waiting to be offered. When hiring, tell candidates the package is open, and notice who asks.",
+     "source_hint": "Linda Babcock and Sara Laschever, Women Don't Ask (2003)",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M30 240 L370 240'/><path d='M50 240 L50 280 M350 240 L350 280'/><path d='M60 110 L170 100 L180 220 L70 232 Z' fill='#e9dcc3'/><path d='M85 135 L150 128 M88 160 L156 153 M92 185 L158 178'/><path d='M215 240 L215 222 M215 222 C215 212 275 212 275 222 L275 240' fill='#d8c39d'/><ellipse cx='245' cy='240' rx='30' ry='7' fill='#c49a6c'/><ellipse cx='245' cy='226' rx='30' ry='7' fill='#c49a6c'/><ellipse cx='320' cy='240' rx='30' ry='7' fill='#c49a6c'/><ellipse cx='320' cy='226' rx='30' ry='7' fill='#c49a6c'/><ellipse cx='320' cy='212' rx='30' ry='7' fill='#c49a6c'/><ellipse cx='320' cy='198' rx='30' ry='7' fill='#c49a6c'/><ellipse cx='320' cy='184' rx='30' ry='7' fill='#b5442e'/><path d='M245 190 L245 150 M232 162 L245 148 L258 162' stroke='#b5442e' stroke-width='4'/></svg>"
+     }
+    },
+    {
+     "topic_key": "zajonc-mere-exposure-1968",
+     "category": "Persuasion & Behavior",
+     "hook": "Seeing a nonsense word often made people like it",
+     "story": [
+      "In 1968, psychologist Robert Zajonc showed people made-up words that meant nothing.",
+      "Some words appeared once. Others appeared up to 25 times.",
+      "Afterwards, people rated the words they had seen more often as more positive.",
+      "They had no idea what the words meant. Repetition alone made them feel better.",
+      "Zajonc called it the mere exposure effect. Familiarity breeds liking, within limits."
+     ],
+     "lesson": "Repeated visibility builds comfort before anyone has a reason to trust you.",
+     "use_it": "Stay in front of agency heads with steady, useful touches such as event invites, short market notes and quick calls. Many small, relevant appearances usually beat one giant pitch.",
+     "source_hint": "Robert Zajonc, Attitudinal Effects of Mere Exposure, Journal of Personality and Social Psychology (1968)",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M110 90 Q200 15 290 90 Q200 165 110 90 Z' fill='#e9dcc3'/><circle cx='200' cy='90' r='28' fill='#9c6b3f'/><circle cx='200' cy='90' r='11' fill='#3b2a1a'/><path d='M185 60 L178 48 M200 55 L200 40 M215 60 L222 48'/><rect x='50' y='185' width='80' height='85' fill='#d8c39d'/><rect x='160' y='185' width='80' height='85' fill='#d8c39d'/><rect x='270' y='185' width='80' height='85' fill='#d8c39d'/><path d='M65 235 C75 200 95 270 115 215'/><path d='M175 235 C185 200 205 270 225 215'/><path d='M285 235 C295 200 315 270 335 215' stroke='#b5442e' stroke-width='4'/></svg>"
+     }
+    },
+    {
+     "topic_key": "levi-davis-rivets-1873",
+     "category": "Business History",
+     "hook": "A tailor needed a partner to patent riveted jeans",
+     "story": [
+      "In the early 1870s, Reno tailor Jacob Davis began putting metal rivets on the stress points of work pants.",
+      "They stopped tearing, and orders grew. Then Davis hit a wall: he could not afford the patent fees.",
+      "He wrote to his fabric supplier in San Francisco, Levi Strauss, and offered a partnership.",
+      "Strauss agreed. US patent 139,121 was granted to the two men on 20 May 1873.",
+      "Davis brought the idea and Strauss brought the money, the supply network and the reach."
+     ],
+     "lesson": "A good idea needs a partner with money and reach, and that partner can be a supplier.",
+     "use_it": "Look for partners who already hold the distribution you lack, such as agencies with large broker networks or developers with launch calendars. Bring the idea and a clear split of who does what.",
+     "source_hint": "Lynn Downey, Levi Strauss: The Man Who Gave Blue Jeans to the World (2016); US Patent 139,121 (1873)",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M135 40 L265 40 L282 262 L218 262 L200 140 L182 262 L118 262 Z' fill='#9c6b3f'/><path d='M135 62 L265 62'/><path d='M200 62 L200 140'/><path d='M145 80 C150 110 175 115 188 95' fill='#c49a6c'/><path d='M255 80 C250 110 225 115 212 95' fill='#c49a6c'/><circle cx='146' cy='80' r='6' fill='#b5442e'/><circle cx='254' cy='80' r='6' fill='#b5442e'/><circle cx='189' cy='95' r='6' fill='#b5442e'/><circle cx='211' cy='95' r='6' fill='#b5442e'/><path d='M150 130 L150 250 M250 130 L250 250' stroke-dasharray='2 9'/></svg>"
+     }
+    },
+    {
+     "topic_key": "gross-vs-net-yield-service-charges",
+     "category": "Real Estate & Dubai",
+     "hook": "Two Dubai flats, same rent, different real returns",
+     "story": [
+      "Picture two apartments in Dubai that rent for the same amount each year.",
+      "Owners pay annual service charges that fund building upkeep, and these differ from one building to another.",
+      "Add empty months between tenants, agency commission and repairs, and the headline rent shrinks.",
+      "Gross yield is rent divided by price. Net yield subtracts running costs, and that is the one that reaches your bank.",
+      "RERA, part of the Dubai Land Department, publishes a service charge index so owners can compare buildings."
+     ],
+     "lesson": "Compare net yield, never headline rent.",
+     "use_it": "Give agency partners a simple net yield checklist for buyers, so their pitches build trust instead of doubt. Developers who explain expected running costs early stand out in a crowded market.",
+     "source_hint": "Dubai Land Department and RERA service charge index and owners association rules (dubailand.gov.ae)",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='110' y='50' width='120' height='200' fill='#d8c39d'/><path d='M110 50 L170 25 L230 50' fill='#c49a6c'/><rect x='128' y='75' width='22' height='22' fill='#e9dcc3'/><rect x='190' y='75' width='22' height='22' fill='#e9dcc3'/><rect x='128' y='120' width='22' height='22' fill='#e9dcc3'/><rect x='190' y='120' width='22' height='22' fill='#e9dcc3'/><rect x='128' y='165' width='22' height='22' fill='#e9dcc3'/><rect x='190' y='165' width='22' height='22' fill='#e9dcc3'/><path d='M150 250 L150 205 L190 205 L190 250' fill='#6b4a2b'/><path d='M230 235 L280 235 L280 255'/><ellipse cx='320' cy='255' rx='36' ry='9' fill='#c49a6c'/><ellipse cx='320' cy='241' rx='36' ry='9' fill='#c49a6c'/><ellipse cx='320' cy='227' rx='36' ry='9' fill='#c49a6c'/><circle cx='280' cy='270' r='9' fill='#b5442e'/><circle cx='262' cy='285' r='9' fill='#b5442e'/><circle cx='298' cy='288' r='9' fill='#b5442e'/></svg>"
+     }
+    },
+    {
+     "topic_key": "french-poterba-home-bias-1991",
+     "category": "Money & Investing",
+     "hook": "Investors kept their money almost entirely at home",
+     "story": [
+      "In 1989, investors in both the US and Japan held more than 90 percent of their stocks in their home country.",
+      "Yet no single country's stock market was close to the whole world market. US stocks were well under half of it.",
+      "Economists Kenneth French and James Poterba studied the pattern in 1991.",
+      "They found that taxes and trading costs did not fully explain it. Familiarity and confidence in home markets seemed to matter.",
+      "The label stuck: home bias."
+     ],
+     "lesson": "Familiarity feels like safety, but it is often just concentration.",
+     "use_it": "Check how much of your own money sits in Dubai property and UAE assets you already know well. Your income, deals and reputation already depend on this market, so diversify the rest on purpose.",
+     "source_hint": "Kenneth French and James Poterba, Investor Diversification and International Equity Markets, American Economic Review (1991)",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='200' cy='155' r='110' fill='#e9dcc3'/><ellipse cx='200' cy='155' rx='48' ry='110'/><path d='M90 155 L310 155 M110 105 L290 105 M110 205 L290 205'/><path d='M145 150 L145 120 L172 98 L199 120 L199 150 Z' fill='#c49a6c'/><path d='M138 122 L172 90 L206 122 Z' fill='#b5442e'/><rect x='165' y='128' width='14' height='22' fill='#6b4a2b'/><path d='M255 200 L285 180 M250 125 L290 115' stroke-dasharray='3 8'/></svg>"
+     }
+    },
+    {
+     "topic_key": "felps-bad-apple-2006",
+     "category": "Leadership & Hiring",
+     "hook": "One bad teammate dragged whole groups down",
+     "story": [
+      "Management researcher Will Felps ran experiments with student teams working on a business task.",
+      "In some teams he secretly placed an actor who played a jerk, a slacker or a gloomy pessimist.",
+      "Those teams performed roughly 30 to 40 percent worse than teams without the actor.",
+      "Other members began copying the behaviour. Arguing, slacking or sulking spread.",
+      "In one team, a calm member kept the group on track, so the damage was not inevitable."
+     ],
+     "lesson": "One toxic person can cost a team more than one star adds.",
+     "use_it": "When hiring BDMs, weigh attitude and teamwork as heavily as quota history, and act fast on anyone who drags the group. Ask references how the person behaves during a bad week.",
+     "source_hint": "Felps, Mitchell and Byington, How, When, and Why Bad Apples Spoil the Barrel, Research in Organizational Behavior (2006)",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M70 170 L330 170 L305 265 L95 265 Z' fill='#9c6b3f'/><path d='M85 205 L315 205 M120 170 L130 265 M200 170 L200 265 M280 170 L270 265'/><circle cx='125' cy='145' r='28' fill='#c49a6c'/><circle cx='195' cy='140' r='28' fill='#c49a6c'/><circle cx='265' cy='145' r='28' fill='#c49a6c'/><circle cx='160' cy='100' r='28' fill='#c49a6c'/><circle cx='230' cy='100' r='28' fill='#b5442e'/><path d='M230 72 C230 60 236 54 244 50 M160 72 L160 58 M125 117 L125 104 M195 112 L195 98 M265 117 L265 104'/><path d='M222 100 C226 108 236 108 240 100'/></svg>"
+     }
+    },
+    {
+     "topic_key": "carrington-event-1859",
+     "category": "History's Surprises",
+     "hook": "A solar storm shocked telegraph operators in 1859",
+     "story": [
+      "On 1 September 1859, British astronomer Richard Carrington saw an intense flash on the Sun through his telescope.",
+      "Less than a day later, the biggest geomagnetic storm on record hit Earth.",
+      "Auroras glowed as far south as the Caribbean, and some people said they could read by the light at night.",
+      "Telegraph operators got shocks and some paper caught fire. Some lines worked even with batteries disconnected.",
+      "NASA notes a similar storm in 2012 missed Earth by roughly nine days. Today it would test power grids and satellites."
+     ],
+     "lesson": "Rare events still arrive, and systems built on one fragile layer fail together.",
+     "use_it": "Do not let your pipeline depend on one developer, one channel or one big account. Spread BDM outreach across several developers and agencies, so a single shock cannot empty the quarter.",
+     "source_hint": "R. C. Carrington, Monthly Notices of the Royal Astronomical Society (1859); NASA, Carrington Event coverage",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='105' cy='95' r='50' fill='#c49a6c'/><path d='M105 25 L105 10 M155 45 L168 32 M175 95 L192 95 M155 145 L168 158 M55 45 L42 32 M35 95 L18 95 M55 145 L42 158 M105 165 L105 180'/><path d='M280 60 L280 270 M240 95 L320 95 M250 125 L310 125'/><path d='M60 250 L400 250'/><path d='M10 120 Q150 160 240 95 M320 95 Q360 110 400 100'/><path d='M215 130 L230 142 L220 150 L236 165 L225 172' stroke='#b5442e' stroke-width='4'/><path d='M300 100 L312 112 L302 118 L316 130' stroke='#b5442e' stroke-width='4'/></svg>"
+     }
+    },
+    {
+     "topic_key": "repeated-bout-effect-nosaka",
+     "category": "Science & Fitness",
+     "hook": "Soreness fades because your muscles adapt fast",
+     "story": [
+      "Try an unfamiliar exercise with a lot of lowering work, and your muscles ache and feel weak for days.",
+      "Repeat the same session weeks later and the damage and soreness are much smaller.",
+      "Researchers call this the repeated bout effect, and the protection can last for months.",
+      "Kazunori Nosaka and Priscilla Clarkson studied it in the 1990s using hard elbow flexor work.",
+      "The takeaway: soreness mostly measures novelty, not how good the session was."
+     ],
+     "lesson": "Soreness shows something was new, not that the session worked.",
+     "use_it": "When you swap an exercise in your push, pull or legs days, expect soreness once and do not read it as progress. Judge sessions by logged load and reps, and ease new movements in with a few light sets.",
+     "source_hint": "Nosaka and Clarkson, Medicine & Science in Sports & Exercise (1995); McHugh, Scandinavian Journal of Medicine & Science in Sports (2003)",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M95 150 L305 150' stroke-width='6'/><rect x='70' y='95' width='24' height='110' rx='4' fill='#6b4a2b'/><rect x='48' y='115' width='20' height='70' rx='4' fill='#9c6b3f'/><rect x='306' y='95' width='24' height='110' rx='4' fill='#6b4a2b'/><rect x='332' y='115' width='20' height='70' rx='4' fill='#9c6b3f'/><rect x='130' y='215' width='28' height='60' fill='#b5442e'/><rect x='186' y='235' width='28' height='40' fill='#b5442e'/><rect x='242' y='255' width='28' height='20' fill='#b5442e'/><path d='M120 280 L290 280'/><path d='M150 60 L200 40 L250 60' stroke-dasharray='3 9'/></svg>"
+     }
+    }
+   ]
+  },
   {
    "date": "2026-12-08",
    "cards": [
