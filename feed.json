@@ -1,6 +1,372 @@
 {
- "generated": "2026-12-09T01:55:15+00:00",
+ "generated": "2026-12-10T02:01:38+00:00",
  "days": [
+  {
+   "date": "2026-12-10",
+   "cards": [
+    {
+     "topic_key": "parkinsons-law-admiralty",
+     "category": "Mental Models",
+     "hook": "A navy shrank, yet its office staff kept growing",
+     "story": [
+      "In 1955 Cyril Northcote Parkinson wrote a funny essay for The Economist.",
+      "He pointed at the British Admiralty after the First World War.",
+      "Its fleet and sailors had shrunk a lot, yet its clerks and officials had grown by roughly three quarters.",
+      "His point: work expands to fill the time and people available, whatever the real workload.",
+      "It was satire, but readers kept recognising their own offices in it."
+     ],
+     "lesson": "Work expands to fill the people and time you give it.",
+     "use_it": "Before adding a meeting, a report or a headcount, ask what real workload it serves. Set tight deadlines for proposals and follow ups so busywork cannot swell.",
+     "source_hint": "C. Northcote Parkinson, 'Parkinson's Law', The Economist, 19 November 1955",
+     "art": {
+      "scene": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\" fill=\"none\" stroke=\"#3b2a1a\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M30 200 L50 232 L150 232 L170 200 Z\" fill=\"#9c6b3f\"/><path d=\"M100 200 V135\"/><path d=\"M100 140 L138 168 L100 188 Z\" fill=\"#e9dcc3\"/><path d=\"M15 248 Q35 238 55 248 T95 248 T135 248 T175 248\"/><rect x=\"230\" y=\"230\" width=\"140\" height=\"22\" fill=\"#d8c39d\"/><rect x=\"240\" y=\"205\" width=\"120\" height=\"25\" fill=\"#e9dcc3\"/><rect x=\"235\" y=\"180\" width=\"130\" height=\"25\" fill=\"#d8c39d\"/><rect x=\"245\" y=\"155\" width=\"110\" height=\"25\" fill=\"#e9dcc3\"/><rect x=\"238\" y=\"130\" width=\"124\" height=\"25\" fill=\"#d8c39d\"/><rect x=\"248\" y=\"105\" width=\"104\" height=\"25\" fill=\"#e9dcc3\"/><rect x=\"262\" y=\"80\" width=\"76\" height=\"25\" fill=\"#b5442e\"/><path d=\"M255 218 H345 M258 168 H342 M255 143 H345\" stroke-width=\"2\"/></svg>"
+     }
+    },
+    {
+     "topic_key": "jones-harris-attribution-1967",
+     "category": "Mental Models",
+     "hook": "Students judged writers by essays the writers were assigned",
+     "story": [
+      "In 1967 Edward Jones and Victor Harris had students read short essays about Fidel Castro's Cuba.",
+      "Some essays praised Castro and some attacked him.",
+      "In one condition, readers were told the writers had simply been assigned their side.",
+      "Readers still guessed that pro-Castro writers privately leaned pro-Castro, though less than when the writers chose freely.",
+      "We read behaviour as character, and we underweight the situation pushing it."
+     ],
+     "lesson": "We blame the person and forget the situation behind the behaviour.",
+     "use_it": "When a BDM misses numbers, check lead quality, territory and process before judging effort. Do the same when a developer stalls: ask what pressure sits behind it.",
+     "source_hint": "Jones & Harris, 'The attribution of attitudes', Journal of Experimental Social Psychology (1967)",
+     "art": {
+      "scene": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\" fill=\"none\" stroke=\"#3b2a1a\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"110\" y=\"30\" width=\"180\" height=\"14\" fill=\"#9c6b3f\"/><path d=\"M150 44 L168 128 M250 44 L232 128 M200 44 L200 102\" stroke-width=\"2\"/><circle cx=\"200\" cy=\"122\" r=\"20\" fill=\"#e9dcc3\"/><path d=\"M200 142 V212\"/><path d=\"M200 160 L163 186 M200 160 L240 180\"/><path d=\"M200 212 L180 262 M200 212 L220 262\"/><rect x=\"236\" y=\"164\" width=\"34\" height=\"42\" fill=\"#b5442e\"/><path d=\"M243 176 H263 M243 186 H263 M243 196 H257\" stroke-width=\"2\"/><path d=\"M130 270 H290\"/><circle cx=\"193\" cy=\"119\" r=\"2\" fill=\"#3b2a1a\"/><circle cx=\"207\" cy=\"119\" r=\"2\" fill=\"#3b2a1a\"/></svg>"
+     }
+    },
+    {
+     "topic_key": "atm-bank-tellers-bessen",
+     "category": "Economics",
+     "hook": "ATMs arrived, and bank teller jobs kept growing",
+     "story": [
+      "ATMs spread across American banks from the 1970s, and many expected tellers to vanish.",
+      "Instead, teller jobs kept rising for roughly three decades.",
+      "Each branch needed fewer tellers, so running a branch got cheaper.",
+      "Banks opened many more branches, and tellers moved toward selling and service.",
+      "Economist James Bessen tells this story. The real decline came later, with online and mobile banking."
+     ],
+     "lesson": "Cheaper tasks can create more demand, not less work.",
+     "use_it": "When BDMs fear automation, let tools handle list building and data entry. Then spend the saved hours on more meetings with developers and agencies.",
+     "source_hint": "James Bessen, Learning by Doing (2015); 'Toil and Technology', IMF Finance & Development (2015)",
+     "art": {
+      "scene": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\" fill=\"none\" stroke=\"#3b2a1a\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"130\" y=\"40\" width=\"130\" height=\"205\" rx=\"10\" fill=\"#9c6b3f\"/><rect x=\"146\" y=\"60\" width=\"98\" height=\"60\" rx=\"4\" fill=\"#e9dcc3\"/><rect x=\"150\" y=\"135\" width=\"20\" height=\"14\" fill=\"#d8c39d\" stroke-width=\"2\"/><rect x=\"180\" y=\"135\" width=\"20\" height=\"14\" fill=\"#d8c39d\" stroke-width=\"2\"/><rect x=\"210\" y=\"135\" width=\"20\" height=\"14\" fill=\"#d8c39d\" stroke-width=\"2\"/><rect x=\"150\" y=\"158\" width=\"20\" height=\"14\" fill=\"#d8c39d\" stroke-width=\"2\"/><rect x=\"180\" y=\"158\" width=\"20\" height=\"14\" fill=\"#d8c39d\" stroke-width=\"2\"/><rect x=\"210\" y=\"158\" width=\"20\" height=\"14\" fill=\"#d8c39d\" stroke-width=\"2\"/><rect x=\"150\" y=\"190\" width=\"90\" height=\"12\" fill=\"#3b2a1a\"/><rect x=\"165\" y=\"196\" width=\"60\" height=\"34\" fill=\"#b5442e\"/><path d=\"M175 210 H215\" stroke-width=\"2\"/><circle cx=\"90\" cy=\"228\" r=\"14\" fill=\"#c49a6c\"/><circle cx=\"60\" cy=\"238\" r=\"14\" fill=\"#c49a6c\"/><circle cx=\"290\" cy=\"140\" r=\"18\" fill=\"#e9dcc3\"/><path d=\"M290 158 V215 M290 175 L262 195 M290 175 L318 195 M290 215 L275 250 M290 215 L305 250\"/><path d=\"M40 252 H370\"/></svg>"
+     }
+    },
+    {
+     "topic_key": "levitt-quarter-inch-hole",
+     "category": "Sales & Negotiation",
+     "hook": "People buy holes, not drills: a line with a messy origin",
+     "story": [
+      "In 1960 Theodore Levitt published 'Marketing Myopia' in the Harvard Business Review.",
+      "His warning: railroads faded because they saw themselves in railways, not in moving people and goods.",
+      "He taught that customers buy outcomes, often summed up as 'people want the hole, not the drill'.",
+      "That line is usually credited to Levitt, but he later reportedly passed the credit to marketer Leo McGivena."
+     ],
+     "lesson": "Sell the result the buyer needs, not the product you built.",
+     "use_it": "Developers do not want a subscription, they want qualified buyers and sold units. Open every pitch with the outcome in their pipeline, then show the package.",
+     "source_hint": "Theodore Levitt, 'Marketing Myopia', Harvard Business Review (1960); The Marketing Imagination (1983)",
+     "art": {
+      "scene": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\" fill=\"none\" stroke=\"#3b2a1a\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"40\" y=\"180\" width=\"320\" height=\"75\" fill=\"#c49a6c\"/><path d=\"M60 205 Q120 195 180 205 T300 205 M70 228 Q140 220 200 230 T340 228\" stroke-width=\"2\"/><ellipse cx=\"250\" cy=\"180\" rx=\"24\" ry=\"9\" fill=\"#3b2a1a\"/><path d=\"M250 100 V170\"/><rect x=\"236\" y=\"68\" width=\"28\" height=\"32\" fill=\"#9c6b3f\"/><rect x=\"150\" y=\"30\" width=\"120\" height=\"40\" rx=\"8\" fill=\"#b5442e\"/><path d=\"M175 70 L168 125 H200 L205 70\" fill=\"#d8c39d\"/><path d=\"M150 45 H100 Q80 45 80 65\"/><circle cx=\"110\" cy=\"150\" r=\"22\" fill=\"#e9dcc3\"/><path d=\"M110 128 V172\" stroke-width=\"2\"/></svg>"
+     }
+    },
+    {
+     "topic_key": "bryan-voter-noun-2011",
+     "category": "Persuasion & Behavior",
+     "hook": "One word swap, 'voter' not 'vote', raised turnout",
+     "story": [
+      "In 2008 Christopher Bryan and colleagues surveyed Californians before the November election.",
+      "Half were asked how important it was to them to vote.",
+      "The other half were asked how important it was to them to be a voter.",
+      "Official records later showed that those asked about being a voter were more likely to vote.",
+      "A noun speaks to identity. A verb sounds like a chore."
+     ],
+     "lesson": "Invite people to be someone, not just to do something.",
+     "use_it": "Pitch agencies on becoming a top Broker Hub partner, not just using a platform. Coach BDMs on identity too: 'you are a closer' lands better than 'make more calls'.",
+     "source_hint": "Bryan, Walton, Rogers & Dweck, 'Motivating voter turnout by invoking the self', PNAS (2011)",
+     "art": {
+      "scene": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\" fill=\"none\" stroke=\"#3b2a1a\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"110\" y=\"150\" width=\"180\" height=\"100\" fill=\"#c49a6c\"/><rect x=\"160\" y=\"144\" width=\"80\" height=\"12\" fill=\"#3b2a1a\"/><rect x=\"170\" y=\"50\" width=\"60\" height=\"95\" fill=\"#e9dcc3\"/><path d=\"M182 75 H218 M182 90 H218 M182 105 H206\" stroke-width=\"2\"/><circle cx=\"200\" cy=\"125\" r=\"9\" fill=\"#b5442e\"/><path d=\"M135 190 H265 M135 215 H265\" stroke-width=\"2\"/><path d=\"M320 70 L328 92 L350 92 L332 106 L339 128 L320 114 L301 128 L308 106 L290 92 L312 92 Z\" fill=\"#d8c39d\"/><path d=\"M70 260 H340\"/></svg>"
+     }
+    },
+    {
+     "topic_key": "listerine-halitosis-lambert",
+     "category": "Business History",
+     "hook": "Listerine sold a cure for a problem few people named",
+     "story": [
+      "Listerine began in the 1880s as an antiseptic, with many vague uses.",
+      "In the 1920s its maker, Lambert Pharmacal, pushed an old medical word: halitosis.",
+      "Ads showed people losing dates and jobs because nobody would tell them the truth.",
+      "Sales are widely reported to have grown many times over within a few years.",
+      "The liquid stayed the same. The problem people believed they had was what changed."
+     ],
+     "lesson": "Naming a problem clearly can create the market for the fix.",
+     "use_it": "Name the pain a developer already feels, like a quiet launch or unqualified leads, before presenting the package. A named problem makes the solution easier to say yes to.",
+     "source_hint": "Jackson Lears, Fables of Abundance (1994); Listerine advertising history of the 1920s",
+     "art": {
+      "scene": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\" fill=\"none\" stroke=\"#3b2a1a\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"180\" y=\"40\" width=\"40\" height=\"44\" rx=\"4\" fill=\"#9c6b3f\"/><path d=\"M172 84 H228 L252 128 V250 H148 V128 Z\" fill=\"#d8c39d\"/><path d=\"M152 150 Q175 140 200 150 T248 150\" stroke-width=\"2\"/><rect x=\"165\" y=\"165\" width=\"70\" height=\"55\" rx=\"4\" fill=\"#e9dcc3\"/><circle cx=\"200\" cy=\"192\" r=\"13\" fill=\"#b5442e\"/><path d=\"M60 120 L70 140 M50 160 L72 162 M340 110 L330 130 M350 150 L328 154\" stroke-width=\"2\"/><path d=\"M90 258 H310\"/></svg>"
+     }
+    },
+    {
+     "topic_key": "dubai-world-trade-centre-1979",
+     "category": "Real Estate & Dubai",
+     "hook": "Dubai put a 39-storey tower in open desert in 1979",
+     "story": [
+      "In the 1970s Dubai was still a modest trading town built around its creek.",
+      "Sheikh Rashid bin Saeed Al Maktoum backed a 39-storey office tower on the open desert road toward Abu Dhabi.",
+      "It opened in 1979, with Queen Elizabeth II as the guest of honour.",
+      "It stood among the tallest buildings in the region at the time, far from the town centre.",
+      "Roads, offices and towers followed, and that corridor grew into the city's main spine."
+     ],
+     "lesson": "Cities often grow around one bold anchor placed early.",
+     "use_it": "With developers, ask what will anchor their community before the first handover, since buyers follow what is being built around a project. Use this location logic in meetings, not in public copy.",
+     "source_hint": "Dubai World Trade Centre official history; Jim Krane, City of Gold (2009)",
+     "art": {
+      "scene": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\" fill=\"none\" stroke=\"#3b2a1a\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"320\" cy=\"70\" r=\"28\" fill=\"#b5442e\"/><path d=\"M0 245 Q80 205 160 245 T320 240 T400 245 V300 H0 Z\" fill=\"#e9dcc3\"/><rect x=\"178\" y=\"45\" width=\"50\" height=\"200\" fill=\"#c49a6c\"/><path d=\"M178 45 H228 L216 28 H190 Z\" fill=\"#9c6b3f\"/><path d=\"M190 70 H216 M190 95 H216 M190 120 H216 M190 145 H216 M190 170 H216 M190 195 H216 M190 220 H216\" stroke-width=\"2\"/><path d=\"M203 28 V10\"/></svg>"
+     }
+    },
+    {
+     "topic_key": "tulip-mania-goldgar",
+     "category": "Money & Investing",
+     "hook": "Tulip mania was real, but the legend is bigger",
+     "story": [
+      "Dutch tulip prices spiked in the winter of 1636 to 1637, then collapsed in February 1637.",
+      "The popular legend says fortunes vanished and the Netherlands fell into crisis.",
+      "Historian Anne Goldgar searched Dutch archives for the ruined families.",
+      "She found little evidence of financial wreck, and the wider economy carried on.",
+      "Much trading was in paper contracts for bulbs still in the ground.",
+      "The frenzy was real. The mass bankruptcies of popular retelling are mostly legend."
+     ],
+     "lesson": "Bubbles are real, but the stories told about them are often exaggerated.",
+     "use_it": "When a client or developer cites a past crash, check the records before the folklore. Build your own view of supply, prices and demand from data, not headlines.",
+     "source_hint": "Anne Goldgar, Tulipmania: Money, Honor, and Knowledge in the Dutch Golden Age (2007)",
+     "art": {
+      "scene": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\" fill=\"none\" stroke=\"#3b2a1a\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M160 255 H300\"/><path d=\"M200 255 V145\"/><path d=\"M200 230 Q160 215 150 170 Q190 180 200 215 Z\" fill=\"#9c6b3f\"/><path d=\"M200 215 Q240 200 252 160 Q212 170 200 200 Z\" fill=\"#9c6b3f\"/><path d=\"M162 80 Q155 140 200 152 Q245 140 238 80 L219 106 L200 68 L181 106 Z\" fill=\"#b5442e\"/><ellipse cx=\"320\" cy=\"240\" rx=\"32\" ry=\"10\" fill=\"#c49a6c\"/><ellipse cx=\"320\" cy=\"222\" rx=\"32\" ry=\"10\" fill=\"#d8c39d\"/><ellipse cx=\"320\" cy=\"204\" rx=\"32\" ry=\"10\" fill=\"#c49a6c\"/><path d=\"M60 255 H150\"/></svg>"
+     }
+    },
+    {
+     "topic_key": "brooks-law-mythical-man-month",
+     "category": "Leadership & Hiring",
+     "hook": "Adding people to a late project made it later",
+     "story": [
+      "Fred Brooks managed IBM's huge OS/360 software project in the 1960s, and it ran late.",
+      "In 1975 he wrote The Mythical Man-Month about what went wrong.",
+      "His rule of thumb: adding people to a late software project makes it later.",
+      "New people need training, and the existing team loses time teaching them.",
+      "More people also means more channels of communication to manage.",
+      "It is a lesson from experience, not a law of physics."
+     ],
+     "lesson": "New hands cost time before they save it.",
+     "use_it": "Do not hire BDMs in a panic to rescue a bad quarter. Hire ahead of need, and protect your best people's time for onboarding.",
+     "source_hint": "Fred Brooks, The Mythical Man-Month (1975)",
+     "art": {
+      "scene": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\" fill=\"none\" stroke=\"#3b2a1a\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M100 80 L200 60 L300 80 L120 200 L280 200 L100 80 L120 200 M200 60 L120 200 M200 60 L280 200 M300 80 L120 200 M100 80 L280 200 M200 130 L100 80 M200 130 L200 60 M200 130 L300 80 M200 130 L120 200 M200 130 L280 200\" stroke-width=\"2\"/><circle cx=\"100\" cy=\"80\" r=\"18\" fill=\"#d8c39d\"/><circle cx=\"200\" cy=\"60\" r=\"18\" fill=\"#e9dcc3\"/><circle cx=\"300\" cy=\"80\" r=\"18\" fill=\"#d8c39d\"/><circle cx=\"120\" cy=\"200\" r=\"18\" fill=\"#e9dcc3\"/><circle cx=\"280\" cy=\"200\" r=\"18\" fill=\"#d8c39d\"/><circle cx=\"200\" cy=\"130\" r=\"20\" fill=\"#b5442e\"/></svg>"
+     }
+    },
+    {
+     "topic_key": "britain-lost-eleven-days-1752",
+     "category": "History's Surprises",
+     "hook": "Britain went from 2 September to 14 September in 1752",
+     "story": [
+      "By 1752 most of Europe used the Gregorian calendar, but Britain and its colonies did not.",
+      "The old Julian calendar there ran eleven days behind.",
+      "An act of Parliament fixed it, so the day after 2 September 1752 was 14 September.",
+      "Legend says mobs shouted 'Give us our eleven days'. That slogan comes from a painting, and riots are poorly documented.",
+      "The shift also helps explain why the UK tax year still starts in April."
+     ],
+     "lesson": "Even the calendar was once a negotiated, political decision.",
+     "use_it": "Expect resistance when you change a process your team trusts. Explain the why and the date clearly, and keep rules like commission cycles predictable.",
+     "source_hint": "Calendar (New Style) Act 1750; Robert Poole, Time's Alteration: Calendar Reform in Early Modern England (1998)",
+     "art": {
+      "scene": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\" fill=\"none\" stroke=\"#3b2a1a\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"90\" y=\"50\" width=\"220\" height=\"205\" rx=\"12\" fill=\"#e9dcc3\"/><rect x=\"90\" y=\"50\" width=\"220\" height=\"42\" rx=\"12\" fill=\"#9c6b3f\"/><circle cx=\"140\" cy=\"50\" r=\"8\" fill=\"#d8c39d\"/><circle cx=\"260\" cy=\"50\" r=\"8\" fill=\"#d8c39d\"/><path d=\"M90 135 H310 M90 178 H310 M90 220 H310 M163 92 V255 M236 92 V255\" stroke-width=\"2\"/><rect x=\"164\" y=\"136\" width=\"71\" height=\"41\" fill=\"#b5442e\"/><path d=\"M100 120 L300 215\"/></svg>"
+     }
+    },
+    {
+     "topic_key": "winners-curse-capen-1971",
+     "category": "Economics",
+     "hook": "Oil firms won the auction and lost the money",
+     "story": [
+      "In the 1960s, oil companies bid for offshore leases in the Gulf of Mexico.",
+      "Nobody knew how much oil sat below, so every bid rested on a noisy estimate.",
+      "In 1971, ARCO engineers Capen, Clapp and Campbell noticed winners kept earning less than they expected.",
+      "Why: the highest bid usually comes from the most optimistic estimate, and optimism is often wrong.",
+      "Winning the auction was itself a warning sign. They called it the winner's curse."
+     ],
+     "lesson": "When many bidders guess an unknown value, the winner is often the one who guessed too high.",
+     "use_it": "When a developer or agency says yes to your package instantly, ask what they assumed. In any bid for a deal or asset, shade your number down to allow for the winner's curse.",
+     "source_hint": "Capen, Clapp and Campbell, 'Competitive Bidding in High-Risk Situations', Journal of Petroleum Technology (1971)",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' fill='none'><path d='M10 245 q20 -12 40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0'/><rect x='90' y='170' width='140' height='14' fill='#9c6b3f'/><path d='M105 184 L98 250 M215 184 L222 250 M160 184 V250'/><path d='M120 170 L160 70 L200 170 Z' fill='#d8c39d'/><path d='M132 140 H188 M142 112 H178 M120 170 L188 140 M200 170 L132 140'/><path d='M160 70 V48'/><path d='M160 48 L186 56 L160 64 Z' fill='#b5442e'/><path d='M270 232 H370 L360 252 H280 Z' fill='#6b4a2b'/><ellipse cx='320' cy='222' rx='30' ry='9' fill='#c49a6c'/><ellipse cx='320' cy='208' rx='30' ry='9' fill='#c49a6c'/><ellipse cx='320' cy='194' rx='30' ry='9' fill='#e9dcc3'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "trollope-ploy-cuban-missile-1962",
+     "category": "Sales & Negotiation",
+     "hook": "Kennedy ignored one letter and answered the other",
+     "story": [
+      "October 1962: the Cuban Missile Crisis had the world on edge.",
+      "On 26 October, Khrushchev sent a long private letter offering to remove missiles if the US promised not to invade Cuba.",
+      "The next day, a second and tougher message demanded that US missiles leave Turkey too.",
+      "Kennedy's team chose to answer the first letter as if the second did not exist.",
+      "On 28 October, Khrushchev announced the missiles in Cuba would be removed."
+     ],
+     "lesson": "When the other side sends mixed offers, answer the one you can accept and let the other fade.",
+     "use_it": "If a developer replies with one friendly term and one harsh term, respond to the friendly one and move the thread forward. Do not fight the harsh one first.",
+     "source_hint": "Theodore Sorensen, Kennedy (1965); Robert F. Kennedy, Thirteen Days (1969)",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' fill='none'><rect x='30' y='90' width='150' height='105' fill='#e9dcc3'/><path d='M30 90 L105 150 L180 90'/><circle cx='105' cy='150' r='13' fill='#b5442e'/><rect x='220' y='90' width='150' height='105' fill='#d8c39d' stroke-dasharray='7 7'/><path d='M220 90 L295 150 L370 90' stroke-dasharray='7 7'/><path d='M105 225 V262 M90 247 L105 264 L120 247'/><path d='M270 230 L320 264 M320 230 L270 264'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "framing-asian-disease-1981",
+     "category": "Persuasion & Behavior",
+     "hook": "Same numbers, different wording, opposite choices",
+     "story": [
+      "In 1981, Tversky and Kahneman gave people a made-up disease outbreak expected to kill 600.",
+      "One group chose between a plan saving 200 for sure, or a one-in-three chance of saving all 600.",
+      "Another group chose between 400 dying for sure, or a one-in-three chance that nobody dies.",
+      "The maths is identical. Yet roughly three in four took the sure thing when it was framed as saved lives.",
+      "And roughly three in four took the gamble when it was framed as deaths."
+     ],
+     "lesson": "People hate losses more than they love equal gains, so the frame can flip the decision.",
+     "use_it": "Frame the cost of waiting, such as a launch window or inventory a developer loses, not only the upside of signing. Keep the numbers real and honest.",
+     "source_hint": "Tversky and Kahneman, 'The Framing of Decisions and the Psychology of Choice', Science (1981)",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' fill='none'><rect x='60' y='40' width='280' height='220' fill='#9c6b3f'/><rect x='85' y='65' width='230' height='170' fill='#e9dcc3'/><circle cx='130' cy='125' r='14' fill='#d8c39d'/><path d='M130 139 V190 M130 155 L110 175 M130 155 L150 175 M130 190 L116 222 M130 190 L144 222'/><circle cx='200' cy='125' r='14' fill='#c49a6c'/><path d='M200 139 V190 M200 155 L180 175 M200 155 L220 175 M200 190 L186 222 M200 190 L214 222'/><circle cx='270' cy='125' r='14' fill='#b5442e'/><path d='M270 139 V190 M270 155 L250 175 M270 155 L290 175 M270 190 L256 222 M270 190 L284 222'/><path d='M200 40 V22'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "new-coke-1985",
+     "category": "Business History",
+     "hook": "Coca-Cola won the taste test and lost the customers",
+     "story": [
+      "By 1985, Pepsi kept winning sip tests, and Coca-Cola was worried.",
+      "So Coke built a sweeter formula and ran roughly 200,000 taste tests. It won them.",
+      "On 23 April 1985, New Coke replaced the original. Customers were furious and flooded the company with calls and letters.",
+      "They were not rating a sip. They were defending something they felt belonged to them.",
+      "After 79 days, the old recipe returned as Coca-Cola Classic."
+     ],
+     "lesson": "A product test measures taste. A brand is also identity, and customers will fight to keep it.",
+     "use_it": "Before changing Invespy's package structure for developers, ask the people who already pay, not only new leads. Test how existing customers feel about losing something they rely on.",
+     "source_hint": "Mark Pendergrast, For God, Country and Coca-Cola (1993)",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' fill='none'><path d='M110 50 h30 v45 c0 22 28 32 28 62 v78 c0 14 -10 22 -22 22 h-42 c-12 0 -22 -8 -22 -22 v-78 c0 -30 28 -40 28 -62 z' fill='#9c6b3f'/><rect x='82' y='170' width='86' height='40' fill='#b5442e'/><rect x='108' y='40' width='34' height='10' fill='#3b2a1a'/><rect x='250' y='110' width='80' height='140' rx='10' fill='#d8c39d'/><rect x='250' y='150' width='80' height='40' fill='#6b4a2b'/><ellipse cx='290' cy='110' rx='40' ry='8' fill='#e9dcc3'/><path d='M190 90 q50 -50 95 -12 M285 78 L270 74 M285 78 L282 94'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "dubai-barjeel-wind-towers",
+     "category": "Real Estate & Dubai",
+     "hook": "Dubai cooled homes with towers before air conditioning",
+     "story": [
+      "Long before air conditioning, Gulf builders made wind towers called barjeels.",
+      "A tall chimney with openings at the top caught breezes and pushed cooler air down into the rooms.",
+      "You can still see them in Al Fahidi, the old Bastakiya quarter beside Dubai Creek.",
+      "The quarter grew in the early 1900s as merchants, many from Persia, settled near the trading creek.",
+      "It was later restored and is now a heritage district."
+     ],
+     "lesson": "Good property starts by solving the local problem. Heat was the brief, and the building answered it.",
+     "use_it": "In developer conversations, lead with what a building solves for the end buyer or tenant in Dubai, then show how brokers can explain it. Product logic sells better than adjectives.",
+     "source_hint": "Dubai Culture and Dubai Municipality heritage records on the Al Fahidi Historical Neighbourhood",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' fill='none'><path d='M30 255 H370'/><circle cx='330' cy='70' r='24' fill='#c49a6c'/><rect x='110' y='175' width='180' height='80' fill='#d8c39d'/><path d='M180 255 V215 q20 -25 40 0 V255' fill='#6b4a2b'/><rect x='165' y='70' width='70' height='105' fill='#c49a6c'/><path d='M158 70 H242 L200 40 Z' fill='#9c6b3f'/><path d='M180 90 V115 M220 90 V115'/><path d='M40 85 H140 M125 72 L142 85 L125 98' stroke='#b5442e'/><path d='M200 125 V168 M188 156 L200 170 L212 156' stroke='#b5442e'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "shiller-real-home-prices",
+     "category": "Money & Investing",
+     "hook": "After inflation, US homes were roughly flat for 100 years",
+     "story": [
+      "Economist Robert Shiller built a US home price series reaching back to 1890.",
+      "Adjusted for inflation, prices from 1890 to the late 1990s stayed roughly flat, with bumps along the way.",
+      "Then they climbed hard from about 1997, and fell hard after 2006.",
+      "In the 2005 edition of Irrational Exuberance, Shiller warned that housing looked like a bubble.",
+      "Careful: this is US data. Other cities and eras behave differently."
+     ],
+     "lesson": "Home prices rising in cash terms is not the same as gaining real wealth. Check the inflation-adjusted picture.",
+     "use_it": "When advising investors, separate cash price growth from real return and from rental yield. For any claim to clients, use Dubai-specific data from official sources, not US history.",
+     "source_hint": "Robert Shiller, Irrational Exuberance, 2nd ed. (2005); Shiller's US home price data (shillerdata.com)",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' fill='none'><path d='M45 40 V250 H370'/><path d='M45 188 H370' stroke-dasharray='4 8' stroke-width='2'/><path d='M55 190 q30 -18 60 -2 t60 4 t60 -6 t50 4 L310 188' stroke-width='4'/><path d='M310 188 L345 70' stroke='#b5442e' stroke-width='4'/><path d='M70 110 L100 80 L130 110 Z' fill='#d8c39d'/><rect x='80' y='110' width='40' height='32' fill='#e9dcc3'/><rect x='94' y='122' width='12' height='20' fill='#9c6b3f'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "eisenhower-failure-note-1944",
+     "category": "Leadership & Hiring",
+     "hook": "Eisenhower wrote his own failure note before D-Day",
+     "story": [
+      "In June 1944, Eisenhower had to decide whether to launch the D-Day invasion in poor weather.",
+      "He gave the order. Then he wrote a short note to use only if the landing failed.",
+      "It said the decision to attack was based on the best information available, and any blame was his alone.",
+      "He misdated it July 5 instead of June 5, and the note was never needed.",
+      "But he had decided in advance who would carry the blame."
+     ],
+     "lesson": "Great leaders take the blame up front, which frees the team to take the risk.",
+     "use_it": "When you send a BDM into a hard meeting or a big outreach push, tell them you own the call if it fails. Then debrief the process, not the person.",
+     "source_hint": "Eisenhower Presidential Library, the 'In Case of Failure' message (1944)",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' fill='none'><path d='M80 50 L250 40 L262 230 L92 242 Z' fill='#e9dcc3'/><path d='M110 90 L230 84 M112 120 L232 114 M114 150 L234 144 M116 180 L190 176'/><circle cx='225' cy='205' r='12' fill='#b5442e'/><path d='M300 60 L320 55 L350 190 L335 235 L318 192 Z' fill='#9c6b3f'/><path d='M335 235 L333 250'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "reuters-carrier-pigeons-1850",
+     "category": "History's Surprises",
+     "hook": "A news empire began with pigeons carrying stock prices",
+     "story": [
+      "In 1850, the telegraph line between Aachen and Brussels had a gap.",
+      "Paul Julius Reuter, a young entrepreneur, filled it with carrier pigeons carrying market prices.",
+      "The birds were reportedly faster than the post train, so his clients got numbers first.",
+      "When the telegraph link was finished in 1851, he moved to London and kept going.",
+      "The company still carries his name."
+     ],
+     "lesson": "Speed of information is a product. Whoever gets the number first can sell it.",
+     "use_it": "Be the first to spot a new launch, a licence change or a market shift in Dubai, then send it to developers and brokers as a short note. Fast, useful news earns meetings.",
+     "source_hint": "Graham Storey, Reuters' Century (1951); Donald Read, The Power of News (1992)",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' fill='none'><path d='M170 105 Q120 40 90 50 Q125 85 150 125 Z' fill='#c49a6c'/><path d='M148 110 L100 125 L150 128 Z' fill='#9c6b3f'/><ellipse cx='200' cy='110' rx='55' ry='30' fill='#d8c39d'/><circle cx='265' cy='92' r='17' fill='#d8c39d'/><path d='M280 92 L300 98 L280 102' fill='#b5442e'/><circle cx='268' cy='88' r='2' fill='#3b2a1a'/><rect x='185' y='138' width='36' height='10' fill='#e9dcc3'/><path d='M40 275 H380'/><rect x='95' y='195' width='18' height='25' fill='#3b2a1a'/><path d='M104 190 q-10 -12 4 -22 q-8 -12 8 -20'/><rect x='80' y='220' width='140' height='34' fill='#6b4a2b'/><rect x='200' y='200' width='50' height='54' fill='#9c6b3f'/><rect x='215' y='208' width='20' height='16' fill='#e9dcc3'/><circle cx='110' cy='260' r='12' fill='#d8c39d'/><circle cx='170' cy='260' r='12' fill='#d8c39d'/><circle cx='230' cy='260' r='12' fill='#d8c39d'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "creatine-issn-2017",
+     "category": "Science & Fitness",
+     "hook": "The most-studied lifting supplement is plain old creatine",
+     "story": [
+      "Creatine is made in your body and found in meat and fish. Athletes began taking supplements in the 1990s.",
+      "Decades of trials followed, mostly on lifters and athletes.",
+      "In 2017, the International Society of Sports Nutrition reviewed them in a position stand.",
+      "Its verdict: creatine monohydrate is effective for high-intensity work and lean mass, and safe for healthy people at normal doses.",
+      "A common dose is about 3 to 5 grams a day. Taking it daily matters more than timing."
+     ],
+     "lesson": "For push, pull and legs, consistency with creatine beats clever timing.",
+     "use_it": "If you add it, take roughly 3 to 5 grams every day, including rest days, so heavy sets across push, pull and leg days have a better chance of an extra rep. Check with your doctor first if you have kidney concerns.",
+     "source_hint": "Kreider et al., 'International Society of Sports Nutrition position stand: safety and efficacy of creatine supplementation in exercise, sport, and medicine', JISSN (2017)",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' fill='none'><path d='M30 252 H370'/><rect x='95' y='208' width='90' height='14' fill='#9c6b3f'/><rect x='70' y='180' width='25' height='70' rx='5' fill='#6b4a2b'/><rect x='185' y='180' width='25' height='70' rx='5' fill='#6b4a2b'/><rect x='50' y='195' width='20' height='40' rx='4' fill='#9c6b3f'/><rect x='210' y='195' width='20' height='40' rx='4' fill='#9c6b3f'/><rect x='250' y='130' width='100' height='120' rx='8' fill='#d8c39d'/><rect x='244' y='110' width='112' height='28' rx='6' fill='#6b4a2b'/><rect x='262' y='165' width='76' height='50' fill='#e9dcc3'/><circle cx='300' cy='190' r='14' fill='#b5442e'/><path d='M300 100 L335 60'/><path d='M335 60 q18 -4 20 12 q-14 10 -28 -2 z' fill='#c49a6c'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "grant-ambivert-advantage-2013",
+     "category": "Sales & Negotiation",
+     "hook": "The best salespeople were neither pushy nor shy",
+     "story": [
+      "We picture top sales reps as loud extroverts. Adam Grant tested that.",
+      "In 2013, he measured personality in 340 call-centre sales reps, then tracked their revenue per hour.",
+      "Extroverts did not win. Extroverts and introverts earned roughly the same.",
+      "The top earners were ambiverts, people in the middle who balance talking and listening.",
+      "Likely reason: they push enough to close but listen enough to read the buyer."
+     ],
+     "lesson": "Selling rewards balance: ask and listen like an introvert, then ask for the close like an extrovert.",
+     "use_it": "When hiring BDMs, do not screen only for loud and charming. Look for people who ask good questions, listen, and then still ask for the meeting or the signature.",
+     "source_hint": "Adam Grant, 'Rethinking the Extraverted Sales Ideal: The Ambivert Advantage', Psychological Science (2013)",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' fill='none'><path d='M200 90 V250 M150 250 H250'/><path d='M90 90 H310'/><path d='M90 90 L55 170 M90 90 L125 170 M310 90 L275 170 M310 90 L345 170'/><path d='M45 170 H135 q-5 28 -45 28 q-40 0 -45 -28 z' fill='#d8c39d'/><path d='M255 170 H345 q-5 28 -45 28 q-40 0 -45 -28 z' fill='#d8c39d'/><ellipse cx='90' cy='135' rx='30' ry='20' fill='#e9dcc3'/><path d='M300 118 q-22 -4 -22 18 q0 14 12 14 q10 0 10 -12 q10 -4 0 -20' fill='#e9dcc3'/><circle cx='200' cy='90' r='10' fill='#b5442e'/></g></svg>"
+     }
+    }
+   ]
+  },
   {
    "date": "2026-12-09",
    "cards": [
