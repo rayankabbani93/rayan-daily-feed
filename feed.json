@@ -1,6 +1,368 @@
 {
- "generated": "2026-12-10T02:01:38+00:00",
+ "generated": "2026-12-11T01:56:50+00:00",
  "days": [
+  {
+   "date": "2026-12-11",
+   "cards": [
+    {
+     "topic_key": "hanoi-rat-bounty-1902",
+     "category": "Mental Models",
+     "hook": "A rat bounty in Hanoi bred more rats",
+     "story": [
+      "In 1902, French colonial Hanoi had a rat problem, and its new sewers gave the rats a highway.",
+      "Officials paid a bounty for every rat tail handed in.",
+      "Soon people showed up with tails while healthy rats still ran around. Hunters reportedly cut the tails and let the rats go.",
+      "Historian Michael Vann also documents rat farming to collect the reward.",
+      "The city eventually dropped the scheme."
+     ],
+     "lesson": "People chase the reward you pay for, not the result you wanted.",
+     "use_it": "When designing BDM bonuses, ask how someone could hit the number without helping Invespy. Pay on active developer subscriptions, not on meetings booked or demos given.",
+     "source_hint": "Michael G. Vann, 'Of Rats, Rice, and Race' (2003)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M20 255 H380'/><ellipse cx='200' cy='205' rx='85' ry='42' fill='#c49a6c'/><path d='M270 190 L340 212 L270 232 Z' fill='#c49a6c'/><circle cx='340' cy='212' r='5' fill='#3b2a1a'/><circle cx='298' cy='203' r='4' fill='#3b2a1a'/><path d='M225 168 Q235 135 255 170 Z' fill='#d8c39d'/><path d='M122 205 L108 212'/><path d='M140 245 V255 M180 245 V255 M230 245 V255 M255 240 V255'/><path d='M30 240 Q55 225 80 242 Q95 250 70 252' stroke='#b5442e' stroke-width='4'/><circle cx='320' cy='95' r='32' fill='#d8c39d'/><circle cx='320' cy='95' r='18'/><path d='M262 120 L200 150' stroke-dasharray='2 8'/></svg>"
+     }
+    },
+    {
+     "topic_key": "dunning-kruger-1999",
+     "category": "Mental Models",
+     "hook": "The least skilled rated themselves above average",
+     "story": [
+      "In 1999, psychologists Justin Kruger and David Dunning tested Cornell students on humor, grammar and logic.",
+      "Then they asked each student to guess how they ranked.",
+      "The lowest scorers, the bottom quarter, rated themselves well above where they actually landed.",
+      "Top scorers did the opposite and slightly underrated themselves.",
+      "Critics say part of the pattern is statistical noise, so treat it as a tendency, not a law."
+     ],
+     "lesson": "Skill helps you judge skill. Without it, confidence tells you little.",
+     "use_it": "In BDM interviews, ask candidates to walk through one real deal they won and one they lost in detail instead of trusting a confident pitch. Seek outside feedback on your own blind spots in any new market.",
+     "source_hint": "Kruger and Dunning, 'Unskilled and Unaware of It', Journal of Personality and Social Psychology (1999)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M10 270 H390'/><path d='M60 270 L180 70 L240 150 L290 100 L390 270 Z' fill='#d8c39d'/><path d='M165 100 L180 70 L195 100 Q180 90 165 100 Z' fill='#e9dcc3'/><path d='M20 270 Q70 215 120 270 Z' fill='#9c6b3f'/><circle cx='70' cy='180' r='10' fill='#e9dcc3'/><path d='M70 190 V222 M70 198 L48 180 M70 198 L92 180 M70 222 L58 242 M70 222 L82 242'/><path d='M102 245 V190 L130 200 L102 210 Z' fill='#b5442e'/></svg>"
+     }
+    },
+    {
+     "topic_key": "snow-shovel-fairness-1986",
+     "category": "Economics",
+     "hook": "A snow shovel price hike felt unfair to most people",
+     "story": [
+      "In the 1980s, economists Daniel Kahneman, Jack Knetsch and Richard Thaler phoned people in Canadian cities with a puzzle.",
+      "A hardware store raises the price of snow shovels the morning after a big snowstorm. Fair or unfair?",
+      "Roughly four in five called it unfair, even though textbook supply and demand says prices should rise.",
+      "Their point: firms that ignore fairness risk angry customers who remember it."
+     ],
+     "lesson": "A price can be economically right and still feel wrong, and buyers punish it.",
+     "use_it": "When raising Invespy subscription rates or ending a promotion for developers, give notice and explain why instead of surprising them. How fair the change feels often matters as much as the number.",
+     "source_hint": "Kahneman, Knetsch and Thaler, 'Fairness as a Constraint on Profit Seeking', American Economic Review (1986)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M90 40 L190 160'/><path d='M78 30 Q90 22 100 34' /><path d='M190 160 L235 190 L205 240 Q170 225 160 195 Z' fill='#c49a6c'/><path d='M20 265 Q80 220 140 265 Q200 230 260 265 Q320 235 380 265 Z' fill='#e9dcc3'/><path d='M290 70 L350 70 L370 95 L350 120 L290 120 Z' fill='#e9dcc3'/><circle cx='357' cy='95' r='4' fill='#3b2a1a'/><path d='M315 108 V82 M303 94 L315 82 L327 94' stroke='#b5442e' stroke-width='4'/></svg>"
+     }
+    },
+    {
+     "topic_key": "guth-ultimatum-game-1982",
+     "category": "Sales & Negotiation",
+     "hook": "People rejected free money to punish a lowball offer",
+     "story": [
+      "In 1982, German economists Werner Guth, Rolf Schmittberger and Bernd Schwarze ran a simple game.",
+      "One player splits a sum of money. The other can accept, or reject so that both get nothing.",
+      "Pure logic says take any offer above zero.",
+      "Instead, stingy offers were often rejected, and proposers usually offered far more than the minimum.",
+      "The pattern has repeated in many countries, though the usual split varies by culture."
+     ],
+     "lesson": "Counterparties weigh fairness, not just gain. A lowball can kill the deal.",
+     "use_it": "When negotiating with a developer or agency, a very aggressive ask can trigger a no even if the terms favor them. Anchor high, but give a reason so the offer reads as fair.",
+     "source_hint": "Guth, Schmittberger and Schwarze, 'An Experimental Analysis of Ultimatum Bargaining', Journal of Economic Behavior and Organization (1982)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='140' cy='160' r='80' fill='#d8c39d'/><path d='M140 160 L220 160 M140 160 L197 103'/><path d='M290 140 L350 125 Q362 150 348 180 Z' fill='#c49a6c'/><path d='M280 115 L370 195 M370 115 L280 195' stroke='#b5442e' stroke-width='4'/></svg>"
+     }
+    },
+    {
+     "topic_key": "labor-illusion-buell-norton-2011",
+     "category": "Persuasion & Behavior",
+     "hook": "Showing the work made a slow search feel better",
+     "story": [
+      "In 2011, Ryan Buell and Michael Norton of Harvard Business School tested a travel search website.",
+      "One version simply made users wait, then showed results.",
+      "The other showed the site working: a progress bar and notes like 'searching airline sites'.",
+      "Users valued the busy version more, even when it took longer.",
+      "The researchers called it the labor illusion."
+     ],
+     "lesson": "People value effort they can see, so make your work visible.",
+     "use_it": "After a call with a developer, send a short note showing what you checked: comparable launches, agent demand, channel fit. In proposals, show the work behind the recommendation, not only the result.",
+     "source_hint": "Buell and Norton, 'The Labor Illusion: How Operational Transparency Increases Perceived Value', Management Science (2011)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='70' y='40' width='260' height='170' rx='10' fill='#e9dcc3'/><path d='M40 232 H360 L340 210 H60 Z' fill='#c49a6c'/><circle cx='200' cy='108' r='24' fill='#d8c39d'/><circle cx='200' cy='108' r='8'/><path d='M200 76 V66 M200 140 V150 M168 108 H158 M232 108 H242 M177 85 L170 78 M223 85 L230 78 M177 131 L170 138 M223 131 L230 138'/><rect x='100' y='168' width='200' height='18' rx='9'/><rect x='100' y='168' width='130' height='18' rx='9' fill='#b5442e'/></svg>"
+     }
+    },
+    {
+     "topic_key": "marlboro-woman-to-man",
+     "category": "Business History",
+     "hook": "Marlboro began as a cigarette for women",
+     "story": [
+      "Philip Morris launched Marlboro in 1924 and aimed it at women, with the slogan 'Mild as May'.",
+      "For decades it stayed a small niche brand.",
+      "In the mid 1950s, as health scares pushed smokers toward filters, the brand was reworked with Chicago ad man Leo Burnett.",
+      "Out went the soft image. In came cowboys and rugged men, the Marlboro Man.",
+      "Same product category, new positioning, and Marlboro grew into one of the world's biggest brands."
+     ],
+     "lesson": "A new story for a new audience can transform a business without a new product.",
+     "use_it": "If an Invespy package stalls with one type of developer, test a different audience or message before changing the offer. The same product can land very differently with a new segment.",
+     "source_hint": "Richard Kluger, 'Ashes to Ashes' (1996)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='290' cy='120' r='55' fill='#d8c39d'/><path d='M0 250 L60 200 L130 200 L160 250 Z' fill='#c49a6c'/><path d='M10 250 H390'/><rect x='190' y='218' width='20' height='32' fill='#9c6b3f'/><path d='M150 195 Q150 130 175 125 Q200 140 225 125 Q250 130 250 195 Z' fill='#9c6b3f'/><path d='M100 190 Q125 215 200 218 Q275 215 300 190 Q260 200 200 200 Q140 200 100 190 Z' fill='#6b4a2b'/><path d='M152 180 Q200 192 248 180' stroke='#b5442e' stroke-width='5'/></svg>"
+     }
+    },
+    {
+     "topic_key": "strata-title-nsw-1961",
+     "category": "Real Estate & Dubai",
+     "hook": "Sydney wrote the law that lets you own one flat",
+     "story": [
+      "Before 1961, flats in Sydney were often owned through company shares, which made lending and resale clumsy.",
+      "New South Wales passed the Conveyancing (Strata Titles) Act in 1961, widely credited as the first law of its kind.",
+      "It let each owner hold title to their own unit, while sharing stairs, lifts and roof through a body corporate.",
+      "The idea spread, and condominium and strata laws in many countries followed the same logic."
+     ],
+     "lesson": "A clear legal way to own part of a building unlocked the apartment market.",
+     "use_it": "Buyers and agencies trust what the law protects clearly. In pitches to developers and agencies, lead with legal clarity and registration, because it widens the pool of buyers who feel safe.",
+     "source_hint": "NSW Conveyancing (Strata Titles) Act 1961; NSW Land Registry Services history of strata",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M60 262 H390'/><rect x='100' y='30' width='200' height='232' fill='#e9dcc3'/><path d='M100 87 H300 M100 144 H300 M100 201 H300 M166 30 V262 M233 30 V262'/><rect x='166' y='87' width='67' height='57' fill='#c49a6c'/><rect x='233' y='201' width='67' height='61' fill='#d8c39d'/><circle cx='345' cy='150' r='16' fill='#b5442e'/><path d='M345 166 V235 M345 212 H358 M345 226 H355'/></svg>"
+     }
+    },
+    {
+     "topic_key": "norway-oil-fund-1996",
+     "category": "Money & Investing",
+     "hook": "Norway saves its oil money and spends a sliver",
+     "story": [
+      "Norway struck oil in the North Sea in 1969.",
+      "Rather than spend the boom, it passed a law in 1990 to create an oil fund. The first money went in in 1996.",
+      "The fund invests abroad in stocks, bonds and property, which also shields the home economy from oil swings.",
+      "A fiscal rule lets the government use only the expected return, roughly 3 percent a year.",
+      "It is now one of the largest sovereign wealth funds in the world."
+     ],
+     "lesson": "Spend the return, not the principal. Rules beat willpower during a boom.",
+     "use_it": "Treat big commission months as windfalls. Set a rule to move a fixed share into investments before your lifestyle adjusts, so a quiet Dubai quarter does not hurt.",
+     "source_hint": "Norges Bank Investment Management (nbim.no), history of the fund; Norwegian Ministry of Finance fiscal rule",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M70 250 L110 80 L150 250'/><path d='M82 200 H138 M92 150 H128 M110 80 V50'/><rect x='40' y='250' width='140' height='12' fill='#9c6b3f'/><path d='M10 285 Q40 270 70 285 T130 285 T190 285' /><rect x='240' y='235' width='100' height='22' rx='11' fill='#c49a6c'/><rect x='240' y='213' width='100' height='22' rx='11' fill='#d8c39d'/><rect x='240' y='191' width='100' height='22' rx='11' fill='#c49a6c'/><rect x='240' y='169' width='100' height='22' rx='11' fill='#d8c39d'/><ellipse cx='290' cy='150' rx='40' ry='12' fill='#b5442e'/></svg>"
+     }
+    },
+    {
+     "topic_key": "safelite-piece-rate-lazear",
+     "category": "Leadership & Hiring",
+     "hook": "Paying per windshield lifted output by 44 percent",
+     "story": [
+      "In the mid 1990s, Safelite Glass, a US windshield installer, moved workers from hourly pay to piece rate pay.",
+      "Economist Edward Lazear studied the change using the company's own data.",
+      "Output per worker rose about 44 percent.",
+      "Part came from people working harder. Part came from the firm keeping and attracting more productive installers.",
+      "Measured quality did not drop."
+     ],
+     "lesson": "Pay design changes who works for you, not only how hard they work.",
+     "use_it": "Build BDM pay with a clear commission on closed subscriptions so top performers want to stay and weak fits sort themselves out. Add a quality measure such as retention so volume is not the only goal.",
+     "source_hint": "Edward Lazear, 'Performance Pay and Productivity', American Economic Review (2000)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M20 250 H380'/><path d='M60 200 Q60 170 90 165 L130 125 Q140 115 160 115 H240 Q260 115 270 125 L310 165 Q340 170 340 200 V222 H60 Z' fill='#c49a6c'/><path d='M105 165 L138 132 H195 V165 Z' fill='#e9dcc3'/><path d='M205 132 H245 L282 165 H205 Z' fill='#e9dcc3'/><path d='M150 140 L170 155 L160 165 L182 160' stroke='#b5442e' stroke-width='4'/><circle cx='110' cy='222' r='26' fill='#6b4a2b'/><circle cx='110' cy='222' r='10' fill='#d8c39d'/><circle cx='290' cy='222' r='26' fill='#6b4a2b'/><circle cx='290' cy='222' r='10' fill='#d8c39d'/><circle cx='330' cy='60' r='24' fill='#d8c39d'/><circle cx='280' cy='45' r='18' fill='#e9dcc3'/><circle cx='330' cy='60' r='12'/></svg>"
+     }
+    },
+    {
+     "topic_key": "tanganyika-laughter-epidemic-1962",
+     "category": "History's Surprises",
+     "hook": "A laughing fit in 1962 closed schools in Tanganyika",
+     "story": [
+      "On 30 January 1962, at a girls' boarding school in Kashasha, in what was then Tanganyika, a few pupils started laughing.",
+      "It would not stop. It spread through the school, and the school was eventually closed.",
+      "Pupils went home and the laughing spread to nearby villages, affecting many people.",
+      "Some outbreaks lasted weeks, and other schools closed too. Doctors found no physical cause.",
+      "Physicians A. M. Rankin and P. J. Philip described it as mass psychogenic illness, stress spreading through a group."
+     ],
+     "lesson": "Moods and behaviors spread through groups faster than facts do.",
+     "use_it": "Watch the mood of your BDM team: one frustrated voice can spread through a team. Address it early and one on one, and celebrate wins publicly so the good mood spreads too.",
+     "source_hint": "A. M. Rankin and P. J. Philip, 'An Epidemic of Laughing in the Bukoba District of Tanganyika', Central African Journal of Medicine (1963)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M10 270 H390'/><path d='M30 270 V160 L110 110 L190 160 V270 Z' fill='#d8c39d'/><rect x='95' y='215' width='30' height='55' fill='#9c6b3f'/><circle cx='265' cy='100' r='34' fill='#e9dcc3'/><path d='M250 92 Q256 84 262 92 M272 92 Q278 84 284 92'/><path d='M245 108 Q265 140 285 108 Z' fill='#b5442e'/><circle cx='340' cy='180' r='30' fill='#e9dcc3'/><path d='M326 172 Q331 165 336 172 M345 172 Q350 165 355 172'/><path d='M326 188 Q340 212 354 188 Z' fill='#b5442e'/><circle cx='255' cy='230' r='26' fill='#e9dcc3'/><path d='M243 224 Q248 217 253 224 M260 224 Q265 217 270 224'/><path d='M241 238 Q255 258 269 238 Z' fill='#b5442e'/></svg>"
+     }
+    },
+    {
+     "topic_key": "heller-anticommons-moscow",
+     "category": "Economics",
+     "hook": "Moscow's shops sat empty while kiosks lined the street",
+     "story": [
+      "Early 1990s, Moscow: after communism, storefronts stood empty while flimsy street kiosks sold goods outside.",
+      "Law professor Michael Heller noticed the pattern and asked why nobody rented the shops.",
+      "Rights to each space were split among many bodies, and each one held a veto over its use.",
+      "With too many people able to say no, nobody could say yes, so valuable space sat idle.",
+      "Heller named it the tragedy of the anticommons in a 1998 paper."
+     ],
+     "lesson": "Too many veto holders can freeze a valuable asset as surely as having no owner at all.",
+     "use_it": "Before pitching a developer, map who can say no: sales head, finance, legal, founder. Win each veto holder early, or the deal sits idle like those shops.",
+     "source_hint": "Michael Heller, 'The Tragedy of the Anticommons', Harvard Law Review (1998)",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' fill='none'><rect x='60' y='90' width='200' height='150' fill='#d8c39d'/><rect x='50' y='70' width='220' height='25' fill='#9c6b3f'/><rect x='85' y='130' width='70' height='110' fill='#6b4a2b'/><rect x='180' y='120' width='60' height='55' fill='#e9dcc3'/><path d='M30 240H380'/><rect x='290' y='190' width='70' height='50' fill='#c49a6c'/><path d='M280 190L325 160L370 190Z' fill='#e9dcc3'/><rect x='300' y='205' width='50' height='15' fill='#e9dcc3'/><rect x='96' y='150' width='22' height='18' fill='#b5442e'/><path d='M100 150V144a7 7 0 0 1 14 0V150'/><rect x='122' y='180' width='22' height='18' fill='#b5442e'/><path d='M126 180V174a7 7 0 0 1 14 0V180'/><rect x='96' y='210' width='22' height='18' fill='#b5442e'/><path d='M100 210V204a7 7 0 0 1 14 0V210'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "louisiana-purchase-1803",
+     "category": "Sales & Negotiation",
+     "hook": "Envoys sent to buy one port city doubled the nation",
+     "story": [
+      "In 1803, President Jefferson sent James Monroe to Paris to help buy New Orleans and nearby land.",
+      "Napoleon, short of money and losing Haiti, had just decided France could not hold its American territory.",
+      "His minister Talleyrand startled US envoy Robert Livingston by asking what America would pay for all of Louisiana.",
+      "The price was roughly 15 million dollars for about 828,000 square miles, nearly doubling the country.",
+      "The envoys went beyond their instructions and signed anyway."
+     ],
+     "lesson": "Learn what the other side needs to get rid of. Their problem can become your bigger deal.",
+     "use_it": "Ask a developer why now. A launch deadline or unsold stock may let you land a bigger package than the one you came to discuss, so keep your first scope flexible.",
+     "source_hint": "Monticello (Thomas Jefferson Foundation) and the US State Department Office of the Historian on the Louisiana Purchase",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' fill='none'><path d='M60 70Q40 70 40 90V220Q40 240 60 240H340Q360 240 360 220V90Q360 70 340 70Z' fill='#e9dcc3'/><path d='M240 100L330 110L320 190L250 200Z' fill='#d8c39d'/><path d='M120 90C170 120 100 150 160 180S220 210 200 235' stroke-width='5'/><rect x='170' y='205' width='24' height='20' fill='#b5442e'/><path d='M166 205L182 191L198 205Z' fill='#9c6b3f'/><path d='M270 150Q255 180 270 205H320Q335 180 320 150Z' fill='#c49a6c'/><path d='M270 150H320'/><circle cx='295' cy='180' r='10' fill='#e9dcc3'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "gong-talk-listen-ratio",
+     "category": "Sales & Negotiation",
+     "hook": "The best sales calls had the buyer doing most of the talking",
+     "story": [
+      "Gong, a sales analytics company, analysed recordings of tens of thousands of real sales calls.",
+      "It reported that top performers spoke for roughly 43 percent of the call, leaving about 57 percent to the buyer.",
+      "The logic is simple: every minute the buyer talks is a minute you learn what they will actually pay for.",
+      "This is vendor analysis of observed calls, not a controlled experiment, so treat it as a hint, not a law."
+     ],
+     "lesson": "Talk less than you want to. The buyer's own words are your best sales material.",
+     "use_it": "Review one recorded call per BDM and measure talk share. Coach them to ask one more question before pitching the Invespy package.",
+     "source_hint": "Gong Labs, analysis of recorded sales calls on talk-to-listen ratio (vendor research)",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' fill='none'><path d='M30 110H150V170H90L65 200V170H30Z' fill='#b5442e'/><path d='M50 130H130M50 148H110'/><path d='M170 50H370V190H250L215 235V190H170Z' fill='#e9dcc3'/><path d='M190 82H350M190 108H340M190 134H350M190 160H310'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "but-you-are-free-guegen",
+     "category": "Persuasion & Behavior",
+     "hook": "Telling people they were free to refuse made them agree more",
+     "story": [
+      "In 2000, French psychologists Nicolas Guéguen and Alexandre Pascual approached strangers on the street.",
+      "They asked for a little money to take the bus, sometimes adding a sentence saying the person was free to accept or refuse.",
+      "Without that sentence, roughly one in ten agreed. With it, nearly half did.",
+      "A later meta-analysis of dozens of studies found the technique roughly doubled compliance.",
+      "Protecting a person's sense of choice lowers their urge to push back."
+     ],
+     "lesson": "People say yes more readily when the choice is clearly theirs.",
+     "use_it": "End proposals to developers and agencies with a real option, such as telling them to say straight if it does not fit. Pressure makes buyers resist, autonomy makes them lean in.",
+     "source_hint": "Guéguen and Pascual (2000), Current Research in Social Psychology; Carpenter (2013) meta-analysis",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' fill='none'><rect x='145' y='90' width='26' height='100' rx='13' fill='#d8c39d'/><rect x='178' y='75' width='26' height='115' rx='13' fill='#d8c39d'/><rect x='211' y='80' width='26' height='110' rx='13' fill='#d8c39d'/><rect x='244' y='95' width='26' height='95' rx='13' fill='#d8c39d'/><rect x='95' y='170' width='26' height='70' rx='13' transform='rotate(-40 108 205)' fill='#d8c39d'/><rect x='140' y='160' width='130' height='95' rx='25' fill='#d8c39d'/><circle cx='200' cy='38' r='22' fill='#c49a6c'/><circle cx='200' cy='38' r='12' fill='#e9dcc3'/><path d='M310 120Q335 95 360 120M315 150Q340 125 365 150' stroke='#b5442e'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "de-beers-diamond-is-forever-1947",
+     "category": "Business History",
+     "hook": "One ad line turned diamond engagement rings into a custom",
+     "story": [
+      "In the 1930s, the Depression hit diamond demand, and De Beers had plenty of stones to sell.",
+      "In 1938 it hired the US ad agency N.W. Ayer to make diamonds feel essential to an engagement.",
+      "In 1947, copywriter Frances Gerety wrote the line 'A diamond is forever.'",
+      "Over the following decades, diamond engagement rings went from a minority custom to the expected norm in the US.",
+      "In 1999, Advertising Age named it the slogan of the century."
+     ],
+     "lesson": "Sell the meaning, and your product becomes the only way to say it.",
+     "use_it": "Do not pitch Invespy as a feature list. Give developers and agencies one line about what it means for their business, like certainty or reach, and repeat it everywhere.",
+     "source_hint": "Edward Jay Epstein, 'Have You Ever Tried to Sell a Diamond?', The Atlantic (1982); Advertising Age (1999)",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' fill='none'><path d='M130 110H270L310 160L200 265L90 160Z' fill='#e9dcc3'/><path d='M90 160H310M130 110L160 160L200 265L240 160L270 110M160 160L200 110L240 160'/><path d='M200 40V75M160 55L178 85M240 55L222 85' stroke='#b5442e'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "dubai-creek-dredging-1960",
+     "category": "Real Estate & Dubai",
+     "hook": "Dubai deepened a silting creek before it had a skyline",
+     "story": [
+      "Dubai's early trade ran through its Creek, a natural inlet that kept silting up.",
+      "Around 1960, Sheikh Rashid bin Saeed Al Maktoum had the Creek dredged so larger ships could enter.",
+      "The works were paid for with a loan, widely reported to have come from Kuwait.",
+      "Easier access drew merchants, and the trade and population that followed created demand for homes and offices.",
+      "Property followed commerce, not the other way round."
+     ],
+     "lesson": "Property value follows the economy that fills it, so look at what brings people in.",
+     "use_it": "When briefing agencies on a developer's launch, lead with what brings residents and businesses to the area. Demand drivers sell better than finishes.",
+     "source_hint": "Jim Krane, City of Gold: Dubai and the Dream of Capitalism (2009)",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' fill='none'><path d='M0 290Q80 265 160 285T400 275V300H0Z' fill='#c49a6c'/><path d='M80 200H320L290 245H115Z' fill='#9c6b3f'/><path d='M200 200V60'/><path d='M200 70L300 190H200Z' fill='#e9dcc3'/><path d='M195 95L120 190H195Z' fill='#d8c39d'/><path d='M200 60L228 70L200 80Z' fill='#b5442e'/><path d='M20 262Q50 247 80 262T140 262T200 262T260 262T320 262T380 262'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "tversky-kahneman-lost-ticket-1981",
+     "category": "Money & Investing",
+     "hook": "Losing a ticket and losing cash felt different, but cost the same",
+     "story": [
+      "In 1981, Amos Tversky and Daniel Kahneman asked people to imagine going to a 10 dollar theatre show.",
+      "One group had lost a 10 dollar bill on the way. The other had lost the 10 dollar ticket itself.",
+      "Roughly nine in ten of the cash group still bought a ticket. Under half of the ticket group bought a replacement.",
+      "The loss was identical. People had filed the ticket under a theatre budget that felt already spent.",
+      "Richard Thaler later named this habit mental accounting."
+     ],
+     "lesson": "Money is money, but your brain keeps separate jars, and the jars bend your decisions.",
+     "use_it": "Judge each investment on its own future, not on which jar it came from. When a developer says that budget is spent, ask which jar your offer could come from.",
+     "source_hint": "Tversky and Kahneman, 'The Framing of Decisions and the Psychology of Choice', Science (1981)",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' fill='none'><rect x='40' y='90' width='180' height='95' rx='8' fill='#d8c39d'/><circle cx='40' cy='137' r='12' fill='#e9dcc3'/><circle cx='220' cy='137' r='12' fill='#e9dcc3'/><path d='M160 98V178' stroke-dasharray='6 8'/><path d='M90 90L105 125L88 145L108 185' stroke='#b5442e'/><rect x='235' y='170' width='135' height='75' rx='6' fill='#c49a6c'/><circle cx='302' cy='207' r='22' fill='#e9dcc3'/><path d='M250 185H265M340 230H355'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "marshmallow-challenge-wujec",
+     "category": "Leadership & Hiring",
+     "hook": "Kindergartners beat business graduates at building a tower",
+     "story": [
+      "Teams get 20 sticks of spaghetti, tape, string and one marshmallow. The goal: the tallest tower with the marshmallow on top.",
+      "Designer Peter Skillman created the exercise, and Tom Wujec popularised it and gathered results from many groups.",
+      "Kindergartners tended to outperform recent business school graduates.",
+      "Children start building at once and keep testing. Adults plan, then place the marshmallow last, and the tower often collapses.",
+      "Teams that built and tested repeatedly did better."
+     ],
+     "lesson": "Quick cycles of testing beat a perfect plan, because the marshmallow always changes things.",
+     "use_it": "With new BDMs, run small weekly experiments on outreach, message and meeting asks instead of one big plan. Review results fast and keep what works.",
+     "source_hint": "Tom Wujec, 'Build a tower, build a team', TED (2010); Peter Skillman's design exercise",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' fill='none'><path d='M60 250H340'/><path d='M140 250L200 100L260 250M165 205H235M180 165H220M155 250L200 140L245 250'/><rect x='178' y='62' width='44' height='38' rx='12' fill='#e9dcc3'/><circle cx='305' cy='225' r='22' fill='#b5442e'/><circle cx='305' cy='225' r='8' fill='#e9dcc3'/><path d='M70 235L130 225M75 245L140 238'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "emperor-norton-san-francisco",
+     "category": "History's Surprises",
+     "hook": "A bankrupt man declared himself emperor and the city went along",
+     "story": [
+      "Joshua Norton arrived in San Francisco in 1849 and later lost his fortune in a failed rice deal.",
+      "In 1859 he sent newspapers a notice declaring himself Norton I, Emperor of the United States.",
+      "San Francisco played along: restaurants fed him, theatres kept seats for him, and many businesses accepted his own printed notes.",
+      "When police arrested him in 1867, public outrage was so strong that the police chief released him with an apology.",
+      "When he died in 1880, reportedly thousands joined his funeral procession."
+     ],
+     "lesson": "Confidence, consistency and a good story can earn real status, even without real power.",
+     "use_it": "Show up the same way every time with developers: same message, same cadence, same standard. Reputation grows from behaviour people get used to.",
+     "source_hint": "William Drury, Norton I, Emperor of the United States (1986); Society of California Pioneers",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' fill='none'><path d='M60 190Q200 60 340 190Q200 150 60 190Z' fill='#6b4a2b'/><path d='M200 105C190 60 230 40 260 50C250 70 240 90 210 110Z' fill='#b5442e'/><circle cx='200' cy='140' r='9' fill='#c49a6c'/><rect x='110' y='215' width='180' height='65' rx='6' fill='#e9dcc3'/><circle cx='200' cy='248' r='18' fill='#d8c39d'/><path d='M125 230H150M250 265H275'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "refalo-reps-in-reserve-2023",
+     "category": "Science & Fitness",
+     "hook": "Stopping short of failure built muscle about as well",
+     "story": [
+      "Many lifters believe every set must end in failure, the point where you cannot finish another rep.",
+      "Refalo and colleagues trained resistance-trained people for 8 weeks, some to failure and some stopping short with reps in reserve.",
+      "Muscle growth was similar in both groups, within the limits of a small study.",
+      "A 2024 meta-analysis by Robinson and colleagues found little evidence that training right to failure adds much extra growth.",
+      "Failure does cost more fatigue and recovery, which can limit how much good work you do next."
+     ],
+     "lesson": "Leave a rep or two in the tank on most sets, and spend the saved energy on more quality sets.",
+     "use_it": "On push, pull and legs days, stop most sets about one to three reps shy of failure. Save true failure for safe movements like machine isolation at the end, so leg day does not wreck your week.",
+     "source_hint": "Refalo et al., Journal of Sports Sciences (2023); Robinson et al., Sports Medicine (2024) meta-analysis",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' fill='none'><path d='M30 160H370'/><rect x='85' y='100' width='22' height='120' rx='6' fill='#6b4a2b'/><rect x='110' y='115' width='18' height='90' rx='6' fill='#9c6b3f'/><rect x='293' y='100' width='22' height='120' rx='6' fill='#6b4a2b'/><rect x='272' y='115' width='18' height='90' rx='6' fill='#9c6b3f'/><path d='M40 245H360'/><path d='M165 50V90M195 50V90M225 50V90' stroke='#b5442e' stroke-width='5'/><path d='M255 50V90' stroke-dasharray='4 8'/></g></svg>"
+     }
+    }
+   ]
+  },
   {
    "date": "2026-12-10",
    "cards": [
