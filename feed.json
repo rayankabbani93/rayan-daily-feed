@@ -1,6 +1,372 @@
 {
- "generated": "2026-12-11T01:56:50+00:00",
+ "generated": "2026-12-12T01:56:59+00:00",
  "days": [
+  {
+   "date": "2026-12-12",
+   "cards": [
+    {
+     "topic_key": "availability-heuristic-letter-k-1973",
+     "category": "Mental Models",
+     "hook": "Most people guess wrong about where the letter K appears",
+     "story": [
+      "In 1973 Amos Tversky and Daniel Kahneman asked people if K shows up more often as a word's first letter or its third.",
+      "Most said first. In English text, K is actually more common in third place. The same goes for L, N, R and V.",
+      "Words that start with K are simply easier to recall, and the mind treats easy to recall as common.",
+      "That shortcut is the availability heuristic: we judge how often something happens by how easily examples come to mind.",
+      "It is why a dramatic plane crash feels riskier than a routine drive."
+     ],
+     "lesson": "What is vivid and memorable feels common, even when it is not.",
+     "use_it": "Your last big win or loss bends how you read your pipeline. Check the CRM numbers before deciding which developer type or channel works, and ask BDMs to report from data, not from the deal they remember best.",
+     "source_hint": "Tversky and Kahneman, 'Availability: A heuristic for judging frequency and probability', Cognitive Psychology (1973)",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M80 70 L108 70 L108 140 L160 70 L195 70 L138 148 L200 230 L165 230 L108 155 L108 230 L80 230 Z' fill='#b5442e'/><rect x='240' y='140' width='36' height='36' fill='#e9dcc3'/><rect x='284' y='140' width='36' height='36' fill='#e9dcc3'/><rect x='328' y='140' width='36' height='36' fill='#d8c39d'/><circle cx='346' cy='158' r='30'/><path d='M367 180 L388 204' stroke-width='4'/><path d='M225 100 Q250 80 275 100' /><circle cx='215' cy='112' r='4' fill='#3b2a1a'/><circle cx='205' cy='125' r='3' fill='#3b2a1a'/></svg>"
+     }
+    },
+    {
+     "topic_key": "russell-inductive-chicken-1912",
+     "category": "Mental Models",
+     "hook": "A well-fed chicken had every reason to trust the farmer",
+     "story": [
+      "In 1912 the philosopher Bertrand Russell used a chicken to explain the problem of induction.",
+      "Every morning the farmer brings food, and every morning the chicken grows more sure he is a friend.",
+      "Then one day the same farmer wrings its neck. The pattern was real, right up until it was not.",
+      "Russell made the point in The Problems of Philosophy. Nassim Taleb later retold it with a turkey before Thanksgiving.",
+      "A long run of calm tells you what has happened, not what cannot happen."
+     ],
+     "lesson": "A long streak of good news is not proof that the risk has gone.",
+     "use_it": "A developer or agency that paid on time for years can still hit trouble, so keep watching early cash signals. In your own investing, do not read a long calm stretch in a market as safety.",
+     "source_hint": "Bertrand Russell, The Problems of Philosophy (1912); Nassim Taleb, The Black Swan (2007)",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M30 255 L370 255'/><path d='M240 185 Q285 160 275 205 Q262 195 240 205 Z' fill='#c49a6c'/><ellipse cx='185' cy='195' rx='62' ry='45' fill='#e9dcc3'/><path d='M165 195 Q190 170 215 200 Q190 220 165 195 Z' fill='#d8c39d'/><circle cx='128' cy='140' r='22' fill='#e9dcc3'/><path d='M122 120 Q128 105 136 118 Q144 106 148 122' fill='#b5442e'/><path d='M108 138 L88 146 L108 152 Z' fill='#c49a6c'/><circle cx='122' cy='136' r='2' fill='#3b2a1a'/><path d='M170 238 L170 255 M200 238 L200 255 M160 255 L180 255 M190 255 L210 255'/><path d='M260 235 L340 235 Q335 255 300 255 Q265 255 260 235 Z' fill='#9c6b3f'/><circle cx='280' cy='229' r='3' fill='#d8c39d'/><circle cx='300' cy='226' r='3' fill='#d8c39d'/><circle cx='320' cy='229' r='3' fill='#d8c39d'/><path d='M40 40 L40 80 M55 40 L55 80 M70 40 L70 80 M85 40 L85 80 M30 62 L98 56 M120 40 L120 80 M135 40 L135 80 M150 40 L150 80'/><path d='M330 40 L365 110'/><path d='M318 48 L348 30 L352 62 Z' fill='#b5442e'/></svg>"
+     }
+    },
+    {
+     "topic_key": "radford-pow-camp-cigarettes",
+     "category": "Economics",
+     "hook": "Prisoners of war invented a currency out of cigarettes",
+     "story": [
+      "R. A. Radford was held in German prisoner of war camps in World War II and wrote up what he saw in 1945.",
+      "Red Cross parcels gave everyone similar supplies, but tastes differed, so prisoners began swapping.",
+      "Soon prices were quoted in cigarettes, which were uniform, portable and easy to divide.",
+      "Even non-smokers took them, because they knew the next person would too.",
+      "When supplies ran short, prices fell, a small deflation inside a barbed wire fence."
+     ],
+     "lesson": "Money appears wherever people need to trade, and shared trust makes it work.",
+     "use_it": "Brokers and developers already count in leads, viewings and sold units. Pitch Invespy in that currency, not in feature lists, and train BDMs to translate every benefit into a unit the buyer already tracks.",
+     "source_hint": "R. A. Radford, 'The Economic Organisation of a P.O.W. Camp', Economica (1945)",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M20 205 L380 205'/><path d='M50 100 L50 205 M150 100 L150 205 M250 100 L250 205 M350 100 L350 205'/><path d='M50 120 L350 120 M50 150 L350 150 M50 180 L350 180'/><path d='M96 112 L108 128 M108 112 L96 128 M196 142 L208 158 M208 142 L196 158 M296 112 L308 128 M308 112 L296 128'/><rect x='90' y='225' width='200' height='18' fill='#e9dcc3'/><rect x='90' y='225' width='40' height='18' fill='#c49a6c'/><circle cx='296' cy='234' r='8' fill='#b5442e'/><rect x='120' y='255' width='200' height='18' fill='#e9dcc3'/><rect x='120' y='255' width='40' height='18' fill='#c49a6c'/><circle cx='326' cy='264' r='8' fill='#b5442e'/></svg>"
+     }
+    },
+    {
+     "topic_key": "dixon-jolt-effect-no-decision",
+     "category": "Sales & Negotiation",
+     "hook": "Most stalled deals die from indecision, not from a rival",
+     "story": [
+      "Matthew Dixon and Ted McKenna studied roughly 2.5 million sales conversations for their 2022 book The Jolt Effect.",
+      "They found that roughly 40 to 60 percent of qualified deals ended in no decision, not in a loss to a competitor.",
+      "Buyers were not saying no. They were afraid of choosing wrong.",
+      "The strongest reps did not push harder. They spotted the indecision and gave a clear recommendation.",
+      "Their punchline: fear of messing up often beats fear of missing out."
+     ],
+     "lesson": "Your real competitor is often the buyer's fear of choosing wrong.",
+     "use_it": "When a developer or agency goes quiet after a good meeting, name the worry and recommend one specific package and next step. Teach BDMs to lead with a clear recommendation, not a menu of options.",
+     "source_hint": "Matthew Dixon and Ted McKenna, The Jolt Effect (2022)",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M70 50 L330 50 L225 150 L175 150 Z' fill='#d8c39d'/><circle cx='130' cy='75' r='9' fill='#e9dcc3'/><circle cx='180' cy='75' r='9' fill='#e9dcc3'/><circle cx='230' cy='75' r='9' fill='#e9dcc3'/><circle cx='280' cy='75' r='9' fill='#e9dcc3'/><circle cx='160' cy='105' r='9' fill='#e9dcc3'/><circle cx='200' cy='105' r='9' fill='#e9dcc3'/><circle cx='240' cy='105' r='9' fill='#e9dcc3'/><circle cx='200' cy='130' r='8' fill='#e9dcc3'/><path d='M200 150 L200 170'/><circle cx='200' cy='178' r='6' fill='#c49a6c'/><rect x='168' y='195' width='24' height='70' fill='#b5442e'/><rect x='208' y='195' width='24' height='70' fill='#b5442e'/></svg>"
+     }
+    },
+    {
+     "topic_key": "lepper-overjustification-1973",
+     "category": "Persuasion & Behavior",
+     "hook": "A gold ribbon made kids stop enjoying their drawing",
+     "story": [
+      "In 1973 Mark Lepper, David Greene and Richard Nisbett watched nursery school children who loved drawing with markers.",
+      "Some were promised a Good Player award for drawing. Others got no promise and no award.",
+      "Weeks later, in free play, the children who had expected the award drew roughly half as much as the others.",
+      "The prize had turned play into work done for a reward.",
+      "Psychologists call this the overjustification effect."
+     ],
+     "lesson": "A reward can quietly replace the reason someone was doing the work.",
+     "use_it": "Commission drives Invespy sales, so pair it with craft goals such as learning the market, quality conversations and helping partners win. Praise the process too, or BDMs will chase only the number.",
+     "source_hint": "Lepper, Greene and Nisbett, 'Undermining children's intrinsic interest with extrinsic reward', Journal of Personality and Social Psychology (1973)",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M30 270 L370 270'/><path d='M50 70 L220 60 L230 210 L60 220 Z' fill='#e9dcc3'/><circle cx='140' cy='125' r='24' fill='#c49a6c'/><path d='M140 85 L140 72 M104 125 L90 125 M176 125 L190 125 M115 100 L106 91 M165 100 L174 91'/><path d='M75 190 Q110 175 145 190 Q180 175 215 190'/><path d='M200 230 L280 150 L300 170 L220 250 Z' fill='#9c6b3f'/><path d='M200 230 L220 250 L190 258 Z' fill='#3b2a1a'/><path d='M315 108 L305 158 L330 142 L350 160 L350 108 Z' fill='#b5442e'/><circle cx='330' cy='80' r='32' fill='#b5442e'/><circle cx='330' cy='80' r='16' fill='#e9dcc3'/></svg>"
+     }
+    },
+    {
+     "topic_key": "honda-supercub-america-1959",
+     "category": "Business History",
+     "hook": "Honda came to America to sell big bikes and sold small ones",
+     "story": [
+      "In 1959 Honda staff arrived in Los Angeles planning to sell larger motorcycles to American riders.",
+      "In Richard Pascale's famous account, the big bikes struggled and sales stayed poor.",
+      "Meanwhile the staff rode little Super Cubs around town on errands, and strangers kept asking where to buy one.",
+      "Honda leaned in, and the Super Cub opened a new market of casual riders.",
+      "Honda's executives later disputed parts of this version, so read it as a lesson, not gospel."
+     ],
+     "lesson": "Watch what customers actually do with your product, not just what the plan says.",
+     "use_it": "Listen for how developers and agencies really use Invespy, then lean into the unplanned uses that pull people in. Ask BDMs to log the surprising reasons partners say yes.",
+     "source_hint": "Richard Pascale, 'Perspectives on Strategy: The Real Story Behind Honda's Success', California Management Review (1984); critique by Henry Mintzberg",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M30 252 L370 252'/><rect x='65' y='122' width='60' height='42' fill='#c49a6c'/><path d='M65 143 L125 143'/><circle cx='115' cy='217' r='35' fill='#d8c39d'/><circle cx='115' cy='217' r='8' fill='#6b4a2b'/><circle cx='285' cy='217' r='35' fill='#d8c39d'/><circle cx='285' cy='217' r='8' fill='#6b4a2b'/><path d='M115 217 L170 192 L240 192'/><path d='M240 192 L262 122'/><path d='M262 122 L285 217'/><path d='M248 114 L282 114' stroke-width='4'/><circle cx='286' cy='122' r='9' fill='#b5442e'/><path d='M130 174 Q170 157 215 174 L210 187 L135 190 Z' fill='#6b4a2b'/><path d='M85 205 Q115 172 150 197'/></svg>"
+     }
+    },
+    {
+     "topic_key": "dubai-property-rights-types-law-7-2006",
+     "category": "Real Estate & Dubai",
+     "hook": "Dubai law lets you hold property in more than one way",
+     "story": [
+      "Dubai's Law No. 7 of 2006 on real property registration set out the main forms of property rights.",
+      "Freehold is full ownership with no end date, available in areas designated for foreign ownership.",
+      "Usufruct is the right to use and benefit from a property for a fixed period, generally up to 99 years.",
+      "Musataha is a right to build on and use land for a set term, generally up to 50 years, and it can be renewed.",
+      "Always check the current text of the law and the Dubai Land Department record for the right actually being sold."
+     ],
+     "lesson": "In property, the type of right you hold matters as much as the address.",
+     "use_it": "Ask developers which rights each offer carries, so Invespy materials and BDM conversations describe tenure correctly. Clear wording protects agencies and buyers, and it builds trust.",
+     "source_hint": "Dubai Law No. 7 of 2006 Concerning Real Property Registration; Dubai Land Department (dubailand.gov.ae)",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M20 255 L380 255'/><rect x='50' y='60' width='110' height='195' fill='#d8c39d'/><rect x='65' y='80' width='22' height='24' fill='#e9dcc3' stroke-width='2'/><rect x='95' y='80' width='22' height='24' fill='#e9dcc3' stroke-width='2'/><rect x='125' y='80' width='22' height='24' fill='#e9dcc3' stroke-width='2'/><rect x='65' y='120' width='22' height='24' fill='#e9dcc3' stroke-width='2'/><rect x='95' y='120' width='22' height='24' fill='#e9dcc3' stroke-width='2'/><rect x='125' y='120' width='22' height='24' fill='#e9dcc3' stroke-width='2'/><rect x='65' y='160' width='22' height='24' fill='#e9dcc3' stroke-width='2'/><rect x='95' y='160' width='22' height='24' fill='#e9dcc3' stroke-width='2'/><rect x='125' y='160' width='22' height='24' fill='#e9dcc3' stroke-width='2'/><rect x='95' y='205' width='26' height='50' fill='#9c6b3f'/><circle cx='230' cy='95' r='16' fill='#c49a6c'/><path d='M246 95 L340 95 M320 95 L320 112 M334 95 L334 108'/><circle cx='230' cy='160' r='16' fill='#9c6b3f'/><path d='M246 160 L340 160 M320 160 L320 177 M334 160 L334 173'/><circle cx='230' cy='225' r='16' fill='#b5442e'/><path d='M246 225 L340 225 M320 225 L320 242 M334 225 L334 238'/></svg>"
+     }
+    },
+    {
+     "topic_key": "triumph-of-the-optimists-2002",
+     "category": "Money & Investing",
+     "hook": "A century of data crowned stocks in every country studied",
+     "story": [
+      "In 2002 Elroy Dimson, Paul Marsh and Mike Staunton published Triumph of the Optimists.",
+      "They tracked returns on stocks, bonds and cash in 16 countries from 1900 to 2000.",
+      "Over the long run, stocks beat bonds and cash in every one of those countries.",
+      "That held through two world wars, hyperinflation and depressions, though the ride was brutal.",
+      "The authors also warned that the future may pay less generously than the past."
+     ],
+     "lesson": "Long-run returns reward staying power, but the past is not a promise.",
+     "use_it": "Use it when you talk to agency owners and brokers about reinvesting commissions steadily instead of chasing the next hot launch. For your own money, automate regular buying and ignore the headlines.",
+     "source_hint": "Elroy Dimson, Paul Marsh and Mike Staunton, Triumph of the Optimists (Princeton University Press, 2002)",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M50 250 L50 240 L100 215 L130 228 L180 172 L210 188 L240 130 L270 150 L320 80 L350 62 L350 250 Z' fill='#e9dcc3' stroke='none'/><path d='M50 40 L50 250 L360 250'/><path d='M50 240 L100 215 L130 228 L180 172 L210 188 L240 130 L270 150 L320 80 L350 62' stroke-width='4'/><circle cx='130' cy='228' r='6' fill='#b5442e'/><circle cx='210' cy='188' r='6' fill='#b5442e'/><circle cx='270' cy='150' r='6' fill='#b5442e'/><path d='M350 62 L350 40'/><path d='M350 48 Q334 46 330 32 Q346 32 350 48 Z' fill='#9c6b3f'/><path d='M350 42 Q364 40 368 26 Q352 26 350 42 Z' fill='#9c6b3f'/></svg>"
+     }
+    },
+    {
+     "topic_key": "lincoln-team-of-rivals-1861",
+     "category": "Leadership & Hiring",
+     "hook": "Lincoln hired the men who ran against him",
+     "story": [
+      "In 1860 Abraham Lincoln won the Republican nomination over three prominent rivals: William Seward, Salmon Chase and Edward Bates.",
+      "After winning the presidency he gave all three major cabinet jobs.",
+      "In April 1861 Seward sent a memo suggesting Lincoln hand him control of policy. Lincoln calmly said he would make the decisions himself.",
+      "Chase kept eyeing the presidency, yet Lincoln kept the group focused on the war.",
+      "Historian Doris Kearns Goodwin told the story in Team of Rivals (2005)."
+     ],
+     "lesson": "Hire for strength, not comfort, then point the ego fights at the goal.",
+     "use_it": "When hiring BDMs, do not only pick people who agree with you. Add a strong, opinionated seller, give clear ownership and set one shared target so competition helps the team.",
+     "source_hint": "Doris Kearns Goodwin, Team of Rivals: The Political Genius of Abraham Lincoln (2005)",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M155 135 L160 50 Q200 40 240 50 L245 135 Z' fill='#6b4a2b'/><ellipse cx='200' cy='50' rx='40' ry='8' fill='#3b2a1a'/><path d='M158 110 L242 110 L243 126 L157 126 Z' fill='#b5442e'/><ellipse cx='200' cy='138' rx='72' ry='14' fill='#6b4a2b'/><circle cx='135' cy='200' r='12' fill='#e9dcc3'/><circle cx='200' cy='196' r='12' fill='#e9dcc3'/><circle cx='265' cy='200' r='12' fill='#e9dcc3'/><path d='M118 228 Q135 208 152 228 M183 224 Q200 204 217 224 M248 228 Q265 208 282 228'/><ellipse cx='200' cy='238' rx='88' ry='22' fill='#c49a6c'/><path d='M200 260 L200 285 M170 285 L230 285'/></svg>"
+     }
+    },
+    {
+     "topic_key": "roman-empire-auction-193",
+     "category": "History's Surprises",
+     "hook": "In 193 AD the Roman throne was sold at auction",
+     "story": [
+      "In March 193 AD the Praetorian Guard murdered Emperor Pertinax after only about three months in power.",
+      "Then, according to the historian Cassius Dio, the guards put the throne up for sale.",
+      "Didius Julianus, a rich senator, won the bidding, reportedly promising each soldier roughly 25,000 sesterces.",
+      "He reigned about two months. Septimius Severus marched on Rome and the Senate turned against him.",
+      "Julianus was executed in June 193. The winner of the auction lost everything."
+     ],
+     "lesson": "Winning a bidding war means little if you cannot survive what you promised.",
+     "use_it": "When a developer or agency pushes you to match a rival's giveaway, count what you can deliver after the promise is made. Coach BDMs never to promise terms Invespy cannot sustain.",
+     "source_hint": "Cassius Dio, Roman History, Book 74; Historia Augusta, Life of Didius Julianus",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='140' cy='130' r='65' stroke-width='4'/><ellipse cx='205' cy='130' rx='9' ry='5' fill='#9c6b3f'/><ellipse cx='186' cy='176' rx='9' ry='5' fill='#9c6b3f'/><ellipse cx='140' cy='195' rx='9' ry='5' fill='#9c6b3f'/><ellipse cx='94' cy='176' rx='9' ry='5' fill='#9c6b3f'/><ellipse cx='75' cy='130' rx='9' ry='5' fill='#9c6b3f'/><ellipse cx='94' cy='84' rx='9' ry='5' fill='#9c6b3f'/><ellipse cx='140' cy='65' rx='9' ry='5' fill='#9c6b3f'/><ellipse cx='186' cy='84' rx='9' ry='5' fill='#9c6b3f'/><circle cx='140' cy='130' r='30' fill='#c49a6c'/><circle cx='140' cy='130' r='20'/><rect x='260' y='222' width='70' height='28' fill='#c49a6c'/><path d='M260 236 Q295 248 330 236 M260 250 Q295 262 330 250'/><ellipse cx='295' cy='222' rx='35' ry='9' fill='#d8c39d'/><circle cx='300' cy='170' r='18' fill='#b5442e'/><circle cx='300' cy='170' r='9'/><path d='M20 270 L380 270'/></svg>"
+     }
+    },
+    {
+     "topic_key": "sf-rent-control-expansion-1994",
+     "category": "Economics",
+     "hook": "Rent control helped tenants and still pushed rents up",
+     "story": [
+      "In 1994, San Francisco voters extended rent control to small apartment buildings built before 1980.",
+      "Years later, Stanford economists used property records to see what owners did next.",
+      "Covered tenants gained. They were more likely to stay in their homes.",
+      "But owners of covered buildings cut their rental supply by roughly 15 percent, mostly by converting to condos or redeveloping.",
+      "The researchers estimated that the shrinking supply pushed citywide rents up by roughly 5 percent."
+     ],
+     "lesson": "A rule can protect the people it covers and still hurt the market around them.",
+     "use_it": "Before backing any rule, incentive or deal term, map the second-round reaction: how will each side change behavior? Use it when explaining market regulation to investors and agencies.",
+     "source_hint": "Diamond, McQuade and Qian, 'The Effects of Rent Control Expansion on Tenants, Landlords, and Inequality', American Economic Review (2019)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' fill='none'><path d='M60 250H360'/><path d='M110 250V90h140v160z' fill='#d8c39d'/><path d='M100 90l80-40 80 40z' fill='#9c6b3f'/><rect x='130' y='110' width='30' height='30' fill='#e9dcc3'/><rect x='200' y='110' width='30' height='30' fill='#e9dcc3'/><rect x='130' y='170' width='30' height='30' fill='#e9dcc3'/><rect x='200' y='170' width='30' height='30' fill='#e9dcc3'/><rect x='170' y='205' width='30' height='45' fill='#6b4a2b'/><path d='M250 190q15 12 32 0'/><path d='M292 170v-15a16 16 0 0 1 32 0v15'/><rect x='282' y='170' width='52' height='42' rx='6' fill='#b5442e'/><circle cx='308' cy='188' r='5' fill='#3b2a1a'/><path d='M308 190v10'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "wheeler-one-egg-or-two",
+     "category": "Sales & Negotiation",
+     "hook": "A sales trainer turned 'want an egg?' into 'one egg or two?'",
+     "story": [
+      "Elmer Wheeler was an American sales trainer in the 1930s who tested sales lines on real customers.",
+      "His big idea: stop asking yes or no questions that invite a no.",
+      "A soda fountain clerk asking 'Want an egg in your milk?' heard a lot of refusals.",
+      "Wheeler's version was 'One egg or two?' The choice assumes the sale and only asks for the detail.",
+      "He claimed sales rose sharply. Those figures were his own, but the principle is sound.",
+      "His best known slogan: 'Don't sell the steak, sell the sizzle.'"
+     ],
+     "lesson": "Ask which, not whether. A choice between two yeses beats a yes or no.",
+     "use_it": "Swap 'Would you like a call this week?' for 'Does Tuesday at 11 or Wednesday at 3 suit you for the demo?' Train your BDMs to offer two real time slots in every outreach message.",
+     "source_hint": "Elmer Wheeler, Tested Sentences That Sell (1937)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' fill='none'><ellipse cx='190' cy='205' rx='115' ry='32' fill='#6b4a2b'/><path d='M300 198l70-14' stroke-width='10'/><path d='M120 195c0-32 40-48 80-42s72 20 56 46-72 26-112 16c-14-4-24-10-24-20z' fill='#9c6b3f'/><path d='M150 190c20-12 42-6 58 0'/><path d='M215 205c15 0 28-6 34-14'/><path d='M140 135c-10-15 10-25 0-42' stroke='#b5442e'/><path d='M190 128c-10-15 10-25 0-46' stroke='#b5442e'/><path d='M240 135c-10-15 10-25 0-42' stroke='#b5442e'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "cortes-burned-ships-schelling",
+     "category": "Sales & Negotiation",
+     "hook": "Did Cortés really burn his ships? Negotiators love the story",
+     "story": [
+      "In 1519 Hernán Cortés landed on the Mexican coast with roughly 500 men to face a vast empire.",
+      "Legend says he burned his ships so no one could retreat.",
+      "Historians say he more likely ran them aground and stripped them, so the story is partly legend.",
+      "Either way, it became the classic picture of burning your bridges.",
+      "In 1960 Thomas Schelling argued that removing your own options can make your position stronger."
+     ],
+     "lesson": "Cutting off your own exit can make your promise or limit believable.",
+     "use_it": "Set a firm discount floor for your BDMs and say so in the room: 'I am not able to go below that.' A limit you visibly cannot cross is harder to push against than one you could bend.",
+     "source_hint": "Thomas Schelling, The Strategy of Conflict (1960); Bernal Díaz del Castillo, The True History of the Conquest of New Spain",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' fill='none'><path d='M80 200h240l-30 40H110z' fill='#9c6b3f'/><path d='M200 200V55'/><path d='M200 70c50 10 70 50 60 100h-60z' fill='#e9dcc3'/><path d='M200 80c-40 10-60 40-50 90h50z' fill='#d8c39d'/><path d='M110 200c-6-25 16-30 10-56 20 15 26 35 15 56z' fill='#b5442e'/><path d='M270 200c-6-22 14-28 8-50 18 13 22 32 12 50z' fill='#b5442e'/><path d='M30 258q20-12 40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "cialdini-petrified-forest-signs",
+     "category": "Persuasion & Behavior",
+     "hook": "A sign warning about thieves made more visitors steal",
+     "story": [
+      "Petrified Forest National Park in Arizona has long lost wood to visitors who take pieces home.",
+      "Robert Cialdini and colleagues tested signs on marked pieces of wood along the park paths.",
+      "One sign said many past visitors had taken wood. It was meant to scare people into behaving.",
+      "Theft with that sign was roughly 8 percent of marked pieces.",
+      "A sign that simply asked visitors not to remove wood saw theft under 2 percent."
+     ],
+     "lesson": "Saying 'everyone does it' about a bad behavior can make that behavior feel normal.",
+     "use_it": "Don't tell your BDMs or prospects that 'most agencies never reply.' Describe the behavior you want and, where it is true, show that peers already do it.",
+     "source_hint": "Cialdini et al., 'Managing Social Norms for Persuasive Impact', Social Influence (2006)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' fill='none'><path d='M60 270H360'/><path d='M120 270V120'/><rect x='60' y='60' width='130' height='64' fill='#e9dcc3'/><path d='M78 82h94M78 100h60'/><circle cx='170' cy='100' r='10' fill='#b5442e'/><path d='M150 235h110v32H150z' fill='#c49a6c'/><ellipse cx='150' cy='251' rx='9' ry='16' fill='#d8c39d'/><ellipse cx='150' cy='251' rx='4' ry='8'/><circle cx='305' cy='125' r='13' fill='#e9dcc3'/><path d='M305 138v58M305 152l-22 28M305 152l22 22M305 196l-16 44M305 196l20 44'/><path d='M322 166l14-6 8 10-12 8z' fill='#b5442e'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "gillette-razor-blades-myth",
+     "category": "Business History",
+     "hook": "Gillette's famous 'free razor' strategy is mostly a myth",
+     "story": [
+      "King Camp Gillette's safety razor went on sale in 1903 and blades soon followed.",
+      "The popular tale says he gave handles away to profit from blades.",
+      "In fact the first razors were sold at roughly five dollars, a big sum then, with blades extra.",
+      "Cheaper razors came later, including price cuts when its patents ran out.",
+      "Law professor Randall Picker traced how the 'razors and blades' idea grew into a neat legend."
+     ],
+     "lesson": "The famous business model may have been a later fix, not the original plan.",
+     "use_it": "Before copying a famous playbook, check how the company really got there. Test which entry offer actually converts developers and agencies before building packages around a story.",
+     "source_hint": "Randall Picker, 'The Razors-and-Blades Myth(s)', University of Chicago Law Review (2011)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' fill='none'><path d='M40 260H370'/><rect x='180' y='135' width='26' height='125' rx='9' fill='#9c6b3f'/><path d='M135 105h116v30H135z' fill='#d8c39d'/><path d='M148 120h90'/><path d='M60 205h56v55H60z' fill='#e9dcc3'/><path d='M60 222h56v12H60z' fill='#b5442e'/><ellipse cx='310' cy='250' rx='38' ry='10' fill='#c49a6c'/><ellipse cx='310' cy='236' rx='38' ry='10' fill='#c49a6c'/><ellipse cx='310' cy='222' rx='38' ry='10' fill='#d8c39d'/><path d='M272 222v28M348 222v28'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "jebel-ali-free-zone-1985",
+     "category": "Real Estate & Dubai",
+     "hook": "A 1985 free zone let foreigners own companies outright",
+     "story": [
+      "Jebel Ali Port opened in 1979, in empty desert south-west of Dubai.",
+      "In 1985 Dubai created the Jebel Ali Free Zone beside it.",
+      "Foreign firms could own 100 percent of a company there, at a time when onshore rules usually required a local partner.",
+      "Companies arrived, and each one brought staff who needed homes, shops and offices nearby.",
+      "Today the zone hosts thousands of businesses, and that employment base underpins demand for nearby property."
+     ],
+     "lesson": "Rules that attract businesses create demand for the property around them.",
+     "use_it": "When pitching developers or investors, point to employer clusters and ownership rule changes as demand drivers. Ask agencies which free zones their buyers' employers sit in.",
+     "source_hint": "Jafza official history (jafza.ae); DP World, Jebel Ali Port history",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' fill='none'><path d='M70 230h260l-30 35H100z' fill='#6b4a2b'/><rect x='110' y='200' width='40' height='30' fill='#c49a6c'/><rect x='150' y='200' width='40' height='30' fill='#b5442e'/><rect x='190' y='200' width='40' height='30' fill='#d8c39d'/><rect x='130' y='170' width='40' height='30' fill='#9c6b3f'/><rect x='170' y='170' width='40' height='30' fill='#c49a6c'/><path d='M290 265V90M335 265V90M290 90h45M150 90H335M290 140l45 40M335 140l-45 40'/><path d='M180 90V165'/><path d='M30 280q20-10 40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "kendall-random-walk-1953",
+     "category": "Money & Investing",
+     "hook": "A statistician hunted for market cycles and found none",
+     "story": [
+      "In 1953 British statistician Maurice Kendall went looking for regular cycles in prices.",
+      "He analysed 22 series of UK stock and commodity prices.",
+      "He expected to find rhythms he could use to forecast the next move.",
+      "Instead, each change looked almost unrelated to the one before it, like a random walk.",
+      "Economists including Eugene Fama later built the efficient market idea on findings like this."
+     ],
+     "lesson": "If prices wander, forecasting is hard, so costs and discipline matter more.",
+     "use_it": "Don't build a property or portfolio thesis on timing next quarter. Focus on entry price, net yield after costs and how long you can hold.",
+     "source_hint": "Maurice Kendall, 'The Analysis of Economic Time-Series, Part I: Prices', Journal of the Royal Statistical Society (1953)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' fill='none'><path d='M60 40V250H350'/><path d='M70 180l25-40 25 55 25-70 25 60 25-30 25 45 25-80 25 50 25-35 25 30'/><rect x='292' y='50' width='44' height='44' rx='6' fill='#e9dcc3'/><circle cx='305' cy='63' r='3.5' fill='#b5442e'/><circle cx='323' cy='81' r='3.5' fill='#b5442e'/><circle cx='314' cy='72' r='3.5' fill='#b5442e'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "whitehall-job-control-marmot",
+     "category": "Leadership & Hiring",
+     "hook": "Lower-ranked civil servants died earlier than their bosses",
+     "story": [
+      "In 1967 Michael Marmot's colleagues began tracking roughly 18,000 male British civil servants.",
+      "All had stable jobs and access to the same health service.",
+      "Yet lower grades died earlier. Over the first ten years the lowest grade's death rate was roughly three times the top grade's.",
+      "A later study from 1985 found that low control over one's own work was linked to more heart disease.",
+      "Marmot argued that where you sit in the hierarchy, and how much say you have, shapes health."
+     ],
+     "lesson": "Autonomy is not a perk. Low control at work is linked to worse health.",
+     "use_it": "Fix the outcomes for your BDMs but let them choose how to reach them: call order, message style, follow-up rhythm. More control tends to mean more commitment and less burnout.",
+     "source_hint": "Marmot et al., The Lancet (1978); Bosma et al., British Medical Journal (1997), Whitehall II",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' fill='none'><path d='M60 260V220H130V180H200V140H270V100H340V260Z' fill='#d8c39d'/><circle cx='305' cy='72' r='9' fill='#e9dcc3'/><path d='M305 81V98'/><circle cx='165' cy='152' r='9' fill='#e9dcc3'/><path d='M165 161V178'/><circle cx='95' cy='192' r='9' fill='#e9dcc3'/><path d='M95 201V218'/><path d='M95 175C70 160 75 140 90 143C95 144 95 148 95 148C95 148 95 144 100 143C115 140 120 160 95 175Z' fill='#b5442e'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "paris-olympics-1900-unlabelled",
+     "category": "History's Surprises",
+     "hook": "Some 1900 Olympians never knew they had competed in the Olympics",
+     "story": [
+      "The 1900 Paris Games ran from May to October as a sideshow of the World's Fair.",
+      "Events were scattered across months, and many were billed only as contests or exhibitions.",
+      "Winners often received cups or prints, not the medals we now picture.",
+      "Some athletes reportedly never learned they had taken part in the Olympics.",
+      "American golfer Margaret Abbott won her event and is widely said to have died unaware of it."
+     ],
+     "lesson": "An event becomes history when someone names it, and the name can arrive years later.",
+     "use_it": "Give every Invespy Broker Hub event a clear name, a recap and a follow-up, so attendees remember it as an occasion, not just a room they once visited.",
+     "source_hint": "Olympedia (olympedia.org), 1900 Summer Olympics; David Wallechinsky, The Complete Book of the Olympics",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' fill='none'><path d='M40 262H370'/><path d='M200 40l-45 222h90z' fill='#c49a6c'/><path d='M185 100h30M172 160h56M160 215h80'/><path d='M165 262q35-50 70 0'/><circle cx='50' cy='80' r='18' fill='#d8c39d'/><circle cx='90' cy='80' r='18'/><circle cx='130' cy='80' r='18' fill='#d8c39d'/><circle cx='70' cy='104' r='18'/><circle cx='110' cy='104' r='18' fill='#d8c39d'/><path d='M290 252l40-120'/><path d='M330 132l25 6-6 12z' fill='#b5442e'/><circle cx='300' cy='252' r='8' fill='#e9dcc3'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "milo-of-croton-progressive-overload",
+     "category": "Science & Fitness",
+     "hook": "Milo and the calf: the legend behind progressive overload",
+     "story": [
+      "Milo of Croton was a Greek wrestler of the sixth century BC, and ancient sources credit him with several Olympic wins.",
+      "Legend says he carried a newborn calf every day until it grew into a bull.",
+      "It is a legend, but it became the classic picture of adding load a little at a time.",
+      "In 1945 army doctor Thomas DeLorme tested the idea, raising weights as patients' muscles recovered.",
+      "The core principle: the body adapts to the demand placed on it, so the demand has to rise."
+     ],
+     "lesson": "Add a little more each week and the load you can handle keeps rising.",
+     "use_it": "Log your top set on each push, pull and legs day, then aim for one more rep or a small jump next session. Small steady increases beat random heavy days.",
+     "source_hint": "Thomas DeLorme, 'Restoration of muscle power by heavy-resistance exercises', Journal of Bone and Joint Surgery (1945)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' fill='none'><path d='M60 262H380'/><ellipse cx='200' cy='72' rx='48' ry='22' fill='#c49a6c'/><ellipse cx='152' cy='72' rx='16' ry='12' fill='#9c6b3f'/><path d='M180 88l-5 28M225 88l5 28M246 66q16-10 10-26'/><circle cx='200' cy='134' r='16' fill='#e9dcc3'/><path d='M200 150V215M200 165l-38-42M200 165l38-42M200 215l-24 45M200 215l24 45'/><rect x='268' y='225' width='15' height='34' fill='#b5442e'/><rect x='347' y='225' width='15' height='34' fill='#b5442e'/><path d='M283 242h64'/></g></svg>"
+     }
+    }
+   ]
+  },
   {
    "date": "2026-12-11",
    "cards": [
