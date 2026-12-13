@@ -1,6 +1,371 @@
 {
- "generated": "2026-12-12T01:56:59+00:00",
+ "generated": "2026-12-13T01:58:43+00:00",
  "days": [
+  {
+   "date": "2026-12-13",
+   "cards": [
+    {
+     "topic_key": "boyd-ooda-loop",
+     "category": "Mental Models",
+     "hook": "A fighter pilot's decision loop beat faster planes and rivals",
+     "story": [
+      "John Boyd was a US Air Force pilot who studied why the F-86 often beat the MiG-15 in the Korean War.",
+      "On paper the MiG climbed and turned better. The F-86 had a bubble canopy and hydraulic controls that let pilots react quickly.",
+      "Boyd's idea: pilots win by cycling through Observe, Orient, Decide, Act faster than the enemy, not by owning the better machine.",
+      "The key step is Orient. Your experience, culture and assumptions shape what you even notice.",
+      "Boyd wrote little and spread the OODA loop through briefings. Militaries and businesses adopted it anyway."
+     ],
+     "lesson": "Win by cycling through observe, orient, decide, act faster than the other side.",
+     "use_it": "After each developer meeting, ask what you observed, how it changes your read and what the next move is. Shorten the gap between a buyer signal and your follow up, and coach your BDMs to do the same.",
+     "source_hint": "Robert Coram, Boyd: The Fighter Pilot Who Changed the Art of War (2002); John Boyd, Patterns of Conflict (1986)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='200' cy='150' r='105' stroke-dasharray='16 10'/><path d='M200 45 L188 36 M200 45 L188 54 M305 150 L296 138 M305 150 L314 138 M200 255 L212 246 M200 255 L212 264 M95 150 L86 162 M95 150 L104 162' stroke='#b5442e' stroke-width='4'/><path d='M140 150 L125 128 L160 146Z' fill='#c49a6c'/><path d='M130 150 Q200 135 280 150 Q200 165 130 150Z' fill='#9c6b3f'/><path d='M190 148 L165 105 L215 145Z' fill='#c49a6c'/><path d='M190 152 L165 195 L215 155Z' fill='#c49a6c'/><circle cx='235' cy='148' r='6' fill='#e9dcc3'/></svg>"
+     }
+    },
+    {
+     "topic_key": "simon-satisficing-1956",
+     "category": "Mental Models",
+     "hook": "Why a 'good enough' choice can beat the best one",
+     "story": [
+      "In 1956 economist Herbert Simon argued that people never find the perfect option. Time and information are limited.",
+      "So they do something else: they set a bar, then take the first option that clears it.",
+      "He coined a word for it, satisficing, a blend of 'satisfy' and 'suffice'. Simon later won the 1978 Nobel in economics.",
+      "Psychologists later split people into maximizers, who hunt for the best, and satisficers, who stop at good enough.",
+      "In a study of job hunters, maximizers landed starting salaries roughly 20 percent higher, yet felt less satisfied."
+     ],
+     "lesson": "Set the bar before you search, then stop when something clears it.",
+     "use_it": "Write down your must haves before a hire or a deal review, then stop when a candidate or developer clears them. It saves hours of agonising and speeds up decisions for your BDMs too.",
+     "source_hint": "Herbert Simon, 'Rational Choice and the Structure of the Environment', Psychological Review (1956); Iyengar, Wells and Schwartz, Psychological Science (2006)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M30 200 L370 200'/><path d='M60 200 L60 260 M340 200 L340 260'/><circle cx='70' cy='170' r='24' fill='#d8c39d'/><circle cx='130' cy='170' r='24' fill='#c49a6c'/><circle cx='190' cy='170' r='24' fill='#e9dcc3' stroke='#b5442e' stroke-width='4'/><circle cx='250' cy='170' r='24' fill='#9c6b3f'/><circle cx='310' cy='170' r='24' fill='#d8c39d'/><path d='M165 100 L190 125 L240 70' stroke='#b5442e' stroke-width='5'/><path d='M70 146 L72 134 M130 146 L132 134 M190 146 L192 134 M250 146 L252 134 M310 146 L312 134'/></svg>"
+     }
+    },
+    {
+     "topic_key": "card-krueger-minimum-wage-1994",
+     "category": "Economics",
+     "hook": "Textbooks said higher wages cost jobs. Two economists checked.",
+     "story": [
+      "In April 1992 New Jersey raised its minimum wage from $4.25 to $5.05 an hour.",
+      "Neighbouring Pennsylvania did not. Economists David Card and Alan Krueger saw a natural experiment.",
+      "They surveyed fast food restaurants in both states before and after the change.",
+      "Basic theory predicted New Jersey would lose jobs. Their 1994 paper found no drop compared with Pennsylvania.",
+      "The result is still debated, but it pushed economics toward testing theories on real data. Card shared a Nobel in 2021."
+     ],
+     "lesson": "A neat theory is only a hypothesis until real data tests it.",
+     "use_it": "Before you accept a rule like 'developers never pay for leads', run a small test with a few accounts. Compare a group that gets the change with one that does not, then decide.",
+     "source_hint": "David Card and Alan Krueger, American Economic Review (1994); Nobel Prize in Economic Sciences 2021",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M90 150 Q90 80 170 80 Q250 80 250 150Z' fill='#c49a6c'/><path d='M140 105 L146 112 M175 98 L181 105 M205 108 L211 115' stroke-width='2'/><path d='M82 152 Q100 168 120 152 T160 152 T200 152 T240 152 T258 152' fill='#d8c39d'/><rect x='80' y='162' width='180' height='26' rx='13' fill='#6b4a2b'/><rect x='90' y='194' width='160' height='30' rx='14' fill='#c49a6c'/><ellipse cx='320' cy='248' rx='36' ry='11' fill='#d8c39d'/><ellipse cx='320' cy='232' rx='36' ry='11' fill='#e9dcc3'/><ellipse cx='320' cy='216' rx='36' ry='11' fill='#d8c39d'/><path d='M320 190 L320 120 M300 140 L320 118 L340 140' stroke='#b5442e' stroke-width='4'/></svg>"
+     }
+    },
+    {
+     "topic_key": "roth-deadline-effect-1988",
+     "category": "Sales & Negotiation",
+     "hook": "Deals tend to close in the final seconds before a deadline",
+     "story": [
+      "In 1988 economists Alvin Roth, Keith Murnighan and Françoise Schoumaker ran bargaining experiments with a hard time limit.",
+      "Pairs negotiated over splitting a pot of money, and if the clock ran out with no deal, both got little.",
+      "A large share of agreements landed in the last seconds, after long stretches with almost no movement.",
+      "Later work on online auctions showed the same pattern. On eBay, with a fixed closing time, many bids arrive at the very end.",
+      "Roth and Ockenfels found Amazon auctions, which extend when late bids arrive, drew far fewer last-minute bids."
+     ],
+     "lesson": "Deadlines compress decisions, so expect the real movement near the end.",
+     "use_it": "Do not read a quiet middle as a lost deal. Keep one concession in reserve for the final stretch, and tie any developer offer to a real date such as quarter end, never a fake one.",
+     "source_hint": "Roth, Murnighan and Schoumaker, American Economic Review (1988); Roth and Ockenfels, American Economic Review (2002)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M140 64 L260 64 Q260 120 212 150 Q260 180 260 236 L140 236 Q140 180 188 150 Q140 120 140 64Z' fill='#e9dcc3'/><path d='M150 236 Q150 205 200 195 Q250 205 250 236Z' fill='#c49a6c'/><path d='M175 70 L225 70 Q215 90 200 100 Q185 90 175 70Z' fill='#c49a6c'/><path d='M200 150 L200 195' stroke='#b5442e' stroke-width='4'/><rect x='120' y='48' width='160' height='16' rx='8' fill='#9c6b3f'/><rect x='120' y='236' width='160' height='16' rx='8' fill='#9c6b3f'/></svg>"
+     }
+    },
+    {
+     "topic_key": "thorndike-halo-effect-1920",
+     "category": "Persuasion & Behavior",
+     "hook": "One good trait made officers rate everything else higher",
+     "story": [
+      "Around 1915 psychologist Edward Thorndike asked army officers to rate their soldiers on intelligence, physique, leadership and character.",
+      "The ratings were suspiciously tidy. A soldier rated well on one trait was usually rated well on all of them.",
+      "Real people are rarely that consistent. One strong impression was leaking into every other score.",
+      "Thorndike described this 'halo' in a 1920 paper, and it became known as the halo effect.",
+      "Judges were giving credit for qualities they had never actually observed."
+     ],
+     "lesson": "One strong first impression quietly colours every other judgment.",
+     "use_it": "Score BDM candidates and developers on separate criteria, one at a time, before you discuss them as a whole. And remember buyers apply the halo to you: a sharp first impression lifts everything after it.",
+     "source_hint": "Edward Thorndike, 'A Constant Error in Psychological Ratings', Journal of Applied Psychology (1920)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M110 275 Q110 210 200 210 Q290 210 290 275Z' fill='#9c6b3f'/><path d='M200 210 L188 238 L200 266 L212 238Z' fill='#b5442e'/><circle cx='200' cy='152' r='42' fill='#e9dcc3'/><circle cx='186' cy='148' r='4' fill='#3b2a1a'/><circle cx='214' cy='148' r='4' fill='#3b2a1a'/><path d='M186 168 Q200 180 214 168'/><ellipse cx='200' cy='92' rx='52' ry='13' stroke='#b5442e' stroke-width='5'/><path d='M120 70 L132 82 M280 70 L268 82 M95 110 L112 114 M305 110 L288 114'/></svg>"
+     }
+    },
+    {
+     "topic_key": "kfc-pete-harman-franchise-1952",
+     "category": "Business History",
+     "hook": "Colonel Sanders grew by handing the chicken to partners",
+     "story": [
+      "Harland Sanders began selling fried chicken at a roadside gas station in Corbin, Kentucky, around 1930.",
+      "In 1952 Pete Harman, a restaurant owner in Salt Lake City, became the first Kentucky Fried Chicken franchisee.",
+      "Sanders took a small royalty on each chicken sold, a few cents, while Harman did the local work.",
+      "Sanders then drove around the US, signing restaurant owners to the same kind of deal.",
+      "By 1964, with hundreds of outlets, he sold the company for about 2 million dollars and stayed on as its famous face."
+     ],
+     "lesson": "Scale comes from partners who earn when you earn.",
+     "use_it": "Pitch Invespy to agencies and developers around what they earn, not only what they pay. Structure partner deals so a strong local operator sees a first win fast, then lets the model spread.",
+     "source_hint": "Josh Ozersky, Colonel Sanders and the American Dream (2012)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M120 144 L280 144 L255 272 L145 272Z' fill='#e9dcc3'/><path d='M140 144 L165 144 L175.9 272 L158.8 272Z' fill='#b5442e'/><path d='M185 144 L215 144 L210.3 272 L189.7 272Z' fill='#b5442e'/><path d='M235 144 L260 144 L241.3 272 L224.1 272Z' fill='#b5442e'/><rect x='112' y='128' width='176' height='16' rx='8' fill='#9c6b3f'/><ellipse cx='165' cy='100' rx='28' ry='20' transform='rotate(-35 165 100)' fill='#c49a6c'/><path d='M185 86 L205 68' stroke-width='5'/><circle cx='208' cy='64' r='6' fill='#e9dcc3'/><ellipse cx='245' cy='100' rx='28' ry='20' transform='rotate(35 245 100)' fill='#c49a6c'/><path d='M225 86 L203 66' stroke-width='5'/><circle cx='199' cy='62' r='6' fill='#e9dcc3'/></svg>"
+     }
+    },
+    {
+     "topic_key": "expo-2020-dubai-award-2013",
+     "category": "Real Estate & Dubai",
+     "hook": "Dubai won a World Expo, then waited a year to host it",
+     "story": [
+      "On 27 November 2013 the Bureau International des Expositions chose Dubai to host Expo 2020.",
+      "Dubai beat bids from Yekaterinburg, São Paulo and Izmir, and became the first host in the Middle East, Africa and South Asia region.",
+      "Then COVID arrived and the event was postponed by a year. It still kept the name Expo 2020.",
+      "It ran from 1 October 2021 to 31 March 2022.",
+      "Organisers planned from the start for much of the site to be reused after the event, so the infrastructure outlives the party."
+     ],
+     "lesson": "Mega events matter most for what they leave behind.",
+     "use_it": "When a developer or buyer cites a big event as proof of demand, steer the talk to lasting infrastructure and population trends. Keep timing claims general and sourced, and avoid hype.",
+     "source_hint": "Bureau International des Expositions, Expo 2020 Dubai host selection (2013); Expo 2020 Dubai official records",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='90' y='200' width='220' height='60' fill='#d8c39d'/><path d='M120 200 L120 260 M160 200 L160 260 M200 200 L200 260 M240 200 L240 260 M280 200 L280 260'/><path d='M130 200 Q130 120 200 120 Q270 120 270 200Z' fill='#e9dcc3'/><path d='M200 120 L200 90'/><path d='M200 90 L228 100 L200 110Z' fill='#b5442e'/><circle cx='340' cy='70' r='30' fill='#c49a6c'/><ellipse cx='340' cy='70' rx='12' ry='30'/><path d='M310 70 L370 70'/></svg>"
+     }
+    },
+    {
+     "topic_key": "kirby-coffee-can-portfolio-1984",
+     "category": "Money & Investing",
+     "hook": "A portfolio forgotten in a coffee can beat the experts",
+     "story": [
+      "In 1984 money manager Robert Kirby of Capital Guardian wrote an essay called 'The Coffee Can Portfolio'.",
+      "He told it as a parable: pick good businesses, lock them away like cash in a coffee can, and do not touch them.",
+      "The point was that a few big winners can outweigh many small losers, if you let them run.",
+      "Constant trading adds fees and taxes, and the urge to sell winners early is strong.",
+      "Treat the tale as a teaching story, not an audited record. The patience lesson is the part that matters."
+     ],
+     "lesson": "Choose carefully, then resist the urge to keep fiddling.",
+     "use_it": "For long term holdings, write down your reasons once and review only on a set schedule. The same goes for key accounts: build a steady contact rhythm instead of reacting to every wobble.",
+     "source_hint": "Robert G. Kirby, 'The Coffee Can Portfolio', Journal of Portfolio Management (1984)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='130' y='110' width='140' height='150' rx='8' fill='#c49a6c'/><rect x='130' y='160' width='140' height='50' fill='#e9dcc3'/><path d='M150 198 L175 186 L195 192 L225 174 L250 166' stroke='#b5442e' stroke-width='4'/><ellipse cx='200' cy='110' rx='70' ry='16' fill='#9c6b3f'/><ellipse cx='185' cy='92' rx='22' ry='7' fill='#d8c39d'/><ellipse cx='215' cy='84' rx='22' ry='7' fill='#e9dcc3'/><path d='M290 150 L345 80 M322 80 L345 80 L345 104' stroke='#b5442e' stroke-width='4'/></svg>"
+     }
+    },
+    {
+     "topic_key": "hp-management-by-wandering-around",
+     "category": "Leadership & Hiring",
+     "hook": "The best boss tool at HP was a walk around the floor",
+     "story": [
+      "At Hewlett-Packard, managers made a habit of leaving their desks and walking through labs and offices.",
+      "David Packard described staying close to people and the work as a core part of the HP Way.",
+      "Tom Peters and Robert Waterman popularised the label 'management by wandering around' in In Search of Excellence (1982).",
+      "The point was that problems and ideas often surface in casual chat before they appear in reports.",
+      "It only works if people feel safe talking. A manager who hovers to inspect teaches people to hide things."
+     ],
+     "lesson": "Go and see for yourself, and make it safe to tell you the truth.",
+     "use_it": "Sit in on BDM calls and pipeline chats without scoring them, and ask what is slowing them down. Use what you hear to remove blockers, not to catch mistakes.",
+     "source_hint": "David Packard, The HP Way (1995); Tom Peters and Robert Waterman, In Search of Excellence (1982)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='40' y='195' width='90' height='10' fill='#9c6b3f'/><path d='M55 205 L55 255 M115 205 L115 255'/><rect x='270' y='195' width='90' height='10' fill='#9c6b3f'/><path d='M285 205 L285 255 M345 205 L345 255'/><circle cx='85' cy='160' r='12' fill='#d8c39d'/><path d='M85 172 L85 195'/><circle cx='315' cy='160' r='12' fill='#d8c39d'/><path d='M315 172 L315 195'/><path d='M60 275 Q200 295 350 270' stroke-dasharray='8 8'/><circle cx='210' cy='95' r='16' fill='#e9dcc3'/><path d='M210 111 L206 172 M210 125 L236 150 M210 125 L186 150 M206 172 L226 225 M206 172 L184 225' stroke-width='4'/><path d='M210 114 L206 132' stroke='#b5442e' stroke-width='5'/><path d='M226 225 L240 225 M184 225 L170 225'/></svg>"
+     }
+    },
+    {
+     "topic_key": "strowger-automatic-exchange-1891",
+     "category": "History's Surprises",
+     "hook": "An undertaker invented the automatic phone exchange",
+     "story": [
+      "Almon Strowger ran an undertaking business in Kansas City, Missouri, in the 1880s.",
+      "A famous story says the local operator, tied to a rival, sent his calls to the competition.",
+      "That motive is a legend and hard to verify. What is certain is what he built.",
+      "In 1891 he patented a switch that let callers connect without a human operator.",
+      "The first commercial automatic exchange opened in La Porte, Indiana, in 1892, and the dial telephone grew from it."
+     ],
+     "lesson": "A frustrating bottleneck is often an invention waiting to happen.",
+     "use_it": "Ask your BDMs which step in your sales process leaks leads, such as a slow handoff or a missed follow up. Fix or automate that bottleneck before you add more top of funnel.",
+     "source_hint": "US Patent 447,918 (1891); Robert J. Chapuis, 100 Years of Telephone Switching (1982)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M110 262 L290 262 L270 175 L130 175Z' fill='#6b4a2b'/><path d='M160 175 L160 139 M240 175 L240 139'/><rect x='115' y='125' width='170' height='14' rx='7' fill='#9c6b3f'/><ellipse cx='118' cy='146' rx='16' ry='12' fill='#6b4a2b'/><ellipse cx='282' cy='146' rx='16' ry='12' fill='#6b4a2b'/><circle cx='200' cy='218' r='32' fill='#e9dcc3'/><circle cx='200' cy='218' r='8' fill='#9c6b3f'/><circle cx='220' cy='218' r='4' fill='#d8c39d'/><circle cx='214' cy='232' r='4' fill='#d8c39d'/><circle cx='200' cy='238' r='4' fill='#d8c39d'/><circle cx='186' cy='232' r='4' fill='#d8c39d'/><circle cx='180' cy='218' r='4' fill='#d8c39d'/><circle cx='186' cy='204' r='4' fill='#d8c39d'/><circle cx='200' cy='198' r='4' fill='#d8c39d'/><circle cx='214' cy='204' r='4' fill='#b5442e'/><path d='M290 262 Q330 272 340 232 T350 180'/></svg>"
+     }
+    },
+    {
+     "topic_key": "hayek-tin-prices-1945",
+     "category": "Economics",
+     "hook": "No one needs to know why tin got scarce",
+     "story": [
+      "In 1945 Friedrich Hayek published an essay called The Use of Knowledge in Society.",
+      "His example was tin. Imagine a new use for tin appears, or a tin source is lost somewhere.",
+      "Almost no one who buys tin needs to know which. The price rises, and every buyer saves tin.",
+      "Nobody issued an order. One number carried scattered knowledge to thousands of people.",
+      "Hayek's point: no central planner could collect that much local detail fast enough."
+     ],
+     "lesson": "A price is a message that tells people what to do without telling them why.",
+     "use_it": "When agencies react to a developer's price move or launch timing, read it as a signal about what they know. Ask what the number is telling you before you argue with it.",
+     "source_hint": "Friedrich Hayek, The Use of Knowledge in Society, American Economic Review (1945)",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M30 250 H370'/><path d='M50 250 L68 218 H150 L168 250 Z' fill='#d8c39d'/><path d='M80 218 L95 186 H152 L165 218 Z' fill='#c49a6c'/><path d='M100 186 L110 158 H150 L158 186 Z' fill='#9c6b3f'/><path d='M240 130 H300 L324 156 L300 182 H240 Z' fill='#e9dcc3'/><circle cx='256' cy='156' r='6' fill='#6b4a2b'/><path d='M270 120 V45 M250 68 L270 42 L290 68' stroke='#b5442e' stroke-width='4'/><path d='M200 250 V210 M230 250 V190 M260 250 V170' stroke='#6b4a2b'/></svg>"
+     }
+    },
+    {
+     "topic_key": "thomas-kilmann-five-modes-1974",
+     "category": "Sales & Negotiation",
+     "hook": "Five ways to handle a conflict, and none is best",
+     "story": [
+      "In 1974 Kenneth Thomas and Ralph Kilmann published a tool for conflict styles.",
+      "They plotted two things: how assertive you are, and how cooperative you are.",
+      "That gave five modes: competing, accommodating, avoiding, collaborating and compromising.",
+      "Most people lean on one or two out of habit, whatever the situation.",
+      "Their point was that each mode fits some situations and fails in others."
+     ],
+     "lesson": "Pick your conflict style on purpose, because habit picks a bad one.",
+     "use_it": "Before a tense call with a developer or agency, decide which mode the moment needs. Compete on a non-negotiable term, collaborate on a joint launch, and avoid a fight you cannot win today.",
+     "source_hint": "Thomas and Kilmann, Thomas-Kilmann Conflict Mode Instrument (1974)",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M60 250 V50 M60 250 H360'/><path d='M50 62 L60 46 L70 62 M344 240 L360 250 L344 260'/><circle cx='110' cy='210' r='20' fill='#d8c39d'/><circle cx='110' cy='90' r='20' fill='#c49a6c'/><circle cx='300' cy='90' r='20' fill='#9c6b3f'/><circle cx='300' cy='210' r='20' fill='#e9dcc3'/><circle cx='205' cy='150' r='22' fill='#b5442e'/><path d='M130 195 L185 163 M130 105 L185 137 M280 105 L225 137 M280 195 L225 163' stroke-dasharray='2 8'/></svg>"
+     }
+    },
+    {
+     "topic_key": "ftc-cooling-off-rule-1972",
+     "category": "Sales & Negotiation",
+     "hook": "The US gave door-to-door buyers three days to change their mind",
+     "story": [
+      "Door-to-door selling relied on pressure. A seller in your living room is hard to refuse.",
+      "Regulators heard many complaints from buyers who signed in the moment and regretted it.",
+      "In 1972 the US Federal Trade Commission adopted its Cooling-Off Rule for sales made at home.",
+      "Sellers must give written notice of a right to cancel within three business days.",
+      "The rule does not ban the sale. It just makes the yes reversible."
+     ],
+     "lesson": "When a yes can be undone, it feels safer to give.",
+     "use_it": "Offer buyers a low-risk way out, such as a short pilot or a clear review point. A hesitant agency owner will often commit faster when the exit is visible.",
+     "source_hint": "US Federal Trade Commission, Cooling-Off Rule, 16 CFR Part 429 (adopted 1972)",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M20 262 H380'/><rect x='80' y='50' width='130' height='212' rx='6' fill='#c49a6c'/><rect x='98' y='72' width='94' height='70' rx='4' fill='#9c6b3f'/><rect x='98' y='158' width='94' height='84' rx='4' fill='#9c6b3f'/><circle cx='190' cy='165' r='7' fill='#e9dcc3'/><rect x='250' y='80' width='120' height='110' rx='6' fill='#e9dcc3'/><path d='M250 108 H370'/><rect x='264' y='124' width='26' height='24' fill='#d8c39d'/><rect x='298' y='124' width='26' height='24' fill='#d8c39d'/><rect x='332' y='124' width='26' height='24' fill='#b5442e'/><path d='M264 164 H358'/></svg>"
+     }
+    },
+    {
+     "topic_key": "newton-tappers-curse-of-knowledge-1990",
+     "category": "Persuasion & Behavior",
+     "hook": "Tappers were sure listeners would name the song",
+     "story": [
+      "In 1990 Stanford student Elizabeth Newton ran a game with two roles: tappers and listeners.",
+      "Tappers chose a well-known song, like Happy Birthday, and tapped its rhythm on a table.",
+      "Listeners had to guess the song from the taps alone.",
+      "Tappers predicted listeners would get it right about half the time.",
+      "Listeners got roughly 2.5 percent right, around 3 of 120 songs."
+     ],
+     "lesson": "Once you know something, you cannot easily imagine not knowing it.",
+     "use_it": "Before a pitch to a developer or agency, test your explanation on someone outside the industry. If a new BDM cannot repeat it back plainly, cut the jargon.",
+     "source_hint": "Elizabeth Newton, Stanford doctoral thesis (1990); retold in Chip and Dan Heath, Made to Stick (2007)",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M20 240 H380'/><circle cx='85' cy='205' r='30' fill='#d8c39d'/><path d='M68 190 V178 M84 186 V172 M100 190 V178'/><path d='M40 175 Q50 160 62 170 M115 170 Q128 156 140 168' stroke='#b5442e'/><circle cx='300' cy='120' r='55' fill='#e9dcc3'/><path d='M270 108 Q285 92 300 108 T330 108'/><path d='M285 145 H318'/><path d='M355 90 q15 10 0 30' /><circle cx='190' cy='95' r='9' fill='#3b2a1a'/><path d='M199 95 V60 L220 68'/><circle cx='225' cy='150' r='8' fill='#6b4a2b'/><path d='M233 150 V118'/></svg>"
+     }
+    },
+    {
+     "topic_key": "sony-walkman-1979",
+     "category": "Business History",
+     "hook": "A Sony founder wanted opera on a long flight",
+     "story": [
+      "Sony co-founder Masaru Ibuka liked listening to music while travelling.",
+      "Engineers modified one of the company's small tape recorders so he could play stereo music through headphones.",
+      "Chairman Akio Morita saw the prototype and pushed to sell it, even though it could not record.",
+      "Some inside Sony doubted anyone would buy a player with no recording function.",
+      "It launched in Japan in July 1979 as the Walkman. Sales started slowly, then took off."
+     ],
+     "lesson": "Strip a product down to the one thing users love, then ignore the checklist.",
+     "use_it": "When pitching Invespy to developers and agencies, lead with the single benefit they feel fastest. A missing feature matters less than a clear reason to say yes.",
+     "source_hint": "Akio Morita, Made in Japan (1986); Sony corporate history",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M135 105 C135 20 265 20 265 105'/><rect x='120' y='95' width='28' height='50' rx='10' fill='#6b4a2b'/><rect x='252' y='95' width='28' height='50' rx='10' fill='#6b4a2b'/><rect x='130' y='150' width='140' height='110' rx='10' fill='#c49a6c'/><rect x='150' y='168' width='100' height='46' rx='4' fill='#e9dcc3'/><circle cx='178' cy='191' r='13' fill='#d8c39d'/><circle cx='222' cy='191' r='13' fill='#d8c39d'/><rect x='150' y='228' width='24' height='16' rx='3' fill='#9c6b3f'/><rect x='182' y='228' width='24' height='16' rx='3' fill='#b5442e'/><rect x='214' y='228' width='24' height='16' rx='3' fill='#9c6b3f'/><path d='M120 135 C80 160 85 215 130 235'/></svg>"
+     }
+    },
+    {
+     "topic_key": "dubai-rental-dispute-centre-2013",
+     "category": "Real Estate & Dubai",
+     "hook": "Dubai set up a special centre just for rent disputes",
+     "story": [
+      "Landlord and tenant disagreements used to go through the ordinary court system.",
+      "Around 2013, Dubai created the Rental Dispute Settlement Centre under the Dubai Land Department.",
+      "Its job is to handle disputes between landlords and tenants in one specialised place.",
+      "A registered tenancy contract gives both sides a clear paper trail to point to.",
+      "The idea was simple: a faster, clearer referee makes a rental market easier to trust."
+     ],
+     "lesson": "Markets grow faster when everyone knows who settles the argument.",
+     "use_it": "When talking to agencies about investor clients, mention that Dubai has a defined dispute path for rentals. Always point them to the Dubai Land Department for current rules, not to your memory.",
+     "source_hint": "Dubai Land Department, Rental Dispute Settlement Centre; Dubai Decree No. 26 of 2013",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M20 255 H380'/><rect x='50' y='100' width='90' height='155' fill='#d8c39d'/><path d='M50 100 L95 65 L140 100' fill='#c49a6c'/><rect x='66' y='122' width='24' height='24' fill='#e9dcc3'/><rect x='102' y='122' width='24' height='24' fill='#e9dcc3'/><rect x='66' y='166' width='24' height='24' fill='#e9dcc3'/><rect x='102' y='166' width='24' height='24' fill='#e9dcc3'/><path d='M280 90 V255 M245 255 H315'/><path d='M200 90 H360'/><circle cx='280' cy='80' r='10' fill='#b5442e'/><path d='M200 90 L178 150 M200 90 L222 150 M360 90 L338 150 M360 90 L382 150'/><path d='M178 150 Q200 176 222 150 Z M338 150 Q360 176 382 150 Z' fill='#e9dcc3'/></svg>"
+     }
+    },
+    {
+     "topic_key": "wsj-dartboard-contest-1988",
+     "category": "Money & Investing",
+     "hook": "Darts versus professional stock pickers, in the newspaper",
+     "story": [
+      "In 1988 The Wall Street Journal began a contest inspired by an idea from economist Burton Malkiel.",
+      "Staff threw darts at stock listings, and the darts' picks competed against those of professional analysts.",
+      "Over many six-month rounds, the pros won roughly six times in ten.",
+      "Critics noted that stocks the pros picked often jumped just after publication, which helped them.",
+      "Against the broad market average, the pros' edge looked much smaller."
+     ],
+     "lesson": "Beating a dartboard is a low bar, so ask what your adviser beats and by how much.",
+     "use_it": "When an investor or agency cites a star fund or an expert's hot pick, ask for the benchmark and the fees. Use the same test on your own deal calls.",
+     "source_hint": "Wall Street Journal Dartboard contest (1988 onward); Burton Malkiel, A Random Walk Down Wall Street",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='150' cy='160' r='100' fill='#e9dcc3'/><circle cx='150' cy='160' r='70' fill='#d8c39d'/><circle cx='150' cy='160' r='42' fill='#c49a6c'/><circle cx='150' cy='160' r='14' fill='#b5442e'/><path d='M150 160 L290 60'/><path d='M290 60 L270 62 M290 60 L286 80 M282 52 L300 68' /><rect x='270' y='170' width='100' height='110' rx='4' fill='#e9dcc3'/><path d='M284 190 H356 M284 208 H356 M284 226 H336 M284 244 H356'/><rect x='284' y='258' width='30' height='12' fill='#9c6b3f'/></svg>"
+     }
+    },
+    {
+     "topic_key": "tuckman-team-stages-1965",
+     "category": "Leadership & Hiring",
+     "hook": "New teams usually fight before they perform",
+     "story": [
+      "In 1965 psychologist Bruce Tuckman reviewed studies of small groups.",
+      "He described a pattern: forming, storming and norming.",
+      "In 1977 he and Mary Ann Jensen added performing, and later adjourning.",
+      "Storming is the stage where people test roles, push back and clash over how work gets done.",
+      "His claim was that many teams pass through it on the way to working well."
+     ],
+     "lesson": "Conflict in a new team is often a stage, not a verdict.",
+     "use_it": "When a new BDM cohort starts clashing over territories and process, name the stage instead of panicking. Set clear roles and rules fast, so the team moves on to norming.",
+     "source_hint": "Bruce Tuckman, Developmental Sequence in Small Groups, Psychological Bulletin (1965); Tuckman and Jensen (1977)",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M20 255 H380'/><rect x='40' y='205' width='80' height='50' fill='#e9dcc3'/><rect x='120' y='165' width='80' height='90' fill='#d8c39d'/><rect x='200' y='125' width='80' height='130' fill='#c49a6c'/><rect x='280' y='85' width='80' height='170' fill='#9c6b3f'/><circle cx='80' cy='185' r='14' fill='#e9dcc3'/><circle cx='160' cy='145' r='14' fill='#e9dcc3'/><circle cx='240' cy='105' r='14' fill='#e9dcc3'/><circle cx='320' cy='65' r='14' fill='#b5442e'/><path d='M80 199 V205 M160 159 V165 M240 119 V125 M320 79 V85'/></svg>"
+     }
+    },
+    {
+     "topic_key": "great-sparrow-campaign-1958",
+     "category": "History's Surprises",
+     "hook": "China declared war on sparrows in 1958",
+     "story": [
+      "In 1958 China's Great Leap Forward included a campaign against four pests: rats, flies, mosquitoes and sparrows.",
+      "Sparrows were blamed for eating grain, so citizens were mobilised to scare them away.",
+      "People banged pots and drums so the birds could not land, and many fell from exhaustion.",
+      "But sparrows also eat insects. Crop pests reportedly surged as the birds disappeared.",
+      "By around 1960 sparrows were dropped from the list and replaced with bedbugs."
+     ],
+     "lesson": "Remove one part of a system and you may inherit the problem it was quietly solving.",
+     "use_it": "Before cutting a BDM activity that looks low-value, like small follow-up calls, check what it feeds. Kill a channel only after you know which pipeline it was protecting.",
+     "source_hint": "Judith Shapiro, Mao's War Against Nature (2001)",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M20 262 H380'/><ellipse cx='210' cy='150' rx='62' ry='38' fill='#c49a6c'/><circle cx='268' cy='122' r='24' fill='#c49a6c'/><path d='M288 118 L315 128 L288 134 Z' fill='#b5442e'/><circle cx='274' cy='118' r='4' fill='#3b2a1a'/><path d='M150 140 L90 110 L100 160 L152 168' fill='#9c6b3f'/><path d='M180 140 Q215 100 250 140 Q215 170 180 140 Z' fill='#d8c39d'/><path d='M200 188 V215 M225 188 V215 M190 215 H210 M215 215 H235'/><path d='M50 262 V190 M50 205 L35 190 M50 205 L65 190 M50 225 L35 210 M50 225 L65 210' /><path d='M350 262 V190 M350 205 L335 190 M350 205 L365 190'/></svg>"
+     }
+    },
+    {
+     "topic_key": "henneman-size-principle-1957",
+     "category": "Science & Fitness",
+     "hook": "Your muscle fibres switch on in a fixed order",
+     "story": [
+      "In the 1950s neurophysiologist Elwood Henneman studied how nerve cells activate muscle, using animal experiments.",
+      "He found a pattern now called the size principle.",
+      "Small motor units are recruited first, and larger, higher-threshold ones join as force demand rises.",
+      "Heavy loads force that recruitment early. Lighter sets taken close to failure can reach the same fibres late.",
+      "So the weight alone is not what matters. Demand and effort do the recruiting."
+     ],
+     "lesson": "Muscle recruitment follows demand, so effort near failure can matter as much as load.",
+     "use_it": "On push, pull and legs days, put heavy compounds first, then finish isolation work like lateral raises or leg curls with sets close to failure. That covers both routes to the big fibres.",
+     "source_hint": "Henneman, Somjen and Carpenter, Journal of Neurophysiology (1965); Henneman, Science (1957)",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M110 90 H290'/><rect x='80' y='55' width='24' height='70' rx='5' fill='#9c6b3f'/><rect x='104' y='67' width='14' height='46' rx='4' fill='#c49a6c'/><rect x='296' y='55' width='24' height='70' rx='5' fill='#9c6b3f'/><rect x='282' y='67' width='14' height='46' rx='4' fill='#c49a6c'/><path d='M40 250 H360'/><circle cx='70' cy='225' r='9' fill='#e9dcc3'/><circle cx='122' cy='220' r='14' fill='#d8c39d'/><circle cx='185' cy='213' r='21' fill='#c49a6c'/><circle cx='262' cy='205' r='29' fill='#9c6b3f'/><circle cx='345' cy='195' r='38' fill='#b5442e' transform='translate(-12 -2)'/><path d='M85 170 H330 M312 158 L332 170 L312 182'/></svg>"
+     }
+    }
+   ]
+  },
   {
    "date": "2026-12-12",
    "cards": [
