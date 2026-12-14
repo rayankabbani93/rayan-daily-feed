@@ -1,6 +1,369 @@
 {
- "generated": "2026-12-13T01:58:43+00:00",
+ "generated": "2026-12-14T01:58:12+00:00",
  "days": [
+  {
+   "date": "2026-12-14",
+   "cards": [
+    {
+     "topic_key": "gamblers-fallacy-monte-carlo-1913",
+     "category": "Mental Models",
+     "hook": "Black came up 26 times and gamblers bet the house on red",
+     "story": [
+      "On 18 August 1913, a roulette wheel at the Monte Carlo Casino landed on black again and again.",
+      "Gamblers noticed the streak and piled onto red, sure that a red spin was overdue.",
+      "Black came up 26 times in a row. Reports say the casino won millions of francs from players.",
+      "The wheel has no memory. Each spin was still close to a coin flip, whatever came before."
+     ],
+     "lesson": "Random events do not owe you a correction.",
+     "use_it": "A BDM who loses five pitches in a row is not due a win, and a developer who ignored two emails is not due a reply. Judge each call on its own odds and fix the process, not the streak.",
+     "source_hint": "Darrell Huff, How to Take a Chance (1959); Tversky and Kahneman, 'Belief in the Law of Small Numbers' (1971)",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='190' cy='150' r='105' fill='#6b4a2b'/><circle cx='190' cy='150' r='85' fill='#d8c39d'/><circle cx='190' cy='150' r='50' fill='#c49a6c'/><circle cx='190' cy='150' r='14' fill='#3b2a1a'/><path d='M190 65V100M190 200V235M105 150H140M240 150H275M130 90L155 115M225 185L250 210M130 210L155 185M225 115L250 90'/><circle cx='248' cy='108' r='9' fill='#b5442e'/><ellipse cx='335' cy='252' rx='38' ry='11' fill='#c49a6c'/><ellipse cx='335' cy='238' rx='38' ry='11' fill='#e9dcc3'/><ellipse cx='335' cy='224' rx='38' ry='11' fill='#c49a6c'/></svg>"
+     }
+    },
+    {
+     "topic_key": "simpson-paradox-berkeley-1973",
+     "category": "Mental Models",
+     "hook": "Berkeley's numbers looked biased until you split them up",
+     "story": [
+      "In fall 1973, UC Berkeley's graduate admissions showed roughly 44% of men admitted against 35% of women.",
+      "The gap raised bias concerns, so statisticians Bickel, Hammel and O'Connell dug into the data.",
+      "Department by department, there was no pattern of bias against women. A few departments tilted slightly in their favour.",
+      "Women had applied more to departments that were hard to get into for everyone. The mix flipped the total."
+     ],
+     "lesson": "A total can say the opposite of every part inside it.",
+     "use_it": "When team conversion looks weak, split it by lead source, developer type and BDM before judging anyone. A BDM working harder leads can trail on the headline number and still beat the team on each segment.",
+     "source_hint": "Bickel, Hammel and O'Connell, 'Sex Bias in Graduate Admissions: Data from Berkeley', Science (1975)",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M50 120L145 60L240 120Z' fill='#d8c39d'/><rect x='60' y='120' width='170' height='20' fill='#c49a6c'/><rect x='75' y='140' width='22' height='90' fill='#e9dcc3'/><rect x='134' y='140' width='22' height='90' fill='#e9dcc3'/><rect x='193' y='140' width='22' height='90' fill='#e9dcc3'/><rect x='50' y='230' width='190' height='16' fill='#c49a6c'/><path d='M265 246H385'/><rect x='278' y='140' width='30' height='106' fill='#6b4a2b'/><rect x='322' y='180' width='30' height='66' fill='#b5442e'/><path d='M265 246V120'/></svg>"
+     }
+    },
+    {
+     "topic_key": "diocletian-price-edict-301",
+     "category": "Economics",
+     "hook": "Rome capped prices on a thousand goods in 301 AD",
+     "story": [
+      "By 301 AD, Rome's coinage had been debased and prices were climbing fast.",
+      "Emperor Diocletian answered with the Edict on Maximum Prices, setting ceilings on well over a thousand goods and wages.",
+      "The edict threatened harsh penalties for sellers who charged more than the cap.",
+      "The Christian writer Lactantius, a hostile source, claimed goods vanished from markets rather than sell cheap.",
+      "Whatever the exact details, the edict was widely ignored and faded within a few years. Inflation carried on."
+     ],
+     "lesson": "A price cap does not remove scarcity. It just hides it.",
+     "use_it": "When a developer or agency demands a hard discount ceiling or a fixed fee, ask what quality or service would quietly disappear to make it work. Hold your price and move the talk to value delivered.",
+     "source_hint": "Diocletian's Edict on Maximum Prices (301 AD), inscriptions found across the empire; Lactantius, On the Deaths of the Persecutors",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='110' y='95' width='180' height='150' rx='14' fill='#d8c39d'/><path d='M135 130H265M135 155H265M135 180H240M135 205H255'/><path d='M150 85L158 50L183 68L200 38L217 68L242 50L250 85Z' fill='#c49a6c'/><circle cx='335' cy='215' r='24' fill='#b5442e'/><circle cx='335' cy='215' r='12'/><path d='M60 250H350'/></svg>"
+     }
+    },
+    {
+     "topic_key": "nadler-thompson-feedback-negotiation-2003",
+     "category": "Sales & Negotiation",
+     "hook": "Doing more deals did not make people better negotiators",
+     "story": [
+      "Many people assume they get better at negotiating just by doing it again and again.",
+      "Researchers including Leigh Thompson tested how people actually learn negotiation skills.",
+      "Experience alone taught little, because people rarely see what a better deal could have looked like.",
+      "Learners who compared notes, studied analogies or saw other people's outcomes improved more.",
+      "Feedback and comparison, not repetition, built the skill."
+     ],
+     "lesson": "Reps without feedback just make you faster at the same mistakes.",
+     "use_it": "After each developer or agency negotiation, run a 15 minute debrief with the BDM: what did we get, and what could a better deal have looked like? Compare deals across the team every week.",
+     "source_hint": "Nadler, Thompson and Van Boven, 'Learning Negotiation Skills: Four Models of Knowledge Creation and Transfer', Management Science (2003)",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M55 215Q55 150 105 150Q155 150 155 215Z' fill='#c49a6c'/><circle cx='105' cy='108' r='28' fill='#e9dcc3'/><path d='M245 215Q245 150 295 150Q345 150 345 215Z' fill='#9c6b3f'/><circle cx='295' cy='108' r='28' fill='#e9dcc3'/><rect x='40' y='215' width='320' height='18' fill='#d8c39d'/><rect x='170' y='170' width='60' height='45' fill='#e9dcc3'/><path d='M180 184H220M180 196H205'/><path d='M300 60L312 72L335 45' stroke='#b5442e' stroke-width='4'/></svg>"
+     }
+    },
+    {
+     "topic_key": "salganik-musiclab-2006",
+     "category": "Persuasion & Behavior",
+     "hook": "Same songs, eight worlds, eight different hit lists",
+     "story": [
+      "In 2006, Matthew Salganik, Peter Dodds and Duncan Watts built an online music site for an experiment.",
+      "Roughly 14,000 visitors listened to and downloaded songs by unknown bands.",
+      "Visitors were split into separate worlds that could not see each other. In some, download counts were visible.",
+      "With counts visible, the same songs rose or fell differently in each world, and hits were less predictable.",
+      "Quality mattered a little: the best songs rarely flopped. But the top spots depended on early luck."
+     ],
+     "lesson": "Visible popularity feeds on itself, so early momentum can beat merit.",
+     "use_it": "At Invespy launches and Broker Hub events, show real proof early: a signed developer, a full room, a named agency. Visible early traction makes the next yes easier for everyone watching.",
+     "source_hint": "Salganik, Dodds and Watts, 'Experimental Study of Inequality and Unpredictability in an Artificial Cultural Market', Science (2006)",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='90' cy='205' r='24' fill='#3b2a1a'/><path d='M112 205V85L172 100V125' /><path d='M112 85L172 100' stroke-width='6'/><path d='M215 140H385M215 250H385'/><rect x='230' y='60' width='28' height='80' fill='#6b4a2b'/><rect x='270' y='90' width='28' height='50' fill='#c49a6c'/><rect x='310' y='112' width='28' height='28' fill='#d8c39d'/><rect x='230' y='222' width='28' height='28' fill='#d8c39d'/><rect x='270' y='170' width='28' height='80' fill='#6b4a2b'/><rect x='310' y='200' width='28' height='50' fill='#b5442e'/></svg>"
+     }
+    },
+    {
+     "topic_key": "shopify-snowdevil-2004",
+     "category": "Business History",
+     "hook": "Shopify started because a snowboard shop hated its software",
+     "story": [
+      "In 2004, programmer Tobias Lütke wanted to sell snowboards online from Ottawa, Canada.",
+      "His business, Snowdevil, needed an online store, and he did not like the software on offer.",
+      "So he and partners Daniel Weinand and Scott Lake built their own, using Ruby on Rails.",
+      "The tool turned out to be the better business. Shopify launched as its own product in 2006.",
+      "It later became a public company serving merchants around the world."
+     ],
+     "lesson": "Sometimes your own workaround is the real product.",
+     "use_it": "Watch which spreadsheets, scripts and checklists your BDMs invent to close deals at Invespy. A tool built to fix their own pain may point to what developers and agencies would pay for.",
+     "source_hint": "Tobias Lütke interviews; Shopify's 2015 IPO prospectus and company history",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='150' y='105' width='200' height='125' rx='8' fill='#e9dcc3'/><rect x='165' y='120' width='170' height='95' fill='#d8c39d'/><path d='M130 235H370L355 252H145Z' fill='#9c6b3f'/><rect x='220' y='155' width='55' height='46' fill='#b5442e'/><path d='M234 155Q247 125 261 155'/><path d='M70 65Q50 160 82 255Q112 262 112 248Q90 160 102 72Q88 50 70 65Z' fill='#c49a6c'/><path d='M66 130H104M72 190H108'/></svg>"
+     }
+    },
+    {
+     "topic_key": "uae-civil-code-ten-year-liability",
+     "category": "Real Estate & Dubai",
+     "hook": "UAE law can hold builders liable for ten years",
+     "story": [
+      "Many buyers assume a builder's responsibility ends at handover.",
+      "Under the UAE Civil Transactions Law (Federal Law No. 5 of 1985), Article 880, a contractor and architect can be jointly liable for ten years.",
+      "The rule covers collapse or defects that threaten the stability and safety of the building.",
+      "It is separate from the shorter defects period after handover, which depends on the contract.",
+      "How it applies in a given case is a question for a lawyer, and the current text should be checked."
+     ],
+     "lesson": "Handover is not the end of a developer's responsibility.",
+     "use_it": "When agencies ask why a buyer should trust a developer, explain that structural liability reaches well beyond handover. Never promise specifics: point to the contract and legal counsel.",
+     "source_hint": "UAE Federal Law No. 5 of 1985 (Civil Transactions Law), Article 880; verify the current official text",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='100' y='40' width='140' height='210' fill='#d8c39d'/><rect x='120' y='62' width='36' height='26' fill='#e9dcc3'/><rect x='184' y='62' width='36' height='26' fill='#e9dcc3'/><rect x='120' y='108' width='36' height='26' fill='#e9dcc3'/><rect x='184' y='108' width='36' height='26' fill='#e9dcc3'/><rect x='120' y='154' width='36' height='26' fill='#e9dcc3'/><rect x='184' y='154' width='36' height='26' fill='#e9dcc3'/><path d='M60 250H380'/><path d='M175 250L163 218L185 192L170 160' stroke='#b5442e' stroke-width='4'/><path d='M280 110H370V160Q370 195 325 215Q280 195 280 160Z' fill='#c49a6c'/><path d='M302 160L318 176L346 142'/></svg>"
+     }
+    },
+    {
+     "topic_key": "samuelson-coin-flip-1963",
+     "category": "Money & Investing",
+     "hook": "He refused one bet but accepted a hundred of them",
+     "story": [
+      "Economist Paul Samuelson once offered a colleague a coin flip: win 200 dollars on tails, lose 100 on heads.",
+      "The colleague said no to a single flip, but said he would gladly take 100 of them.",
+      "Samuelson wrote this up in 1963 and argued the logic was inconsistent under standard expected utility theory.",
+      "A hundred flips at those odds almost always pays. Each flip is the same good bet, repeated.",
+      "The real lesson is to judge a good bet as part of a series, not by the sting of one loss."
+     ],
+     "lesson": "Judge a good bet as part of a series, not by one painful loss.",
+     "use_it": "One lost developer deal hurts, but a pipeline is a hundred flips: keep making cold outreach and bold asks that pay off on average. In investing, size positions so one loss cannot knock you out.",
+     "source_hint": "Paul Samuelson, 'Risk and Uncertainty: A Fallacy of Large Numbers', Scientia (1963)",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M200 78V240M150 240H250'/><circle cx='200' cy='70' r='8' fill='#3b2a1a'/><path d='M90 90H310'/><path d='M90 90L60 170M90 90L120 170M310 90L280 170M310 90L340 170'/><path d='M50 170Q90 205 130 170Z' fill='#c49a6c'/><path d='M270 170Q310 205 350 170Z' fill='#c49a6c'/><circle cx='90' cy='158' r='12' fill='#b5442e'/><circle cx='300' cy='158' r='12' fill='#e9dcc3'/><circle cx='324' cy='158' r='12' fill='#e9dcc3'/></svg>"
+     }
+    },
+    {
+     "topic_key": "tylenol-recall-1982",
+     "category": "Leadership & Hiring",
+     "hook": "J&J pulled a best seller nationwide over seven deaths",
+     "story": [
+      "In September 1982, seven people in the Chicago area died after taking Tylenol capsules laced with cyanide.",
+      "The tampering happened after the product left the factory, so the company could have pointed the finger elsewhere.",
+      "Johnson & Johnson instead warned the public and recalled roughly 31 million bottles nationwide.",
+      "It later introduced tamper-resistant packaging, which became an industry standard.",
+      "The crime was never solved, but the company's response is still taught in business schools."
+     ],
+     "lesson": "In a crisis, protect people first and trust follows.",
+     "use_it": "When a BDM's promise to a developer or agency goes wrong, own it fast, tell the client before they hear it elsewhere, and fix it visibly. Make sure early bad news gets thanked, not punished.",
+     "source_hint": "Johnson & Johnson Tylenol crisis (1982), documented in contemporary news coverage and business school case studies",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='140' y='110' width='120' height='140' rx='16' fill='#d8c39d'/><rect x='165' y='82' width='70' height='30' fill='#c49a6c'/><rect x='158' y='55' width='84' height='28' rx='6' fill='#6b4a2b'/><rect x='150' y='150' width='100' height='62' fill='#e9dcc3'/><path d='M200 160V200M180 180H220' stroke='#b5442e' stroke-width='6'/><rect x='290' y='185' width='50' height='65' rx='8' fill='#c49a6c'/><rect x='298' y='165' width='34' height='20' fill='#9c6b3f'/><rect x='60' y='185' width='50' height='65' rx='8' fill='#c49a6c'/><rect x='68' y='165' width='34' height='20' fill='#9c6b3f'/><path d='M40 250H370'/></svg>"
+     }
+    },
+    {
+     "topic_key": "war-of-the-bucket-1325",
+     "category": "History's Surprises",
+     "hook": "Two Italian cities fought a war over a stolen bucket",
+     "story": [
+      "In 1325, the rival city-states of Bologna and Modena fought the Battle of Zappolino.",
+      "Local legend says it began when Modenese soldiers stole a wooden bucket from a well in Bologna.",
+      "The legend simplifies things: the cities had been feuding over land and power for years.",
+      "Modena won the battle. According to local tradition, a bucket is still kept in Modena's Ghirlandina tower.",
+      "The poet Alessandro Tassoni later turned the tale into a mock epic, La secchia rapita, in 1622."
+     ],
+     "lesson": "Big conflicts often wear a small excuse over a long rivalry.",
+     "use_it": "When a developer or agency blows up over something minor, such as a late reply, look for the older grievance underneath. Ask what is really behind it before arguing about the bucket.",
+     "source_hint": "Alessandro Tassoni, La secchia rapita (1622); standard accounts of the Battle of Zappolino (1325)",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='15' y='110' width='55' height='140' fill='#d8c39d'/><path d='M15 110V92H29V110H43V92H57V110H70' fill='#d8c39d'/><rect x='330' y='110' width='55' height='140' fill='#d8c39d'/><path d='M330 110V92H344V110H358V92H372V110H385'/><path d='M358 92V55L388 67L358 79' fill='#b5442e'/><path d='M130 125L150 245H250L270 125Z' fill='#c49a6c'/><ellipse cx='200' cy='125' rx='70' ry='14' fill='#9c6b3f'/><path d='M165 135L175 243M200 140V245M235 135L225 243'/><path d='M130 125Q200 20 270 125'/><path d='M40 250H360'/></svg>"
+     }
+    },
+    {
+     "topic_key": "smith-pin-factory-1776",
+     "category": "Economics",
+     "hook": "Ten workers made 48,000 pins a day. One alone made almost none.",
+     "story": [
+      "In The Wealth of Nations (1776), Adam Smith described a small pin workshop he had seen.",
+      "Making one pin took roughly 18 separate operations: drawing wire, straightening it, cutting it, pointing it, grinding the head.",
+      "With the steps divided among ten workers, Smith says they could turn out over 48,000 pins in a day.",
+      "Working alone, he reckoned each of them could not make even twenty, perhaps not one.",
+      "His point: dividing a job into specialist steps multiplied output without adding a single worker."
+     ],
+     "lesson": "Splitting a job into specialist steps can multiply output far beyond what extra hours ever could.",
+     "use_it": "Look at how your BDMs work: if each one researches, prospects, pitches and closes alone, test splitting those steps. Track the handoffs closely so nothing gets lost between people.",
+     "source_hint": "Adam Smith, The Wealth of Nations (1776), Book I, Chapter 1",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='30' y='200' width='340' height='22' fill='#9c6b3f'/><path d='M60 222V270M340 222V270'/><circle cx='90' cy='110' r='20' fill='#e9dcc3'/><path d='M90 130V190M90 150L130 190'/><circle cx='200' cy='110' r='20' fill='#e9dcc3'/><path d='M200 130V190M200 150L240 190'/><circle cx='310' cy='110' r='20' fill='#e9dcc3'/><path d='M310 130V190M310 150L270 190'/><path d='M140 195L170 175M180 198L210 178M250 196L280 176'/><circle cx='170' cy='175' r='4' fill='#b5442e'/><circle cx='210' cy='178' r='4' fill='#b5442e'/><circle cx='280' cy='176' r='4' fill='#b5442e'/><path d='M310 40L365 85'/><circle cx='308' cy='38' r='7' fill='#b5442e'/></svg>"
+     }
+    },
+    {
+     "topic_key": "bazerman-contingent-contracts",
+     "category": "Sales & Negotiation",
+     "hook": "Stop arguing about the future. Write a bet into the deal.",
+     "story": [
+      "Many deals stall on a forecast: you say it will sell out fast, I say it will drag.",
+      "In a 1999 Harvard Business Review article, Max Bazerman and Jared Gillespie offered a way out: contingent contracts.",
+      "Instead of fighting over who is right, each side bets on its own forecast and the terms adjust to what actually happens.",
+      "If you really believe your number, the bet costs you nothing. If you refuse it, the other side learns something.",
+      "Bonuses tied to performance targets work on exactly this logic."
+     ],
+     "lesson": "When you disagree about the future, turn the disagreement into a contract clause.",
+     "use_it": "When a developer or agency doubts your lead volume, offer terms that pay more only if the results show up. It proves your confidence and moves the deal past the stalemate.",
+     "source_hint": "Max Bazerman and Jared Gillespie, 'Betting on the Future: The Virtues of Contingent Contracts', Harvard Business Review (1999)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M200 100V250M150 250H250'/><path d='M90 110L310 90'/><circle cx='200' cy='100' r='9' fill='#c49a6c'/><path d='M90 110L60 170M90 110L120 170M310 90L280 150M310 90L340 150'/><path d='M50 170H130Q90 205 50 170Z' fill='#9c6b3f'/><path d='M270 150H350Q310 185 270 150Z' fill='#9c6b3f'/><circle cx='90' cy='157' r='11' fill='#e9dcc3'/><circle cx='310' cy='137' r='11' fill='#b5442e'/><circle cx='335' cy='139' r='9' fill='#e9dcc3'/></svg>"
+     }
+    },
+    {
+     "topic_key": "graham-silence-cultures-1985",
+     "category": "Sales & Negotiation",
+     "hook": "Silence meant three different things in three countries",
+     "story": [
+      "In the 1980s, researcher John Graham studied business negotiations between American, Japanese and Brazilian executives.",
+      "He counted behaviours such as silent gaps, interruptions and overlapping talk.",
+      "The Japanese negotiators left more silent gaps than the Americans did.",
+      "The Brazilian negotiators left almost none and often talked at the same time.",
+      "The same silence could read as thoughtful in one room and as awkward or cold in another."
+     ],
+     "lesson": "Silence is not neutral. Read it through the other person's culture before you rush to fill it.",
+     "use_it": "Dubai deals bring buyers from many countries to one table. Before you drop your price after a quiet pause, ask a question and wait, because the pause may only mean thinking.",
+     "source_hint": "John L. Graham, 'The Influence of Culture on the Process of Business Negotiations', Journal of International Business Studies (1985)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='100' cy='130' r='30' fill='#e9dcc3'/><path d='M130 128L142 137L130 142'/><path d='M70 165Q100 175 130 165V235H70Z' fill='#c49a6c'/><circle cx='300' cy='130' r='30' fill='#e9dcc3'/><path d='M270 128L258 137L270 142'/><path d='M270 165Q300 175 330 165V235H270Z' fill='#c49a6c'/><rect x='150' y='215' width='100' height='16' fill='#9c6b3f'/><ellipse cx='200' cy='60' rx='48' ry='26' fill='#e9dcc3'/><path d='M190 84L180 100L205 86' fill='#e9dcc3'/><circle cx='182' cy='60' r='3' fill='#b5442e'/><circle cx='200' cy='60' r='3' fill='#b5442e'/><circle cx='218' cy='60' r='3' fill='#b5442e'/></svg>"
+     }
+    },
+    {
+     "topic_key": "latane-darley-smoke-room-1968",
+     "category": "Persuasion & Behavior",
+     "hook": "Smoke filled the room. Most people just sat there.",
+     "story": [
+      "In 1968, John Darley and Bibb Latané had Columbia students fill in a questionnaire in a waiting room.",
+      "Smoke began pouring in through a wall vent.",
+      "Students who were alone reported it, roughly three in four of them, and usually within minutes.",
+      "When two actors sat calmly and ignored the smoke, only about one in ten students reported it.",
+      "People checked the faces around them. Calm faces made danger look like nothing."
+     ],
+     "lesson": "When nobody reacts, people assume there is nothing to react to. Someone has to go first.",
+     "use_it": "In team meetings, ask your BDMs to write down their biggest deal risk before anyone speaks. That way a calm room does not hide a problem.",
+     "source_hint": "Bibb Latané and John Darley, 'Group inhibition of bystander intervention in emergencies', Journal of Personality and Social Psychology (1968)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='30' y='40' width='340' height='230'/><rect x='170' y='45' width='60' height='24' fill='#9c6b3f'/><path d='M190 70Q165 100 195 120Q230 140 200 170' stroke='#b5442e'/><path d='M215 70Q245 95 222 115Q200 135 230 160' stroke='#b5442e'/><circle cx='90' cy='205' r='16' fill='#e9dcc3'/><rect x='70' y='225' width='40' height='40' fill='#c49a6c'/><circle cx='200' cy='215' r='16' fill='#e9dcc3'/><rect x='180' y='235' width='40' height='30' fill='#c49a6c'/><circle cx='310' cy='205' r='16' fill='#e9dcc3'/><rect x='290' y='225' width='40' height='40' fill='#c49a6c'/></svg>"
+     }
+    },
+    {
+     "topic_key": "avon-mcconnell-free-perfume-1886",
+     "category": "Business History",
+     "hook": "A book seller's free perfume became a door-to-door empire",
+     "story": [
+      "In 1886, David McConnell sold books door to door in New York.",
+      "To get a foot in the door, he gave women a small bottle of perfume as a free gift.",
+      "The perfume proved more popular than the books, so he switched products.",
+      "He founded the California Perfume Company, renamed Avon in 1939.",
+      "His first representative, Persis Foster Eames Albee, recruited other women to sell, building a huge network of independent reps."
+     ],
+     "lesson": "Sometimes the giveaway is the real product. Watch what people ask for after the pitch.",
+     "use_it": "Notice what developers and agencies respond to most in your first meetings. It may not be your headline offer, and it may be what you should lead with.",
+     "source_hint": "Avon Products company history; Business history accounts of the California Perfume Company (1886)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='210' y='50' width='120' height='220' fill='#9c6b3f'/><circle cx='232' cy='160' r='7' fill='#e9dcc3'/><path d='M70 92Q110 85 150 92' stroke-width='4'/><path d='M85 90Q110 45 135 90Z' fill='#6b4a2b'/><circle cx='110' cy='115' r='22' fill='#e9dcc3'/><path d='M110 137L70 262H150Z' fill='#c49a6c'/><path d='M130 165L168 192'/><rect x='165' y='188' width='24' height='32' fill='#e9dcc3'/><rect x='172' y='175' width='10' height='13' fill='#e9dcc3'/><rect x='170' y='166' width='14' height='9' fill='#b5442e'/></svg>"
+     }
+    },
+    {
+     "topic_key": "emirates-two-leased-planes-1985",
+     "category": "Real Estate & Dubai",
+     "hook": "Dubai started an airline with two borrowed planes",
+     "story": [
+      "In 1985, Dubai launched Emirates with just two leased aircraft, borrowed from Pakistan International Airlines.",
+      "It reportedly came after other regional carriers scaled back their Dubai services.",
+      "The idea was simple: if the world could reach Dubai easily, visitors, traders and companies would come.",
+      "More people arriving for work and leisure meant more people who eventually needed places to rent or buy.",
+      "Dubai has repeated this pattern: build the connection first, demand follows."
+     ],
+     "lesson": "Property demand follows access. Cities fill up where reaching them is easy.",
+     "use_it": "When you pitch a developer on a location, lead with what feeds it: transport links, jobs and visitor flow, not only the units. Agencies will sell it more easily with that story.",
+     "source_hint": "Emirates Group company history; Christopher Davidson, Dubai: The Vulnerability of Success (2008)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='330' cy='60' r='25' fill='#d8c39d'/><path d='M180 125L130 190H170L245 132Z' fill='#c49a6c'/><ellipse cx='200' cy='120' rx='110' ry='20' fill='#e9dcc3'/><path d='M100 112L72 68H102L138 108Z' fill='#b5442e'/><circle cx='170' cy='116' r='3'/><circle cx='195' cy='116' r='3'/><circle cx='220' cy='116' r='3'/><path d='M0 260Q80 220 160 250T320 245T400 250V300H0Z' fill='#d8c39d'/><path d='M0 288Q100 258 200 282T400 272V300H0Z' fill='#c49a6c'/></svg>"
+     }
+    },
+    {
+     "topic_key": "bitcoin-pizza-day-2010",
+     "category": "Money & Investing",
+     "hook": "Two pizzas once cost 10,000 bitcoin",
+     "story": [
+      "On 22 May 2010, programmer Laszlo Hanyecz posted on a bitcoin forum offering 10,000 bitcoin for pizza.",
+      "A stranger ordered two pizzas for him and received the coins.",
+      "Back then each coin was worth only a fraction of a cent.",
+      "Those coins later became worth many millions of dollars, so the day is now marked every year as Bitcoin Pizza Day.",
+      "But at the time it was a fair deal. Judging it by today's price is outcome bias."
+     ],
+     "lesson": "Judge a decision by what you knew then, not by how it turned out.",
+     "use_it": "When you review a lost deal or a bad investment, ask what you knew at the time. Copy good process and ignore luck, in both directions.",
+     "source_hint": "Bitcointalk forum thread by Laszlo Hanyecz (May 2010); Nathaniel Popper, Digital Gold (2015)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='140' cy='150' r='82' fill='#c49a6c'/><circle cx='140' cy='150' r='68' fill='#d8c39d'/><path d='M140 150L220 150M140 150L180 219M140 150L100 219M140 150L60 150M140 150L100 81M140 150L180 81'/><circle cx='110' cy='120' r='9' fill='#b5442e'/><circle cx='172' cy='115' r='9' fill='#b5442e'/><circle cx='155' cy='185' r='9' fill='#b5442e'/><circle cx='100' cy='170' r='9' fill='#b5442e'/><circle cx='190' cy='160' r='9' fill='#b5442e'/><ellipse cx='320' cy='255' rx='40' ry='12' fill='#9c6b3f'/><ellipse cx='320' cy='235' rx='40' ry='12' fill='#c49a6c'/><ellipse cx='320' cy='215' rx='40' ry='12' fill='#9c6b3f'/><ellipse cx='320' cy='195' rx='40' ry='12' fill='#c49a6c'/><ellipse cx='320' cy='175' rx='40' ry='12' fill='#e9dcc3'/></svg>"
+     }
+    },
+    {
+     "topic_key": "ritz-carlton-two-thousand-rule",
+     "category": "Leadership & Hiring",
+     "hook": "Ritz-Carlton staff can spend up to $2,000 fixing a guest problem",
+     "story": [
+      "Ritz-Carlton's Gold Standards give every employee authority to solve a guest's problem on the spot.",
+      "The company has said staff can spend up to roughly 2,000 dollars per guest without asking a manager.",
+      "The limit is a guardrail, not a target. Most fixes cost far less.",
+      "What matters is the signal: we trust you to act first and report later.",
+      "Hotels built a reputation for service this way, because guests never hear 'let me find my manager'."
+     ],
+     "lesson": "Give people a clear limit and the trust to act freely inside it.",
+     "use_it": "Write down what each BDM can offer or concede without approval, and review it every quarter. They will close faster and escalate only what truly needs you.",
+     "source_hint": "Joseph Michelli, The New Gold Standard (2008); Ritz-Carlton Gold Standards",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M110 200Q110 100 200 100Q290 100 290 200Z' fill='#d8c39d'/><rect x='90' y='200' width='220' height='20' fill='#9c6b3f'/><circle cx='200' cy='88' r='11' fill='#b5442e'/><path d='M200 99V104'/><path d='M145 180Q145 135 185 120'/><path d='M85 240H315'/><circle cx='60' cy='262' r='16' fill='#e9dcc3'/><circle cx='95' cy='268' r='14' fill='#d8c39d'/></svg>"
+     }
+    },
+    {
+     "topic_key": "nobel-premature-obituary-1888",
+     "category": "History's Surprises",
+     "hook": "A premature obituary may have inspired the Nobel Prizes",
+     "story": [
+      "In April 1888, Alfred Nobel's brother Ludvig died in Cannes.",
+      "A French newspaper reportedly confused the brothers and printed an obituary for Alfred.",
+      "The tale says it condemned him as a merchant of death because of his dynamite fortune. Treat the details as partly legend.",
+      "Biographers consider the link to his later choices plausible but unproven.",
+      "What is certain: his 1895 will left most of his fortune to fund prizes in physics, chemistry, medicine, literature and peace."
+     ],
+     "lesson": "Picture how you will be remembered, then use it to steer what you do now.",
+     "use_it": "Write the one sentence you want developers and agencies to say about you in a year. Then check this week's calendar against it.",
+     "source_hint": "Kenne Fant, Alfred Nobel: A Biography (1993); NobelPrize.org biography of Alfred Nobel",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='50' y='50' width='200' height='210' fill='#e9dcc3'/><rect x='65' y='65' width='170' height='32' fill='#c49a6c'/><path d='M65 120H235M65 140H235M65 160H190M65 180H235M65 200H215M65 220H235'/><g transform='rotate(18 300 220)'><rect x='285' y='160' width='30' height='100' fill='#b5442e'/><path d='M300 160Q296 140 312 128'/></g><circle cx='335' cy='80' r='28' fill='#d8c39d'/><circle cx='335' cy='80' r='16' fill='#c49a6c'/><path d='M320 106L310 140L335 126L360 140L350 106Z' fill='#6b4a2b'/></svg>"
+     }
+    },
+    {
+     "topic_key": "hickson-interference-effect-1980",
+     "category": "Science & Fitness",
+     "hook": "Lifting plus hard cardio stalled strength gains in 1980",
+     "story": [
+      "In 1980, Robert Hickson tested volunteers for ten weeks: strength training alone, or strength plus endurance work.",
+      "The combined group lifted five days a week and added hard endurance sessions on top.",
+      "Their strength gains stalled and dipped in the final weeks, while the lifting-only group kept climbing.",
+      "Scientists named it the interference effect.",
+      "Later reviews found that muscle size is mostly unaffected by adding cardio, though strength and power can suffer if the cardio is hard and frequent."
+     ],
+     "lesson": "Cardio can fit alongside lifting, but too much hard cardio can quietly cost strength.",
+     "use_it": "On your push, pull, legs split, keep extra cardio easy, like walking or light cycling. Put hard intervals on a separate day or hours away from leg day.",
+     "source_hint": "Robert Hickson, European Journal of Applied Physiology (1980); Schumann et al., Sports Medicine (2022) meta-analysis",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='200' cy='65' r='26' fill='#e9dcc3'/><path d='M200 65V48'/><rect x='193' y='28' width='14' height='9' fill='#9c6b3f'/><path d='M60 150H340'/><rect x='95' y='100' width='22' height='100' fill='#9c6b3f'/><rect x='125' y='115' width='18' height='70' fill='#c49a6c'/><rect x='283' y='100' width='22' height='100' fill='#9c6b3f'/><rect x='257' y='115' width='18' height='70' fill='#c49a6c'/><path d='M110 272V238Q150 238 170 252L250 257Q292 264 292 272Z' fill='#e9dcc3'/><path d='M110 262H292' stroke='#b5442e'/></svg>"
+     }
+    }
+   ]
+  },
   {
    "date": "2026-12-13",
    "cards": [
