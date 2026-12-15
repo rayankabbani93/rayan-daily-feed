@@ -1,6 +1,361 @@
 {
- "generated": "2026-12-14T01:58:12+00:00",
+ "generated": "2026-12-15T01:59:17+00:00",
  "days": [
+  {
+   "date": "2026-12-15",
+   "cards": [
+    {
+     "topic_key": "wason-246-confirmation-1960",
+     "category": "Mental Models",
+     "hook": "Guess the rule behind 2, 4, 6. Most people got it wrong.",
+     "story": [
+      "In 1960, psychologist Peter Wason gave students three numbers: 2, 4, 6.",
+      "Their job was to find the hidden rule by proposing other triples. He would answer yes or no.",
+      "Most guessed 'add two each time' and tested 8, 10, 12. Every test got a yes.",
+      "The real rule was simply 'any rising numbers'. Few tried a triple that could prove them wrong.",
+      "Many announced the wrong rule with total confidence, because they only hunted for confirmation."
+     ],
+     "lesson": "Test your theory by trying to break it, not by collecting yeses.",
+     "use_it": "Before you decide a developer is not interested, ask a question that could prove you wrong. When reviewing a BDM's pipeline, ask what evidence would show a deal is dead.",
+     "source_hint": "Peter Wason, 'On the failure to eliminate hypotheses in a conceptual task', Quarterly Journal of Experimental Psychology (1960)",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='30' y='70' width='90' height='90' rx='8' fill='#e9dcc3'/><rect x='155' y='70' width='90' height='90' rx='8' fill='#e9dcc3'/><rect x='280' y='70' width='90' height='90' rx='8' fill='#e9dcc3'/><g fill='#3b2a1a'><circle cx='62' cy='115' r='7'/><circle cx='88' cy='115' r='7'/><circle cx='182' cy='98' r='7'/><circle cx='218' cy='98' r='7'/><circle cx='182' cy='132' r='7'/><circle cx='218' cy='132' r='7'/><circle cx='305' cy='95' r='7'/><circle cx='345' cy='95' r='7'/><circle cx='305' cy='115' r='7'/><circle cx='345' cy='115' r='7'/><circle cx='305' cy='135' r='7'/><circle cx='345' cy='135' r='7'/></g><circle cx='200' cy='225' r='36' fill='#d8c39d'/><path d='M226 251 L264 284' stroke-width='8'/><circle cx='200' cy='225' r='8' fill='#b5442e' stroke='none'/></svg>"
+     }
+    },
+    {
+     "topic_key": "festinger-when-prophecy-fails-1954",
+     "category": "Mental Models",
+     "hook": "The world did not end. Her followers got louder.",
+     "story": [
+      "In 1954, Dorothy Martin of Chicago told followers a flood would strike on 21 December and aliens would rescue them.",
+      "Psychologist Leon Festinger and colleagues joined the group undercover to watch what happened.",
+      "Midnight passed. No flood, no spaceship.",
+      "Instead of quitting, the group announced their faith had saved the world, and began seeking publicity, which they had avoided before.",
+      "Festinger used it to show cognitive dissonance: people reshape the story rather than admit a costly belief was wrong."
+     ],
+     "lesson": "The more someone has invested in a belief, the harder they defend it when it fails.",
+     "use_it": "When a developer or agency has publicly backed a competitor, do not attack the choice. Give them a face-saving way to add Invespy alongside it. Also watch which BDMs cling to a failing script after weeks invested in it.",
+     "source_hint": "Leon Festinger, Henry Riecken and Stanley Schachter, When Prophecy Fails (1956)",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='335' cy='55' r='24' fill='#e9dcc3'/><path d='M150 100 Q200 40 250 100 Z' fill='#e9dcc3'/><ellipse cx='200' cy='105' rx='85' ry='24' fill='#c49a6c'/><circle cx='150' cy='108' r='5' fill='#b5442e'/><circle cx='200' cy='115' r='5' fill='#b5442e'/><circle cx='250' cy='108' r='5' fill='#b5442e'/><path d='M165 135 L120 215 M235 135 L280 215' stroke-dasharray='6 8'/><path d='M20 240 Q55 215 90 240 T160 240 T230 240 T300 240 T370 240'/><path d='M20 272 Q55 247 90 272 T160 272 T230 272 T300 272 T370 272'/></svg>"
+     }
+    },
+    {
+     "topic_key": "qwerty-path-dependence-david-1985",
+     "category": "Economics",
+     "hook": "Why your keyboard layout may be an accident of history",
+     "story": [
+      "The QWERTY layout dates from 1870s typewriters, designed by Christopher Latham Sholes.",
+      "A popular tale says it was built to slow typists and stop key jams. Historians still argue about that.",
+      "In 1985 economist Paul David used QWERTY to explain path dependence: early choices can lock in.",
+      "Rival layouts such as Dvorak never took over, because typists, makers and schools were all tuned to QWERTY.",
+      "Critics Liebowitz and Margolis argue QWERTY was not clearly worse, so the lock-in story is contested."
+     ],
+     "lesson": "Early choices stick, even when better options exist, so choose your defaults carefully.",
+     "use_it": "Developers who already work with a few agencies are often locked in by habit, not proof. Make adding Invespy cheap and small, and set your own team's processes early, because they will stick.",
+     "source_hint": "Paul David, 'Clio and the Economics of QWERTY', American Economic Review (1985); Liebowitz and Margolis, 'The Fable of the Keys' (1990)",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg' fill='#e9dcc3' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='30' y='90' width='40' height='40' rx='6' fill='#b5442e'/><rect x='78' y='90' width='40' height='40' rx='6'/><rect x='126' y='90' width='40' height='40' rx='6'/><rect x='174' y='90' width='40' height='40' rx='6'/><rect x='222' y='90' width='40' height='40' rx='6'/><rect x='270' y='90' width='40' height='40' rx='6'/><rect x='318' y='90' width='40' height='40' rx='6'/><rect x='54' y='140' width='40' height='40' rx='6'/><rect x='102' y='140' width='40' height='40' rx='6'/><rect x='150' y='140' width='40' height='40' rx='6'/><rect x='198' y='140' width='40' height='40' rx='6'/><rect x='246' y='140' width='40' height='40' rx='6'/><rect x='294' y='140' width='40' height='40' rx='6'/><rect x='78' y='190' width='40' height='40' rx='6'/><rect x='126' y='190' width='40' height='40' rx='6'/><rect x='174' y='190' width='40' height='40' rx='6'/><rect x='222' y='190' width='40' height='40' rx='6'/><rect x='270' y='190' width='40' height='40' rx='6'/><rect x='110' y='240' width='180' height='34' rx='8' fill='#d8c39d'/></svg>"
+     }
+    },
+    {
+     "topic_key": "shubik-dollar-auction-1971",
+     "category": "Sales & Negotiation",
+     "hook": "Bidders paid more than a dollar for a dollar",
+     "story": [
+      "In 1971, economist Martin Shubik proposed a simple game: auction off a one dollar bill.",
+      "The rule: the highest bidder pays their bid and wins the dollar. The second highest also pays their bid and gets nothing.",
+      "Bids start low. Then two bidders realise that quitting means a pure loss, so each keeps raising.",
+      "In classroom runs, bids routinely passed one dollar. Both sides were paying to avoid being the loser.",
+      "It models price wars and bidding battles where each side has sunk too much to stop."
+     ],
+     "lesson": "Set your walk-away number before the bidding starts, because sunk costs will not set it for you.",
+     "use_it": "In a competitive bid or a long discount fight with an agency, decide your limit in advance and write it down. Teach BDMs that spending more chasing a deal does not make it worth the price.",
+     "source_hint": "Martin Shubik, 'The Dollar Auction Game', Journal of Conflict Resolution (1971); Allan Teger, Too Much Invested to Quit (1980)",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='70' y='120' width='190' height='100' rx='6' fill='#d8c39d'/><rect x='84' y='134' width='162' height='72' rx='4' fill='#e9dcc3'/><circle cx='165' cy='170' r='24' fill='#b5442e'/><circle cx='165' cy='170' r='10' fill='#e9dcc3'/><g transform='translate(310 60) rotate(35)'><rect x='-35' y='-16' width='70' height='32' rx='6' fill='#9c6b3f'/><path d='M0 16 L0 100' stroke-width='9'/></g><circle cx='330' cy='235' r='14' fill='#c49a6c'/><circle cx='358' cy='238' r='14' fill='#c49a6c'/><path d='M30 250 L380 250'/></svg>"
+     }
+    },
+    {
+     "topic_key": "left-digit-odometer-lacetera-2012",
+     "category": "Persuasion & Behavior",
+     "hook": "A car's price drops when its odometer flips a digit",
+     "story": [
+      "Economists Lacetera, Pope and Sydnor studied millions of used car sales at wholesale auctions in the US.",
+      "Price should fall smoothly with mileage. Instead it jumped down each time the odometer crossed a 10,000 mile mark.",
+      "A car at 79,900 miles sold for noticeably more than the same car at 80,100.",
+      "Buyers read the leftmost digit first, so 79,xxx feels like the seventies and 80,xxx feels like the eighties.",
+      "The effect showed up even among dealers, who buy cars for a living."
+     ],
+     "lesson": "Buyers judge by the leftmost digit, so where a number sits against a round line matters.",
+     "use_it": "When you present a package or a figure to a developer, think about which digit they read first and which round line it sits near. Test two framings with your BDMs before a pitch instead of assuming buyers compute smoothly.",
+     "source_hint": "Lacetera, Pope and Sydnor, 'Heuristic Thinking and Limited Attention in the Car Market', American Economic Review (2012)",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='140' y='30' width='120' height='44' rx='6' fill='#e9dcc3'/><rect x='143' y='33' width='24' height='38' fill='#b5442e' stroke='none'/><path d='M170 30 L170 74 M200 30 L200 74 M230 30 L230 74'/><path d='M50 225 L50 190 Q60 175 100 173 L140 135 L250 135 L295 173 L345 183 L350 225 Z' fill='#c49a6c'/><path d='M150 145 L240 145 L272 173 L120 173 Z' fill='#e9dcc3'/><circle cx='110' cy='230' r='26' fill='#6b4a2b'/><circle cx='110' cy='230' r='9' fill='#e9dcc3'/><circle cx='290' cy='230' r='26' fill='#6b4a2b'/><circle cx='290' cy='230' r='9' fill='#e9dcc3'/><path d='M20 258 L380 258'/></svg>"
+     }
+    },
+    {
+     "topic_key": "malice-in-dallas-southwest-1992",
+     "category": "Business History",
+     "hook": "Two airlines settled a slogan fight by arm wrestling",
+     "story": [
+      "In 1990 Southwest Airlines launched the slogan 'Just Plane Smart'. A small firm, Stevens Aviation, already used 'Plane Smart'.",
+      "Lawyers were circling. Southwest's CEO Herb Kelleher proposed a different judge: an arm wrestle.",
+      "In March 1992 in Dallas, Kelleher faced Stevens' Kurt Herwald in front of a crowd. It was billed 'Malice in Dallas'.",
+      "Kelleher lost. Stevens let Southwest keep using the slogan anyway.",
+      "Both firms got huge publicity, and there was no court case."
+     ],
+     "lesson": "A creative way to settle a dispute can cost less and win more than a fight.",
+     "use_it": "When a deal stalls over a small sticking point with an agency or developer, propose an unusual, low-stakes way to settle it instead of a long formal exchange. Playfulness can turn a rival into a story worth telling.",
+     "source_hint": "Contemporary 1992 press coverage; retold in Herb Kelleher profiles and Southwest Airlines company histories",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><ellipse cx='200' cy='60' rx='50' ry='10' fill='#b5442e'/><path d='M190 60 L160 95 L175 95 L215 62 Z' fill='#9c6b3f'/><path d='M155 60 L145 40 L168 54 Z' fill='#9c6b3f'/><path d='M30 240 L55 268 L210 175 L190 145 Z' fill='#d8c39d'/><path d='M370 240 L345 268 L190 175 L210 145 Z' fill='#c49a6c'/><circle cx='200' cy='160' r='26' fill='#e9dcc3'/><path d='M10 280 L390 280'/></svg>"
+     }
+    },
+    {
+     "topic_key": "dubai-2040-urban-master-plan",
+     "category": "Real Estate & Dubai",
+     "hook": "Dubai's plan for 2040 is about walks, not just towers",
+     "story": [
+      "In March 2021 Dubai's ruler, Sheikh Mohammed bin Rashid Al Maktoum, announced the Dubai 2040 Urban Master Plan.",
+      "The headline idea is the 20-minute city: daily needs reachable within about 20 minutes on foot or by bike.",
+      "The plan sets aside roughly 60 percent of the emirate's land for nature reserves and rural areas.",
+      "It also names several urban centres, so growth is spread beyond the old coastal strip.",
+      "Plans like this show where infrastructure and demand are meant to go. They are intentions, not guarantees."
+     ],
+     "lesson": "A master plan shows where a city intends to grow, so read it as a map of future demand, not a promise.",
+     "use_it": "Use the 2040 plan to explain to agencies why walkable, well connected communities matter when they talk to buyers. Always call it an official plan, never a guarantee of returns.",
+     "source_hint": "Dubai Media Office announcement of the Dubai 2040 Urban Master Plan (March 2021)",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='340' cy='70' r='26' fill='#b5442e'/><rect x='50' y='130' width='50' height='120' fill='#9c6b3f'/><rect x='110' y='70' width='44' height='180' fill='#6b4a2b'/><path d='M132 70 L132 40'/><rect x='164' y='150' width='46' height='100' fill='#c49a6c'/><circle cx='265' cy='205' r='34' fill='#d8c39d'/><path d='M265 239 L265 250'/><circle cx='330' cy='215' r='26' fill='#d8c39d'/><path d='M330 241 L330 250'/><path d='M20 250 L380 250'/><path d='M60 275 Q200 290 340 275' stroke-dasharray='6 8'/></svg>"
+     }
+    },
+    {
+     "topic_key": "irving-fisher-plateau-1929",
+     "category": "Money & Investing",
+     "hook": "A star economist called stocks safe just before the 1929 crash",
+     "story": [
+      "Irving Fisher was a Yale economist, famous for his work on money and interest.",
+      "In October 1929 he said stock prices had reached what looked like a permanently high plateau.",
+      "Days later the market crashed. It kept falling for roughly three years.",
+      "Fisher had invested heavily, partly with borrowed money, and lost a large fortune.",
+      "His reputation took years to recover, though his economic ideas later returned to favour."
+     ],
+     "lesson": "Credentials do not predict markets. Never size a bet on how sure someone sounds.",
+     "use_it": "Treat any expert's certainty about the market, including your own, as an opinion, and never stretch your finances on it. Teach BDMs and partners to say what would change their mind.",
+     "source_hint": "The New York Times, 16 October 1929; Robert Loring Allen, Irving Fisher: A Biography (1993)",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M50 40 L50 250 L360 250'/><path d='M60 230 L110 205 L160 165 L210 120 L250 95 L290 92'/><path d='M290 92 L320 235' stroke='#b5442e' stroke-width='5'/><circle cx='290' cy='92' r='7' fill='#e9dcc3'/><rect x='315' y='40' width='30' height='32' fill='#3b2a1a'/><path d='M303 74 L357 74' stroke-width='5'/><circle cx='90' cy='275' r='12' fill='#c49a6c'/><circle cx='118' cy='275' r='12' fill='#c49a6c'/></svg>"
+     }
+    },
+    {
+     "topic_key": "google-brainteasers-bock-2013",
+     "category": "Leadership & Hiring",
+     "hook": "Google dropped its famous brainteaser interview questions",
+     "story": [
+      "Google was known for odd interview questions, like 'How many golf balls fit in a school bus?'",
+      "In 2013 Laszlo Bock, head of people operations, told the New York Times that brainteasers were a waste of time.",
+      "Google had checked its own data and found they did not predict who would do well.",
+      "He said they mainly made the interviewer feel clever.",
+      "Google leaned on structured interviews with consistent questions about past behaviour and real work."
+     ],
+     "lesson": "Hire on how someone does the actual work, not on how they handle a clever puzzle.",
+     "use_it": "For BDM hires, give each candidate a live task, such as a 10 minute mock call to a developer, and score everyone on the same rubric. Drop clever questions that only test confidence.",
+     "source_hint": "Laszlo Bock, New York Times interview (19 June 2013) and Work Rules! (2015)",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='40' y='100' width='250' height='100' rx='14' fill='#c49a6c'/><rect x='58' y='115' width='38' height='34' fill='#e9dcc3'/><rect x='108' y='115' width='38' height='34' fill='#e9dcc3'/><rect x='158' y='115' width='38' height='34' fill='#e9dcc3'/><rect x='208' y='115' width='38' height='34' fill='#e9dcc3'/><rect x='252' y='115' width='28' height='70' fill='#d8c39d'/><circle cx='95' cy='205' r='22' fill='#6b4a2b'/><circle cx='95' cy='205' r='8' fill='#e9dcc3'/><circle cx='235' cy='205' r='22' fill='#6b4a2b'/><circle cx='235' cy='205' r='8' fill='#e9dcc3'/><circle cx='318' cy='230' r='14' fill='#e9dcc3'/><circle cx='346' cy='230' r='14' fill='#e9dcc3'/><circle cx='332' cy='205' r='14' fill='#b5442e'/><circle cx='318' cy='230' r='2' fill='#3b2a1a'/><circle cx='346' cy='230' r='2' fill='#3b2a1a'/><path d='M20 232 L300 232'/></svg>"
+     }
+    },
+    {
+     "topic_key": "vasa-sinking-1628",
+     "category": "History's Surprises",
+     "hook": "A warship sank within minutes of its first sail",
+     "story": [
+      "In 1628 Sweden launched the Vasa, one of the most heavily armed warships of its day, for King Gustavus Adolphus.",
+      "The king had demanded extra firepower during construction, including a second gun deck. The ship became top heavy.",
+      "On 10 August 1628 it sailed from Stockholm, caught a gust, heeled over and sank after roughly 1,300 metres.",
+      "A later inquiry blamed no one. Historians often point out that nobody was willing to push back on the king.",
+      "The wreck was raised in 1961 and is now one of the best preserved 17th century ships, in a Stockholm museum."
+     ],
+     "lesson": "When no one can say no to the boss, flaws sail straight out of the harbour.",
+     "use_it": "Ask your BDMs weekly to name one thing in your plan that could sink it, and thank whoever says it. Invite the same pushback in meetings with developers, so you hear problems now instead of at launch.",
+     "source_hint": "Vasa Museum, Stockholm; Fred Hocker (ed.), Vasa I: The Archaeology of a Swedish Warship of 1628 (2011)",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M50 180 L350 180 Q320 250 200 255 Q80 250 50 180 Z' fill='#9c6b3f'/><path d='M120 180 L120 50 M200 180 L200 30 M270 180 L270 70'/><path d='M90 70 Q120 90 150 70 L150 130 Q120 150 90 130 Z' fill='#e9dcc3'/><path d='M165 50 Q200 70 235 50 L235 120 Q200 140 165 120 Z' fill='#e9dcc3'/><path d='M245 85 Q270 100 295 85 L295 135 Q270 150 245 135 Z' fill='#e9dcc3'/><path d='M200 30 L228 38 L200 46 Z' fill='#b5442e'/><g fill='#3b2a1a'><circle cx='110' cy='205' r='5'/><circle cx='150' cy='211' r='5'/><circle cx='190' cy='214' r='5'/><circle cx='230' cy='214' r='5'/><circle cx='270' cy='210' r='5'/></g><path d='M20 268 Q55 248 90 268 T160 268 T230 268 T300 268 T370 268'/></svg>"
+     }
+    },
+    {
+     "topic_key": "veblen-conspicuous-consumption-1899",
+     "category": "Economics",
+     "hook": "A high price can be the very reason people buy",
+     "story": [
+      "In 1899 Thorstein Veblen, an American economist, published The Theory of the Leisure Class.",
+      "He coined 'conspicuous consumption': buying things mainly so others can see you can afford them.",
+      "For some goods, the price tag is part of the appeal. Cut it and the status buyer may walk away.",
+      "Economists later called these 'Veblen goods', where demand can rise as the price rises."
+     ],
+     "lesson": "For status buyers, a discount can look like a downgrade.",
+     "use_it": "When a developer or agency asks for a deeper discount, remember that a premium package signals quality. Protect the positioning of Invespy before you start trading it away.",
+     "source_hint": "Thorstein Veblen, The Theory of the Leisure Class (1899)",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><ellipse cx='140' cy='220' rx='90' ry='22' fill='#6b4a2b'/><path d='M95 218 L100 110 Q140 90 180 110 L185 218 Z' fill='#3b2a1a'/><path d='M97 190 Q140 205 183 190' fill='none' stroke='#b5442e' stroke-width='10'/><ellipse cx='140' cy='108' rx='40' ry='10' fill='#6b4a2b'/><path d='M270 150 L300 120 L340 120 L370 150 L320 215 Z' fill='#e9dcc3'/><path d='M270 150 H370 M300 120 L320 150 L340 120 M320 150 V215' fill='none' stroke-width='2'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "salesforce-end-of-software-1999",
+     "category": "Sales & Negotiation",
+     "hook": "A startup staged a fake protest outside its rival's conference",
+     "story": [
+      "In 1999 Marc Benioff launched Salesforce with a bold slogan: 'The End of Software'.",
+      "By his own account, he hired actors to hold protest signs outside a rival's big conference in San Francisco.",
+      "Attendees and reporters noticed. A tiny startup had made itself the challenger to the biggest names.",
+      "The lesson was not the stunt. It was giving buyers a clear old way to be against."
+     ],
+     "lesson": "Name the old way, and buyers will line up against it.",
+     "use_it": "Frame Invespy against the status quo, such as scattered spreadsheets and chat groups, rather than against named rivals. A clear enemy makes your pitch to developers and agencies easier to repeat.",
+     "source_hint": "Marc Benioff, Behind the Cloud (2009); the stunt is told by Benioff himself",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='60' y='100' width='130' height='150' fill='#d8c39d'/><rect x='60' y='100' width='130' height='35' fill='#9c6b3f'/><path d='M85 175 H165 M85 200 H150' fill='none' stroke-width='2'/><circle cx='125' cy='175' r='85' fill='none' stroke='#b5442e' stroke-width='6'/><path d='M65 115 L185 235' fill='none' stroke='#b5442e' stroke-width='6'/><path d='M300 270 V150' fill='none'/><rect x='255' y='90' width='90' height='60' fill='#e9dcc3'/><path d='M270 110 H330 M270 130 H315' fill='none' stroke-width='2'/><path d='M280 60 Q270 40 295 40 Q305 20 330 35 Q355 30 355 55 Q370 70 345 75 H290 Q265 78 280 60Z' fill='#e9dcc3'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "reykjavik-walkout-1986",
+     "category": "Sales & Negotiation",
+     "hook": "Reagan walked out of a nuclear summit, then got the treaty",
+     "story": [
+      "In October 1986, Reagan and Gorbachev met in Reykjavik and came close to deep cuts in nuclear missiles.",
+      "The talks collapsed when Reagan refused to limit his missile defence programme to the lab.",
+      "Headlines called it a failure. Reagan left without a deal rather than trade away his key priority.",
+      "In December 1987 they signed the INF Treaty, which eliminated a whole class of missiles."
+     ],
+     "lesson": "Leaving the table can be the move that rebuilds it.",
+     "use_it": "If a partner bundles a must-have concession into a package, you can decline politely and leave the door open. A clean no today often makes a better yes next quarter.",
+     "source_hint": "US State Department Office of the Historian, Reykjavik Summit 1986 and INF Treaty 1987",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='150' y='50' width='100' height='150' fill='#e9dcc3'/><path d='M150 50 L205 65 V215 L150 200 Z' fill='#6b4a2b'/><rect x='80' y='200' width='240' height='16' fill='#9c6b3f'/><path d='M100 216 V270 M300 216 V270' fill='none'/><rect x='170' y='188' width='60' height='12' fill='#e9dcc3'/><path d='M178 194 H222' fill='none' stroke='#b5442e' stroke-width='3'/><path d='M40 130 V260 M40 215 H75 M75 215 V260' fill='none'/><path d='M365 190 L330 250 M330 250 H355' fill='none'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "save-more-tomorrow-2004",
+     "category": "Persuasion & Behavior",
+     "hook": "Savers who promised to save later saved far more",
+     "story": [
+      "Economists Richard Thaler and Shlomo Benartzi designed Save More Tomorrow around a simple idea.",
+      "Employees commit now to raise their savings rate, but only from future pay rises, so take-home pay never drops.",
+      "In their first company trial, participants' savings rates rose from roughly 3.5 percent to about 13.6 percent.",
+      "They did it by making the future choice automatic and the loss invisible."
+     ],
+     "lesson": "Commit your future self now, and tie it to a gain.",
+     "use_it": "Ask your BDMs to pre-commit to a higher weekly outreach level that rises only after their next closed deal. Do the same with your own investing: raise the monthly amount automatically with every commission.",
+     "source_hint": "Thaler and Benartzi, 'Save More Tomorrow', Journal of Political Economy (2004)",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='50' y='220' width='50' height='30' fill='#c49a6c'/><ellipse cx='75' cy='220' rx='25' ry='8' fill='#e9dcc3'/><rect x='130' y='190' width='50' height='60' fill='#c49a6c'/><ellipse cx='155' cy='190' rx='25' ry='8' fill='#e9dcc3'/><rect x='210' y='160' width='50' height='90' fill='#c49a6c'/><ellipse cx='235' cy='160' rx='25' ry='8' fill='#e9dcc3'/><rect x='290' y='120' width='50' height='130' fill='#c49a6c'/><ellipse cx='315' cy='120' rx='25' ry='8' fill='#e9dcc3'/><path d='M50 235 H100 M130 215 H180 M130 235 H180 M210 190 H260 M210 215 H260 M210 235 H260' fill='none' stroke-width='2'/><path d='M60 120 L320 50 M320 50 L295 52 M320 50 L309 72' fill='none' stroke='#b5442e' stroke-width='5'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "lloyds-coffee-house-1688",
+     "category": "Business History",
+     "hook": "Lloyd's of London began as a coffee house for sailors",
+     "story": [
+      "By 1688 Edward Lloyd ran a coffee house in London that sailors, merchants and ship owners used as a meeting place.",
+      "He collected shipping news, and people who wanted to cover a voyage's risk wrote their names under the deal.",
+      "That is the origin of the word 'underwriter'.",
+      "Lloyd's was only formalised by an Act of Parliament in 1871."
+     ],
+     "lesson": "Markets grow where trusted information gathers.",
+     "use_it": "Treat Invespy Broker Hub events as the modern coffee house: the room where developers, agencies and brokers swap real information. Be the place where the news arrives first.",
+     "source_hint": "Lloyd's of London official history; Lloyd's Act 1871",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M60 150 H180 V210 Q180 250 120 250 Q60 250 60 210 Z' fill='#d8c39d'/><path d='M180 165 Q215 165 215 195 Q215 220 180 220' fill='none'/><path d='M100 135 Q85 115 100 100 Q115 85 100 65 M135 135 Q120 115 135 100 Q150 85 135 65' fill='none' stroke-width='2'/><path d='M230 200 H370 L345 235 H255 Z' fill='#6b4a2b'/><path d='M300 200 V90' fill='none'/><path d='M300 95 L350 190 H300 Z' fill='#e9dcc3'/><path d='M295 105 L255 190 H295 Z' fill='#e9dcc3'/><path d='M300 90 L325 98 L300 106 Z' fill='#b5442e' stroke-width='2'/><path d='M220 252 Q240 240 260 252 T300 252 T340 252 T380 252' fill='none'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "dubai-rental-index-decree-43-2013",
+     "category": "Real Estate & Dubai",
+     "hook": "Dubai ties rent rises to an index, not a landlord's mood",
+     "story": [
+      "Dubai's tenancy rules try to balance landlords and tenants.",
+      "Under Decree No. 43 of 2013, how much a landlord may raise rent at renewal depends on the Dubai Land Department's rental index.",
+      "The index compares a flat's current rent with the average market rent for similar property.",
+      "The rules have been updated since, so the current version always needs a check."
+     ],
+     "lesson": "Rental growth has rules. Check them before you model yield.",
+     "use_it": "When an agency pitches a rental yield story, ask how the renewal rules affect rent growth, not just today's market average. It shows buyers you understand the real picture.",
+     "source_hint": "Dubai Land Department (RERA) rental index and Decree No. 43 of 2013; check current rules on the DLD site",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='80' y='60' width='120' height='190' fill='#d8c39d'/><rect x='100' y='85' width='25' height='25' fill='#e9dcc3'/><rect x='150' y='85' width='25' height='25' fill='#e9dcc3'/><rect x='100' y='135' width='25' height='25' fill='#e9dcc3'/><rect x='150' y='135' width='25' height='25' fill='#e9dcc3'/><rect x='100' y='185' width='25' height='25' fill='#e9dcc3'/><rect x='150' y='185' width='25' height='25' fill='#e9dcc3'/><rect x='127' y='215' width='30' height='35' fill='#6b4a2b'/><circle cx='300' cy='120' r='32' fill='#c49a6c'/><circle cx='300' cy='120' r='11' fill='#b5442e'/><path d='M300 152 V250 M300 215 H328 M300 238 H320' fill='none' stroke-width='5'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "hetty-green-panic-1907",
+     "category": "Money & Investing",
+     "hook": "The richest woman on Wall Street kept cash for panics",
+     "story": [
+      "Hetty Green was an American investor nicknamed the 'Witch of Wall Street' by the press.",
+      "She was famously thrifty and kept large cash reserves, ready for the moment other investors panicked.",
+      "In the Panic of 1907, when credit froze, she lent money to New York City, according to her biographer.",
+      "When she died in 1916, her estate was valued at roughly 100 million dollars."
+     ],
+     "lesson": "Cash is an option on other people's panic.",
+     "use_it": "Keep a reserve in your own investing so a market drop is a chance, not a threat. In slow quarters, spend time deepening developer relationships so you are ready when the market turns.",
+     "source_hint": "Charles Slack, Hetty: The Genius and Madness of America's First Female Tycoon (2004)",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M140 125 L80 260 H200 Z' fill='#3b2a1a'/><circle cx='140' cy='95' r='28' fill='#e9dcc3'/><path d='M105 88 Q140 40 175 88 Z' fill='#6b4a2b'/><path d='M100 90 H180' fill='none'/><path d='M290 130 Q270 160 270 200 Q270 250 320 250 Q370 250 370 200 Q370 160 350 130 Z' fill='#c49a6c'/><path d='M295 130 L345 130' fill='none'/><circle cx='320' cy='200' r='22' fill='#b5442e'/><path d='M230 40 L265 70 L285 55 L340 95' fill='none'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "semco-semler-maverick",
+     "category": "Leadership & Hiring",
+     "hook": "A factory let workers set their hours and see every salary",
+     "story": [
+      "In 1980 Ricardo Semler took over his family's Brazilian manufacturing firm, Semco, aged 21.",
+      "He later rebuilt it around trust: workers had a say in their own working hours, and salaries were openly posted.",
+      "Some units even let employees propose their own pay, within a transparent system.",
+      "He wrote about it in Maverick! (1993), and Semco became a famous case study."
+     ],
+     "lesson": "Give people freedom and open numbers, and they act like owners.",
+     "use_it": "Give your BDMs clear targets and a visible scoreboard, then let them choose how they reach them. Transparent numbers cut politics and show you who needs help.",
+     "source_hint": "Ricardo Semler, Maverick! (1993)",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='40' y='150' width='200' height='100' fill='#d8c39d'/><path d='M40 150 L40 110 L90 150 L90 110 L140 150 L140 110 L190 150 L190 110 L240 150' fill='#c49a6c'/><rect x='210' y='70' width='24' height='60' fill='#9c6b3f'/><rect x='70' y='190' width='40' height='60' fill='#6b4a2b'/><rect x='140' y='185' width='30' height='30' fill='#e9dcc3'/><rect x='190' y='185' width='30' height='30' fill='#e9dcc3'/><rect x='280' y='100' width='14' height='140' fill='#e9dcc3'/><circle cx='287' cy='140' r='16' fill='#b5442e'/><rect x='330' y='100' width='14' height='140' fill='#e9dcc3'/><circle cx='337' cy='190' r='16' fill='#c49a6c'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "battle-of-karansebes-1788",
+     "category": "History's Surprises",
+     "hook": "In 1788 an army reportedly fought itself in the dark",
+     "story": [
+      "The story goes that in September 1788, Austrian troops near Karánsebes were marching against the Ottomans.",
+      "Some hussars scouting ahead allegedly bought schnapps, and a quarrel with infantry broke out in the dark.",
+      "Someone shouted that the Turks were coming, and the army reportedly fired on itself and fled.",
+      "Historians say the details are probably embellished, but a night panic and a messy retreat did happen."
+     ],
+     "lesson": "When information is unclear, panic spreads faster than facts.",
+     "use_it": "When a deal has many parties and rumours start, restate who owns what and what is confirmed. Calm clarity stops a small mix-up from becoming a stampede.",
+     "source_hint": "Accounts in Austrian military histories of the 1788 Ottoman campaign; the details are disputed legend",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M320 50 A40 40 0 1 0 350 110 A30 30 0 1 1 320 50Z' fill='#e9dcc3'/><path d='M80 120 H110 V150 Q125 160 125 190 V250 H65 V190 Q65 160 80 150 Z' fill='#c49a6c'/><rect x='82' y='105' width='26' height='15' fill='#b5442e'/><path d='M170 250 L300 120' fill='none' stroke-width='6'/><path d='M300 250 L170 120' fill='none' stroke-width='6'/><path d='M185 205 L215 235 M285 205 L255 235' fill='none' stroke-width='5'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "cold-water-immersion-roberts-2015",
+     "category": "Science & Fitness",
+     "hook": "Ice baths after lifting may have shrunk muscle gains",
+     "story": [
+      "In 2015, Llion Roberts and colleagues ran a 12 week study on young men doing leg training twice a week.",
+      "After each session, one group sat in cold water for 10 minutes. The other did light active recovery.",
+      "The cold water group gained less muscle mass and strength over time.",
+      "Later research is mixed, but the study sparked a rethink of ice baths right after lifting."
+     ],
+     "lesson": "Recovery tricks can quietly blunt the adaptation you came for.",
+     "use_it": "On your leg day, skip the ice bath straight after the session and let the inflammation do its job. Save cold plunges for heat, hard cardio days or non-lifting days.",
+     "source_hint": "Roberts et al., Journal of Physiology (2015), 'Post-exercise cold water immersion attenuates acute anabolic signalling and long-term adaptations in muscle'",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='60' y='145' width='180' height='10' fill='#9c6b3f'/><rect x='70' y='105' width='25' height='90' fill='#6b4a2b'/><rect x='100' y='120' width='15' height='60' fill='#6b4a2b'/><rect x='205' y='120' width='15' height='60' fill='#6b4a2b'/><rect x='225' y='105' width='25' height='90' fill='#6b4a2b'/><path d='M290 170 L330 150 L370 170 L330 190 Z' fill='#e9dcc3'/><path d='M290 170 L330 190 V240 L290 220 Z' fill='#d8c39d'/><path d='M370 170 L330 190 V240 L370 220 Z' fill='#c49a6c'/><path d='M330 70 Q315 95 330 100 Q345 95 330 70 Z' fill='#b5442e'/></g></svg>"
+     }
+    }
+   ]
+  },
   {
    "date": "2026-12-14",
    "cards": [
