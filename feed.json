@@ -1,6 +1,371 @@
 {
- "generated": "2026-12-15T01:59:17+00:00",
+ "generated": "2026-12-16T02:00:16+00:00",
  "days": [
+  {
+   "date": "2026-12-16",
+   "cards": [
+    {
+     "topic_key": "parkinson-bikeshedding-1957",
+     "category": "Mental Models",
+     "hook": "A committee skipped the reactor and fought over a bike shed",
+     "story": [
+      "C. Northcote Parkinson used a joke in his 1957 book Parkinson's Law to make a serious point.",
+      "A committee must approve a huge nuclear reactor and a small bicycle shed.",
+      "The reactor passes in minutes. Few people grasp it, so few dare to object.",
+      "The shed gets a long debate. Everyone has seen a shed, so everyone has an opinion.",
+      "The meeting is satire, not a real one, but the pattern shows up in offices everywhere."
+     ],
+     "lesson": "Debate time flows to what everyone understands, not to what matters most.",
+     "use_it": "In team meetings, notice when twenty minutes go on a slide colour and two on a developer's pricing risk. Start with the biggest decision first and time-box the small ones.",
+     "source_hint": "C. Northcote Parkinson, Parkinson's Law (1957), the law of triviality",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M20 250H380'/><path d='M50 250L75 120Q115 95 155 120L180 250Z' fill='#c49a6c'/><ellipse cx='115' cy='120' rx='40' ry='14' fill='#d8c39d'/><path d='M95 70Q90 40 115 25Q140 40 135 70' fill='#e9dcc3'/><path d='M80 250V200H150V250' fill='#9c6b3f'/><rect x='240' y='190' width='110' height='60' fill='#d8c39d'/><path d='M230 192L295 150L360 192Z' fill='#b5442e'/><rect x='275' y='210' width='28' height='40' fill='#6b4a2b'/><circle cx='205' cy='232' r='16' fill='#e9dcc3'/><circle cx='205' cy='232' r='3' fill='#3b2a1a'/></svg>"
+     }
+    },
+    {
+     "topic_key": "goldratt-theory-of-constraints-1984",
+     "category": "Mental Models",
+     "hook": "One slow step sets the speed of the whole factory",
+     "story": [
+      "In 1984 physicist Eliyahu Goldratt published The Goal, a business novel about a failing plant.",
+      "Its hero learns that every process has one bottleneck, and that bottleneck sets the output of everything.",
+      "In the novel, a slow boy named Herbie on a scout hike forces the whole troop to walk at his pace.",
+      "Speeding up any other step just piles unfinished work in front of the slow one.",
+      "The fix: find the constraint, squeeze every minute from it, then hunt for the next one."
+     ],
+     "lesson": "Improve anything except the bottleneck and you improve nothing.",
+     "use_it": "Map Invespy's path from lead to signed developer and find the one stage where deals pile up. Point your BDMs' effort there instead of adding more leads at the top.",
+     "source_hint": "Eliyahu Goldratt and Jeff Cox, The Goal (1984)",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M70 70H330L225 165H175Z' fill='#d8c39d'/><rect x='175' y='165' width='50' height='75' fill='#c49a6c'/><circle cx='120' cy='92' r='13' fill='#9c6b3f'/><circle cx='170' cy='105' r='13' fill='#9c6b3f'/><circle cx='235' cy='95' r='13' fill='#9c6b3f'/><circle cx='285' cy='85' r='13' fill='#9c6b3f'/><circle cx='205' cy='125' r='13' fill='#9c6b3f'/><circle cx='200' cy='152' r='11' fill='#b5442e'/><circle cx='200' cy='268' r='7' fill='#6b4a2b'/><path d='M60 240H340'/></svg>"
+     }
+    },
+    {
+     "topic_key": "window-tax-1696",
+     "category": "Economics",
+     "hook": "England taxed windows, so people bricked them up",
+     "story": [
+      "In 1696 England introduced a window tax to raise money without having to count anyone's income.",
+      "Houses were charged by their number of windows, which any official could count from the street.",
+      "Owners answered by blocking windows with brick and plaster, and builders designed homes with fewer.",
+      "Many of those bricked-up gaps are still visible on old English buildings today.",
+      "The tax lasted over 150 years and was repealed in 1851, partly over concerns about health and light."
+     ],
+     "lesson": "Charge for one thing and people will quietly produce less of it.",
+     "use_it": "When you shape Invespy subscription pricing, ask what the metric teaches customers to avoid. Charge on something clients want more of, not something they will hide or cut.",
+     "source_hint": "Wallace Oates and Richard Schwab, The Window Tax: A Case Study in Excess Burden, Journal of Economic Perspectives (2015)",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='80' y='120' width='240' height='140' fill='#d8c39d'/><path d='M60 122L200 40L340 122Z' fill='#9c6b3f'/><rect x='270' y='55' width='28' height='45' fill='#6b4a2b'/><rect x='180' y='190' width='40' height='70' fill='#6b4a2b'/><rect x='105' y='140' width='45' height='45' fill='#e9dcc3'/><path d='M127 140V185M105 162H150'/><rect x='250' y='140' width='45' height='45' fill='#6b4a2b'/><path d='M250 155H295M250 170H295M265 140V155M280 155V170M265 170V185'/><rect x='105' y='200' width='45' height='45' fill='#6b4a2b'/><path d='M105 215H150M105 230H150M120 200V215M135 215V230M120 230V245'/><rect x='250' y='200' width='45' height='45' fill='#e9dcc3'/><path d='M272 200V245M250 222H295'/><path d='M30 260H370'/></svg>"
+     }
+    },
+    {
+     "topic_key": "nemawashi-prewiring",
+     "category": "Sales & Negotiation",
+     "hook": "Why Toyota closes decisions before the meeting starts",
+     "story": [
+      "In Japanese business, nemawashi literally means 'going around the roots'.",
+      "Gardeners dig around a tree's roots weeks before moving it, so it survives the transplant.",
+      "Managers do the same with decisions: they talk privately to each stakeholder before any formal meeting.",
+      "By the meeting, objections have been heard and the decision is mostly a confirmation.",
+      "Jeffrey Liker describes nemawashi as part of how Toyota decides carefully, then moves fast."
+     ],
+     "lesson": "Win the room before you walk into the room.",
+     "use_it": "Before pitching a developer's board or sales director, call the likely sceptics and the finance person one by one. Fix their concerns privately so the group call becomes a formality.",
+     "source_hint": "Jeffrey Liker, The Toyota Way (2004), on nemawashi",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='200' cy='100' r='55' fill='#c49a6c'/><circle cx='148' cy='125' r='35' fill='#9c6b3f'/><circle cx='252' cy='125' r='35' fill='#9c6b3f'/><path d='M185 150L180 230H220L215 150Z' fill='#6b4a2b'/><path d='M40 230H360'/><path d='M180 232Q150 252 115 268M200 234V285M220 232Q250 252 285 268M190 234Q175 262 165 285M210 234Q225 262 240 285'/><path d='M330 110L312 215' stroke-width='5'/><path d='M296 215H328L312 248Z' fill='#b5442e'/></svg>"
+     }
+    },
+    {
+     "topic_key": "schiphol-urinal-fly",
+     "category": "Persuasion & Behavior",
+     "hook": "A painted fly in a urinal changed how men aim",
+     "story": [
+      "Schiphol Airport in Amsterdam had a cleaning problem in its men's restrooms.",
+      "An economist working on the airport, Aad Kieboom, suggested a small picture of a fly in each urinal.",
+      "Men naturally aimed at the fly, and spillage was reportedly cut by around 80 percent.",
+      "No signs, no fines, no lectures: just a tiny target that made the right behaviour the easy one.",
+      "Richard Thaler and Cass Sunstein popularised the story in Nudge as a classic of choice design."
+     ],
+     "lesson": "Design the path and people walk it without being told.",
+     "use_it": "Remove friction from your BDMs' admin: pre-fill the next CRM step and keep a one-click follow-up template on every logged meeting. When the good habit is effortless, it happens.",
+     "source_hint": "Richard Thaler and Cass Sunstein, Nudge (2008)",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='188' y='12' width='24' height='30' fill='#9c6b3f'/><path d='M150 62Q150 42 200 42Q250 42 250 62V190Q250 252 200 252Q150 252 150 190Z' fill='#e9dcc3'/><path d='M170 82Q200 72 230 82V190Q230 228 200 228Q170 228 170 190Z' fill='#d8c39d'/><circle cx='200' cy='185' r='26' fill='#b5442e'/><ellipse cx='200' cy='187' rx='8' ry='5' fill='#3b2a1a'/><ellipse cx='191' cy='178' rx='9' ry='5' fill='#e9dcc3'/><ellipse cx='209' cy='178' rx='9' ry='5' fill='#e9dcc3'/></svg>"
+     }
+    },
+    {
+     "topic_key": "samsung-dried-fish-1938",
+     "category": "Business History",
+     "hook": "Samsung started out selling dried fish and noodles",
+     "story": [
+      "In 1938 Lee Byung-chul founded Samsung in Daegu, in what was then Japanese-ruled Korea.",
+      "It was a trading company that exported dried fish, fruit and vegetables to China.",
+      "The name is often explained as 'three stars', meaning big, numerous and powerful.",
+      "Trading gave Lee cash, contacts and a feel for what markets needed. He later moved into sugar, textiles and insurance.",
+      "Samsung Electronics only arrived in 1969, about three decades after the fish."
+     ],
+     "lesson": "A humble first business can fund and teach you the next one.",
+     "use_it": "Treat each developer or agency relationship as a door to adjacent needs. Do the simple job well, then watch what they ask for next.",
+     "source_hint": "Samsung Group official corporate history; Lee Byung-chul biographies",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M30 55H370'/><path d='M120 55V88M220 55V98M310 55V108'/><ellipse cx='120' cy='155' rx='24' ry='62' fill='#c49a6c'/><path d='M120 215L98 258H142Z' fill='#9c6b3f'/><circle cx='120' cy='118' r='4' fill='#3b2a1a'/><path d='M120 100V210'/><ellipse cx='220' cy='165' rx='24' ry='62' fill='#d8c39d'/><path d='M220 225L198 268H242Z' fill='#9c6b3f'/><circle cx='220' cy='128' r='4' fill='#3b2a1a'/><path d='M220 110V220'/><ellipse cx='310' cy='170' rx='20' ry='52' fill='#b5442e'/><path d='M310 222L292 260H328Z' fill='#9c6b3f'/><circle cx='310' cy='138' r='4' fill='#3b2a1a'/><path d='M310 122V218'/></svg>"
+     }
+    },
+    {
+     "topic_key": "dubai-broker-registration-brn",
+     "category": "Real Estate & Dubai",
+     "hook": "In Dubai, a property broker needs to be on the register",
+     "story": [
+      "Dubai regulates its property brokers through the Real Estate Regulatory Agency, part of the Dubai Land Department.",
+      "Brokers and brokerages must be registered and licensed to operate, and each registered broker holds a broker number.",
+      "Buyers and sellers can ask for that number and check it with the regulator before they trust someone.",
+      "The idea is simple: when anyone can claim to be a broker, the register shows who actually is.",
+      "Rules and requirements change, so always confirm the current version with the Dubai Land Department."
+     ],
+     "lesson": "A public register turns a claim into something a buyer can check.",
+     "use_it": "When onboarding agencies and brokers to Invespy, ask for their registration details and confirm they are valid. Verified partners are a trust signal developers care about.",
+     "source_hint": "Dubai Land Department and RERA, official broker registration guidance",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='70' y='80' width='260' height='160' rx='14' fill='#e9dcc3'/><path d='M70 94Q70 80 84 80H316Q330 80 330 94V120H70Z' fill='#9c6b3f'/><circle cx='125' cy='170' r='22' fill='#c49a6c'/><path d='M92 230Q125 190 158 230Z' fill='#c49a6c'/><path d='M190 160H300M190 185H275M190 210H250'/><circle cx='290' cy='215' r='18' fill='#b5442e'/><path d='M281 215L288 222L300 207'/><path d='M230 100V110M250 95V110M270 100V110'/></svg>"
+     }
+    },
+    {
+     "topic_key": "equity-premium-puzzle-1985",
+     "category": "Money & Investing",
+     "hook": "Stocks paid so much more than bonds that economists were stumped",
+     "story": [
+      "In 1985 economists Rajnish Mehra and Edward Prescott studied US returns going back to 1889.",
+      "Stocks had beaten safe government bills by roughly six percentage points a year.",
+      "Their models said investors would need extreme fear of risk to demand a gap that big.",
+      "Real people did not seem that fearful, so the gap became known as the equity premium puzzle.",
+      "Economists still debate why. Many point to rare disasters, loss aversion and investors who panic and sell."
+     ],
+     "lesson": "Markets pay a lot to people who can sit through the scary years.",
+     "use_it": "The premium only goes to those who hold through drops, so decide your allocation and rebalancing rules in advance. Do not write them during a dip.",
+     "source_hint": "Rajnish Mehra and Edward Prescott, The Equity Premium: A Puzzle, Journal of Monetary Economics (1985)",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M30 250H370'/><rect x='80' y='230' width='80' height='20' rx='4' fill='#c49a6c'/><rect x='80' y='210' width='80' height='20' rx='4' fill='#d8c39d'/><rect x='80' y='190' width='80' height='20' rx='4' fill='#c49a6c'/><rect x='80' y='170' width='80' height='20' rx='4' fill='#d8c39d'/><rect x='80' y='150' width='80' height='20' rx='4' fill='#c49a6c'/><rect x='80' y='130' width='80' height='20' rx='4' fill='#d8c39d'/><rect x='80' y='110' width='80' height='20' rx='4' fill='#c49a6c'/><rect x='80' y='90' width='80' height='20' rx='4' fill='#b5442e'/><rect x='240' y='230' width='80' height='20' rx='4' fill='#c49a6c'/><rect x='240' y='210' width='80' height='20' rx='4' fill='#d8c39d'/><rect x='240' y='190' width='80' height='20' rx='4' fill='#c49a6c'/><path d='M190 70L190 40M178 52L190 40L202 52'/></svg>"
+     }
+    },
+    {
+     "topic_key": "oncken-monkey-management-1974",
+     "category": "Leadership & Hiring",
+     "hook": "Whose monkey is it? A famous rule for managers",
+     "story": [
+      "In 1974 William Oncken Jr. and Donald Wass published a Harvard Business Review article about 'monkeys'.",
+      "A monkey is the next move on a problem. When an employee says 'we have a problem', it hops onto the boss's back.",
+      "Soon the manager is carrying everyone's monkeys, and the team waits for the boss to move.",
+      "Their fix: leave each meeting with every monkey on the right back and a set time for the next update.",
+      "The article became one of the best-selling reprints in the history of the Harvard Business Review."
+     ],
+     "lesson": "Own the outcome, but never grab the next move that belongs to someone else.",
+     "use_it": "When a BDM brings you a stuck deal, ask 'what do you recommend?' and agree on their next move and a check-in date. You coach and unblock, but the monkey stays on their back.",
+     "source_hint": "William Oncken Jr. and Donald Wass, Management Time: Who's Got the Monkey?, Harvard Business Review (1974)",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M30 262H370'/><path d='M130 262V160Q180 130 230 160V262Z' fill='#9c6b3f'/><circle cx='180' cy='108' r='28' fill='#d8c39d'/><path d='M130 170Q100 200 120 235M230 170Q260 200 240 235'/><ellipse cx='118' cy='150' rx='20' ry='28' fill='#c49a6c'/><circle cx='112' cy='112' r='16' fill='#c49a6c'/><circle cx='98' cy='108' r='6' fill='#d8c39d'/><circle cx='126' cy='108' r='6' fill='#d8c39d'/><path d='M100 170Q60 180 70 215Q78 235 98 225'/><ellipse cx='244' cy='150' rx='20' ry='28' fill='#b5442e'/><circle cx='250' cy='112' r='16' fill='#c49a6c'/><circle cx='236' cy='108' r='6' fill='#d8c39d'/><circle cx='264' cy='108' r='6' fill='#d8c39d'/><path d='M262 170Q300 180 292 215Q284 235 264 225'/></svg>"
+     }
+    },
+    {
+     "topic_key": "jenkins-ear-war-1739",
+     "category": "History's Surprises",
+     "hook": "A severed ear helped start a war between Britain and Spain",
+     "story": [
+      "In 1731 Spanish coast guards boarded the British ship Rebecca in the Caribbean.",
+      "Captain Robert Jenkins said they cut off his ear and told him to take it to his king.",
+      "He did give evidence to Parliament in 1738, but the dramatic ear in a jar is probably legend.",
+      "Anger over Spanish searches of British ships, plus trade rivalry, pushed Britain to declare war in 1739.",
+      "Thomas Carlyle named it the War of Jenkins' Ear in 1858. It later merged into the wider War of the Austrian Succession."
+     ],
+     "lesson": "Big wars often start with a small story that gives anger a face.",
+     "use_it": "One vivid story can carry a whole argument. Bring one real, checkable case from a developer or agency to every pitch, not just charts.",
+     "source_hint": "Philip Woodfine, Britannia's Glories (1998); Britannica, War of Jenkins' Ear",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='140' y='95' width='120' height='155' rx='16' fill='#e9dcc3'/><rect x='130' y='70' width='140' height='28' rx='6' fill='#9c6b3f'/><path d='M200 130Q246 130 240 175Q235 215 205 215Q190 215 188 200Q196 200 203 194Q216 170 196 160Q176 165 181 140Q186 130 200 130Z' fill='#c49a6c'/><path d='M205 160Q216 175 200 186'/><path d='M30 275Q60 260 90 275T150 275T210 275T270 275T330 275T370 275'/><path d='M300 60L340 60L330 85L310 85Z' fill='#b5442e'/></svg>"
+     }
+    },
+    {
+     "topic_key": "luxury-yacht-tax-1990",
+     "category": "Economics",
+     "hook": "Congress taxed yachts to hit the rich. Boat workers paid.",
+     "story": [
+      "In 1990 the US Congress added a 10 percent luxury tax on boats priced above 100,000 dollars.",
+      "The goal was simple: make wealthy buyers pay a bit more.",
+      "But rich buyers have options. Many waited, bought used, or bought elsewhere.",
+      "Boat builders, who could not simply move away, cut thousands of jobs.",
+      "Congress repealed the tax on boats in 1993."
+     ],
+     "lesson": "A tax falls hardest on whoever has the fewest ways to walk away.",
+     "use_it": "Before you add a fee or change a package, ask which side of the deal can easily leave. If developers can shift their budget to other channels, the cost lands back on you, so price against their alternatives.",
+     "source_hint": "Omnibus Budget Reconciliation Act of 1990 and its 1993 repeal; Congressional Research Service reviews of the luxury tax",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M30 262 Q60 248 90 262 T150 262 T210 262 T270 262 T330 262 T380 262' fill='none'/><path d='M60 190 L340 190 L300 240 L100 240 Z' fill='#9c6b3f'/><path d='M60 190 L340 190 L336 200 L64 200 Z' fill='#6b4a2b'/><line x1='200' y1='190' x2='200' y2='50' fill='none'/><path d='M204 56 L204 182 L290 182 Z' fill='#e9dcc3'/><path d='M196 76 L196 182 L120 182 Z' fill='#d8c39d'/><path d='M200 50 L232 60 L200 70 Z' fill='#b5442e'/><circle cx='345' cy='110' r='24' fill='#c49a6c'/><circle cx='345' cy='110' r='14' fill='none'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "kissinger-shuttle-diplomacy-1974",
+     "category": "Sales & Negotiation",
+     "hook": "A mediator flew between enemies to close the deal",
+     "story": [
+      "After the 1973 Yom Kippur War, Egypt, Israel and Syria would barely speak to each other.",
+      "US Secretary of State Henry Kissinger flew between their capitals carrying proposals instead.",
+      "In January 1974 this helped produce a disengagement deal between Egypt and Israel.",
+      "The Israel and Syria deal took roughly a month of back and forth flights, and was signed in May 1974.",
+      "Talking to each side alone let him test ideas without either one losing face."
+     ],
+     "lesson": "Private shuttles let both sides move without losing face.",
+     "use_it": "When a developer and an agency are stuck on terms, speak to each one alone first. Learn their real limits, then bring back one version both can accept.",
+     "source_hint": "Henry Kissinger, Years of Upheaval (1982); US State Department, Office of the Historian",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M15 250 H385' fill='none'/><rect x='35' y='200' width='50' height='50' fill='#d8c39d'/><path d='M28 200 L60 165 L92 200 Z' fill='#9c6b3f'/><rect x='52' y='222' width='16' height='28' fill='#6b4a2b'/><rect x='175' y='200' width='50' height='50' fill='#c49a6c'/><path d='M168 200 L200 165 L232 200 Z' fill='#b5442e'/><rect x='192' y='222' width='16' height='28' fill='#6b4a2b'/><rect x='315' y='200' width='50' height='50' fill='#d8c39d'/><path d='M308 200 L340 165 L372 200 Z' fill='#9c6b3f'/><rect x='332' y='222' width='16' height='28' fill='#6b4a2b'/><path d='M60 160 Q80 70 150 62' fill='none' stroke-dasharray='8 8'/><path d='M250 62 Q320 70 340 160' fill='none' stroke-dasharray='8 8'/><path d='M195 62 L170 30 L188 30 L225 62 Z' fill='#c49a6c'/><path d='M160 60 L150 42 L172 55 Z' fill='#c49a6c'/><ellipse cx='200' cy='62' rx='45' ry='11' fill='#e9dcc3'/><circle cx='222' cy='60' r='3' fill='#3b2a1a'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "jia-jiang-100-days-rejection-2012",
+     "category": "Sales & Negotiation",
+     "hook": "He asked for Olympic ring doughnuts and got them",
+     "story": [
+      "In 2012 entrepreneur Jia Jiang had an investor say no to his startup idea, and it stung badly.",
+      "He decided to chase rejection on purpose for 100 days, until a no stopped hurting.",
+      "On day 3 he asked a Krispy Kreme worker to make doughnuts shaped like the Olympic rings.",
+      "The worker made them while he waited, and the video later went viral.",
+      "Several odd requests got a yes. The ones that did not taught him how to take a no."
+     ],
+     "lesson": "Rejection feels smaller each time you ask on purpose.",
+     "use_it": "Give each BDM a weekly target of bold asks, such as a request for a senior decision maker introduction. Praise the number of asks, not only the yeses.",
+     "source_hint": "Jia Jiang, Rejection Proof (2015) and his 2015 TED talk",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path fill-rule='evenodd' fill='#d8c39d' d='M80 90 a30 30 0 1 0 60 0 a30 30 0 1 0 -60 0 Z M100 90 a10 10 0 1 0 20 0 a10 10 0 1 0 -20 0 Z'/><path fill-rule='evenodd' fill='#c49a6c' d='M150 90 a30 30 0 1 0 60 0 a30 30 0 1 0 -60 0 Z M170 90 a10 10 0 1 0 20 0 a10 10 0 1 0 -20 0 Z'/><path fill-rule='evenodd' fill='#d8c39d' d='M220 90 a30 30 0 1 0 60 0 a30 30 0 1 0 -60 0 Z M240 90 a10 10 0 1 0 20 0 a10 10 0 1 0 -20 0 Z'/><path fill-rule='evenodd' fill='#c49a6c' d='M115 150 a30 30 0 1 0 60 0 a30 30 0 1 0 -60 0 Z M135 150 a10 10 0 1 0 20 0 a10 10 0 1 0 -20 0 Z'/><path fill-rule='evenodd' fill='#b5442e' d='M185 150 a30 30 0 1 0 60 0 a30 30 0 1 0 -60 0 Z M205 150 a10 10 0 1 0 20 0 a10 10 0 1 0 -20 0 Z'/><rect x='70' y='200' width='260' height='34' fill='#9c6b3f'/><path d='M40 234 H360' fill='none'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "mandel-johnson-sofa-primes-2002",
+     "category": "Persuasion & Behavior",
+     "hook": "Fluffy clouds on a web page changed which sofa people chose",
+     "story": [
+      "In a 2002 study, Naomi Mandel and Eric Johnson had shoppers browse an online furniture store.",
+      "Some saw a page background of pennies. Others saw fluffy clouds.",
+      "The penny group leaned toward the cheaper sofa. The cloud group leaned toward the comfortable one.",
+      "The effect was strongest in novices. People who already knew sofas were barely swayed.",
+      "Priming studies have a mixed replication record, so treat this as a nudge, not a law."
+     ],
+     "lesson": "Novices follow the cues around a choice. Experts follow their own criteria.",
+     "use_it": "First-time investors and new brokers are more swayed by what surrounds an offer: look, framing and first impressions. Seasoned agencies compare facts, so lead with proof for them.",
+     "source_hint": "Mandel and Johnson, 'When Web Pages Influence Choice', Journal of Consumer Research (2002)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M50 80 Q30 80 35 62 Q40 46 62 50 Q70 28 98 36 Q118 26 132 46 Q158 46 156 66 Q158 82 138 80 Z' fill='#e9dcc3'/><circle cx='320' cy='60' r='22' fill='#c49a6c'/><circle cx='320' cy='60' r='12' fill='none'/><circle cx='352' cy='92' r='22' fill='#d8c39d'/><circle cx='352' cy='92' r='12' fill='none'/><path d='M110 150 Q110 130 130 130 H270 Q290 130 290 150 V195 H110 Z' fill='#9c6b3f'/><path d='M100 195 H300 V230 H100 Z' fill='#c49a6c'/><rect x='70' y='160' width='40' height='70' rx='14' fill='#6b4a2b'/><rect x='290' y='160' width='40' height='70' rx='14' fill='#6b4a2b'/><path d='M90 230 V250 M310 230 V250' fill='none'/><path d='M200 135 V190' fill='none'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "gutenberg-fust-lawsuit-1455",
+     "category": "Business History",
+     "hook": "Gutenberg invented the press, then lost it in court",
+     "story": [
+      "Around 1450 in Mainz, Johannes Gutenberg needed money to build his printing press.",
+      "A wealthy financier, Johann Fust, lent him 800 guilders, and later another 800.",
+      "In 1455 Fust sued for repayment with interest. A notarised record of the case survives.",
+      "The court sided with Fust, and Gutenberg lost much of his equipment.",
+      "Fust carried on with Gutenberg's former assistant Peter Schöffer, and their shop printed the Mainz Psalter in 1457."
+     ],
+     "lesson": "A great product can still lose to bad financing terms.",
+     "use_it": "Read the payment, exclusivity and termination clauses in every developer or agency deal as closely as the pitch. Never let a partner's money become a lever over your core asset.",
+     "source_hint": "The Helmasperger Instrument (1455); British Library and Gutenberg Museum, Mainz",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='120' y='60' width='20' height='155' fill='#d8c39d'/><rect x='260' y='60' width='20' height='155' fill='#d8c39d'/><rect x='115' y='48' width='170' height='26' fill='#9c6b3f'/><line x1='200' y1='74' x2='200' y2='150' stroke-width='6'/><line x1='160' y1='112' x2='240' y2='128' stroke-width='5'/><rect x='160' y='150' width='80' height='14' fill='#6b4a2b'/><rect x='135' y='185' width='130' height='30' fill='#c49a6c'/><rect x='165' y='176' width='70' height='9' fill='#e9dcc3'/><rect x='100' y='215' width='200' height='22' fill='#6b4a2b'/><g transform='rotate(-25 340 160)'><rect x='315' y='148' width='50' height='26' rx='4' fill='#b5442e'/><line x1='340' y1='174' x2='340' y2='225' stroke-width='6'/></g><rect x='310' y='245' width='60' height='14' fill='#9c6b3f'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "dubai-master-developer-sub-developer",
+     "category": "Real Estate & Dubai",
+     "hook": "A Dubai community often has two layers of developers",
+     "story": [
+      "Many large Dubai communities start as one big parcel held by a master developer.",
+      "The master developer plans the roads, utilities, parks and shared facilities.",
+      "It then often sells or leases plots to other developers, called sub-developers.",
+      "Those sub-developers build and sell the actual buildings and homes.",
+      "So the company on a buyer's contract can differ from the one running the wider community."
+     ],
+     "lesson": "Ask who owns the land, who builds the unit, and who runs the community.",
+     "use_it": "Map both layers when prospecting: the master developer shapes which sub-developers join, and the sub-developers need buyers. That gives you two doors into one development area.",
+     "source_hint": "General public guidance from the Dubai Land Department and RERA on master developers and sub-developers",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M15 250 H385' fill='none'/><rect x='40' y='140' width='50' height='110' fill='#c49a6c'/><rect x='100' y='90' width='60' height='160' fill='#9c6b3f'/><rect x='170' y='160' width='50' height='90' fill='#d8c39d'/><path d='M55 160 H75 M55 185 H75 M55 210 H75 M115 110 H145 M115 135 H145 M115 160 H145 M115 185 H145 M115 210 H145 M185 180 H205 M185 205 H205' fill='none'/><line x1='130' y1='90' x2='130' y2='55'/><path d='M130 55 L158 64 L130 73 Z' fill='#b5442e'/><rect x='245' y='130' width='135' height='100' fill='#e9dcc3'/><path d='M290 130 V230 M335 130 V230 M245 163 H380 M245 197 H380' fill='none'/><rect x='298' y='172' width='28' height='18' fill='#c49a6c'/><rect x='255' y='140' width='25' height='15' fill='#d8c39d'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "bengen-four-percent-rule-1994",
+     "category": "Money & Investing",
+     "hook": "One planner's 1994 test gave retirees a number to follow",
+     "story": [
+      "In 1994 financial planner William Bengen asked a blunt question: how much can a retiree withdraw each year?",
+      "He tested every historical retirement start from 1926 onward, using US stocks and bonds.",
+      "Even from the worst starting years, a first-year withdrawal of roughly 4 percent, raised with inflation, lasted 30 years.",
+      "A 1998 study from Trinity University backed it up, and the '4 percent rule' stuck.",
+      "It rests on US history and a 30 year window, so it is a guide, not a guarantee."
+     ],
+     "lesson": "Safe spending is a rate on your pot, not a feeling.",
+     "use_it": "As a rough guide, yearly spending times 25 is the pot a 4 percent rate needs. With commission that arrives in lumps, set your number and move a fixed share of every payout into investments.",
+     "source_hint": "William Bengen, 'Determining Withdrawal Rates Using Historical Data', Journal of Financial Planning (1994); Cooley, Hubbard and Walz (1998)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M110 140 Q80 200 120 245 H280 Q320 200 290 140 Z' fill='#9c6b3f'/><path d='M120 178 Q200 198 280 178' fill='none'/><ellipse cx='200' cy='140' rx='90' ry='14' fill='#6b4a2b'/><ellipse cx='170' cy='128' rx='28' ry='8' fill='#c49a6c'/><ellipse cx='225' cy='126' rx='28' ry='8' fill='#c49a6c'/><ellipse cx='198' cy='112' rx='28' ry='8' fill='#d8c39d'/><path d='M240 108 Q290 40 312 72' fill='none' stroke-dasharray='8 8'/><circle cx='330' cy='80' r='18' fill='#b5442e'/><circle cx='330' cy='80' r='8' fill='none'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "skunk-works-xp80-1943",
+     "category": "Leadership & Hiring",
+     "hook": "A tent team built a jet fighter in 143 days",
+     "story": [
+      "In 1943 the US Army asked Lockheed for a jet fighter, and fast.",
+      "Engineer Kelly Johnson promised a prototype in 150 days.",
+      "He used a small team, about two dozen engineers plus shop mechanics, famously housed in a tent beside a plastics plant.",
+      "The smell gave the group its nickname, Skunk Works, borrowed from the Li'l Abner comic strip.",
+      "The XP-80 was finished in 143 days and flew in January 1944."
+     ],
+     "lesson": "Small teams with real authority outrun big teams with approvals.",
+     "use_it": "Run a new push, like a new developer segment, as a pod of two or three BDMs with one clear goal and direct access to you. Cut the reporting and keep a short weekly review.",
+     "source_hint": "Ben Rich and Leo Janos, Skunk Works (1994); Lockheed Martin history archive",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M15 250 H385' fill='none'/><path d='M30 250 L100 120 L170 250 Z' fill='#d8c39d'/><path d='M100 160 L78 250 H122 Z' fill='#6b4a2b'/><line x1='100' y1='120' x2='100' y2='92'/><path d='M100 92 L126 100 L100 108 Z' fill='#b5442e'/><rect x='185' y='180' width='36' height='70' fill='#9c6b3f'/><rect x='179' y='170' width='48' height='12' fill='#6b4a2b'/><path d='M203 160 Q190 140 205 125 Q220 110 205 95' fill='none'/><path d='M300 120 L272 168 L312 168 L335 124 Z' fill='#c49a6c'/><path d='M246 116 L236 90 L264 108 Z' fill='#c49a6c'/><path d='M240 120 Q300 95 372 112 Q392 118 372 126 Q300 140 240 120 Z' fill='#e9dcc3'/><path d='M330 108 Q345 98 355 111 Z' fill='#9c6b3f'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "fortune-tea-smuggling-1848",
+     "category": "History's Surprises",
+     "hook": "A botanist in disguise broke China's tea monopoly",
+     "story": [
+      "For centuries China was the only major source of tea, and Britain paid dearly for it.",
+      "In 1848 the East India Company sent Scottish botanist Robert Fortune to China.",
+      "He dressed as a Chinese traveller and went inland to the tea-growing hills.",
+      "He shipped thousands of plants and seeds to India in sealed glass Wardian cases.",
+      "Within decades, Indian plantations supplied much of Britain's tea."
+     ],
+     "lesson": "A monopoly built on secrets lasts only until someone carries them out.",
+     "use_it": "Your edge at Invespy is data, relationships and process, not secrets. Document what works so your BDMs can repeat it, and keep improving, because rivals will copy whatever is visible.",
+     "source_hint": "Sarah Rose, For All the Tea in China (2009)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='105' y='150' width='190' height='90' fill='#e9dcc3'/><path d='M105 150 L150 105 H250 L295 150 Z' fill='#d8c39d'/><path d='M200 150 V240' fill='none'/><path d='M150 240 V190 M250 240 V190' fill='none'/><path d='M150 205 Q120 195 125 175 Q150 180 150 205 Z' fill='#9c6b3f'/><path d='M150 210 Q180 200 178 180 Q152 185 150 210 Z' fill='#9c6b3f'/><path d='M250 205 Q220 195 225 175 Q250 180 250 205 Z' fill='#9c6b3f'/><path d='M250 210 Q280 200 278 180 Q252 185 250 210 Z' fill='#9c6b3f'/><rect x='95' y='240' width='210' height='20' fill='#6b4a2b'/><path d='M320 190 H370 Q370 235 345 240 Q320 235 320 190 Z' fill='#e9dcc3'/><path d='M322 192 H368 L367 202 H323 Z' fill='#b5442e'/><path d='M370 200 Q388 205 382 222 Q378 232 366 228' fill='none'/><path d='M335 175 Q327 163 337 152 M352 175 Q344 163 354 152' fill='none'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "caffeine-wada-2004-ergogenic",
+     "category": "Science & Fitness",
+     "hook": "Caffeine was once restricted in Olympic sport",
+     "story": [
+      "For years, athletes could fail a doping test for too much caffeine in their urine.",
+      "The old Olympic limit was 12 micrograms per millilitre, which took a very large dose to hit.",
+      "In 2004 WADA took caffeine off the banned list and only monitored it.",
+      "Meta-analyses since then keep finding small but reliable gains in strength and endurance.",
+      "The ISSN advises roughly 3 to 6 milligrams per kilogram of body weight, about an hour before training."
+     ],
+     "lesson": "A pre-lift coffee is one of the best-backed legal boosters, and it is cheap.",
+     "use_it": "For an 80 kg lifter that range is about 240 to 480 mg, so start at the low end before heavy push or leg sessions. Skip it late in the day, since it lingers for hours and can cost you sleep.",
+     "source_hint": "Guest et al., ISSN position stand on caffeine and exercise performance (2021); WADA Prohibited List history",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M40 250 H360' stroke-width='6' fill='none'/><rect x='70' y='215' width='18' height='70' fill='#6b4a2b'/><rect x='90' y='225' width='14' height='50' fill='#9c6b3f'/><rect x='296' y='225' width='14' height='50' fill='#9c6b3f'/><rect x='312' y='215' width='18' height='70' fill='#6b4a2b'/><path d='M180 85 Q172 70 182 58 M205 85 Q197 70 207 58 M228 85 Q220 70 230 58' fill='none'/><ellipse cx='200' cy='188' rx='70' ry='12' fill='#d8c39d'/><path d='M150 100 H250 Q250 170 200 177 Q150 170 150 100 Z' fill='#e9dcc3'/><ellipse cx='200' cy='100' rx='50' ry='10' fill='#6b4a2b'/><path d='M250 115 Q285 115 280 140 Q275 160 245 155' fill='none'/><path d='M320 80 L300 120 H318 L305 160 L345 105 H325 L335 80 Z' fill='#b5442e'/></g></svg>"
+     }
+    }
+   ]
+  },
   {
    "date": "2026-12-15",
    "cards": [
