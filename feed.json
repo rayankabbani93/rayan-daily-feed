@@ -1,6 +1,375 @@
 {
- "generated": "2026-12-16T02:00:16+00:00",
+ "generated": "2026-12-17T02:00:33+00:00",
  "days": [
+  {
+   "date": "2026-12-17",
+   "cards": [
+    {
+     "topic_key": "hanlons-razor",
+     "category": "Mental Models",
+     "hook": "Never blame malice for what plain carelessness explains",
+     "story": [
+      "Hanlon's razor says: do not assume bad intent when carelessness or error explains the facts.",
+      "The wording appears in Murphy's Law Book Two (1980), which credits a Robert J. Hanlon of Scranton, Pennsylvania.",
+      "A close cousin appears in Robert Heinlein's 1941 story 'Logic of Empire', where characters blame villains for plain bad planning.",
+      "The razor is a rule of thumb, not a law. Real malice exists. It just should not be your first guess."
+     ],
+     "lesson": "Start with the boring explanation. Save suspicion for when the evidence demands it.",
+     "use_it": "When a developer ghosts a follow-up or a BDM misses a handover, assume a full inbox before bad intent. Ask a neutral question first, then escalate only if the pattern repeats.",
+     "source_hint": "Arthur Bloch, Murphy's Law Book Two (1980); Robert Heinlein, 'Logic of Empire' (1941)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M50 255H350' fill='none'/><path d='M80 195L240 105L252 127L100 213Z' fill='#e9dcc3'/><path d='M240 105L305 67L320 93L252 127Z' fill='#6b4a2b'/><path d='M268 255L280 215H335L347 255Z' fill='#d8c39d'/><ellipse cx='307' cy='215' rx='28' ry='7' fill='#c49a6c'/><path d='M295 200C290 188 302 182 296 170M315 200C310 188 322 182 316 170' fill='none'/><circle cx='120' cy='75' r='26' fill='#b5442e'/><path d='M106 61L134 89M134 61L106 89' fill='none' stroke-width='4'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "red-queen-van-valen-1973",
+     "category": "Mental Models",
+     "hook": "Why standing still means falling behind",
+     "story": [
+      "In Lewis Carroll's 1871 Through the Looking-Glass, Alice runs hard beside the Red Queen, yet the scenery never moves.",
+      "The Queen explains that in her country it takes all the running you can do just to stay in the same place.",
+      "In 1973 biologist Leigh Van Valen borrowed the image for a theory of evolution.",
+      "He noticed that a species' odds of going extinct did not seem to fall with age, however long it had survived.",
+      "Rivals, predators and parasites keep adapting, so yesterday's edge quietly shrinks."
+     ],
+     "lesson": "Your edge decays. Staying level means improving as fast as everyone around you.",
+     "use_it": "A pitch that won developers last year is now copied by every agency. Review Invespy's talk track and your BDMs' openers each quarter, and retire any line rivals now say too.",
+     "source_hint": "Leigh Van Valen, 'A New Evolutionary Law', Evolutionary Theory (1973); Lewis Carroll, Through the Looking-Glass (1871)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='200' cy='165' r='110' fill='#e9dcc3'/><path d='M200 55V275M90 165H310M122 87L278 243M278 87L122 243' fill='none' stroke-width='2'/><circle cx='200' cy='105' r='17' fill='#d8c39d'/><path d='M185 92L189 74L200 86L211 74L215 92Z' fill='#c49a6c'/><path d='M200 122L170 192H230Z' fill='#b5442e'/><path d='M188 192L166 232M212 192L240 220M190 140L164 162M210 140L238 126' fill='none'/><path d='M20 255H90M30 275H100' fill='none'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "northern-rock-bank-run-2007",
+     "category": "Economics",
+     "hook": "A TV report sent customers queuing outside a UK bank",
+     "story": [
+      "On 13 September 2007 the BBC reported that mortgage lender Northern Rock had asked the Bank of England for emergency help.",
+      "The next day customers queued outside branches to pull out savings. It was the first big run on a UK bank in roughly 150 years.",
+      "The bank's real trouble was funding: it leaned on short-term market borrowing that had dried up.",
+      "The queues turned a problem into a crisis. Government guarantees followed, and the bank was nationalised in February 2008.",
+      "Economists Diamond and Dybvig had modelled this in 1983: if you expect others to run, running is the rational move."
+     ],
+     "lesson": "Fear of a failure can cause the failure. Confidence is an asset, and it can vanish fast.",
+     "use_it": "Developers and brokers watch signals of trust. Keep Invespy's promises to partners visible and consistent, because one rumor about delays or missed payments can spread faster than the facts.",
+     "source_hint": "Diamond and Dybvig, 'Bank Runs, Deposit Insurance, and Liquidity', Journal of Political Economy (1983); BBC and Bank of England coverage, 2007",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M70 115L200 45L330 115Z' fill='#c49a6c'/><path d='M85 115H315V132H85Z' fill='#d8c39d'/><path d='M105 132H129V205H105ZM160 132H184V205H160ZM216 132H240V205H216ZM271 132H295V205H271Z' fill='#e9dcc3'/><path d='M65 205H335V228H65Z' fill='#9c6b3f'/><circle cx='100' cy='252' r='10' fill='#d8c39d'/><path d='M100 262V288M88 274H112' fill='none'/><circle cx='150' cy='252' r='10' fill='#c49a6c'/><path d='M150 262V288M138 274H162' fill='none'/><circle cx='200' cy='252' r='10' fill='#b5442e'/><path d='M200 262V288M188 274H212' fill='none'/><circle cx='250' cy='252' r='10' fill='#d8c39d'/><path d='M250 262V288M238 274H262' fill='none'/><circle cx='300' cy='252' r='10' fill='#c49a6c'/><path d='M300 262V288M288 274H312' fill='none'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "reactive-devaluation-ross-stillinger-1991",
+     "category": "Sales & Negotiation",
+     "hook": "The same peace plan scored worse when the other side wrote it",
+     "story": [
+      "Same proposal, different author. That is the whole idea behind the experiment.",
+      "Stanford students rated an arms reduction plan. Only the named author changed, and the plan looked worse when it came from the Soviet side.",
+      "Psychologists Lee Ross and Constance Stillinger called it reactive devaluation: we mark down an offer because the other side made it.",
+      "In 2002 Ifat Maoz and colleagues saw it in a real conflict. Israelis rated a peace plan higher when told it was Israeli, not Palestinian.",
+      "The offer did not change. The label did."
+     ],
+     "lesson": "Offers lose value in the other side's eyes. Let them co-write the idea.",
+     "use_it": "When a developer pushes back on your package, ask which parts they would change and build from their wording. A term they helped draft is far easier to accept than one you pushed.",
+     "source_hint": "Ross and Stillinger, 'Barriers to Conflict Resolution', Negotiation Journal (1991); Maoz, Ward, Katz and Ross, Journal of Conflict Resolution (2002)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M30 245H370' fill='none'/><circle cx='85' cy='105' r='28' fill='#d8c39d'/><path d='M50 245V170Q50 140 85 140Q120 140 120 170V245Z' fill='#9c6b3f'/><circle cx='315' cy='105' r='28' fill='#c49a6c'/><path d='M280 245V170Q280 140 315 140Q350 140 350 170V245Z' fill='#6b4a2b'/><path d='M120 175L168 195' fill='none'/><path d='M285 165L340 190M340 165L285 195' fill='none'/><path d='M165 140H235V225H165Z' fill='#e9dcc3'/><path d='M178 160H222M178 175H222M178 190H210' fill='none' stroke-width='2'/><circle cx='210' cy='210' r='9' fill='#b5442e'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "waber-placebo-price-2008",
+     "category": "Persuasion & Behavior",
+     "hook": "A dummy pill worked better when the price tag was higher",
+     "story": [
+      "In 2008 Dan Ariely and colleagues gave volunteers mild electric shocks, then a pill.",
+      "Every pill was a dummy. Volunteers were told it was a new painkiller, priced at $2.50 a dose for some and 10 cents for others.",
+      "About 85 percent of those given the full price pill reported pain relief. With the discounted pill it was about 60 percent.",
+      "Same sugar, different price tag.",
+      "The study was small, around 80 people, so treat it as a strong hint, not a law."
+     ],
+     "lesson": "Price is part of the product experience. Cheap can signal weak.",
+     "use_it": "When a partner demands a deep discount, remember a low price can lower how valuable Invespy feels. Position packages by outcomes, and trade concessions for commitments instead of simply cutting.",
+     "source_hint": "Waber, Shiv, Carmon and Ariely, 'Commercial Features of Placebo and Therapeutic Efficacy', JAMA (2008)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><g transform='rotate(-30 200 120)'><rect x='110' y='85' width='180' height='70' rx='35' fill='#e9dcc3'/><path d='M145 85H200V155H145A35 35 0 0 1 145 85Z' fill='#b5442e'/><path d='M200 85V155' fill='none'/></g><ellipse cx='80' cy='262' rx='34' ry='10' fill='#c49a6c'/><ellipse cx='80' cy='244' rx='34' ry='10' fill='#c49a6c'/><ellipse cx='80' cy='226' rx='34' ry='10' fill='#c49a6c'/><ellipse cx='80' cy='208' rx='34' ry='10' fill='#c49a6c'/><ellipse cx='320' cy='262' rx='34' ry='10' fill='#d8c39d'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "ibm-pc-open-architecture-1981",
+     "category": "Business History",
+     "hook": "IBM built the PC from outside parts, then rivals cloned it",
+     "story": [
+      "In 1981 IBM launched its Personal Computer after a fast project in Boca Raton, Florida, led by Don Estridge.",
+      "To move quickly, the team bought standard parts, like an Intel processor, instead of building everything in house.",
+      "For the operating system it turned to a small firm called Microsoft, which supplied MS-DOS.",
+      "Microsoft kept the right to license MS-DOS to other computer makers, so IBM's design could be copied.",
+      "Compaq and others built compatible clones. The PC standard spread, and IBM sold its PC business to Lenovo in 2005."
+     ],
+     "lesson": "Speed bought with shared parts can hand the market to whoever owns the key piece.",
+     "use_it": "When Invespy partners or integrates, check who keeps the valuable piece: the data, the relationship or the channel. Make sure you keep the part rivals cannot easily copy.",
+     "source_hint": "Paul Carroll, Big Blues: The Unmaking of IBM (1993); James Chposky and Ted Leonsis, Blue Magic (1988)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='105' y='40' width='190' height='140' rx='14' fill='#d8c39d'/><rect x='123' y='58' width='154' height='100' rx='6' fill='#3b2a1a'/><path d='M140 85L158 98L140 111' fill='none' stroke='#b5442e' stroke-width='4'/><path d='M170 112H200' fill='none' stroke='#e9dcc3'/><path d='M170 180H230L242 208H158Z' fill='#c49a6c'/><rect x='90' y='225' width='220' height='40' rx='8' fill='#e9dcc3'/><path d='M110 240H290M110 252H290' fill='none' stroke-width='2' stroke-dasharray='10 8'/><path d='M255 168H280' fill='none'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "levittown-27-steps-1947",
+     "category": "Real Estate & Dubai",
+     "hook": "Levitt cut house building into 27 steps on Long Island",
+     "story": [
+      "After World War II, America needed homes fast. William Levitt looked at Long Island potato fields and saw a factory floor.",
+      "Levitt and Sons split house building into 27 steps. Specialist crews moved from lot to lot, like an assembly line.",
+      "At its peak the firm started roughly 30 houses a day. Levittown grew past 17,000 homes.",
+      "Early deeds also barred Black buyers. Speed and scale arrived with a serious exclusion attached.",
+      "The model changed how the world builds, and how it should not."
+     ],
+     "lesson": "Repeatable systems build at scale. Always check what the system leaves out.",
+     "use_it": "Developers who win on volume tend to standardise unit types and handovers. When you pitch a developer, show how a repeatable sales process fits their phased launches.",
+     "source_hint": "Kenneth T. Jackson, Crabgrass Frontier (1985)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M0 250H400' fill='none'/><g><path d='M8 150L50 108L92 150Z' fill='#9c6b3f'/><path d='M14 150H86V250H14Z' fill='#e9dcc3'/><path d='M38 250V200H62V250' fill='#b5442e'/></g><g transform='translate(100 0)'><path d='M8 150L50 108L92 150Z' fill='#9c6b3f'/><path d='M14 150H86V250H14Z' fill='#e9dcc3'/><path d='M38 250V200H62V250' fill='#b5442e'/></g><g transform='translate(200 0)'><path d='M8 150L50 108L92 150Z' fill='#9c6b3f'/><path d='M14 150H86V250H14Z' fill='#e9dcc3'/><path d='M38 250V200H62V250' fill='#b5442e'/></g><g transform='translate(300 0)'><path d='M8 150L50 108L92 150Z' fill='#9c6b3f'/><path d='M14 150H86V250H14Z' fill='#e9dcc3'/><path d='M38 250V200H62V250' fill='#b5442e'/></g><path d='M30 275H370' fill='none' stroke-dasharray='14 12'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "nikkei-1989-peak-recovery-2024",
+     "category": "Money & Investing",
+     "hook": "Japan's stock market needed 34 years to regain its 1989 peak",
+     "story": [
+      "On 29 December 1989 Japan's Nikkei 225 closed at about 38,916. It was a record.",
+      "Land and stock prices had soared through the 1980s. Then the bubble burst in 1990.",
+      "By 2009 the index had fallen below 8,000.",
+      "It only passed the old record on 22 February 2024, roughly 34 years later.",
+      "Anyone who bought at the very top waited decades just to get even, before counting what else that money could have earned."
+     ],
+     "lesson": "The price you pay matters. Even a great market can punish you for buying the peak.",
+     "use_it": "Before buying any property or asset, check the entry price and the yield, not just the story. When investors chase a hot area, steer the talk to rent yield and what is already priced in.",
+     "source_hint": "Reuters and Nikkei Asia coverage of the Nikkei 225 record, 22 February 2024",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M50 35V255H365' fill='none'/><path d='M175 60H360' fill='none' stroke-dasharray='6 9' stroke-width='2'/><path d='M60 235L100 200L130 130L160 70L175 60L195 130L215 205L240 225L270 220L295 232L320 212L338 170L355 66' fill='none' stroke-width='4'/><circle cx='175' cy='60' r='10' fill='#b5442e'/><circle cx='355' cy='66' r='8' fill='#c49a6c'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "wooden-socks-first-lesson",
+     "category": "Leadership & Hiring",
+     "hook": "UCLA's coach began each season by teaching players to wear socks",
+     "story": [
+      "John Wooden coached UCLA basketball to 10 national titles in 12 years, from 1964 to 1975.",
+      "His first lesson each season was not about shooting. He taught players how to put on socks and shoes properly.",
+      "His reasoning: wrinkles cause blisters, blisters cost practice time, and lost practice costs games.",
+      "Wooden described this routine in his own books.",
+      "Fundamentals done right sit under every big result."
+     ],
+     "lesson": "Teach the boring fundamentals first. Big results stand on small, repeated habits.",
+     "use_it": "In a new BDM's first week, drill the basics: CRM notes, the first call opener and follow-up timing. Check each one in person before moving on to advanced pitches.",
+     "source_hint": "John Wooden and Steve Jamison, Wooden: A Lifetime of Observations and Reflections On and Off the Court (1997)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M100 45H175V150Q175 170 200 185L245 210Q272 235 245 258L135 258Q105 258 110 222Z' fill='#e9dcc3'/><path d='M100 45H175V80H100Z' fill='#b5442e'/><circle cx='310' cy='100' r='48' fill='#c49a6c'/><path d='M262 100H358M310 52V148M277 68Q310 100 277 132M343 68Q310 100 343 132' fill='none' stroke-width='2'/><path d='M270 215L300 215L312 235L355 240V262H265Z' fill='#d8c39d'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "crash-at-crush-1896",
+     "category": "History's Surprises",
+     "hook": "Texas staged a train crash in 1896 and 40,000 people came",
+     "story": [
+      "In 1896 William Crush, an agent for the Katy railroad in Texas, planned a publicity stunt.",
+      "Two old locomotives would run head on at full speed in front of a crowd on 15 September, near Waco.",
+      "A temporary town sprang up. Roughly 40,000 people arrived, many on cheap excursion trains.",
+      "Both boilers exploded. Flying debris killed a few onlookers and injured others, and the railroad fired Crush.",
+      "He was rehired the next day because the event made money. Scott Joplin even wrote a march about it."
+     ],
+     "lesson": "Spectacle draws a crowd fast. Plan the risks before you sell the tickets.",
+     "use_it": "A live moment, like a launch reveal at an Invespy Broker Hub event, can pull agencies in faster than a brochure. Build it around a real payoff for the room, and plan for what could go wrong.",
+     "source_hint": "Handbook of Texas Online, Texas State Historical Association (entry on William G. Crush and the Crash at Crush)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M0 240H400' fill='none'/><path d='M25 150H125V205H25Z' fill='#6b4a2b'/><path d='M125 125H160V205H125Z' fill='#9c6b3f'/><path d='M40 150V120H62V150' fill='#9c6b3f'/><path d='M375 150H275V205H375Z' fill='#6b4a2b'/><path d='M275 125H240V205H275Z' fill='#9c6b3f'/><path d='M360 150V120H338V150' fill='#9c6b3f'/><circle cx='55' cy='222' r='15' fill='#d8c39d'/><circle cx='105' cy='222' r='15' fill='#d8c39d'/><circle cx='295' cy='222' r='15' fill='#d8c39d'/><circle cx='345' cy='222' r='15' fill='#d8c39d'/><path d='M200 60L214 110L262 94L230 134L276 160L222 166L214 222L190 172L142 196L168 148L126 118L178 116Z' fill='#b5442e'/><path d='M60 105Q75 85 95 100M330 100Q315 80 295 95' fill='none'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "giffen-goods-hunan-2008",
+     "category": "Economics",
+     "hook": "Sometimes a price rise makes people buy more of it",
+     "story": [
+      "Every textbook says that when a price goes up, people buy less.",
+      "Alfred Marshall credited Robert Giffen with a rare exception: a staple food that poor families cannot drop.",
+      "The old Irish potato example is now widely doubted, so the idea stayed mostly theory for a century.",
+      "In 2008 Robert Jensen and Nolan Miller tested it in Hunan, China, using subsidies on rice for poor households.",
+      "For the very poorest, a cheaper rice price led to eating less rice, as they spent the savings on other food.",
+      "It is rare and still debated, but it shows one thing: the same price means different things to different buyers."
+     ],
+     "lesson": "A price change does not land the same way on every kind of buyer.",
+     "use_it": "Do not judge a package price change from one average. Check how small developers, large developers and agencies each react before you change an offer.",
+     "source_hint": "Robert Jensen and Nolan Miller, 'Giffen Behavior and Subsistence Consumption', American Economic Review (2008)",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' fill='none'><path d='M90 160 L310 160 Q300 250 200 256 Q100 250 90 160Z' fill='#d8c39d'/><path d='M105 160 Q140 95 200 105 Q260 95 295 160Z' fill='#e9dcc3'/><path d='M150 140 L160 134 M190 125 L200 119 M230 135 L240 129 M210 150 L220 144 M170 152 L180 146' stroke-width='2'/><circle cx='70' cy='80' r='20' fill='#c49a6c'/><circle cx='110' cy='60' r='20' fill='#c49a6c'/><circle cx='150' cy='80' r='20' fill='#c49a6c'/><path d='M66 80 L74 80 M106 60 L114 60 M146 80 L154 80' stroke-width='2'/><path d='M330 130 L330 50 M308 74 L330 46 L352 74' stroke='#b5442e' stroke-width='4'/><path d='M60 270 L340 270' stroke-width='2'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "galinsky-perspective-taking-2008",
+     "category": "Sales & Negotiation",
+     "hook": "Understanding their view beat feeling their pain",
+     "story": [
+      "In 2008 Adam Galinsky and colleagues ran negotiation experiments, including a simulated gas station sale.",
+      "Some negotiators were told to think about what the other side wanted and thought. That is perspective taking.",
+      "Others were told to focus on how the other side felt. That is empathy.",
+      "The perspective takers found more creative deals and claimed more value for themselves.",
+      "The empathy group did not do as well, and sometimes gave away more than needed.",
+      "Knowing what the other side needs gives you leverage. Sharing their mood alone does not."
+     ],
+     "lesson": "Work out what they need, not just how they feel.",
+     "use_it": "Before a developer or agency call, write down their top three pressures in their words, such as launch dates or sales velocity. Then design offers that solve those pressures while still protecting your terms.",
+     "source_hint": "Galinsky, Maddux, Gilin and White, 'Why It Pays to Get Inside the Head of Your Opponent', Psychological Science (2008)",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' fill='none'><circle cx='115' cy='125' r='48' fill='#d8c39d'/><circle cx='285' cy='125' r='48' fill='#d8c39d'/><path d='M160 125 L177 142 L160 148'/><path d='M240 125 L223 142 L240 148'/><circle cx='142' cy='112' r='3' fill='#3b2a1a'/><circle cx='258' cy='112' r='3' fill='#3b2a1a'/><path d='M55 275 Q115 195 175 275' fill='#9c6b3f'/><path d='M225 275 Q285 195 345 275' fill='#9c6b3f'/><circle cx='200' cy='225' r='24' fill='#b5442e'/><path d='M200 201 Q205 190 215 190' stroke-width='2'/><path d='M178 60 Q200 40 222 60' stroke-width='2'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "santos-seventeen-cents-1994",
+     "category": "Sales & Negotiation",
+     "hook": "Asking for 17 cents beat asking for spare change",
+     "story": [
+      "In the early 1990s, psychologists Michael Santos, Craig Leve and Anthony Pratkanis studied street requests for money.",
+      "They compared the usual line, 'got any spare change?', with an odd, specific ask such as 17 cents.",
+      "The unusual request made people stop and think instead of waving it off on autopilot.",
+      "More people gave to the specific asks than to the routine ones.",
+      "It is a small field study, but it fits a wider pattern: a vague ask is easy to ignore.",
+      "A precise ask forces a real decision."
+     ],
+     "lesson": "A specific ask breaks autopilot. A vague ask invites a quick no.",
+     "use_it": "Do not end a call with 'let me know'. Ask for a named step, such as 'Can you review the package with your sales director on Thursday at 11?'",
+     "source_hint": "Santos, Leve and Pratkanis, 'Hey Buddy, Can You Spare Seventeen Cents?', Journal of Applied Social Psychology (1994)",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' fill='none'><path d='M120 205 Q120 175 150 175 L270 175 Q300 175 300 205 L300 230 Q300 258 270 258 L150 258 Q120 258 120 230Z' fill='#d8c39d'/><path d='M128 205 Q100 195 95 172 Q112 162 138 180' fill='#d8c39d'/><path d='M150 175 L150 150 M185 175 L185 140 M220 175 L220 145 M255 175 L255 155' stroke-width='6'/><circle cx='150' cy='110' r='24' fill='#c49a6c'/><circle cx='205' cy='85' r='24' fill='#c49a6c'/><circle cx='260' cy='110' r='24' fill='#c49a6c'/><circle cx='150' cy='110' r='12' stroke-width='2'/><circle cx='205' cy='85' r='12' stroke-width='2'/><circle cx='260' cy='110' r='12' stroke-width='2'/><circle cx='330' cy='70' r='16' fill='#b5442e'/><circle cx='330' cy='70' r='7' stroke-width='2'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "burger-thats-not-all-1986",
+     "category": "Persuasion & Behavior",
+     "hook": "Adding a bonus mid-pitch lifted cupcake sales",
+     "story": [
+      "In 1986 psychologist Jerry Burger set up cupcake booths on a US university campus.",
+      "Buyers at one booth were told the price straight away, which was 75 cents.",
+      "At another, buyers heard a higher price first. Then, before they answered, the seller said 'that's not all' and added two cookies.",
+      "The cookies were worth less than the price jump, yet roughly three in four took the deal, against about four in ten for the plain offer.",
+      "The offer felt like a gift being made better, so saying no felt harder."
+     ],
+     "lesson": "A bonus added before the answer can feel like a favor.",
+     "use_it": "In a proposal call, add a small extra such as a training session or a setup review before the prospect answers on price. Do not hold the bonus back until they object.",
+     "source_hint": "Jerry M. Burger, 'The That's-Not-All Technique', Journal of Personality and Social Psychology (1986)",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' fill='none'><path d='M150 170 L250 170 L235 250 L165 250Z' fill='#9c6b3f'/><path d='M165 190 L172 250 M185 190 L188 250 M215 190 L212 250 M235 190 L228 250' stroke-width='2'/><path d='M145 172 Q135 120 200 112 Q265 120 255 172Z' fill='#e9dcc3'/><path d='M165 140 Q200 125 235 140' stroke-width='2'/><circle cx='200' cy='96' r='11' fill='#b5442e'/><circle cx='85' cy='222' r='34' fill='#c49a6c'/><circle cx='315' cy='222' r='34' fill='#c49a6c'/><circle cx='72' cy='212' r='4' fill='#3b2a1a'/><circle cx='98' cy='226' r='4' fill='#3b2a1a'/><circle cx='80' cy='238' r='4' fill='#3b2a1a'/><circle cx='305' cy='212' r='4' fill='#3b2a1a'/><circle cx='328' cy='228' r='4' fill='#3b2a1a'/><circle cx='308' cy='240' r='4' fill='#3b2a1a'/><path d='M60 270 L340 270' stroke-width='2'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "fedex-las-vegas-blackjack-1973",
+     "category": "Business History",
+     "hook": "FedEx's founder gambled the fuel money in Vegas",
+     "story": [
+      "In 1973 Federal Express was running out of cash. Founder Fred Smith has told this story for years.",
+      "Smith has said the company could not pay a fuel bill of about 24,000 dollars, and he flew to Las Vegas.",
+      "By his telling, he turned roughly 5,000 dollars into around 27,000 at blackjack and paid the bill.",
+      "Treat the exact numbers as Smith's own account, which is hard to verify.",
+      "The real lesson is not the gamble. FedEx survived because it found new funding, and Smith has also said the gamble was small next to the cash needed."
+     ],
+     "lesson": "Founders tell stories of luck. The company survived on funding and grit.",
+     "use_it": "When a BDM misses a month, do not reward heroics or luck. Ask what repeatable pipeline habit would have prevented the scramble.",
+     "source_hint": "Fred Smith's interviews, retold in Roger Frock, 'Changing How the World Does Business' (2006)",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' fill='none'><path d='M60 105 Q190 70 310 105 Q340 115 310 128 Q190 150 60 128Z' fill='#e9dcc3'/><path d='M180 118 L135 55 L170 55 L235 118Z' fill='#d8c39d'/><path d='M70 108 L62 70 L92 76 L112 108' fill='#d8c39d'/><circle cx='230' cy='112' r='4' fill='#3b2a1a'/><circle cx='255' cy='112' r='4' fill='#3b2a1a'/><circle cx='280' cy='113' r='4' fill='#3b2a1a'/><ellipse cx='200' cy='255' rx='55' ry='15' fill='#9c6b3f'/><ellipse cx='200' cy='235' rx='55' ry='15' fill='#c49a6c'/><ellipse cx='200' cy='215' rx='55' ry='15' fill='#b5442e'/><path d='M165 215 L175 215 M225 215 L235 215' stroke-width='2'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "dubai-free-zone-clusters-2000",
+     "category": "Real Estate & Dubai",
+     "hook": "Dubai built whole industries into zones, then homes followed",
+     "story": [
+      "Around 2000, Dubai opened Dubai Internet City, a free zone built for technology firms.",
+      "Media City and the Dubai International Financial Centre followed, each aimed at one industry.",
+      "A free zone offers a package: set rules, shared services, and a place where similar companies sit side by side.",
+      "Companies bring staff, and staff need offices, homes and shops nearby.",
+      "Property demand in a city often follows its employers, not the other way round."
+     ],
+     "lesson": "Housing demand follows jobs. Look for the employer cluster first.",
+     "use_it": "When you brief a developer or agency on an area, ask which employers or districts drive its demand. A project that sits near real jobs is easier to explain to brokers and buyers.",
+     "source_hint": "Dubai government and Dubai Internet City public history; Jim Krane, 'City of Gold' (2009)",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' fill='none'><rect x='50' y='130' width='65' height='140' fill='#c49a6c'/><rect x='125' y='80' width='75' height='190' fill='#9c6b3f'/><rect x='210' y='140' width='60' height='130' fill='#d8c39d'/><rect x='280' y='105' width='70' height='165' fill='#c49a6c'/><path d='M68 160 L98 160 M68 190 L98 190 M68 220 L98 220 M145 110 L180 110 M145 145 L180 145 M145 180 L180 180 M145 215 L180 215 M225 170 L255 170 M225 205 L255 205 M298 135 L332 135 M298 170 L332 170 M298 205 L332 205' stroke='#e9dcc3' stroke-width='5'/><circle cx='345' cy='50' r='20' fill='#b5442e'/><path d='M30 270 L370 270'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "vanguard-lump-sum-vs-dca-2012",
+     "category": "Money & Investing",
+     "hook": "Investing all at once beat drip-feeding about two times in three",
+     "story": [
+      "You have a lump of cash. Do you invest it now, or feed it in over months?",
+      "In 2012 Vanguard compared the two across history in the US, the UK and Australia.",
+      "Putting the full amount in at once came out ahead roughly two thirds of the time.",
+      "The reason is simple: markets rise more often than they fall, so cash waiting on the side misses growth.",
+      "Drip-feeding still has a use: it can ease the regret of investing just before a drop."
+     ],
+     "lesson": "Waiting costs money on average. Gradual investing buys peace of mind.",
+     "use_it": "If a commission payout or a bonus lands in one go, decide on the rule in advance: invest now, or phase it in on a fixed schedule so the market does not decide for you.",
+     "source_hint": "Vanguard Research, 'Dollar-cost averaging just means taking risk later' (2012)",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' fill='none'><rect x='55' y='110' width='85' height='150' fill='#c49a6c'/><ellipse cx='97' cy='110' rx='42' ry='13' fill='#d8c39d'/><path d='M55 150 Q97 163 140 150 M55 190 Q97 203 140 190 M55 230 Q97 243 140 230' stroke-width='2'/><rect x='190' y='230' width='30' height='30' fill='#c49a6c'/><rect x='228' y='215' width='30' height='45' fill='#c49a6c'/><rect x='266' y='200' width='30' height='60' fill='#c49a6c'/><rect x='304' y='185' width='30' height='75' fill='#c49a6c'/><path d='M180 135 L220 120 L260 140 L300 105 L345 90' stroke='#b5442e' stroke-width='4'/><path d='M40 270 L360 270' stroke-width='2'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "netflix-keeper-test-2009",
+     "category": "Leadership & Hiring",
+     "hook": "Netflix managers ask: would I fight to keep them?",
+     "story": [
+      "Netflix's culture deck, written around 2009, held that adequate performance gets a generous severance package.",
+      "It came to be known as the keeper test.",
+      "Managers ask: if this person told me they were leaving for a similar role elsewhere, would I fight to keep them?",
+      "If the answer is no, the manager is meant to open a conversation about letting the person go, with a good package.",
+      "Reed Hastings and Erin Meyer describe it in their book, along with paying top of market so the team stays strong.",
+      "It is a harsh rule, and it only works if the pay and feedback culture around it are strong."
+     ],
+     "lesson": "Ask whether you would fight to keep them, not whether they are fine.",
+     "use_it": "For each BDM, answer the keeper question privately every quarter. Where the answer is 'maybe', set a clear target and review date instead of drifting.",
+     "source_hint": "Reed Hastings and Erin Meyer, 'No Rules Rules' (2020)",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' fill='none'><circle cx='125' cy='145' r='52' fill='#d8c39d'/><circle cx='125' cy='145' r='19' fill='#e9dcc3'/><rect x='175' y='137' width='160' height='17' fill='#c49a6c'/><rect x='285' y='154' width='16' height='34' fill='#c49a6c'/><rect x='315' y='154' width='16' height='24' fill='#c49a6c'/><path d='M95 215 L95 265 L110 252 L125 265 L125 215' fill='#b5442e'/><path d='M200 90 Q230 70 260 90' stroke-width='2'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "sealand-roughs-tower-1967",
+     "category": "History's Surprises",
+     "hook": "A man declared his own country on a sea fort",
+     "story": [
+      "In 1967 Roy Bates, a former British army major, occupied Roughs Tower, a Second World War sea fort off the Suffolk coast.",
+      "The fort sat outside British territorial waters at the time, and Bates declared it the Principality of Sealand.",
+      "In 1968 a British court dismissed a case against his son over warning shots, ruling the tower was outside its jurisdiction.",
+      "No state has formally recognised Sealand, and Britain later widened its territorial waters.",
+      "Even so, the family has kept the claim alive for decades."
+     ],
+     "lesson": "Rules often hinge on a line on a map, and someone will test it.",
+     "use_it": "When you review a partner agreement, read the definitions and boundaries first. Ask what falls just outside the terms, because someone will test that edge.",
+     "source_hint": "Dylan Taylor-Lehman, 'Sealand' histories; BBC reporting on the 1968 Essex Assizes ruling",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' fill='none'><rect x='150' y='170' width='30' height='95' fill='#9c6b3f'/><rect x='220' y='170' width='30' height='95' fill='#9c6b3f'/><rect x='105' y='130' width='190' height='40' fill='#d8c39d'/><rect x='170' y='80' width='60' height='50' fill='#c49a6c'/><path d='M200 80 L200 35'/><path d='M200 35 L242 48 L200 62Z' fill='#b5442e'/><rect x='188' y='100' width='24' height='20' fill='#e9dcc3' stroke-width='2'/><path d='M20 255 Q50 240 80 255 T140 255 M260 255 Q290 240 320 255 T380 255 M30 285 Q60 270 90 285 T150 285 M250 285 Q280 270 310 285 T370 285' stroke-width='2'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "schoenfeld-protein-timing-2013",
+     "category": "Science & Fitness",
+     "hook": "The 'anabolic window' shrinks once you count total protein",
+     "story": [
+      "Gym lore says you must drink a protein shake within 30 minutes of your last rep.",
+      "In 2013 Brad Schoenfeld, Alan Aragon and James Krieger reviewed the studies on protein timing.",
+      "Studies that found a timing benefit often gave the timed group more protein overall.",
+      "When total daily protein was matched, the effect of timing faded.",
+      "Timing may still matter a little for people who train fasted or eat rarely.",
+      "For most lifters, the big lever is simply hitting the daily target."
+     ],
+     "lesson": "Hit your daily protein first. Shake timing is the small print.",
+     "use_it": "On leg day, do not rush a shake in the car. Spread your daily protein over normal meals, hit your target, and spend the saved stress on the next push or pull session.",
+     "source_hint": "Schoenfeld, Aragon and Krieger, 'The effect of protein timing on muscle strength and hypertrophy', Journal of the International Society of Sports Nutrition (2013)",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' fill='none'><circle cx='200' cy='75' r='46' fill='#e9dcc3'/><path d='M200 75 L200 45 M200 75 L222 86'/><path d='M165 40 L235 110' stroke='#b5442e' stroke-width='4'/><rect x='100' y='198' width='200' height='12' fill='#9c6b3f'/><rect x='78' y='165' width='24' height='78' fill='#6b4a2b'/><rect x='56' y='183' width='20' height='42' fill='#6b4a2b'/><rect x='298' y='165' width='24' height='78' fill='#6b4a2b'/><rect x='324' y='183' width='20' height='42' fill='#6b4a2b'/><path d='M40 270 L360 270' stroke-width='2'/></g></svg>"
+     }
+    }
+   ]
+  },
   {
    "date": "2026-12-16",
    "cards": [
