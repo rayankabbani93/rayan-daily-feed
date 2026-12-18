@@ -1,6 +1,371 @@
 {
- "generated": "2026-12-17T02:00:33+00:00",
+ "generated": "2026-12-18T01:57:35+00:00",
  "days": [
+  {
+   "date": "2026-12-18",
+   "cards": [
+    {
+     "topic_key": "dunbar-number-150",
+     "category": "Mental Models",
+     "hook": "Your brain may only track about 150 people",
+     "story": [
+      "In 1992, anthropologist Robin Dunbar compared primate brains and group sizes.",
+      "The bigger the neocortex, the bigger the social group a species could keep track of.",
+      "Extend that line to humans and it predicts roughly 150 meaningful relationships.",
+      "Later studies of villages and groups found similar sizes, though the exact number is still debated.",
+      "Closer circles are far smaller: a handful of intimates, then a few dozen good friends."
+     ],
+     "lesson": "Relationships have a budget, so spend your attention on the few that matter.",
+     "use_it": "Cap each BDM's active developer and agency accounts so every relationship gets real attention. Sort your own network into inner, middle and wide circles before you plan follow-ups.",
+     "source_hint": "Robin Dunbar, 'Neocortex size as a constraint on group size in primates', Journal of Human Evolution (1992)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' fill='none'><path d='M200 150L200 52M200 150L288 80M200 150L318 150M200 150L288 220M200 150L200 248M200 150L112 220M200 150L82 150M200 150L112 80'/><circle cx='40' cy='60' r='9' fill='#d8c39d'/><circle cx='360' cy='60' r='9' fill='#d8c39d'/><circle cx='370' cy='250' r='9' fill='#d8c39d'/><circle cx='30' cy='250' r='9' fill='#d8c39d'/><circle cx='200' cy='52' r='16' fill='#e9dcc3'/><circle cx='288' cy='80' r='16' fill='#e9dcc3'/><circle cx='318' cy='150' r='16' fill='#b5442e'/><circle cx='288' cy='220' r='16' fill='#e9dcc3'/><circle cx='200' cy='248' r='16' fill='#e9dcc3'/><circle cx='112' cy='220' r='16' fill='#e9dcc3'/><circle cx='82' cy='150' r='16' fill='#e9dcc3'/><circle cx='112' cy='80' r='16' fill='#e9dcc3'/><circle cx='200' cy='150' r='26' fill='#c49a6c'/><path d='M190 146h.1M210 146h.1M190 158Q200 167 210 158'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "ockhams-razor",
+     "category": "Mental Models",
+     "hook": "A friar's razor says to cut extra explanations",
+     "story": [
+      "William of Ockham was an English Franciscan friar and philosopher, born around 1287.",
+      "He argued that you should not pile on assumptions when fewer can explain the same thing.",
+      "His Latin line says plurality should not be posited without necessity.",
+      "In 1324 church authorities summoned him to Avignon over his teaching, and he later fled to Munich.",
+      "Today the razor is a rule of thumb, not a law: the simplest explanation is where you start, not proof."
+     ],
+     "lesson": "Start with the simplest explanation and add complexity only when facts force you.",
+     "use_it": "When a developer goes quiet, check the plain reasons first: wrong contact, bad timing, unclear ask. Fix those before building theories about their strategy or your competitors.",
+     "source_hint": "Stanford Encyclopedia of Philosophy, 'William of Ockham'; Ockham, Summa Logicae (c. 1323)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' fill='none'><path d='M40 180C60 90 120 230 150 130S70 70 110 190 190 150 150 200 40 230 40 180'/><path d='M60 120C90 60 130 90 100 140M70 230C110 260 150 240 130 200'/><path d='M170 100L330 70L345 110L185 145Z' fill='#d8c39d'/><path d='M330 70L370 62L378 100L345 110Z' fill='#6b4a2b'/><path d='M190 112L325 86' stroke-width='2'/><path d='M190 215L360 215' stroke-width='4'/><circle cx='360' cy='215' r='9' fill='#b5442e'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "yap-rai-stone-money",
+     "category": "Economics",
+     "hook": "An island used giant stones as money, even underwater",
+     "story": [
+      "On Yap, an island in Micronesia, people used huge limestone discs called rai as high value money.",
+      "Many were quarried on Palau, hundreds of kilometres away, and shipped over open sea on canoes and rafts.",
+      "Some stones were too big to move, so ownership was simply remembered by the community.",
+      "A famous early 1900s account says a stone lost at sea still counted as owned, because everyone agreed it existed.",
+      "Milton Friedman used Yap as a vivid example of money resting on shared records and belief."
+     ],
+     "lesson": "Money works when everyone trusts the record, not because of the material.",
+     "use_it": "Partners trust a deal when the record is clear and shared, so show developers and agencies exactly how leads, meetings and introductions are logged. A transparent record of who introduced what prevents commission disputes.",
+     "source_hint": "William Henry Furness, The Island of Stone Money (1910); Milton Friedman, 'The Island of Stone Money' (1991)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' fill='none'><circle cx='230' cy='140' r='75' fill='#d8c39d'/><circle cx='230' cy='140' r='16' fill='#e9dcc3'/><path d='M180 100Q200 90 215 98M262 185Q282 175 292 160M175 170Q182 188 198 198' stroke-width='2'/><path d='M70 255C82 195 70 145 90 95' stroke-width='5'/><path d='M90 95C60 72 40 90 28 112M90 95C110 62 140 62 160 82M90 95C80 58 100 42 122 42M90 95C62 102 55 122 50 142'/><circle cx='93' cy='106' r='6' fill='#b5442e'/><path d='M20 262Q50 244 80 262T140 262T200 262T260 262T320 262T380 262' fill='#c49a6c'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "disrupt-then-reframe-1999",
+     "category": "Sales & Negotiation",
+     "hook": "'300 pennies' sold more than '3 dollars'",
+     "story": [
+      "In 1999, psychologists Barbara Davis and Eric Knowles went door to door selling charity note cards.",
+      "One group heard the price as 3 dollars. Another heard 300 pennies, then 'it's a bargain.'",
+      "The odd wording briefly threw people off, so the reframe landed before they could argue back.",
+      "Roughly twice as many people bought in the pennies version.",
+      "The authors named it disrupt-then-reframe: a small oddity, then one clear, positive line."
+     ],
+     "lesson": "A small surprise followed by a clear benefit line can beat a smooth pitch.",
+     "use_it": "In a pitch, break the pattern once, for example by framing cost per lead instead of cost per package. Follow it at once with the benefit in one plain sentence, and never use it to hide a real number.",
+     "source_hint": "Davis & Knowles, 'A disrupt-then-reframe technique of social influence', Journal of Personality and Social Psychology (1999)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' fill='none'><rect x='50' y='35' width='130' height='225' rx='4' fill='#c49a6c'/><rect x='68' y='55' width='94' height='80' fill='#9c6b3f'/><rect x='68' y='160' width='94' height='80' fill='#9c6b3f'/><circle cx='165' cy='150' r='7' fill='#e9dcc3'/><circle cx='250' cy='215' r='32' fill='#d8c39d'/><circle cx='250' cy='215' r='21' stroke-width='2'/><circle cx='320' cy='215' r='32' fill='#d8c39d'/><circle cx='320' cy='215' r='21' stroke-width='2'/><circle cx='285' cy='155' r='32' fill='#b5442e'/><circle cx='285' cy='155' r='21' stroke-width='2'/><path d='M20 262H380'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "endowed-progress-car-wash-2006",
+     "category": "Persuasion & Behavior",
+     "hook": "Two free stamps made loyalty cards finish far more often",
+     "story": [
+      "In a 2006 study, Joseph Nunes and Xavier Dreze handed out car wash loyalty cards.",
+      "Group A got a card needing 8 stamps. Group B got a card needing 10 stamps, with 2 already stamped.",
+      "Both groups had to buy exactly 8 washes to earn the reward.",
+      "About 19 percent of the 8 stamp group finished, versus roughly 34 percent of the pre-stamped group.",
+      "They called it the endowed progress effect: people push harder when they feel they have already started."
+     ],
+     "lesson": "Show people they have already started and they are likelier to finish.",
+     "use_it": "Give new developers and agencies a visible head start in onboarding, such as a checklist where account setup is already ticked. Show your BDMs their pipeline progress the same way.",
+     "source_hint": "Nunes & Dreze, 'The Endowed Progress Effect', Journal of Consumer Research (2006)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' fill='none'><rect x='45' y='65' width='310' height='170' rx='14' fill='#e9dcc3'/><rect x='45' y='65' width='310' height='34' rx='14' fill='#c49a6c'/><circle cx='95' cy='140' r='19' fill='#b5442e'/><circle cx='155' cy='140' r='19' fill='#b5442e'/><circle cx='215' cy='140' r='19'/><circle cx='275' cy='140' r='19'/><circle cx='325' cy='140' r='0'/><circle cx='95' cy='200' r='19'/><circle cx='155' cy='200' r='19'/><circle cx='215' cy='200' r='19'/><circle cx='275' cy='200' r='19'/><circle cx='335' cy='200' r='0'/><path d='M85 140l7 8 14-16M145 140l7 8 14-16' stroke-width='3'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "tudor-ice-king-1806",
+     "category": "Business History",
+     "hook": "A Boston man tried to sell ice to the tropics",
+     "story": [
+      "In 1806, Frederic Tudor loaded a ship with New England ice and sailed for Martinique.",
+      "Few buyers there had ever used ice, and no one had a place to store it.",
+      "Much of it melted, he lost money, and debt followed him for years, including time in a debtors' prison.",
+      "He kept going, built insulated ice houses and taught buyers to want cold drinks.",
+      "By the 1830s his ice reached India, and he became known as the Ice King."
+     ],
+     "lesson": "Sometimes you must create the market before you can serve it.",
+     "use_it": "Where a developer has never bought anything like Invespy's packages, plan an education step first, such as a short proof or pilot that makes yes easy. Expect early deals to be slow and plan your runway for it.",
+     "source_hint": "Gavin Weightman, The Frozen Water Trade (2003)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' fill='none'><path d='M50 190L350 190L315 245L90 245Z' fill='#9c6b3f'/><path d='M200 190L200 40' stroke-width='4'/><path d='M205 55C280 85 290 135 205 172Z' fill='#e9dcc3'/><path d='M195 65C140 95 135 135 195 168Z' fill='#e9dcc3'/><path d='M200 40L240 50L200 62Z' fill='#b5442e'/><rect x='70' y='158' width='32' height='32' fill='#e9dcc3'/><rect x='108' y='146' width='38' height='44' fill='#e9dcc3'/><rect x='250' y='160' width='32' height='30' fill='#e9dcc3'/><rect x='288' y='166' width='28' height='24' fill='#e9dcc3'/><path d='M20 265Q50 250 80 265T140 265T200 265T260 265T320 265T380 265'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "dubai-landlord-sale-notice",
+     "category": "Real Estate & Dubai",
+     "hook": "A Dubai landlord cannot simply ask a tenant to leave",
+     "story": [
+      "Dubai's tenancy rules protect renters from sudden eviction.",
+      "Under the law, a landlord who wants to sell or use the unit generally must give written notice, roughly 12 months ahead.",
+      "The notice is meant to go through a notary public or by registered mail, so there is a clear record.",
+      "The rules have been amended over the years, so check the current law and the Dubai Land Department before relying on any summary.",
+      "For investors, the point is simple: a rented unit is not automatically a vacant one at sale."
+     ],
+     "lesson": "Rented does not mean vacant: notice rules shape what a sale can promise.",
+     "use_it": "When agencies pitch resale or investor stock, ask early whether units are tenanted and what notice rules apply. Give BDMs a short vacant versus tenanted checklist so conversations stay accurate.",
+     "source_hint": "Dubai Law No. 26 of 2007 on landlord and tenant relations, as amended by Law No. 33 of 2008; Dubai Land Department",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' fill='none'><rect x='60' y='130' width='170' height='125' fill='#d8c39d'/><path d='M45 135L145 55L245 135Z' fill='#9c6b3f'/><rect x='120' y='185' width='50' height='70' fill='#c49a6c'/><rect x='78' y='150' width='30' height='30' fill='#e9dcc3'/><rect x='182' y='150' width='30' height='30' fill='#e9dcc3'/><g transform='rotate(8 310 155)'><rect x='260' y='85' width='100' height='135' fill='#e9dcc3'/><path d='M275 110H345M275 130H345M275 150H325'/><circle cx='310' cy='192' r='14' fill='#b5442e'/></g><path d='M20 262H380'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "john-law-mississippi-1720",
+     "category": "Money & Investing",
+     "hook": "A French stock soared, then crashed in 1720",
+     "story": [
+      "John Law, a Scottish financier, set up a bank in France in 1716, then took over a company with rights to French Louisiana.",
+      "Louisiana was a place most investors had never seen.",
+      "Shares soared as stories of riches spread, and ordinary people queued to buy.",
+      "By late 1720 confidence broke, the price collapsed and Law fled France.",
+      "Historians still debate how much was fraud and how much was a flawed experiment with paper money."
+     ],
+     "lesson": "A rising price is a story about the future, not proof of value.",
+     "use_it": "When a developer or agency pitches fast growth, ask what rent, sales and delivery actually support it. Apply the same test to your own pipeline and commission forecasts.",
+     "source_hint": "Antoin Murphy, John Law: Economic Theorist and Policy-Maker (1997)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' fill='none'><path d='M130 262V240A70 16 0 0 0 270 240V262A70 16 0 0 1 130 262Z' fill='#c49a6c'/><ellipse cx='200' cy='240' rx='70' ry='16' fill='#d8c39d'/><circle cx='190' cy='105' r='80' fill='#e9dcc3'/><path d='M135 80Q150 52 185 45' stroke-width='2'/><path d='M255 150L335 220'/><circle cx='342' cy='227' r='7' fill='#6b4a2b'/><path d='M265 55L290 35L283 68Z' fill='#b5442e'/><path d='M275 100L305 95L290 125Z' fill='#d8c39d'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "southwest-hire-attitude",
+     "category": "Leadership & Hiring",
+     "hook": "Southwest's rule: hire attitude, train skill",
+     "story": [
+      "Herb Kelleher co-founded Southwest Airlines in 1971 and led it for decades.",
+      "He often said the company hired for attitude and trained for skill.",
+      "Interviews looked for warmth and humour, and sometimes used group exercises to see how candidates treated each other.",
+      "Employees and pilots helped choose new hires, since they knew who they wanted beside them.",
+      "The airline became known for strong service and a long run of profits, though no single cause explains it."
+     ],
+     "lesson": "Skills can be taught faster than character can be changed.",
+     "use_it": "When hiring BDMs, test resilience, curiosity and coachability with a live role-play, then train the product knowledge. Let two or three teammates meet each finalist before you decide.",
+     "source_hint": "Kevin and Jackie Freiberg, Nuts! Southwest Airlines' Crazy Recipe for Business and Personal Success (1996)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' fill='none'><path d='M60 160Q60 135 100 135H300Q352 135 346 160Q352 185 300 185H100Q60 185 60 160Z' fill='#e9dcc3'/><path d='M72 140L42 90L92 90L122 136Z' fill='#b5442e'/><path d='M190 158L250 70L285 70L255 158Z' fill='#c49a6c'/><path d='M190 168L250 245L285 245L255 168Z' fill='#c49a6c'/><circle cx='130' cy='160' r='5' fill='#9c6b3f'/><circle cx='160' cy='160' r='5' fill='#9c6b3f'/><circle cx='290' cy='160' r='5' fill='#9c6b3f'/><circle cx='320' cy='160' r='5' fill='#9c6b3f'/><circle cx='330' cy='55' r='28' fill='#d8c39d'/><path d='M321 50h.1M339 50h.1M319 60Q330 72 341 60'/><path d='M30 220Q60 210 90 220M300 270Q330 260 360 270' stroke-width='2'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "pastry-war-1838",
+     "category": "History's Surprises",
+     "hook": "A pastry cook's complaint helped start a war",
+     "story": [
+      "In 1828, a French pastry cook in Mexico said soldiers had looted his shop near Mexico City.",
+      "Years later France used his claim, among others, to demand roughly 600,000 pesos from Mexico.",
+      "When Mexico refused, French ships blockaded Veracruz in 1838 and bombarded its fort.",
+      "Mexican general Antonio Lopez de Santa Anna lost part of his leg in the fighting.",
+      "British mediation ended the conflict in 1839, and Mexico agreed to pay."
+     ],
+     "lesson": "Small grievances become big conflicts when larger interests are waiting to use them.",
+     "use_it": "When a small complaint from an agency or developer sits unresolved, fix it quickly and in writing. Unresolved small issues are often the real reason a bigger relationship ends.",
+     "source_hint": "Encyclopaedia Britannica, 'Pastry War' (1838 and 1839)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' fill='none'><ellipse cx='105' cy='235' rx='80' ry='14' fill='#d8c39d'/><path d='M45 230Q45 160 105 160T165 230Z' fill='#c49a6c'/><path d='M50 200Q75 218 95 200T140 200T162 208'/><circle cx='105' cy='150' r='9' fill='#b5442e'/><path d='M235 140L350 110L365 150L245 185Z' fill='#6b4a2b'/><circle cx='290' cy='222' r='32' fill='#9c6b3f'/><circle cx='290' cy='222' r='8' fill='#e9dcc3'/><path d='M290 190V254M258 222H322' stroke-width='2'/><circle cx='222' cy='165' r='14' fill='#e9dcc3'/><circle cx='200' cy='148' r='11' fill='#e9dcc3'/><circle cx='185' cy='190' r='8' fill='#3b2a1a'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "braess-paradox-1968",
+     "category": "Economics",
+     "hook": "Adding a road made every commuter's trip slower",
+     "story": [
+      "In 1968 German mathematician Dietrich Braess showed something odd about traffic networks.",
+      "Add a new road, and every driver's trip can get slower. No one has to be foolish for this to happen.",
+      "Each driver picks the fastest route for themself, so the new shortcut fills up and the whole network clogs.",
+      "Everyone is rational, yet everyone loses time. No driver can gain by switching alone.",
+      "Seoul removed a major highway and traffic coped better than expected, though the causes are debated."
+     ],
+     "lesson": "Individually smart choices can add up to a worse result for everyone.",
+     "use_it": "When you add a new lead channel or a shared rule for your BDMs, check whether everyone piles into the same fast route and slows the team. Judge the whole system, not one rep's numbers.",
+     "source_hint": "Dietrich Braess, 'Über ein Paradoxon aus der Verkehrsplanung' (1968)",
+     "art": {
+      "scene": "<svg viewBox=\"0 0 400 300\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"#3b2a1a\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M50 150 L200 60 L350 150 M50 150 L200 240 L350 150\" stroke-width=\"22\"/><path d=\"M50 150 L200 60 L350 150 M50 150 L200 240 L350 150\" stroke=\"#e9dcc3\" stroke-width=\"14\"/><path d=\"M200 60 V240\" stroke-width=\"22\"/><path d=\"M200 60 V240\" stroke=\"#b5442e\" stroke-width=\"12\"/><circle cx=\"50\" cy=\"150\" r=\"18\" fill=\"#c49a6c\"/><circle cx=\"350\" cy=\"150\" r=\"18\" fill=\"#c49a6c\"/><circle cx=\"200\" cy=\"60\" r=\"16\" fill=\"#d8c39d\"/><circle cx=\"200\" cy=\"240\" r=\"16\" fill=\"#d8c39d\"/><rect x=\"100\" y=\"186\" width=\"28\" height=\"15\" rx=\"5\" fill=\"#9c6b3f\" transform=\"rotate(32 114 193)\"/><rect x=\"135\" y=\"208\" width=\"28\" height=\"15\" rx=\"5\" fill=\"#6b4a2b\" transform=\"rotate(32 149 215)\"/><rect x=\"240\" y=\"198\" width=\"28\" height=\"15\" rx=\"5\" fill=\"#9c6b3f\" transform=\"rotate(-32 254 205)\"/><rect x=\"186\" y=\"130\" width=\"28\" height=\"15\" rx=\"5\" fill=\"#6b4a2b\" transform=\"rotate(90 200 137)\"/><rect x=\"186\" y=\"165\" width=\"28\" height=\"15\" rx=\"5\" fill=\"#9c6b3f\" transform=\"rotate(90 200 172)\"/></svg>"
+     }
+    },
+    {
+     "topic_key": "ames-mason-range-offers-2015",
+     "category": "Sales & Negotiation",
+     "hook": "Offering a price range can tilt the deal your way",
+     "story": [
+      "Negotiators usually name one number. Daniel Ames and Malia Mason tested another way.",
+      "They studied range offers, like 'between 40 and 50', against single-number offers.",
+      "In their 2015 work, counteroffers tended to land near the weaker end of the range, the end that favours the other side.",
+      "Ranges also read as more flexible and polite than a hard single number.",
+      "The catch: both ends are anchors, so a careless range hands over your worst case."
+     ],
+     "lesson": "Put your real target at the weak end of a range, because the other side tends to aim there.",
+     "use_it": "When an agency pushes back on a subscription package, offer a range whose lower edge is a deal you would happily sign. Train your BDMs never to name a range with an end they would regret.",
+     "source_hint": "Ames and Mason, 'Tandem Anchoring: Informational and Politeness Effects of Range Offers in Social Exchange', Journal of Personality and Social Psychology (2015)",
+     "art": {
+      "scene": "<svg viewBox=\"0 0 400 300\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"#3b2a1a\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"40\" y=\"150\" width=\"320\" height=\"50\" rx=\"6\" fill=\"#d8c39d\"/><path d=\"M70 150v20M100 150v14M130 150v20M160 150v14M190 150v20M220 150v14M250 150v20M280 150v14M310 150v20M340 150v14\"/><path d=\"M130 130V108H250V130\" stroke=\"#b5442e\" stroke-width=\"4\"/><circle cx=\"130\" cy=\"108\" r=\"7\" fill=\"#b5442e\"/><path d=\"M335 70 C270 25 190 35 140 95\"/><path d=\"M140 95 l15 -2 M140 95 l3 -15\"/><circle cx=\"80\" cy=\"250\" r=\"20\" fill=\"#c49a6c\"/><circle cx=\"125\" cy=\"258\" r=\"20\" fill=\"#d8c39d\"/><circle cx=\"100\" cy=\"232\" r=\"16\" fill=\"#9c6b3f\"/><path d=\"M300 230 L330 250 L300 270\" stroke-width=\"4\"/></svg>"
+     }
+    },
+    {
+     "topic_key": "feldman-cost-of-waiting",
+     "category": "Sales & Negotiation",
+     "hook": "A small-town Ohio agent became a legend by pricing delay",
+     "story": [
+      "Ben Feldman sold life insurance for New York Life from East Liverpool, Ohio, a small town.",
+      "Industry lore credits him with more than a billion dollars of cover sold across his career.",
+      "His signature idea: frame the decision around the cost of waiting, not the price of acting.",
+      "He kept his pitch short and concrete, built around one picture the client could see.",
+      "Treat the exact career total as reported, not audited. The method is what endures."
+     ],
+     "lesson": "Don't sell the price of acting. Show the cost of waiting.",
+     "use_it": "Developers and agencies stall because waiting feels free. Put a month of delay in their own numbers, like missed listings or unanswered buyer enquiries, so the cost of doing nothing is visible.",
+     "source_hint": "Ben Feldman profiles in the Million Dollar Round Table and Insurance Hall of Fame records",
+     "art": {
+      "scene": "<svg viewBox=\"0 0 400 300\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"#3b2a1a\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"145\" y=\"36\" width=\"110\" height=\"12\" rx=\"4\" fill=\"#6b4a2b\"/><rect x=\"145\" y=\"252\" width=\"110\" height=\"12\" rx=\"4\" fill=\"#6b4a2b\"/><path d=\"M155 48 H245 L205 150 L245 252 H155 L195 150 Z\" fill=\"#e9dcc3\"/><path d=\"M170 56 H230 L205 108 H195 Z\" fill=\"#c49a6c\"/><path d=\"M200 112 V210\" stroke-width=\"2\"/><path d=\"M168 246 H232 L215 206 H185 Z\" fill=\"#c49a6c\"/><circle cx=\"310\" cy=\"240\" r=\"20\" fill=\"#d8c39d\"/><circle cx=\"335\" cy=\"215\" r=\"20\" fill=\"#c49a6c\"/><circle cx=\"90\" cy=\"140\" r=\"20\" fill=\"#b5442e\"/><path d=\"M90 168 V200 M80 190 L90 202 L100 190\"/></svg>"
+     }
+    },
+    {
+     "topic_key": "zeigarnik-open-loops-1927",
+     "category": "Persuasion & Behavior",
+     "hook": "Unfinished tasks stick in your head, and a legend explains why",
+     "story": [
+      "In 1927 Bluma Zeigarnik, a student of Kurt Lewin in Berlin, ran small experiments on memory for tasks.",
+      "People did simple jobs, and some were interrupted midway. They tended to remember the interrupted ones better.",
+      "Legend says the idea began when Lewin watched a waiter recall open orders but not paid ones. That scene is likely embellished.",
+      "Later replications were mixed. The effect shows up in some settings, but it is not a universal law.",
+      "Still, unresolved items do seem to nag at us."
+     ],
+     "lesson": "Open loops pull attention, so close them on purpose or leave one deliberately.",
+     "use_it": "End every call with the next step already in the calendar, so the loop does not sit open in your head or theirs. In follow-ups, leave one clear question, not five.",
+     "source_hint": "Bluma Zeigarnik, 'Das Behalten erledigter und unerledigter Handlungen', Psychologische Forschung (1927)",
+     "art": {
+      "scene": "<svg viewBox=\"0 0 400 300\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"#3b2a1a\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"110\" y=\"40\" width=\"180\" height=\"230\" rx=\"10\" fill=\"#e9dcc3\"/><rect x=\"170\" y=\"28\" width=\"60\" height=\"26\" rx=\"6\" fill=\"#9c6b3f\"/><rect x=\"135\" y=\"86\" width=\"28\" height=\"28\" rx=\"4\" fill=\"#d8c39d\"/><rect x=\"135\" y=\"136\" width=\"28\" height=\"28\" rx=\"4\" fill=\"#d8c39d\"/><rect x=\"135\" y=\"186\" width=\"28\" height=\"28\" rx=\"4\" stroke=\"#b5442e\" stroke-width=\"4\"/><path d=\"M141 100 l8 9 12 -16 M141 150 l8 9 12 -16\"/><path d=\"M180 100 H265 M180 150 H265 M180 200 H240\"/><path d=\"M310 100 C330 70 370 95 350 125 C335 145 305 130 322 112\" stroke=\"#b5442e\"/></svg>"
+     }
+    },
+    {
+     "topic_key": "birdseye-labrador-frozen-food",
+     "category": "Business History",
+     "hook": "Frozen food began with fish freezing on Labrador ice",
+     "story": [
+      "In the 1910s naturalist and fur trader Clarence Birdseye lived in Labrador, in far northern Canada.",
+      "He saw fish freeze almost instantly in the Arctic air, and it still tasted fresh when cooked months later.",
+      "The insight: slow freezing grows big ice crystals that wreck texture, while fast freezing keeps them tiny.",
+      "Back in the US he built quick-freezing machines in the 1920s, then sold his company in 1929 for a reported 22 million dollars.",
+      "Shops had no freezers, so he also had to supply cabinets. He needed the whole system, not just the food."
+     ],
+     "lesson": "Borrow a principle from another world, then build the system around it.",
+     "use_it": "Look at how other industries build trust or move stock, and copy the mechanism. Then fix the distribution gap too, since Birdseye's idea only sold once freezer cabinets reached shops.",
+     "source_hint": "Mark Kurlansky, Birdseye: The Adventures of a Curious Man (2012)",
+     "art": {
+      "scene": "<svg viewBox=\"0 0 400 300\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"#3b2a1a\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"70\" y=\"160\" width=\"260\" height=\"90\" rx=\"10\" fill=\"#e9dcc3\"/><path d=\"M70 160 L110 125 H370 L330 160 Z\" fill=\"#d8c39d\"/><path d=\"M330 160 L370 125 V215 L330 250 Z\" fill=\"#c49a6c\"/><ellipse cx=\"195\" cy=\"108\" rx=\"65\" ry=\"22\" fill=\"#9c6b3f\"/><path d=\"M256 108 L295 84 V132 Z\" fill=\"#9c6b3f\"/><circle cx=\"150\" cy=\"102\" r=\"5\" fill=\"#e9dcc3\"/><path d=\"M185 90 Q200 70 215 92\"/><path d=\"M320 30 V80 M298 42 L342 68 M298 68 L342 42\" stroke=\"#b5442e\" stroke-width=\"4\"/></svg>"
+     }
+    },
+    {
+     "topic_key": "difc-courts-common-law-2004",
+     "category": "Real Estate & Dubai",
+     "hook": "Dubai put a common law court inside a civil law country",
+     "story": [
+      "The UAE's legal system is mainly civil law, built on written codes.",
+      "In 2004 the Dubai International Financial Centre set up its own courts, using English-style common law inside the zone.",
+      "Proceedings run in English, with judges drawn partly from other common law countries.",
+      "Parties can often choose these courts in a contract, subject to the rules in force at the time.",
+      "Most property matters still follow Dubai's own property laws and the courts set up for them."
+     ],
+     "lesson": "Predictable rules attract capital before the buildings do.",
+     "use_it": "When an overseas developer asks if their terms will hold in Dubai, point them to the contract's chosen law and forum, and have their lawyer confirm. Naming the right question builds trust faster than guessing the answer.",
+     "source_hint": "DIFC Courts official history (difccourts.ae); DIFC Courts Law, Dubai Law No. 12 of 2004",
+     "art": {
+      "scene": "<svg viewBox=\"0 0 400 300\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"#3b2a1a\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M70 110 L200 40 L330 110 Z\" fill=\"#d8c39d\"/><circle cx=\"200\" cy=\"88\" r=\"12\" fill=\"#b5442e\"/><rect x=\"70\" y=\"110\" width=\"260\" height=\"16\" fill=\"#c49a6c\"/><rect x=\"88\" y=\"126\" width=\"24\" height=\"100\" fill=\"#e9dcc3\"/><rect x=\"144\" y=\"126\" width=\"24\" height=\"100\" fill=\"#e9dcc3\"/><rect x=\"188\" y=\"126\" width=\"24\" height=\"100\" fill=\"#e9dcc3\"/><rect x=\"232\" y=\"126\" width=\"24\" height=\"100\" fill=\"#e9dcc3\"/><rect x=\"288\" y=\"126\" width=\"24\" height=\"100\" fill=\"#e9dcc3\"/><rect x=\"60\" y=\"226\" width=\"280\" height=\"16\" fill=\"#9c6b3f\"/><rect x=\"45\" y=\"242\" width=\"310\" height=\"16\" fill=\"#6b4a2b\"/></svg>"
+     }
+    },
+    {
+     "topic_key": "hunt-brothers-silver-thursday-1980",
+     "category": "Money & Investing",
+     "hook": "The Hunt brothers tried to corner silver and it broke them",
+     "story": [
+      "In the 1970s Texas oil heirs Nelson Bunker Hunt and William Herbert Hunt bought huge amounts of silver.",
+      "Silver climbed from roughly 6 dollars an ounce in 1979 to close to 50 in January 1980.",
+      "Exchanges then tightened margin rules and limited new buying, and the price began to slide.",
+      "On 27 March 1980, called Silver Thursday, the Hunts could not meet a margin call, and silver fell to roughly 11 dollars.",
+      "They later settled with US regulators and were barred from commodity markets."
+     ],
+     "lesson": "Leverage can kill a good thesis before it has time to be right.",
+     "use_it": "Size every investment so a cash call can never force you to sell. For property, keep reserves for delays and empty months before you buy the next unit.",
+     "source_hint": "Stephen Fay, Beyond Greed (1982); US CFTC records on the Hunt silver case",
+     "art": {
+      "scene": "<svg viewBox=\"0 0 400 300\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"#3b2a1a\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M40 120 L100 70 L150 30 L200 80 L255 120 L320 152\" stroke=\"#b5442e\" stroke-width=\"4\"/><path d=\"M320 152 l-15 -1 M320 152 l-6 -14\" stroke=\"#b5442e\" stroke-width=\"4\"/><path d=\"M50 280 L62 244 H128 L140 280 Z\" fill=\"#d8c39d\"/><path d=\"M155 280 L167 244 H233 L245 280 Z\" fill=\"#d8c39d\"/><path d=\"M260 280 L272 244 H338 L350 280 Z\" fill=\"#d8c39d\"/><path d=\"M102 244 L114 204 H180 L192 244 Z\" fill=\"#c49a6c\"/><path d=\"M207 244 L219 204 H285 L297 244 Z\" fill=\"#c49a6c\"/><path d=\"M155 204 L167 164 H233 L245 204 Z\" fill=\"#e9dcc3\"/></svg>"
+     }
+    },
+    {
+     "topic_key": "locke-latham-specific-hard-goals",
+     "category": "Leadership & Hiring",
+     "hook": "'Do your best' loses to a specific, hard target",
+     "story": [
+      "In the 1960s psychologist Edwin Locke began testing how goals change performance.",
+      "Groups told to 'do your best' tended to do worse than groups given specific, challenging targets.",
+      "In 2002 Locke and Gary Latham summed up roughly 35 years of studies supporting the pattern.",
+      "Goals work best with feedback and real commitment from the person.",
+      "For brand-new, complex skills, learning goals can beat outcome targets, since pressure can backfire."
+     ],
+     "lesson": "Specific, hard goals beat 'do your best'.",
+     "use_it": "Give each BDM a weekly number they can see, like qualified meetings booked, instead of 'go get more'. For a new hire, set a learning goal first, such as calls reviewed, before the revenue target.",
+     "source_hint": "Locke and Latham, 'Building a Practically Useful Theory of Goal Setting and Task Motivation: A 35-Year Odyssey', American Psychologist (2002)",
+     "art": {
+      "scene": "<svg viewBox=\"0 0 400 300\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"#3b2a1a\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"185\" cy=\"165\" r=\"105\" fill=\"#e9dcc3\"/><circle cx=\"185\" cy=\"165\" r=\"78\" fill=\"#d8c39d\"/><circle cx=\"185\" cy=\"165\" r=\"52\" fill=\"#c49a6c\"/><circle cx=\"185\" cy=\"165\" r=\"24\" fill=\"#b5442e\"/><path d=\"M335 35 L192 158\" stroke-width=\"4\"/><path d=\"M335 35 L316 30 M335 35 L338 54 M347 25 L328 20 M347 25 L350 44\"/><path d=\"M80 275 L110 230 M290 275 L260 230\"/></svg>"
+     }
+    },
+    {
+     "topic_key": "atlantic-cable-1858",
+     "category": "History's Surprises",
+     "hook": "The first Atlantic cable took 16 hours to send one message",
+     "story": [
+      "In August 1858 Queen Victoria sent a 98-word greeting to US President James Buchanan by transatlantic cable.",
+      "Sending it took roughly 16 hours, a sign of how weak the signal was.",
+      "New York celebrated with fireworks, and the fireworks even set part of City Hall on fire.",
+      "Within about a month the cable failed, and blame fell on the high voltage used to speed it up.",
+      "A lasting link only came in 1866, after Cyrus Field's team tried again with a larger ship and a better cable."
+     ],
+     "lesson": "First versions are fragile, so keep building after the party ends.",
+     "use_it": "Pilots with a new agency programme or product line will fail first, and loudly. Treat the early break as data, fix the weak point, and run it again.",
+     "source_hint": "Gillian Cookson, The Cable: The Wire That Changed the World (2003)",
+     "art": {
+      "scene": "<svg viewBox=\"0 0 400 300\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"#3b2a1a\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M100 170 H300 L275 212 H125 Z\" fill=\"#6b4a2b\"/><path d=\"M200 170 V66\"/><path d=\"M200 72 L268 160 H200 Z\" fill=\"#e9dcc3\"/><rect x=\"140\" y=\"122\" width=\"22\" height=\"48\" fill=\"#9c6b3f\"/><path d=\"M151 120 C138 102 166 96 156 76\"/><path d=\"M300 188 C335 200 345 235 380 270\" stroke=\"#b5442e\" stroke-width=\"4\"/><path d=\"M10 232 q20 -14 40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0\"/><path d=\"M10 262 q20 -14 40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0\"/></svg>"
+     }
+    },
+    {
+     "topic_key": "kay-blazevich-static-stretching-2012",
+     "category": "Science & Fitness",
+     "hook": "Long static stretching before lifting can sap strength",
+     "story": [
+      "Many lifters open a session with long stretches. Researchers asked if that helps or hurts.",
+      "In 2012 Andrew Kay and Anthony Blazevich reviewed the studies on static stretching and later muscle performance.",
+      "Short holds, roughly a minute or less per muscle, had small effects on strength or power.",
+      "Longer holds tended to cut force by a few percent right afterwards.",
+      "Dynamic warm-ups, like light sets of the lift itself, avoid that dip. Stretching still helps flexibility, just not as the long opener."
+     ],
+     "lesson": "Warm up with movement and save the long stretches for after.",
+     "use_it": "On push day, ramp up with two or three light sets of bench instead of holding chest stretches. On leg day, skip the long hamstring holds and do them after your last set.",
+     "source_hint": "Kay and Blazevich, 'Effect of Acute Static Stretch on Maximal Muscle Performance: A Systematic Review', Medicine & Science in Sports & Exercise (2012)",
+     "art": {
+      "scene": "<svg viewBox=\"0 0 400 300\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"#3b2a1a\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M30 170 H370\" stroke-width=\"7\"/><rect x=\"92\" y=\"110\" width=\"20\" height=\"120\" rx=\"4\" fill=\"#6b4a2b\"/><rect x=\"114\" y=\"128\" width=\"14\" height=\"84\" rx=\"3\" fill=\"#9c6b3f\"/><rect x=\"288\" y=\"110\" width=\"20\" height=\"120\" rx=\"4\" fill=\"#6b4a2b\"/><rect x=\"272\" y=\"128\" width=\"14\" height=\"84\" rx=\"3\" fill=\"#9c6b3f\"/><circle cx=\"200\" cy=\"70\" r=\"32\" fill=\"#e9dcc3\"/><path d=\"M200 70 V48 M200 70 L218 80\"/><path d=\"M200 40 V46\" stroke=\"#b5442e\" stroke-width=\"5\"/><path d=\"M40 252 H360\"/></svg>"
+     }
+    }
+   ]
+  },
   {
    "date": "2026-12-17",
    "cards": [
