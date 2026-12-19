@@ -1,6 +1,362 @@
 {
- "generated": "2026-12-18T01:57:35+00:00",
+ "generated": "2026-12-19T01:59:00+00:00",
  "days": [
+  {
+   "date": "2026-12-19",
+   "cards": [
+    {
+     "topic_key": "linda-conjunction-fallacy-1983",
+     "category": "Mental Models",
+     "hook": "A made-up woman named Linda fooled most smart people",
+     "story": [
+      "In 1983, Tversky and Kahneman described Linda: 31, single, outspoken, a philosophy major focused on social justice.",
+      "Then they asked: is she more likely a bank teller, or a bank teller active in the feminist movement?",
+      "Most people picked the second option, even though it can never be more likely than the first. A part cannot outnumber the whole.",
+      "The extra detail made the story feel real, so the odds felt higher. Trained statisticians slipped too."
+     ],
+     "lesson": "Every extra detail makes a story more believable and less probable.",
+     "use_it": "When a developer pitches a vivid story about launch demand, ask for the base rate first: how many similar launches actually sold out? Teach your BDMs to forecast from base rates, not from the best story.",
+     "source_hint": "Tversky and Kahneman, 'Extensional versus intuitive reasoning', Psychological Review (1983)",
+     "art": {
+      "scene": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><g stroke=\"#3b2a1a\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M40 120 L130 70 L220 120 Z\" fill=\"#d8c39d\"/><rect x=\"50\" y=\"120\" width=\"160\" height=\"14\" fill=\"#c49a6c\"/><rect x=\"62\" y=\"134\" width=\"18\" height=\"80\" fill=\"#e9dcc3\"/><rect x=\"100\" y=\"134\" width=\"18\" height=\"80\" fill=\"#e9dcc3\"/><rect x=\"142\" y=\"134\" width=\"18\" height=\"80\" fill=\"#e9dcc3\"/><rect x=\"180\" y=\"134\" width=\"18\" height=\"80\" fill=\"#e9dcc3\"/><rect x=\"40\" y=\"214\" width=\"180\" height=\"16\" fill=\"#9c6b3f\"/><circle cx=\"300\" cy=\"120\" r=\"24\" fill=\"#e9dcc3\"/><path d=\"M276 118 Q276 94 300 94 Q324 94 324 118 Q300 106 276 118Z\" fill=\"#6b4a2b\"/><path d=\"M300 144 L300 215 M300 160 L270 195 M300 160 L335 190 M300 215 L280 262 M300 215 L322 262\" fill=\"none\"/><path d=\"M285 50 Q285 28 305 28 Q325 28 325 46 Q325 58 305 64 L305 72\" fill=\"none\" stroke=\"#b5442e\"/><circle cx=\"305\" cy=\"84\" r=\"2\" fill=\"#b5442e\" stroke=\"#b5442e\"/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "challenger-normalization-of-deviance-1986",
+     "category": "Mental Models",
+     "hook": "Challenger fell to a risk engineers had learned to accept",
+     "story": [
+      "Space shuttle Challenger broke apart 73 seconds after launch on 28 January 1986.",
+      "Earlier flights had already shown rubber O-ring seals eroding in the booster joints, yet each shuttle came home safely.",
+      "Sociologist Diane Vaughan named the pattern the normalization of deviance: a warning survived once slowly becomes normal.",
+      "The launch morning was unusually cold. Engineers at the booster maker argued against launching, but the flight was approved."
+     ],
+     "lesson": "A warning you survived once is still a warning.",
+     "use_it": "When a BDM says a late follow-up or a skipped CRM update is fine because it never hurt before, treat it as a drifting standard and reset it. Review one near miss every week before it becomes the team norm.",
+     "source_hint": "Diane Vaughan, The Challenger Launch Decision (1996); Rogers Commission Report (1986)",
+     "art": {
+      "scene": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><g stroke=\"#3b2a1a\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M200 30 Q235 70 235 130 L235 200 L165 200 L165 130 Q165 70 200 30Z\" fill=\"#e9dcc3\"/><circle cx=\"200\" cy=\"110\" r=\"14\" fill=\"#d8c39d\"/><path d=\"M165 160 L130 215 L165 200Z M235 160 L270 215 L235 200Z\" fill=\"#9c6b3f\"/><path d=\"M175 200 L185 245 L200 215 L215 250 L225 200Z\" fill=\"#b5442e\"/><path d=\"M90 270 Q110 240 140 255 Q150 225 190 245 Q210 230 235 250 Q265 225 285 255 Q320 245 315 272 Z\" fill=\"#d8c39d\"/><path d=\"M165 150 L235 150\" fill=\"none\"/><circle cx=\"76\" cy=\"156\" r=\"14\" fill=\"none\" stroke-width=\"6\"/><path d=\"M96 156 H150\" fill=\"none\" stroke-dasharray=\"4 8\"/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "moniac-phillips-machine-1949",
+     "category": "Economics",
+     "hook": "A New Zealand economist built a water machine of the economy",
+     "story": [
+      "In 1949, economist Bill Phillips built an economy out of tanks, pipes and coloured water.",
+      "Water stood for money. Pour more into one tank and you could watch it flow through spending, taxes and savings.",
+      "It was called the MONIAC. Around a dozen were built, and universities and central banks used them to teach.",
+      "It could not forecast well. But seeing money move helped students grasp what the equations hid.",
+      "The same Phillips later lent his name to the famous Phillips curve."
+     ],
+     "lesson": "A good model makes a system visible, even when it cannot predict.",
+     "use_it": "Draw your sales pipeline as connected tanks: leads in, meetings, proposals, closings. Show your BDMs where the water pools before you argue about targets.",
+     "source_hint": "Nicholas Barr, 'The Phillips Machine', LSE Quarterly (1988); Science Museum Group MONIAC collection",
+     "art": {
+      "scene": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><g stroke=\"#3b2a1a\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\"><rect x=\"40\" y=\"40\" width=\"90\" height=\"80\" fill=\"#e9dcc3\"/><path d=\"M40 80 H130 V120 H40Z\" fill=\"#c49a6c\"/><rect x=\"260\" y=\"40\" width=\"90\" height=\"80\" fill=\"#e9dcc3\"/><path d=\"M260 90 H350 V120 H260Z\" fill=\"#c49a6c\"/><rect x=\"150\" y=\"180\" width=\"100\" height=\"80\" fill=\"#e9dcc3\"/><path d=\"M150 215 H250 V260 H150Z\" fill=\"#c49a6c\"/><path d=\"M85 120 V150 H190 V180\"/><path d=\"M305 120 V150 H210 V180\"/><circle cx=\"85\" cy=\"140\" r=\"8\" fill=\"#9c6b3f\"/><circle cx=\"305\" cy=\"140\" r=\"8\" fill=\"#9c6b3f\"/><circle cx=\"190\" cy=\"165\" r=\"6\" fill=\"#b5442e\" stroke=\"#b5442e\"/><path d=\"M60 70 Q85 62 110 70\"/><path d=\"M280 70 Q305 62 330 70\"/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "jcpenney-fair-and-square-2012",
+     "category": "Sales & Negotiation",
+     "hook": "J.C. Penney scrapped sales and lost the shoppers who loved them",
+     "story": [
+      "In 2012, new CEO Ron Johnson, who had built Apple's stores, ended J.C. Penney's endless coupons and sales.",
+      "He promised 'fair and square' everyday prices, lower than the old inflated tags.",
+      "Shoppers stayed away. Revenue fell by roughly a quarter that year, and Johnson left in April 2013.",
+      "Customers had loved the hunt as much as the price. A discount felt like a win they had earned."
+     ],
+     "lesson": "People do not only buy a price. They buy the feeling of winning.",
+     "use_it": "When you offer a developer or agency a package, leave a visible win on the table, such as an added benefit or an upgrade, instead of one flat final number. Let them feel they negotiated, even when your floor never moved.",
+     "source_hint": "J.C. Penney annual reports for fiscal 2012 and 2013; New York Times and Fortune coverage (2013)",
+     "art": {
+      "scene": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><g stroke=\"#3b2a1a\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M110 70 H250 L320 150 L250 230 H110 Z\" fill=\"#d8c39d\"/><circle cx=\"140\" cy=\"150\" r=\"10\" fill=\"#e9dcc3\"/><path d=\"M140 140 Q90 90 60 50\" fill=\"none\"/><path d=\"M180 120 H250 M180 150 H270 M180 180 H240\" fill=\"none\"/><path d=\"M95 245 L335 55\" fill=\"none\" stroke=\"#b5442e\" stroke-width=\"5\"/><rect x=\"40\" y=\"230\" width=\"70\" height=\"40\" fill=\"#e9dcc3\" stroke-dasharray=\"6 6\" transform=\"rotate(-8 75 250)\"/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "hofling-nurse-obedience-1966",
+     "category": "Persuasion & Behavior",
+     "hook": "Nurses obeyed a stranger's phone order that broke the rules",
+     "story": [
+      "In 1966, psychiatrist Charles Hofling tested 22 nurses on real hospital wards in the United States.",
+      "A caller claiming to be a doctor ordered each nurse to give a patient double the labelled maximum dose of an unfamiliar drug.",
+      "The nurses had never met him, the drug was not on the ward list, and hospital rules banned orders by phone.",
+      "21 of 22 began to comply before an observer stopped them. Later work questioned the design, but authority's pull is real."
+     ],
+     "lesson": "A confident voice with a title can switch off careful thinking.",
+     "use_it": "Expect developer teams to defer to rank, so bring a senior name and credible credentials into the room early. And coach your BDMs to question a confident claim before acting on it, even from a 'Director'.",
+     "source_hint": "Hofling et al., 'An experimental study in nurse-physician relationships', Journal of Nervous and Mental Disease (1966)",
+     "art": {
+      "scene": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><g stroke=\"#3b2a1a\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"110\" y=\"170\" width=\"180\" height=\"70\" rx=\"10\" fill=\"#9c6b3f\"/><path d=\"M95 155 Q100 120 145 125 H255 Q300 120 305 155 L282 165 Q272 148 252 150 H148 Q128 148 118 165Z\" fill=\"#6b4a2b\"/><circle cx=\"200\" cy=\"205\" r=\"24\" fill=\"#e9dcc3\"/><circle cx=\"200\" cy=\"205\" r=\"6\" fill=\"#d8c39d\"/><path d=\"M70 90 Q50 125 70 160 M45 75 Q15 125 45 175\" fill=\"none\"/><rect x=\"290\" y=\"50\" width=\"70\" height=\"30\" rx=\"15\" fill=\"#b5442e\" transform=\"rotate(-25 325 65)\"/><path d=\"M315 56 L335 92\" fill=\"none\" transform=\"rotate(0)\"/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "toyoda-loom-platt-1929",
+     "category": "Business History",
+     "hook": "Toyota's first cars were funded by a loom patent",
+     "story": [
+      "Sakichi Toyoda invented automatic looms in Japan that stopped on their own when a thread broke.",
+      "In 1929, his son Kiichiro travelled to England and sold the foreign rights to a leading textile machine maker, Platt Brothers.",
+      "That deal helped fund Kiichiro's push into cars. Toyota Motor became its own company in 1937.",
+      "A loom that stops at the first defect also seeded a famous idea: machines should halt when something goes wrong."
+     ],
+     "lesson": "Sell what you have mastered to fund the next big bet.",
+     "use_it": "Ask which proven Invespy asset, such as a developer relationship or a Broker Hub event format, could be shared or licensed to fund a new line. Keep the core craft and put the proceeds behind the next move.",
+     "source_hint": "Toyota Motor Corporation, Toyota: A History of the First 50 Years (1988)",
+     "art": {
+      "scene": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><g stroke=\"#3b2a1a\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"30\" y=\"50\" width=\"180\" height=\"160\" fill=\"none\"/><path d=\"M50 50 V210 M70 50 V210 M90 50 V210 M110 50 V210 M130 50 V210 M150 50 V210 M170 50 V210 M190 50 V210\" fill=\"none\" stroke-width=\"2\"/><rect x=\"30\" y=\"110\" width=\"180\" height=\"18\" fill=\"#c49a6c\"/><path d=\"M110 140 L118 165\" fill=\"none\" stroke=\"#b5442e\"/><rect x=\"20\" y=\"210\" width=\"200\" height=\"14\" fill=\"#9c6b3f\"/><path d=\"M240 235 H375 V205 L352 180 L300 180 L278 205 H240Z\" fill=\"#d8c39d\"/><path d=\"M295 185 L285 205 H340 L335 185Z\" fill=\"#e9dcc3\"/><circle cx=\"275\" cy=\"238\" r=\"16\" fill=\"#6b4a2b\"/><circle cx=\"345\" cy=\"238\" r=\"16\" fill=\"#6b4a2b\"/><path d=\"M225 130 H255 M245 120 L257 130 L245 140\" fill=\"none\"/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "burj-khalifa-renamed-2010",
+     "category": "Real Estate & Dubai",
+     "hook": "Burj Dubai opened under a different name",
+     "story": [
+      "The world's tallest tower was called Burj Dubai while it was being built. Work began in 2004.",
+      "It opened on 4 January 2010 as Burj Khalifa, named for Sheikh Khalifa bin Zayed, UAE president and ruler of Abu Dhabi.",
+      "Many reports linked the rename to Abu Dhabi's financial support for Dubai after the 2008 crisis.",
+      "The tower stands at 828 metres, and its name carries a story about who stood behind the project."
+     ],
+     "lesson": "In big projects, the name on the building often shows who backed it.",
+     "use_it": "When you pitch a developer or agency, map who really backs the decision, not only who fronts it. Ask early about the quiet partner, since they often shape the terms.",
+     "source_hint": "Reuters and BBC reports of 4 January 2010; Emaar Properties announcements",
+     "art": {
+      "scene": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><g stroke=\"#3b2a1a\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"320\" cy=\"70\" r=\"28\" fill=\"#b5442e\"/><path d=\"M165 270 L165 205 L180 205 L180 165 L190 165 L190 125 L196 125 L196 85 L200 20 L204 85 L204 125 L210 125 L210 165 L220 165 L220 205 L235 205 L235 270Z\" fill=\"#d8c39d\"/><path d=\"M200 20 V270 M180 205 V270 M220 205 V270\" fill=\"none\" stroke-width=\"2\"/><path d=\"M0 270 Q80 240 160 270 M240 270 Q320 245 400 270\" fill=\"#e9dcc3\"/><path d=\"M20 280 H380\" fill=\"none\"/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "missing-best-days-jpmorgan",
+     "category": "Money & Investing",
+     "hook": "The best market days often sit next to the worst",
+     "story": [
+      "Market data show that big up days tend to cluster close to big down days, often within the same crisis.",
+      "That is why investors who flee after a drop often miss the sharp rebound days that follow.",
+      "Annual studies from J.P. Morgan Asset Management show that missing just a handful of the best days sharply cuts long-run returns.",
+      "Nobody rings a bell. You cannot reliably dodge the bad days and keep the good ones."
+     ],
+     "lesson": "Your timing has to be right twice, and the best days hide among the worst.",
+     "use_it": "Do not pull capital out of a position because the headlines look ugly. Set review dates in advance, so panic never picks your timing, and judge a slow pipeline month the same way.",
+     "source_hint": "J.P. Morgan Asset Management, Guide to Retirement (annual edition)",
+     "art": {
+      "scene": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><g stroke=\"#3b2a1a\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\"><path d=\"M50 40 V250 H370\"/><path d=\"M55 180 H365\" stroke-dasharray=\"6 8\" stroke-width=\"2\"/><path d=\"M60 190 L90 170 L110 210 L135 150 L160 230 L185 120 L205 200 L235 160 L260 235 L290 140 L320 180 L355 110\"/><circle cx=\"185\" cy=\"120\" r=\"8\" fill=\"#b5442e\"/><circle cx=\"290\" cy=\"140\" r=\"8\" fill=\"#b5442e\"/><circle cx=\"160\" cy=\"230\" r=\"8\" fill=\"#6b4a2b\"/><circle cx=\"260\" cy=\"235\" r=\"8\" fill=\"#6b4a2b\"/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "mueller-dweck-praise-1998",
+     "category": "Leadership & Hiring",
+     "hook": "Praising smart kids made them pick easier puzzles",
+     "story": [
+      "In 1998, Claudia Mueller and Carol Dweck ran experiments with fifth graders in the United States.",
+      "After an easy puzzle test, some kids were praised for being smart, others for working hard.",
+      "The 'smart' group more often chose tasks that would show off, while the 'hard work' group picked ones to learn from.",
+      "After a round of failure, the 'smart' kids enjoyed the puzzles less and performed worse."
+     ],
+     "lesson": "Praise the effort and the method, not the talent.",
+     "use_it": "When a BDM lands a big deal, name the behaviour: the many follow-ups, the sharp discovery call. Avoid 'you are a natural', which can make people dodge the hard accounts that might expose them.",
+     "source_hint": "Mueller and Dweck, 'Praise for intelligence can undermine children's motivation and performance', Journal of Personality and Social Psychology (1998)",
+     "art": {
+      "scene": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><g stroke=\"#3b2a1a\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M50 250 H110 V210 H170 V170 H230 V130 H290 V90 H350 V250 Z\" fill=\"#d8c39d\"/><circle cx=\"200\" cy=\"105\" r=\"14\" fill=\"#e9dcc3\"/><path d=\"M200 119 V150 M200 128 L180 108 M200 128 L222 112 M200 150 L188 170 M200 150 L214 170\" fill=\"none\"/><path d=\"M330 25 L338 45 L360 47 L343 61 L348 82 L330 71 L312 82 L317 61 L300 47 L322 45Z\" fill=\"#b5442e\"/><path d=\"M90 200 V250 M150 160 V250 M210 120 V170\" fill=\"none\" stroke-width=\"2\"/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "olympic-marathon-1904",
+     "category": "History's Surprises",
+     "hook": "The 1904 Olympic marathon winner was given strychnine",
+     "story": [
+      "St. Louis, August 1904. The marathon ran in fierce heat on dusty roads, with very little water on the course.",
+      "American Thomas Hicks faded badly. His handlers gave him small doses of strychnine mixed with egg white, plus brandy, to keep him going.",
+      "Fred Lorz had dropped out with cramps and took a car for roughly 11 miles. He then jogged to the finish and was first across the line.",
+      "The truth emerged, Lorz was disqualified, and Hicks got the gold. Cuban postman Felix Carvajal reportedly stopped for apples on the way."
+     ],
+     "lesson": "Rules and safety standards usually arrive after a mess like this.",
+     "use_it": "When you launch a new process, event or incentive, define the rules and the checks before the first runner starts. Vague scoring invites shortcuts, including in your BDMs' pipeline reporting.",
+     "source_hint": "Olympedia, 1904 Marathon, Men; David Wallechinsky, The Complete Book of the Olympics",
+     "art": {
+      "scene": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><g stroke=\"#3b2a1a\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"170\" cy=\"90\" r=\"16\" fill=\"#e9dcc3\"/><path d=\"M170 106 L160 160 M166 120 L135 140 M166 120 L195 105 M160 160 L135 205 L110 200 M160 160 L195 190 L210 235\" fill=\"none\"/><rect x=\"60\" y=\"150\" width=\"14\" height=\"30\" rx=\"4\" fill=\"#b5442e\"/><path d=\"M30 250 H370\" fill=\"none\"/><path d=\"M265 235 H370 V215 L355 198 L310 198 L295 215 H265Z\" fill=\"#c49a6c\"/><circle cx=\"290\" cy=\"238\" r=\"12\" fill=\"#6b4a2b\"/><circle cx=\"345\" cy=\"238\" r=\"12\" fill=\"#6b4a2b\"/><path d=\"M235 225 Q245 215 255 225 M220 240 Q232 228 244 240\" fill=\"none\" stroke-width=\"2\"/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "dupuit-third-class-carriages",
+     "category": "Economics",
+     "hook": "Why early trains had third class carriages with no roof",
+     "story": [
+      "In 1849 French engineer Jules Dupuit studied how railways priced their seats.",
+      "Some third class carriages had no roof and only hard wooden benches.",
+      "Roofing them would have cost the company very little.",
+      "Dupuit argued the discomfort was the point: it pushed riders who could pay more into the dearer class.",
+      "It is price discrimination in its plainest form: same train, different buyers, different prices."
+     ],
+     "lesson": "Tiers work when each one is built for a different buyer and the gap is real.",
+     "use_it": "When you shape Invespy developer subscription packages, make each tier clearly right for a different type of developer, so a big developer sees why the entry tier will not do. Never cripple the lower tier just to force upgrades.",
+     "source_hint": "Jules Dupuit, 'De l'influence des péages sur l'utilité des voies de communication' (1849)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' fill='none'><path d='M15 232H385'/><rect x='30' y='150' width='100' height='60' fill='#d8c39d'/><path d='M24 150H136L128 126H38Z' fill='#9c6b3f'/><rect x='45' y='165' width='22' height='22' fill='#e9dcc3'/><rect x='93' y='165' width='22' height='22' fill='#e9dcc3'/><rect x='150' y='150' width='100' height='60' fill='#d8c39d'/><path d='M144 150H256L248 126H158Z' fill='#9c6b3f'/><rect x='165' y='165' width='22' height='22' fill='#e9dcc3'/><rect x='213' y='165' width='22' height='22' fill='#e9dcc3'/><path d='M270 210V150H370V210Z' fill='#e9dcc3'/><path d='M285 195H355M285 175H355'/><circle cx='300' cy='140' r='9' fill='#c49a6c'/><circle cx='340' cy='140' r='9' fill='#c49a6c'/><path d='M130 195H150M250 195H270'/><circle cx='55' cy='222' r='10' fill='#6b4a2b'/><circle cx='105' cy='222' r='10' fill='#6b4a2b'/><circle cx='175' cy='222' r='10' fill='#6b4a2b'/><circle cx='225' cy='222' r='10' fill='#6b4a2b'/><circle cx='295' cy='222' r='10' fill='#6b4a2b'/><circle cx='345' cy='222' r='10' fill='#6b4a2b'/><path d='M80 126V100M80 100L110 108L80 116' fill='#b5442e'/><path d='M300 125C300 112 330 112 340 125M330 70c10-10 25-10 35 0' stroke-width='2'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "oyer-fiscal-year-end-1998",
+     "category": "Sales & Negotiation",
+     "hook": "Deals pile up at year end because of bonus plans",
+     "story": [
+      "In 1998 economist Paul Oyer asked why business is so seasonal.",
+      "Sales and discounts tend to bunch up near the end of a company's fiscal year.",
+      "He tied this to incentive pay: quotas and bonuses that kick in past a threshold.",
+      "When a rep is just short of the target, the final weeks suddenly matter far more.",
+      "Buyers who wait for that window can often win better terms."
+     ],
+     "lesson": "Your comp plan writes your calendar. People follow the payout, not the pipeline.",
+     "use_it": "Check how your BDM targets and bonus cut-offs shape their month, and watch for rushed closes or deals held back near a threshold. When negotiating with a developer, remember that their quarter end is when they may want a signature most.",
+     "source_hint": "Paul Oyer, 'Fiscal Year Ends and Nonlinear Incentive Contracts', Quarterly Journal of Economics (1998)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' fill='none'><path d='M25 250H380M25 250V40'/><rect x='45' y='215' width='30' height='35' fill='#e9dcc3'/><rect x='85' y='205' width='30' height='45' fill='#e9dcc3'/><rect x='125' y='210' width='30' height='40' fill='#d8c39d'/><rect x='165' y='195' width='30' height='55' fill='#d8c39d'/><rect x='205' y='185' width='30' height='65' fill='#c49a6c'/><rect x='245' y='170' width='30' height='80' fill='#c49a6c'/><rect x='285' y='130' width='30' height='120' fill='#9c6b3f'/><rect x='325' y='60' width='34' height='190' fill='#b5442e'/><path d='M40 120H300' stroke-dasharray='8 8' stroke-width='2'/><circle cx='342' cy='38' r='16' fill='#d8c39d'/><path d='M336 38H348M342 31V45' stroke-width='2'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "contrast-principle-setup-houses",
+     "category": "Sales & Negotiation",
+     "hook": "Agents showed a bad house first so the next one looked great",
+     "story": [
+      "Robert Cialdini spent time inside sales trades to learn what really moves buyers.",
+      "He reports a real estate habit: first show the client a poor, overpriced house.",
+      "That house is a setup. Nobody expects it to sell.",
+      "Then the target house appears and, by contrast, looks like a bargain.",
+      "Our minds judge by comparison, not absolute value. Use that honestly, never with fake setups."
+     ],
+     "lesson": "People judge by contrast, so whatever they see first sets the yardstick.",
+     "use_it": "In a pitch to a developer or agency, present the fullest real package first, then the one that fits their budget. Both options should be genuine, not a decoy built to mislead.",
+     "source_hint": "Robert Cialdini, Influence: The Psychology of Persuasion (1984), chapter on contrast",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' fill='none'><path d='M10 250H390'/><path d='M30 250V190L80 150L130 190V250Z' fill='#d8c39d'/><path d='M22 192L80 142L138 192' fill='#6b4a2b'/><path d='M70 250V215H92V250Z' fill='#9c6b3f'/><path d='M100 205L108 215L98 225L106 235' stroke-width='2'/><path d='M45 205L55 215' stroke-width='2'/><path d='M180 250V140H340V250Z' fill='#e9dcc3'/><path d='M170 142L260 70L350 142Z' fill='#9c6b3f'/><path d='M240 250V195H280V250Z' fill='#b5442e'/><rect x='198' y='165' width='28' height='28' fill='#d8c39d'/><rect x='294' y='165' width='28' height='28' fill='#d8c39d'/><path d='M212 165V193M198 179H226M308 165V193M294 179H322' stroke-width='2'/><circle cx='370' cy='215' r='18' fill='#c49a6c'/><path d='M370 233V250'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "quartz-crisis-swatch-1983",
+     "category": "Business History",
+     "hook": "A cheap battery watch nearly wiped out Swiss watchmaking",
+     "story": [
+      "In 1969 Seiko launched the Astron, the first quartz wristwatch on sale.",
+      "Quartz watches proved more accurate and soon far cheaper than Swiss mechanical ones.",
+      "Swiss makers reacted slowly and lost huge market share through the 1970s.",
+      "Roughly two thirds of Swiss watch jobs vanished by the low point.",
+      "In 1983 the Swiss launched Swatch, a cheap, colourful quartz watch, and Nicolas Hayek later led the rescue."
+     ],
+     "lesson": "Craft alone did not save the Swiss. A new product and a new story did.",
+     "use_it": "Ask which part of Invespy's value would survive if a cheaper rival copied the basic platform tomorrow, such as relationships, data or events. Strengthen that part now, before a developer or agency asks why they should pay.",
+     "source_hint": "Pierre-Yves Donzé, A Business History of the Swatch Group (2014)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' fill='none'><path d='M165 20H235L240 85H160Z' fill='#9c6b3f'/><path d='M160 215H240L235 280H165Z' fill='#9c6b3f'/><circle cx='200' cy='150' r='72' fill='#d8c39d'/><circle cx='200' cy='150' r='56' fill='#e9dcc3'/><path d='M200 150V110M200 150L228 165' stroke-width='4'/><circle cx='200' cy='150' r='5' fill='#3b2a1a'/><path d='M200 98V104M200 196V202M148 150H154M246 150H252' stroke-width='2'/><path d='M272 140H290V160H272Z' fill='#c49a6c'/><path d='M335 70L310 115H328L316 160L350 105H331Z' fill='#b5442e'/><path d='M60 250C80 235 100 235 120 250' stroke-width='2'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "forer-barnum-effect-1948",
+     "category": "Persuasion & Behavior",
+     "hook": "A fake horoscope scored 4.3 out of 5 for accuracy",
+     "story": [
+      "In 1948 psychologist Bertram Forer gave 39 students a personality test.",
+      "Each student got a 'personal' report. In truth, everyone got the same text, borrowed from a newsstand astrology book.",
+      "It included lines like: you have a great need for other people to like you.",
+      "Students rated its accuracy about 4.26 out of 5 on average.",
+      "Vague, flattering statements feel personal. This is now called the Barnum effect."
+     ],
+     "lesson": "Vague praise feels personal. Specific facts about the person actually are.",
+     "use_it": "A pitch that could go to any developer feels generic, even when it flatters. Open each outreach with one real, checkable fact about them, such as a recent launch, a target buyer market or an agency they use.",
+     "source_hint": "Bertram Forer, 'The Fallacy of Personal Validation', Journal of Abnormal and Social Psychology (1949)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' fill='none'><path d='M90 50H310V250H90Z' fill='#e9dcc3'/><path d='M80 50C65 50 65 75 80 75H100M320 250C335 250 335 225 320 225H300' fill='#d8c39d'/><path d='M120 190H280M120 210H260M120 230H275'/><path d='M200 70L211 100H243L217 119L227 150L200 132L173 150L183 119L157 100H189Z' fill='#b5442e'/><path d='M280 80C262 80 262 115 280 115C270 105 270 90 280 80Z' fill='#c49a6c'/><path d='M120 85H150M120 100H140M120 115H145' stroke-width='2'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "al-fahidi-fort-1787",
+     "category": "Real Estate & Dubai",
+     "hook": "Dubai's oldest building is a fort from about 1787",
+     "story": [
+      "Al Fahidi Fort in Bur Dubai is widely described as the oldest existing building in the city.",
+      "It dates to around 1787 and was built from local materials such as coral stone.",
+      "It served as a defensive fort, then as a ruler's residence and a garrison.",
+      "In 1971 it became the Dubai Museum.",
+      "A city known for new towers began as a small trading port on the Creek."
+     ],
+     "lesson": "Dubai's skyline is new. Its identity as an open trading port is old.",
+     "use_it": "With international developers and agencies, mention that Dubai has traded with outsiders for centuries. It helps explain why the market is built to welcome foreign buyers and brokers.",
+     "source_hint": "Dubai Culture, Al Fahidi Fort and Dubai Museum; Frauke Heard-Bey, From Trucial States to United Arab Emirates (1982)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' fill='none'><path d='M15 250H385'/><path d='M85 250V140H315V250Z' fill='#d8c39d'/><path d='M85 140V125H105V140H125V125H145V140M175 140V125H195V140H215V125H235V140M265 140V125H285V140H305V125H315' stroke-width='2'/><path d='M50 250V95H110V250Z' fill='#c49a6c'/><path d='M290 250V95H350V250Z' fill='#c49a6c'/><path d='M44 95V75H60V95H72V75H88V95H100V75H116V95M284 95V75H300V95H312V75H328V95H340V75H356V95' stroke-width='2'/><path d='M180 250V195A20 20 0 0 1 220 195V250Z' fill='#6b4a2b'/><path d='M80 95V50M80 50L110 60L80 70Z' fill='#b5442e'/><path d='M70 150V170M330 150V170' stroke-width='4'/><path d='M130 180H160M240 180H270' stroke-width='2'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "sees-candies-pricing-power-1972",
+     "category": "Money & Investing",
+     "hook": "Buffett paid up for a candy company and learned a big lesson",
+     "story": [
+      "In 1972 a company tied to Warren Buffett and Charlie Munger bought See's Candies for roughly 25 million dollars.",
+      "Buffett used to hunt cheap, struggling firms, the so-called cigar butts.",
+      "Munger pushed him to pay a fair price for a great business instead.",
+      "See's could raise prices year after year and customers stayed loyal.",
+      "Buffett later wrote that it earned well over a billion dollars before tax while needing little extra capital."
+     ],
+     "lesson": "A wonderful business at a fair price beats a fair business at a wonderful price.",
+     "use_it": "When weighing a partner developer or an investment, favour pricing power and repeat buyers over a discount that only looks cheap. A developer whose buyers come back is worth more than a bargain with one-off demand.",
+     "source_hint": "Berkshire Hathaway shareholder letters (1989 and 2007), Warren Buffett",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' fill='none'><path d='M40 150H280V250H40Z' fill='#9c6b3f'/><path d='M30 150L60 100H300L280 150Z' fill='#c49a6c'/><path d='M70 170H250V235H70Z' fill='#6b4a2b'/><circle cx='100' cy='195' r='16' fill='#d8c39d'/><circle cx='140' cy='195' r='16' fill='#e9dcc3'/><circle cx='180' cy='195' r='16' fill='#c49a6c'/><circle cx='220' cy='195' r='16' fill='#d8c39d'/><path d='M85 226C95 218 105 218 115 226M125 226C135 218 145 218 155 226' stroke-width='2'/><ellipse cx='330' cy='235' rx='36' ry='10' fill='#d8c39d'/><path d='M294 235V215M366 235V215' /><ellipse cx='330' cy='215' rx='36' ry='10' fill='#d8c39d'/><path d='M294 215V195M366 215V195'/><ellipse cx='330' cy='195' rx='36' ry='10' fill='#b5442e'/><path d='M255 85L270 60L285 85' stroke-width='2'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "kluger-denisi-feedback-1996",
+     "category": "Leadership & Hiring",
+     "hook": "A third of feedback made people perform worse",
+     "story": [
+      "In 1996 psychologists Avraham Kluger and Angelo DeNisi pooled more than 600 effects from feedback studies.",
+      "On average, feedback helped a little.",
+      "But in over a third of cases, performance got worse after the feedback.",
+      "The damage was greatest when feedback pointed at the person, not the task.",
+      "Feedback on how to do the thing helped. Feedback on who you are did not."
+     ],
+     "lesson": "Judge the task, not the person, or your feedback can backfire.",
+     "use_it": "When coaching a BDM, critique one specific step of a call, such as the opening question, instead of saying they lack confidence. Name one behaviour and one next step.",
+     "source_hint": "Avraham Kluger and Angelo DeNisi, 'The Effects of Feedback Interventions on Performance', Psychological Bulletin (1996)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' fill='none'><rect x='70' y='50' width='170' height='220' rx='8' fill='#d8c39d'/><rect x='125' y='38' width='60' height='28' rx='6' fill='#6b4a2b'/><rect x='90' y='80' width='130' height='170' fill='#e9dcc3'/><path d='M105 115L115 125L132 105M145 115H205'/><path d='M105 160L115 170L132 150M145 160H190'/><path d='M105 205L125 225M125 205L105 225M145 215H200' stroke-width='2'/><path d='M310 70V200M310 200L285 170M310 200L335 170' stroke='#b5442e' stroke-width='5'/><path d='M270 235H350' stroke-width='2'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "ea-nasir-complaint-tablet",
+     "category": "History's Surprises",
+     "hook": "A 3,700 year old customer complaint about bad copper",
+     "story": [
+      "Around 1750 BC, in the Mesopotamian city of Ur, a customer named Nanni had a clay tablet written.",
+      "He complained to a merchant named Ea-nasir that the copper delivered was not the quality agreed.",
+      "He also said his messenger had been treated rudely.",
+      "The tablet is in the British Museum and is often called the oldest customer complaint.",
+      "Other ancient complaints exist, so 'oldest' is a popular label, not a certainty."
+     ],
+     "lesson": "Bad delivery and bad treatment have always cost businesses their customers.",
+     "use_it": "Treat the first delivery problem with a new developer or agency client as the moment of truth. Reply fast, own it, and confirm the fix in writing.",
+     "source_hint": "British Museum collection, complaint tablet to Ea-nasir (c. 1750 BC)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' fill='none'><path d='M70 50C70 40 80 35 90 35H230C245 35 250 45 250 55V210C250 225 240 232 225 232H95C80 232 70 225 70 210Z' fill='#d8c39d'/><path d='M95 70L110 80L95 90M120 70L135 80L120 90M150 70L175 70M150 85L170 85M95 110L110 120L95 130M125 110H150M165 110L185 120L165 130M95 150L110 160L95 170M120 150L145 150M160 150L175 160L160 170M95 190H130M145 190L160 200L145 210' stroke-width='2'/><path d='M265 260L285 225H345L365 260Z' fill='#c49a6c'/><path d='M280 225L295 195H335L350 225Z' fill='#9c6b3f'/><path d='M300 195L310 175H325L335 195Z' fill='#b5442e'/><path d='M20 265H385'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "squat-depth-bloomquist-2013",
+     "category": "Science & Fitness",
+     "hook": "Deeper squats grew more thigh muscle than half squats",
+     "story": [
+      "In 2013 Danish researchers led by Kristoffer Bloomquist compared squat depth.",
+      "Two groups trained squats for 12 weeks. One went deep, one stopped at roughly half depth.",
+      "Both trained with heavy loads and a similar routine.",
+      "The deep squat group gained more thigh muscle and more strength.",
+      "It is one small study, but it fits other work showing fuller range of motion tends to build more."
+     ],
+     "lesson": "On leg day, controlled depth beats extra plates at a shallow range.",
+     "use_it": "On your legs day, squat to a depth you can control and lower the load slightly rather than quarter-squatting heavy. Add a full range Romanian deadlift or leg press to cover the rest of the leg.",
+     "source_hint": "Bloomquist et al., 'Effect of range of motion in heavy load squatting on muscle and tendon adaptations', European Journal of Applied Physiology (2013)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'><g stroke='#3b2a1a' stroke-width='4' stroke-linecap='round' stroke-linejoin='round' fill='none'><path d='M20 270H380' stroke-width='3'/><path d='M60 85H340'/><circle cx='60' cy='85' r='34' fill='#6b4a2b'/><circle cx='340' cy='85' r='34' fill='#6b4a2b'/><circle cx='60' cy='85' r='18' fill='#9c6b3f'/><circle cx='340' cy='85' r='18' fill='#9c6b3f'/><circle cx='200' cy='65' r='20' fill='#d8c39d'/><path d='M200 85L190 160'/><path d='M190 160L245 190L225 260'/><path d='M190 160L150 195L175 262'/><path d='M200 100L240 85M200 100L160 85' stroke-width='3'/><path d='M265 150V215M265 215L255 200M265 215L275 200' stroke='#b5442e'/></g></svg>"
+     }
+    }
+   ]
+  },
   {
    "date": "2026-12-18",
    "cards": [
