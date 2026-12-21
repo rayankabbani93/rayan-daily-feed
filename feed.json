@@ -1,6 +1,370 @@
 {
- "generated": "2026-12-20T02:02:17+00:00",
+ "generated": "2026-12-21T02:01:21+00:00",
  "days": [
+  {
+   "date": "2026-12-21",
+   "cards": [
+    {
+     "topic_key": "fosbury-flop-1968",
+     "category": "Mental Models",
+     "hook": "He jumped backwards over the bar and won Olympic gold",
+     "story": [
+      "High jumpers in the 1960s used the straddle: face down, roll over the bar.",
+      "Dick Fosbury, a teenager in Medford, Oregon, kept tweaking his style until he went over head first and backwards.",
+      "New foam landing pads had replaced sand and sawdust pits, so landing on your back was no longer dangerous.",
+      "At the 1968 Mexico City Olympics he cleared 2.24 metres, won gold and set an Olympic record.",
+      "Within years, the Fosbury Flop was how almost everyone jumped."
+     ],
+     "lesson": "When the environment changes, yesterday's best method can quietly become a local peak.",
+     "use_it": "Ask which of your sales habits only made sense in an old market, such as cold lists or long decks. Let one BDM test a strange new approach for a month and track the results.",
+     "source_hint": "Olympedia profile of Dick Fosbury; World Athletics history of the high jump",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='330' cy='60' r='24' fill='#b5442e'/><path d='M20 262H380'/><rect x='125' y='222' width='190' height='40' rx='8' fill='#c49a6c'/><path d='M90 262V120M310 262V120'/><path d='M90 130H310' stroke-width='4'/><path d='M250 175Q205 85 140 160Q205 120 250 190Z' fill='#d8c39d'/><circle cx='262' cy='178' r='11' fill='#e9dcc3'/><path d='M140 160L118 205M146 156L168 200'/></svg>"
+     }
+    },
+    {
+     "topic_key": "hindsight-bias-fischhoff-1975",
+     "category": "Mental Models",
+     "hook": "Students swore they had predicted Nixon's China trip",
+     "story": [
+      "In 1972 President Nixon was set to visit China and the Soviet Union.",
+      "Psychologist Baruch Fischhoff asked students to rate the odds of various outcomes before the trips.",
+      "After the trips, he asked them to recall what they had predicted.",
+      "Students tended to remember giving higher odds to whatever actually happened.",
+      "They were not lying. Once you know the ending, memory quietly rewrites the forecast."
+     ],
+     "lesson": "Once you know the outcome, it feels obvious. Write your prediction down before you find out.",
+     "use_it": "Before a big deal or a hire, write down your odds and your reasons. Review them afterwards with your team to learn from what you really thought.",
+     "source_hint": "Fischhoff and Beyth, 'I knew it would happen', Organizational Behavior and Human Performance (1975)",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><ellipse cx='340' cy='120' rx='42' ry='18' fill='#e9dcc3'/><ellipse cx='295' cy='95' rx='36' ry='16' fill='#e9dcc3'/><path d='M20 250Q120 200 200 230T380 215V285H20Z' fill='#d8c39d'/><path d='M60 255Q120 235 150 245Q190 255 235 240' stroke-width='4'/><path d='M285 232Q330 225 350 205' stroke-dasharray='2 10'/><path d='M60 255V205'/><path d='M60 205L90 215L60 225Z' fill='#b5442e'/><circle cx='260' cy='165' r='12' fill='#e9dcc3'/><path d='M260 177V215M260 215L248 238M260 215L272 238M260 190L238 180'/></svg>"
+     }
+    },
+    {
+     "topic_key": "london-congestion-charge-2003",
+     "category": "Economics",
+     "hook": "London put a price on driving and traffic fell",
+     "story": [
+      "In February 2003, London began charging drivers a flat daily fee to enter its central zone.",
+      "Critics predicted chaos, and economists had argued for road pricing for decades.",
+      "Traffic entering the zone dropped by roughly 15 percent in the first year.",
+      "Congestion eased noticeably and bus journeys became more reliable.",
+      "The road had always been scarce. For the first time, it had a price."
+     ],
+     "lesson": "A scarce thing with no price gets overused. A price forces people to choose.",
+     "use_it": "Your BDM hours and developer meetings are scarce. Tier your leads so top accounts get the prime slots, and stop giving every lead equal time for free.",
+     "source_hint": "Transport for London, Central London Congestion Charging Impacts Monitoring reports (2003 to 2008)",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M20 262H380'/><rect x='60' y='110' width='18' height='152' fill='#6b4a2b'/><path d='M78 135L215 90' stroke-width='6'/><circle cx='120' cy='170' r='20' fill='#b5442e'/><circle cx='120' cy='170' r='9'/><rect x='215' y='205' width='125' height='36' rx='10' fill='#c49a6c'/><path d='M237 205L253 180H305L321 205Z' fill='#d8c39d'/><circle cx='245' cy='244' r='14' fill='#3b2a1a'/><circle cx='310' cy='244' r='14' fill='#3b2a1a'/></svg>"
+     }
+    },
+    {
+     "topic_key": "referred-customers-schmitt-2011",
+     "category": "Sales & Negotiation",
+     "hook": "Customers who came by referral were worth more",
+     "story": [
+      "Researchers tracked thousands of customers at a German bank over a couple of years.",
+      "Some had joined through a referral program, others through normal marketing.",
+      "The referred customers tended to be more valuable and less likely to leave.",
+      "A friend's vouching removes much of the risk a stranger would feel."
+     ],
+     "lesson": "A warm introduction beats a cold pitch, and the customer you win that way tends to stay.",
+     "use_it": "After every closed deal with a developer or agency, ask for one named introduction while trust is highest. Have your BDMs track referred leads separately from cold ones.",
+     "source_hint": "Schmitt, Skiera and Van den Bulte, 'Referral Programs and Customer Value', Journal of Marketing (2011)",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M20 245H380'/><circle cx='70' cy='150' r='12' fill='#e9dcc3'/><path d='M42 230Q70 172 98 230Z' fill='#c49a6c'/><circle cx='200' cy='150' r='12' fill='#e9dcc3'/><path d='M172 230Q200 172 228 230Z' fill='#d8c39d'/><circle cx='330' cy='150' r='12' fill='#e9dcc3'/><path d='M302 230Q330 172 358 230Z' fill='#9c6b3f'/><path d='M105 125Q135 90 165 125M155 113L166 126L150 129'/><path d='M235 125Q265 90 295 125M285 113L296 126L280 129'/><rect x='118' y='62' width='34' height='22' rx='3' fill='#b5442e'/></svg>"
+     }
+    },
+    {
+     "topic_key": "korean-war-pow-small-statements",
+     "category": "Persuasion & Behavior",
+     "hook": "Tiny written statements got POWs to cooperate",
+     "story": [
+      "During the Korean War, Chinese captors tried a quieter method on some American prisoners.",
+      "They asked for small things first, like writing that 'America is not perfect'.",
+      "Prisoners often agreed, since it seemed harmless. Then came bigger requests, like essays and public statements.",
+      "Psychologist Edgar Schein studied returned prisoners and saw how small written steps built consistency.",
+      "Once people had put their name to something, they tended to act in line with it."
+     ],
+     "lesson": "Small, written commitments pull people toward bigger ones. Use that power with care.",
+     "use_it": "Ask a developer or agency for a small written step, such as a short email confirming their priorities, before the big proposal. Use it to clarify needs, never to trap anyone.",
+     "source_hint": "Edgar Schein, Coercive Persuasion (1961); Robert Cialdini, Influence (1984)",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M20 50Q80 30 140 50T260 50T380 50' stroke-width='4'/><path d='M60 38L70 52M70 38L60 52M180 40L190 54M190 40L180 54M300 38L310 52M310 38L300 52'/><rect x='120' y='90' width='150' height='170' rx='4' fill='#e9dcc3'/><path d='M145 125H245M145 150H245M145 175H225M145 200H235'/><path d='M150 235Q170 215 185 235T215 232'/><circle cx='240' cy='238' r='14' fill='#b5442e'/><path d='M300 110L322 104L350 225L338 250L318 222Z' fill='#9c6b3f'/></svg>"
+     }
+    },
+    {
+     "topic_key": "nike-waffle-iron-1971",
+     "category": "Business History",
+     "hook": "A waffle iron ruined, and the Nike Waffle sole was born",
+     "story": [
+      "Bill Bowerman coached track at the University of Oregon and obsessed over lighter, grippier shoes.",
+      "One morning in 1971, he poured liquid urethane into his wife's waffle iron to make a sole.",
+      "The rubber stuck and the iron was ruined, but the grid pattern worked.",
+      "The Waffle Trainer launched in 1974 and helped put Nike on the map.",
+      "Bowerman had co-founded Blue Ribbon Sports with Phil Knight, the company that became Nike."
+     ],
+     "lesson": "Great products often start as ugly prototypes built from whatever is on the kitchen counter.",
+     "use_it": "Test a new pitch, one-pager or outreach script in rough form this week. Send an ugly version to five agencies before you spend a month polishing it.",
+     "source_hint": "Phil Knight, Shoe Dog (2016)",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M135 75Q120 55 135 40Q150 60 135 75Z' fill='#b5442e'/><rect x='50' y='105' width='170' height='115' rx='14' fill='#9c6b3f'/><rect x='70' y='125' width='130' height='80' rx='6' fill='#c49a6c'/><path d='M113 125V205M157 125V205M70 152H200M70 178H200'/><rect x='220' y='155' width='60' height='18' rx='9' fill='#6b4a2b'/><path d='M70 220V240M200 220V240'/><path d='M200 275H380Q392 275 388 262L372 248H215Z' fill='#d8c39d'/><circle cx='235' cy='282' r='6' fill='#6b4a2b'/><circle cx='275' cy='282' r='6' fill='#6b4a2b'/><circle cx='315' cy='282' r='6' fill='#6b4a2b'/><circle cx='355' cy='282' r='6' fill='#6b4a2b'/></svg>"
+     }
+    },
+    {
+     "topic_key": "aed-dollar-peg-1997",
+     "category": "Real Estate & Dubai",
+     "hook": "Dubai's dirham has been locked to the dollar since 1997",
+     "story": [
+      "The UAE dirham is pegged to the US dollar at 3.6725 dirhams per dollar, formally since 1997.",
+      "The Central Bank of the UAE keeps the rate steady, so the dirham does not float against the dollar.",
+      "For buyers who earn or save in dollars, that removes one source of currency swings.",
+      "The trade-off: UAE interest rates tend to follow US policy, whether or not local conditions match.",
+      "Buyers paying in other currencies still carry exchange rate risk against the dollar."
+     ],
+     "lesson": "A stable currency link is a selling point, but it ties your borrowing costs to another country's policy.",
+     "use_it": "When talking to international agencies, explain the peg and what it does and does not protect. Note that clients paying in euros, pounds or rupees still face exchange rate swings.",
+     "source_hint": "Central Bank of the UAE; IMF Article IV consultations on the UAE",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M200 70V250M150 255H250'/><path d='M90 100H310' stroke-width='4'/><circle cx='200' cy='70' r='9' fill='#6b4a2b'/><path d='M90 100L60 175M90 100L120 175M310 100L280 175M310 100L340 175'/><path d='M50 175Q90 205 130 175Z' fill='#c49a6c'/><path d='M270 175Q310 205 350 175Z' fill='#c49a6c'/><circle cx='90' cy='158' r='16' fill='#d8c39d'/><circle cx='90' cy='158' r='7'/><circle cx='310' cy='158' r='16' fill='#b5442e'/><circle cx='310' cy='158' r='7'/></svg>"
+     }
+    },
+    {
+     "topic_key": "schloss-no-computer-superinvestor",
+     "category": "Money & Investing",
+     "hook": "A man with no degree beat the market for 28 years",
+     "story": [
+      "Walter Schloss started on Wall Street as a runner in 1934 and never went to college.",
+      "He ran a small partnership from a tiny office, with no computer and few visits to company managers.",
+      "He bought cheap stocks using Ben Graham's methods and held them for years.",
+      "Warren Buffett profiled him in 1984. Over 28 years, Schloss earned roughly 16 percent a year against roughly 10 for the S&P 500.",
+      "His edge was discipline and temperament, not secret information."
+     ],
+     "lesson": "Boring, repeatable rules beat clever tactics when you actually follow them for decades.",
+     "use_it": "Write down three simple rules for choosing which developers you chase and review them quarterly. Do the same with your own investing: simple rules, followed, beat constant tinkering.",
+     "source_hint": "Warren Buffett, 'The Superinvestors of Graham-and-Doddsville' (1984)",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='60' y='50' width='130' height='90' fill='#e9dcc3'/><path d='M75 125L100 110L120 118L150 90L175 70' stroke-width='4'/><circle cx='175' cy='70' r='6' fill='#b5442e'/><rect x='40' y='200' width='320' height='18' rx='3' fill='#9c6b3f'/><path d='M70 218V270M330 218V270'/><path d='M120 198Q160 180 200 192Q240 180 280 198V170Q240 152 200 164Q160 152 120 170Z' fill='#e9dcc3'/><path d='M200 164V192'/><path d='M300 200H340M320 200L305 140L335 110'/><path d='M320 100L355 118L338 135Z' fill='#c49a6c'/></svg>"
+     }
+    },
+    {
+     "topic_key": "wipro-best-self-onboarding-2013",
+     "category": "Leadership & Hiring",
+     "hook": "Asking new hires about their best self improved retention",
+     "story": [
+      "Researchers studied hundreds of new call center hires at Wipro, a large Indian company.",
+      "Standard orientation focused on the company: its values, its rules, its history.",
+      "For some groups, the day started with newcomers reflecting on what they were like at their best and sharing it.",
+      "Six months later, those who did the self-expression session were more likely to still be on the job.",
+      "Their customer satisfaction scores also looked better."
+     ],
+     "lesson": "Start by asking new hires what they do best, not by telling them how things are done here.",
+     "use_it": "On a new BDM's first day, ask for the story of their best sale and what they did right. Build their first weeks around that strength, then add the playbook.",
+     "source_hint": "Cable, Gino and Staats, Administrative Science Quarterly (2013)",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M110 275Q110 215 200 210Q290 215 290 275Z' fill='#c49a6c'/><circle cx='200' cy='150' r='55' fill='#e9dcc3'/><path d='M142 145Q142 80 200 80Q258 80 258 145'/><rect x='130' y='130' width='22' height='44' rx='8' fill='#6b4a2b'/><rect x='248' y='130' width='22' height='44' rx='8' fill='#6b4a2b'/><path d='M140 172Q150 215 190 215'/><circle cx='194' cy='215' r='7' fill='#3b2a1a'/><circle cx='180' cy='145' r='3' fill='#3b2a1a'/><circle cx='220' cy='145' r='3' fill='#3b2a1a'/><path d='M180 175Q200 190 220 175'/><path d='M320 45L327 62L346 63L331 75L336 93L320 83L304 93L309 75L294 63L313 62Z' fill='#b5442e'/></svg>"
+     }
+    },
+    {
+     "topic_key": "onoda-last-soldier-1974",
+     "category": "History's Surprises",
+     "hook": "A soldier kept fighting World War II until 1974",
+     "story": [
+      "In December 1944, Hiroo Onoda, a Japanese intelligence officer, was posted to Lubang Island in the Philippines.",
+      "His orders were to stay and keep fighting, and never to surrender.",
+      "When the war ended in 1945, he did not believe the leaflets and messages telling him so. He took them for enemy tricks.",
+      "He held out for nearly thirty years, until his former commander travelled there and formally relieved him of duty in March 1974.",
+      "Onoda had been following his last orders perfectly."
+     ],
+     "lesson": "Orders that never get updated become traps. Say when the rules change, and who is saying it.",
+     "use_it": "Review your team's standing rules each quarter and tell BDMs which ones are retired. Old scripts and target lists can keep running long after the market has moved on.",
+     "source_hint": "Hiroo Onoda, No Surrender: My Thirty-Year War (1974); international press coverage, March 1974",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='60' cy='60' r='22' fill='#e9dcc3'/><path d='M20 262H380'/><path d='M295 262Q285 190 305 115L318 118Q300 190 312 262Z' fill='#9c6b3f'/><path d='M311 115Q270 80 235 115Q275 100 311 115Z' fill='#c49a6c'/><path d='M311 115Q350 80 385 115Q345 100 311 115Z' fill='#c49a6c'/><path d='M311 115Q290 70 265 70Q290 85 311 115Z' fill='#c49a6c'/><path d='M311 115Q335 70 360 70Q335 85 311 115Z' fill='#c49a6c'/><path d='M95 262Q95 215 125 210Q155 215 155 262Z' fill='#c49a6c'/><circle cx='125' cy='190' r='16' fill='#e9dcc3'/><path d='M107 188Q125 150 143 188Z' fill='#6b4a2b'/><rect x='172' y='235' width='30' height='22' fill='#e9dcc3'/><circle cx='187' cy='246' r='5' fill='#b5442e'/></svg>"
+     }
+    },
+    {
+     "topic_key": "rosen-economics-of-superstars-1981",
+     "category": "Economics",
+     "hook": "Why the best singer earns far more than the second best",
+     "story": [
+      "In 1981 economist Sherwin Rosen asked why a few stars earn fortunes while near equals earn far less.",
+      "His first answer: talent is hard to swap. Two average singers are no substitute for one great one.",
+      "His second: technology lets the best serve huge audiences at almost no extra cost, through records and radio.",
+      "Put the two together and a small edge in quality becomes a very large gap in pay.",
+      "He published it as 'The Economics of Superstars' in the American Economic Review."
+     ],
+     "lesson": "When quality can't be swapped and reach is cheap, small edges become huge rewards.",
+     "use_it": "Expect this curve in your own team: your best BDMs will out-produce the middle by a wide margin, so protect them and spend coaching time at the top. In pitches, being clearly the best at one thing beats being decent at everything.",
+     "source_hint": "Sherwin Rosen, 'The Economics of Superstars', American Economic Review (1981)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M150 262V170H250V262Z' fill='#d8c39d'/><circle cx='200' cy='108' r='18' fill='#e9dcc3'/><path d='M200 126V158M200 136L172 118M200 136L228 118M200 158L186 170M200 158L214 170'/><path d='M200 28L206 46L225 46L210 57L216 75L200 64L184 75L190 57L175 46L194 46Z' fill='#b5442e'/><path d='M20 262H380'/><circle cx='50' cy='232' r='9' fill='#c49a6c'/><path d='M36 262Q50 240 64 262' fill='#9c6b3f'/><circle cx='100' cy='232' r='9' fill='#c49a6c'/><path d='M86 262Q100 240 114 262' fill='#9c6b3f'/><circle cx='300' cy='232' r='9' fill='#c49a6c'/><path d='M286 262Q300 240 314 262' fill='#9c6b3f'/><circle cx='350' cy='232' r='9' fill='#c49a6c'/><path d='M336 262Q350 240 364 262' fill='#9c6b3f'/></svg>"
+     }
+    },
+    {
+     "topic_key": "thaler-cash-discount-surcharge-1980",
+     "category": "Sales & Negotiation",
+     "hook": "Credit card firms lobbied over one word: discount or surcharge",
+     "story": [
+      "Thaler noted in 1980 that the credit card lobby pushed for any price gap to be called a cash discount.",
+      "They fought against the label 'credit card surcharge', even though the two prices could be identical.",
+      "A surcharge feels like a loss. A discount feels like a gain.",
+      "People weigh losses more heavily than equal gains, so the label changed how the same price felt.",
+      "It became an early, simple example of framing, before Kahneman and Tversky made the idea famous."
+     ],
+     "lesson": "Same numbers, different frame: present the choice as a gain, not as a penalty.",
+     "use_it": "When you present a package to a developer or agency, make the standard rate the baseline and describe early commitment as a benefit, not the later option as a punishment. The numbers stay the same and the yes gets easier.",
+     "source_hint": "Richard Thaler, 'Toward a Positive Theory of Consumer Choice' (1980); Kahneman and Tversky on framing (1981)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M40 100H120L150 140L120 180H40Z' fill='#d8c39d'/><circle cx='58' cy='140' r='7' fill='#e9dcc3'/><path d='M80 195V225H65L90 255L115 225H100V195Z' fill='#b5442e'/><path d='M360 100H280L250 140L280 180H360Z' fill='#e9dcc3'/><circle cx='342' cy='140' r='7' fill='#d8c39d'/><path d='M300 255V225H285L310 195L335 225H320V255Z' fill='#9c6b3f'/><circle cx='200' cy='140' r='30' fill='#c49a6c'/><circle cx='200' cy='140' r='18' fill='#d8c39d'/></svg>"
+     }
+    },
+    {
+     "topic_key": "ku-low-starting-bids-2006",
+     "category": "Sales & Negotiation",
+     "hook": "A lower starting bid ended with a higher final price",
+     "story": [
+      "Common sense says a high opening price anchors the final price high.",
+      "In 2006 Ku, Galinsky and Murnighan studied auctions and found a reversal of that anchoring effect.",
+      "A low start draws more bidders in, and each bidder who joins feels invested in winning.",
+      "Competition and commitment then push the price up, so a low opening can finish higher.",
+      "The trick only works if the low start really draws a crowd."
+     ],
+     "lesson": "In a competitive setting, lower the entry barrier first. Crowds and commitment do the pricing.",
+     "use_it": "For limited places, such as a Broker Hub event or a small cohort, make the first step easy so several parties are in play at once. Keep the high anchor for one-on-one negotiations, where there is no crowd to do the work.",
+     "source_hint": "Ku, Galinsky and Murnighan, 'Starting Low but Ending High: A Reversal of the Anchoring Effect in Auctions', Journal of Personality and Social Psychology (2006)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='140' y='235' width='120' height='24' rx='4' fill='#9c6b3f'/><g transform='rotate(-35 200 130)'><rect x='150' y='95' width='100' height='44' rx='8' fill='#c49a6c'/><rect x='194' y='139' width='14' height='90' rx='6' fill='#d8c39d'/></g><path d='M60 270V215'/><circle cx='60' cy='200' r='16' fill='#e9dcc3'/><path d='M100 270V225'/><circle cx='100' cy='212' r='13' fill='#d8c39d'/><path d='M300 270V225'/><circle cx='300' cy='212' r='13' fill='#d8c39d'/><path d='M340 270V205'/><circle cx='340' cy='190' r='16' fill='#b5442e'/></svg>"
+     }
+    },
+    {
+     "topic_key": "festinger-carlsmith-1959",
+     "category": "Persuasion & Behavior",
+     "hook": "Paid $1 to lie, people believed the lie more than those paid $20",
+     "story": [
+      "In 1959 at Stanford, Leon Festinger and James Carlsmith had men do a dull task with spools and pegs.",
+      "Each man was then asked to tell the next person waiting that the task was fun. Some were paid $1, others $20.",
+      "Later, everyone rated how enjoyable the task had really been.",
+      "The $1 group rated it as more enjoyable than the $20 group did.",
+      "Festinger's explanation was cognitive dissonance: with only $1, 'I lied for nothing' hurt, so the mind shifted the belief instead."
+     ],
+     "lesson": "People bend their beliefs to match what they said and did, especially when the reward is small.",
+     "use_it": "Get prospects to state their own goals and reasons out loud on a call, because their own words stick longer than your pitch. With BDMs, ownership and small stakes can motivate better than a big one-off bribe.",
+     "source_hint": "Festinger and Carlsmith, 'Cognitive Consequences of Forced Compliance', Journal of Abnormal and Social Psychology (1959)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='30' y='80' width='130' height='140' rx='6' fill='#d8c39d'/><circle cx='60' cy='115' r='7' fill='#9c6b3f'/><circle cx='95' cy='115' r='7' fill='#9c6b3f'/><circle cx='130' cy='115' r='7' fill='#9c6b3f'/><circle cx='60' cy='150' r='7' fill='#9c6b3f'/><circle cx='95' cy='150' r='7' fill='#9c6b3f'/><circle cx='130' cy='150' r='7' fill='#9c6b3f'/><circle cx='60' cy='185' r='7' fill='#9c6b3f'/><circle cx='95' cy='185' r='7' fill='#9c6b3f'/><circle cx='130' cy='185' r='7' fill='#9c6b3f'/><circle cx='290' cy='175' r='24' fill='#e9dcc3'/><path d='M255 266Q255 210 290 210Q325 210 325 266Z' fill='#c49a6c'/><path d='M280 177Q290 187 300 177'/><path d='M230 50H370V110H305L290 135L285 110H230Z' fill='#e9dcc3'/><circle cx='300' cy='80' r='12' fill='#b5442e'/><circle cx='200' cy='245' r='14' fill='#c49a6c'/></svg>"
+     }
+    },
+    {
+     "topic_key": "rolex-oyster-gleitze-1927",
+     "category": "Business History",
+     "hook": "Rolex proved a waterproof watch using a Channel swimmer",
+     "story": [
+      "In 1927 Rolex founder Hans Wilsdorf needed public proof that his waterproof Oyster watch really worked.",
+      "He gave one to Mercedes Gleitze, a London typist and Channel swimmer, who wore it on a ribbon around her neck.",
+      "By the company's account she spent many hours in cold water and the watch kept working.",
+      "In November 1927 Wilsdorf took a full page advertisement in the Daily Mail to tell Britain.",
+      "A story anyone could repeat did more than a list of technical claims."
+     ],
+     "lesson": "Don't claim it works. Put it through a public test and let a credible person carry the proof.",
+     "use_it": "Replace 'we deliver great leads' with one small, real result, shared with permission from a named agency or developer. Proof from a trusted peer sells Invespy faster than any feature list.",
+     "source_hint": "Rolex company history on the Oyster and Mercedes Gleitze; contemporary Daily Mail advertisement (November 1927)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='170' y='20' width='60' height='60' rx='8' fill='#9c6b3f'/><rect x='170' y='170' width='60' height='60' rx='8' fill='#9c6b3f'/><rect x='258' y='115' width='14' height='20' rx='3' fill='#c49a6c'/><circle cx='200' cy='125' r='60' fill='#e9dcc3'/><circle cx='200' cy='125' r='46' fill='#d8c39d'/><path d='M200 125V92M200 125L222 135'/><path d='M200 85V90M240 125H235M200 165V160M160 125H165'/><circle cx='200' cy='125' r='6' fill='#b5442e'/><path d='M0 258Q25 242 50 258T100 258T150 258T200 258T250 258T300 258T350 258T400 258'/><path d='M0 280Q25 264 50 280T100 280T150 280T200 280T250 280T300 280T350 280T400 280'/></svg>"
+     }
+    },
+    {
+     "topic_key": "dubai-airport-1960",
+     "category": "Real Estate & Dubai",
+     "hook": "Dubai opened its airport in 1960 on a sand runway",
+     "story": [
+      "In 1960 Dubai opened its first airport, backed by Sheikh Rashid bin Saeed Al Maktoum.",
+      "The runway was compacted sand, roughly 1.8 km long, and the terminal was modest.",
+      "It came long before the towers, the mass tourism or the large property market.",
+      "Today Dubai International is one of the busiest airports in the world for international passengers.",
+      "Later growth in homes and offices rested on one simple fact: people could reach the city."
+     ],
+     "lesson": "Cities, like markets, grow where it is easy to arrive.",
+     "use_it": "When you pitch Dubai to agencies and their overseas buyers, lead with access: how quickly interest can turn into a viewing. Apply the same idea to your own funnel and make the first step easy to take.",
+     "source_hint": "Dubai Airports company history; Dubai Government Media Office historical summaries",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='320' cy='70' r='28' fill='#b5442e'/><path d='M0 200Q80 150 160 190T400 175V300H0Z' fill='#d8c39d'/><path d='M40 270L150 215H360L370 270Z' fill='#9c6b3f'/><path d='M120 244H150M190 244H220M260 244H290'/><path d='M165 106L140 78H165L190 106Z' fill='#9c6b3f'/><path d='M118 104L100 80H125L140 100Z' fill='#c49a6c'/><ellipse cx='170' cy='110' rx='55' ry='14' fill='#e9dcc3'/><path d='M165 112L130 150H160L195 112Z' fill='#c49a6c'/></svg>"
+     }
+    },
+    {
+     "topic_key": "bernoulli-st-petersburg-1738",
+     "category": "Money & Investing",
+     "hook": "A 1738 paper explained why a fair bet can still be a bad one",
+     "story": [
+      "In 1738 Daniel Bernoulli published a paper in St. Petersburg about a coin game his cousin Nicolaus had posed in 1713.",
+      "Flip a coin until it lands heads. The prize doubles with each tails first. The average payout is infinite.",
+      "Yet people will pay only a small amount to play. Bernoulli asked why.",
+      "His answer: the value of money is not linear. An extra coin matters less to the rich than to the poor.",
+      "He also used a merchant shipping goods by sea, who sensibly pays for insurance on a risky voyage."
+     ],
+     "lesson": "Avoid ruin first. A bet's average payoff matters less than what a bad outcome does to you.",
+     "use_it": "Size every deal and personal investment by what you can survive losing, not by the headline return. Do the same at work: never let one developer or one agency carry your whole quarter.",
+     "source_hint": "Daniel Bernoulli, 'Specimen theoriae novae de mensura sortis' (1738); the St. Petersburg paradox",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M70 195H330L295 240H105Z' fill='#9c6b3f'/><path d='M200 195V50'/><path d='M205 58Q290 105 275 185H205Z' fill='#e9dcc3'/><path d='M195 70Q130 110 138 185H195Z' fill='#d8c39d'/><path d='M200 50L240 62L200 74Z' fill='#b5442e'/><path d='M0 252Q25 236 50 252T100 252T150 252T200 252T250 252T300 252T350 252T400 252'/><path d='M0 278Q25 262 50 278T100 278T150 278T200 278T250 278T300 278T350 278T400 278'/></svg>"
+     }
+    },
+    {
+     "topic_key": "mcchrystal-shared-consciousness-oi",
+     "category": "Leadership & Hiring",
+     "hook": "A general let thousands listen in on his daily briefing",
+     "story": [
+      "In Iraq in the mid 2000s, General Stanley McChrystal's task force had elite units but struggled against a fast, loose network.",
+      "His fix, told in Team of Teams (2015), was a daily operations and intelligence video call open to a far wider audience than usual.",
+      "The goal was what he called shared consciousness: everyone seeing the whole picture, not just their own slice.",
+      "He paired it with empowered execution, so people with the full picture could act without waiting for approval.",
+      "Information moved faster, and decisions moved closer to where the action was."
+     ],
+     "lesson": "Share the whole picture widely, then let people act without waiting for you.",
+     "use_it": "Run a short weekly pipeline briefing where every BDM sees all deals, wins and losses, not just their own. Once they understand the full board, you can hand over more decisions and stop approving every move.",
+     "source_hint": "Stanley McChrystal et al., Team of Teams (2015)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M120 90L150 120M280 90L250 120M120 230L150 190M280 230L250 190'/><rect x='150' y='110' width='100' height='80' rx='8' fill='#e9dcc3'/><circle cx='200' cy='150' r='14' fill='#b5442e'/><rect x='50' y='40' width='70' height='50' rx='6' fill='#d8c39d'/><circle cx='85' cy='65' r='8' fill='#9c6b3f'/><rect x='280' y='40' width='70' height='50' rx='6' fill='#d8c39d'/><circle cx='315' cy='65' r='8' fill='#9c6b3f'/><rect x='50' y='210' width='70' height='50' rx='6' fill='#d8c39d'/><circle cx='85' cy='235' r='8' fill='#9c6b3f'/><rect x='280' y='210' width='70' height='50' rx='6' fill='#d8c39d'/><circle cx='315' cy='235' r='8' fill='#9c6b3f'/></svg>"
+     }
+    },
+    {
+     "topic_key": "acoustic-kitty-cia-1960s",
+     "category": "History's Surprises",
+     "hook": "The CIA tried to turn a cat into a spy",
+     "story": [
+      "In the 1960s a CIA project, later nicknamed Acoustic Kitty, tried to put a listening device inside a cat.",
+      "Surgeons reportedly ran a wire along the animal's body, with the antenna in its tail.",
+      "The problem was obvious: cats do not follow orders, and a hungry cat wanders off.",
+      "One widely told account says the first field test ended when the cat was hit by a taxi. Details of that story are contested.",
+      "A declassified 1967 memo shows the project was ended as impractical for real operations."
+     ],
+     "lesson": "A clever plan fails fast if you never test it against how real creatures actually behave.",
+     "use_it": "Before you build a new outreach sequence or event offer around a neat theory, pilot it with five real brokers and watch what they actually do. Real behaviour beats a tidy plan.",
+     "source_hint": "Declassified CIA memo 'Views on Trained Cats' (1967), CIA Reading Room; National Security Archive",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M105 190Q50 170 60 110Q65 85 85 95'/><ellipse cx='190' cy='200' rx='85' ry='48' fill='#c49a6c'/><path d='M130 240V272M170 245V274M230 245V274M265 235V272'/><circle cx='290' cy='140' r='38' fill='#c49a6c'/><path d='M262 115L260 80L285 102Z' fill='#9c6b3f'/><path d='M310 105L330 78L332 118Z' fill='#9c6b3f'/><circle cx='278' cy='138' r='4' fill='#3b2a1a'/><circle cx='305' cy='138' r='4' fill='#3b2a1a'/><path d='M287 152L293 152'/><path d='M240 155Q180 150 130 165Q95 160 85 95' stroke-dasharray='6 6'/><circle cx='240' cy='155' r='9' fill='#b5442e'/><circle cx='85' cy='95' r='6' fill='#b5442e'/><path d='M20 276H380'/></svg>"
+     }
+    },
+    {
+     "topic_key": "parr-alcohol-muscle-synthesis-2014",
+     "category": "Science & Fitness",
+     "hook": "Binge drinking after training blunted muscle building",
+     "story": [
+      "In 2014 Evelyn Parr and colleagues in Australia tested eight active men after a hard session of lifting and intervals.",
+      "Afterwards the men drank a large dose of alcohol, roughly 12 standard drinks in the study, plus protein or carbohydrate.",
+      "Muscle protein synthesis, the process that builds muscle, was about 24 percent lower after alcohol with protein than after protein alone.",
+      "It fell further, around 37 percent, when the men had carbohydrate instead of protein.",
+      "It was a heavy dose and a small study, so it does not prove a single glass ruins your gains."
+     ],
+     "lesson": "A big night out right after a hard session can undo part of what the session earned.",
+     "use_it": "On your heaviest push, pull or leg days, protect the next 12 hours: eat protein and keep any big client dinner or late night for a rest day if you can. A light drink is a different question, as this study used a heavy dose.",
+     "source_hint": "Parr et al., 'Alcohol Ingestion Impairs Maximal Post-Exercise Rates of Myofibrillar Protein Synthesis', PLoS ONE (2014)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='60' y='150' width='24' height='100' rx='6' fill='#6b4a2b'/><rect x='88' y='165' width='16' height='70' rx='5' fill='#9c6b3f'/><path d='M104 200H166' stroke-width='8'/><rect x='166' y='165' width='16' height='70' rx='5' fill='#9c6b3f'/><rect x='186' y='150' width='24' height='100' rx='6' fill='#6b4a2b'/><path d='M270 110H350L340 250H280Z' fill='#e9dcc3'/><path d='M274 160H346L340 250H280Z' fill='#b5442e'/><path d='M20 262H380'/></svg>"
+     }
+    }
+   ]
+  },
   {
    "date": "2026-12-20",
    "cards": [
