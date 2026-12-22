@@ -1,6 +1,371 @@
 {
- "generated": "2026-12-21T02:01:21+00:00",
+ "generated": "2026-12-22T01:57:12+00:00",
  "days": [
+  {
+   "date": "2026-12-22",
+   "cards": [
+    {
+     "topic_key": "cane-toads-second-order-1935",
+     "category": "Mental Models",
+     "hook": "Australia released toads to fix a pest and made things worse",
+     "story": [
+      "In 1935, Queensland sugar growers were losing cane to the greyback beetle.",
+      "Scientists brought roughly 100 cane toads from Hawaii and released them in the cane fields.",
+      "The toads did little to control the beetles, which live high up on the stalks.",
+      "But the toads bred fast, and their poison kills many native predators that eat them.",
+      "They spread across northern Australia and are still on the move today."
+     ],
+     "lesson": "Ask 'and then what?' before you launch the fix.",
+     "use_it": "Before changing a commission plan or a BDM quota, list three knock-on effects: what will people do to hit it? Pilot it with a few people first.",
+     "source_hint": "Australian Government DCCEEW cane toad threat abatement plan; Rick Shine, Cane Toad Wars (2018)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M20 255H380'/><path d='M60 255V60M95 255V90M130 255V75' stroke-width='5'/><path d='M60 120L25 90M60 160L100 130M95 150L60 120M95 190L135 160M130 130L165 100M130 180L95 150'/><ellipse cx='78' cy='105' rx='9' ry='6' fill='#b5442e'/><ellipse cx='255' cy='215' rx='85' ry='42' fill='#9c6b3f'/><circle cx='215' cy='178' r='15' fill='#e9dcc3'/><circle cx='275' cy='178' r='15' fill='#e9dcc3'/><circle cx='215' cy='178' r='5' fill='#3b2a1a'/><circle cx='275' cy='178' r='5' fill='#3b2a1a'/><path d='M180 218Q245 240 320 215'/><circle cx='235' cy='200' r='5' fill='#6b4a2b'/><circle cx='265' cy='205' r='4' fill='#6b4a2b'/><circle cx='300' cy='195' r='5' fill='#6b4a2b'/><circle cx='250' cy='225' r='4' fill='#6b4a2b'/><path d='M180 255V240M215 255V245M300 255V245M340 255V235'/></svg>"
+     }
+    },
+    {
+     "topic_key": "miller-magical-number-seven-1956",
+     "category": "Mental Models",
+     "hook": "A psychologist said a number had been persecuting him",
+     "story": [
+      "In 1956, psychologist George Miller published a paper on how much a person can hold in mind at once.",
+      "He opened with a joke: 'My problem is that I have been persecuted by an integer.'",
+      "The integer was seven. People could juggle about seven items, plus or minus two.",
+      "The trick was chunking: group digits into a phone number and you can hold far more.",
+      "Later work by Nelson Cowan suggested the true limit is closer to four chunks."
+     ],
+     "lesson": "People hold few things at once. Give three clear points, not twelve.",
+     "use_it": "Cut your developer pitch to three points, and give each BDM no more than three priorities a week. Group everything else into chunks.",
+     "source_hint": "George A. Miller, Psychological Review (1956); Nelson Cowan, Behavioral and Brain Sciences (2001)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='120' cy='150' r='72' fill='#d8c39d'/><path d='M95 218V262H150V215'/><path d='M80 140h18v18h-18zM100 140h18v18h-18zM120 140h18v18h-18zM140 140h18v18h-18z' fill='#c49a6c'/><rect x='74' y='132' width='90' height='34' rx='8' stroke='#b5442e'/><circle cx='232' cy='170' r='9' fill='#e9dcc3'/><circle cx='256' cy='170' r='9' fill='#e9dcc3'/><circle cx='280' cy='170' r='9' fill='#e9dcc3'/><circle cx='304' cy='170' r='9' fill='#e9dcc3'/><circle cx='328' cy='170' r='9' fill='#e9dcc3'/><circle cx='352' cy='170' r='9' fill='#e9dcc3'/><circle cx='376' cy='170' r='9' fill='#e9dcc3'/><rect x='218' y='155' width='100' height='30' rx='14' stroke='#b5442e'/><path d='M300 130Q230 60 150 85'/><path d='M150 85L168 78M150 85L162 100'/></svg>"
+     }
+    },
+    {
+     "topic_key": "wright-law-learning-curve-1936",
+     "category": "Economics",
+     "hook": "Every doubling of output cut aircraft labor by about a fifth",
+     "story": [
+      "In the 1930s, engineer Theodore Wright studied how many hours it took to build airplanes.",
+      "He noticed that each time total output doubled, labor hours per plane fell by a steady share.",
+      "In his data, that share was roughly 20 percent.",
+      "The pattern, now called Wright's law or the learning curve, has been seen in many industries since.",
+      "Cost does not fall with time alone. It falls with cumulative experience."
+     ],
+     "lesson": "Costs fall with repetition, so volume and practice are a real advantage.",
+     "use_it": "Your cost per qualified meeting should fall as BDMs repeat one clear outreach and call flow. Standardize the process, count total calls, and expect the curve.",
+     "source_hint": "T. P. Wright, 'Factors Affecting the Cost of Airplanes', Journal of the Aeronautical Sciences (1936)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M50 40V250H370'/><path d='M70 70C110 175 200 225 350 238' stroke-width='4'/><circle cx='110' cy='139' r='7' fill='#b5442e'/><circle cx='169' cy='189' r='7' fill='#b5442e'/><circle cx='267' cy='226' r='7' fill='#b5442e'/><ellipse cx='290' cy='90' rx='50' ry='14' fill='#d8c39d'/><path d='M280 88L250 55L275 55L315 88Z' fill='#c49a6c'/><path d='M280 92L250 125L275 125L315 92Z' fill='#c49a6c'/><path d='M335 85L350 65L362 68L348 90Z' fill='#9c6b3f'/><circle cx='318' cy='88' r='3' fill='#e9dcc3'/><circle cx='302' cy='88' r='3' fill='#e9dcc3'/></svg>"
+     }
+    },
+    {
+     "topic_key": "bettger-index-cards-selling",
+     "category": "Sales & Negotiation",
+     "hook": "A salesman kept score on himself and saw where sales came from",
+     "story": [
+      "Frank Bettger sold insurance in Philadelphia in the 1920s and 1930s, and early on he struggled.",
+      "He began tracking his calls on cards instead of trusting his feelings.",
+      "By his own account, about 70 percent of his sales closed on the first visit and 23 percent on the second.",
+      "Only about 7 percent came from later visits, yet chasing them ate his time.",
+      "He wrote the lessons up in his 1947 book, a sales classic."
+     ],
+     "lesson": "Your own call data beats your gut about where deals come from.",
+     "use_it": "Have each BDM log meeting-to-deal conversion by touch number for a month. If most deals land by the second touch, stop sinking hours into touch nine.",
+     "source_hint": "Frank Bettger, How I Raised Myself from Failure to Success in Selling (1947)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='65' y='110' width='90' height='80' rx='4' fill='#e9dcc3'/><rect x='100' y='95' width='90' height='80' rx='4' fill='#e9dcc3'/><rect x='135' y='80' width='90' height='80' rx='4' fill='#e9dcc3'/><path d='M147 100H210M147 115H195'/><path d='M50 150H250V250H50Z' fill='#c49a6c'/><rect x='120' y='185' width='60' height='28' rx='4' fill='#e9dcc3'/><path d='M285 250H375'/><rect x='290' y='110' width='22' height='140' fill='#9c6b3f'/><rect x='322' y='204' width='22' height='46' fill='#9c6b3f'/><rect x='354' y='236' width='22' height='14' fill='#b5442e'/></svg>"
+     }
+    },
+    {
+     "topic_key": "power-posing-replication-2015",
+     "category": "Persuasion & Behavior",
+     "hook": "Two minutes of power posing was supposed to change your hormones",
+     "story": [
+      "In 2010, Dana Carney, Amy Cuddy and Andy Yap reported that expansive poses raised testosterone and lowered cortisol.",
+      "The idea spread through a hugely popular TED talk and into sales training rooms.",
+      "In 2015, a larger study led by Eva Ranehill found no hormone changes.",
+      "In 2016, Carney publicly said she no longer believed the effect was real.",
+      "People may still feel more confident after posing, but the hormone and behavior effects did not replicate."
+     ],
+     "lesson": "Feel-good hacks can fail replication. Preparation does the real work.",
+     "use_it": "Skip the pose before a developer meeting. Spend those two minutes rereading their latest launch, their buyers and your opening question.",
+     "source_hint": "Carney, Cuddy and Yap, Psychological Science (2010); Ranehill et al., Psychological Science (2015); Carney's 2016 public statement",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='140' y='235' width='120' height='35' fill='#c49a6c'/><path d='M180 122Q130 170 120 215Q170 190 195 160Z' fill='#b5442e'/><path d='M175 120L225 120L215 195L185 195Z' fill='#6b4a2b'/><path d='M200 130L150 85M200 130L250 85'/><path d='M200 190L165 235M200 190L235 235'/><circle cx='200' cy='90' r='24' fill='#e9dcc3'/><circle cx='191' cy='87' r='3' fill='#3b2a1a'/><circle cx='209' cy='87' r='3' fill='#3b2a1a'/><path d='M190 99Q200 107 210 99'/><path d='M300 100L300 200Q300 222 320 222Q340 222 340 200L340 100' fill='#e9dcc3'/><path d='M300 100H340'/><path d='M300 150L320 160L310 175L335 185'/></svg>"
+     }
+    },
+    {
+     "topic_key": "ando-instant-noodles-1958",
+     "category": "Business History",
+     "hook": "A man who lost his fortune invented instant noodles",
+     "story": [
+      "After World War II, Japan faced food shortages, and Momofuku Ando saw long queues at ramen stalls.",
+      "In the late 1950s, after a credit union he backed collapsed, he tested recipes in a backyard shed.",
+      "His breakthrough was flash frying the noodles, so they dried out and softened fast in hot water.",
+      "Chicken Ramen launched in 1958.",
+      "Cup Noodles followed in 1971, after he saw Americans break noodle blocks into cups."
+     ],
+     "lesson": "Fit the product to how customers really use it.",
+     "use_it": "Watch how a developer's sales team actually uses your platform, then package Invespy around that behavior, not around your feature list.",
+     "source_hint": "Nissin Foods Group company history; Momofuku Ando obituary, The New York Times (2007)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M85 165H315C315 230 275 265 200 265C125 265 85 230 85 165Z' fill='#d8c39d'/><path d='M100 165C110 120 130 120 140 165M140 165C150 110 175 110 185 165M185 165C195 115 220 115 230 165M230 165C240 120 265 120 275 165' stroke-width='4'/><ellipse cx='250' cy='150' rx='28' ry='18' fill='#e9dcc3'/><circle cx='250' cy='150' r='9' fill='#b5442e'/><path d='M120 40L200 140M138 30L215 135'/><path d='M110 195Q200 215 290 195'/><path d='M310 110Q295 90 310 75Q325 60 310 45M345 120Q330 100 345 85Q360 70 345 55'/></svg>"
+     }
+    },
+    {
+     "topic_key": "dubai-mollak-service-charges",
+     "category": "Real Estate & Dubai",
+     "hook": "Who pays for the pool? Dubai built a system for that",
+     "story": [
+      "Owning a flat in a Dubai tower also means sharing lifts, pools, security and landscaping.",
+      "Someone must run those shared areas, and owners pay service charges to fund it.",
+      "Dubai's regulator, RERA, runs an online system called Mollak that tracks building budgets and service charges.",
+      "The aim is transparency, so owners can see what a building spends and why.",
+      "Rules and processes change, so always check the current RERA guidance."
+     ],
+     "lesson": "Ownership does not end at the title deed. Running costs are part of the deal.",
+     "use_it": "When you talk to developers and agencies, remind them that informed buyers ask about service charges early. Help agents explain them clearly.",
+     "source_hint": "Dubai Land Department and RERA, Mollak system; Dubai Law No. 6 of 2019 on jointly owned real property",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M30 255H380'/><rect x='70' y='50' width='140' height='205' fill='#d8c39d'/><path d='M86 68h26v26h-26zM126 68h26v26h-26zM166 68h26v26h-26zM86 108h26v26h-26zM126 108h26v26h-26zM166 108h26v26h-26zM86 148h26v26h-26zM126 148h26v26h-26zM166 148h26v26h-26zM86 188h26v26h-26zM166 188h26v26h-26z' fill='#e9dcc3'/><rect x='126' y='220' width='26' height='35' fill='#9c6b3f'/><rect x='250' y='90' width='110' height='150' rx='8' fill='#e9dcc3'/><rect x='280' y='78' width='50' height='24' rx='6' fill='#9c6b3f'/><path d='M268 130H342M268 155H342M268 180H320'/><path d='M270 212L284 226L312 198' stroke='#b5442e' stroke-width='5'/></svg>"
+     }
+    },
+    {
+     "topic_key": "income-happiness-plateau-2023",
+     "category": "Money & Investing",
+     "hook": "Does more money stop making you happier? Two studies disagreed",
+     "story": [
+      "In 2010, Daniel Kahneman and Angus Deaton reported that daily mood stopped rising at around 75,000 US dollars of income.",
+      "That became a famous claim: past a point, more money does not help.",
+      "In 2021, Matthew Killingsworth used real time reports from many people and found happiness kept rising with income.",
+      "In 2023, Killingsworth and Kahneman teamed up to settle it.",
+      "The result: for most people happiness keeps rising with income, but it levels off for the unhappiest group."
+     ],
+     "lesson": "More income lifts mood for most people, but it is no cure for being unhappy.",
+     "use_it": "Commission is a real motivator, so chase it. Pair it with goals you control, like the quality of your partner relationships and your own health.",
+     "source_hint": "Kahneman and Deaton, PNAS (2010); Killingsworth, PNAS (2021); Killingsworth, Kahneman and Mellers, PNAS (2023)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><ellipse cx='100' cy='240' rx='50' ry='14' fill='#c49a6c'/><ellipse cx='100' cy='218' rx='50' ry='14' fill='#c49a6c'/><ellipse cx='100' cy='196' rx='50' ry='14' fill='#c49a6c'/><ellipse cx='100' cy='174' rx='50' ry='14' fill='#e9dcc3'/><circle cx='290' cy='140' r='70' fill='#e9dcc3'/><circle cx='268' cy='125' r='5' fill='#3b2a1a'/><circle cx='312' cy='125' r='5' fill='#3b2a1a'/><path d='M255 160Q290 200 325 160'/><path d='M165 190L205 140' stroke='#b5442e' stroke-width='4'/><path d='M205 140H185M205 140V160' stroke='#b5442e' stroke-width='4'/></svg>"
+     }
+    },
+    {
+     "topic_key": "amabile-progress-principle-2011",
+     "category": "Leadership & Hiring",
+     "hook": "12,000 diary entries showed what makes work feel good",
+     "story": [
+      "Teresa Amabile and Steven Kramer asked 238 employees at seven companies to keep daily work diaries.",
+      "Together they collected roughly 12,000 diary entries.",
+      "Many managers assumed recognition or pay would top the list of motivators.",
+      "Instead, the best days were marked by progress, even small steps on meaningful work.",
+      "The worst days were marked by setbacks, and managers often missed how much those mattered."
+     ],
+     "lesson": "Small, visible wins fuel motivation more than big speeches do.",
+     "use_it": "End each week by asking every BDM for one thing that moved forward, then remove one blocker. Make progress visible on the team board.",
+     "source_hint": "Teresa Amabile and Steven Kramer, The Progress Principle (2011); Harvard Business Review, 'The Power of Small Wins' (2011)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M40 255V215H110V185H170V155H230V125H290V95H350V255Z' fill='#d8c39d'/><path d='M320 95V35'/><path d='M320 35L365 50L320 65Z' fill='#b5442e'/><circle cx='200' cy='105' r='12' fill='#e9dcc3'/><path d='M200 117V140M200 125L220 110M200 140L190 155M200 140L212 155'/></svg>"
+     }
+    },
+    {
+     "topic_key": "guano-islands-act-1856",
+     "category": "History's Surprises",
+     "hook": "A US law lets citizens claim islands covered in bird droppings",
+     "story": [
+      "In the mid 1800s, bird droppings called guano were prized as fertilizer, and farmers wanted more of it.",
+      "In 1856, the United States passed the Guano Islands Act.",
+      "It let American citizens claim unoccupied islands with guano deposits, with the government backing the claim.",
+      "Roughly 100 islands were claimed, mostly in the Caribbean and the Pacific.",
+      "The Act is still law, and a few of those islands remain US territory today."
+     ],
+     "lesson": "Unglamorous resources can hide huge value and even redraw borders.",
+     "use_it": "Ask which dull, repetitive task developers pay dearly for, such as clean listings or lead handling. Solve that first and own it.",
+     "source_hint": "Guano Islands Act (1856), 48 U.S.C. 1411; US Department of the Interior, Office of Insular Affairs",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M20 245Q50 230 80 245T140 245T200 245T260 245T320 245T380 245'/><path d='M90 245Q130 180 200 175Q270 180 310 245Z' fill='#d8c39d'/><ellipse cx='200' cy='185' rx='45' ry='12' fill='#e9dcc3'/><path d='M240 185Q250 130 235 90' stroke-width='5'/><path d='M235 90Q200 70 180 90M235 90Q260 60 290 80M235 90Q225 55 205 50M235 90Q255 90 280 105'/><path d='M150 190V120'/><path d='M150 120L190 133L150 146Z' fill='#b5442e'/><path d='M60 70Q75 55 90 70Q105 55 120 70'/><path d='M300 40Q312 28 324 40Q336 28 348 40'/><circle cx='82' cy='95' r='4' fill='#e9dcc3'/><circle cx='86' cy='115' r='4' fill='#e9dcc3'/></svg>"
+     }
+    },
+    {
+     "topic_key": "weimar-hyperinflation-1923",
+     "category": "Economics",
+     "hook": "German wages had to be spent the minute they arrived",
+     "story": [
+      "By late 1923 Germany's mark was losing value so fast that prices could double in a matter of days.",
+      "Some workers were paid more than once a day, so families could spend the money before it shrank.",
+      "Shops repriced during the day, and banknotes were sometimes hauled around in baskets and wheelbarrows.",
+      "The trouble began with huge wartime debts and reparations, paid for by printing money.",
+      "A new currency, the Rentenmark, helped stop the spiral in November 1923."
+     ],
+     "lesson": "When money loses trust, speed beats price: everyone races to spend it.",
+     "use_it": "A proposal that sits unsigned is exposed to a world that keeps moving. Put a clear validity date on every Invespy package quote and ask for the decision inside that window.",
+     "source_hint": "Frank Graham, Exchange, Prices and Production in Hyperinflation: Germany 1920 to 1923 (1930)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' fill='none'><path d='M20 255H380'/><rect x='120' y='95' width='60' height='45' fill='#e9dcc3'/><rect x='185' y='80' width='60' height='60' fill='#d8c39d'/><rect x='250' y='100' width='50' height='40' fill='#e9dcc3'/><rect x='150' y='50' width='55' height='45' fill='#d8c39d'/><rect x='215' y='35' width='55' height='45' fill='#e9dcc3'/><path d='M120 118H180M185 110H245M250 120H300M150 72H205M215 57H270'/><path d='M205 80V140' stroke='#b5442e' stroke-width='5'/><path d='M105 140H310L275 215H140Z' fill='#c49a6c'/><path d='M275 215L365 180M275 215L290 255'/><circle cx='120' cy='228' r='27' fill='#d8c39d'/><circle cx='120' cy='228' r='6' fill='#6b4a2b'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "northcraft-neale-listing-anchor-1987",
+     "category": "Sales & Negotiation",
+     "hook": "Pro agents swore the listing price did not sway them. It did.",
+     "story": [
+      "In 1987 Gregory Northcraft and Margaret Neale took real estate agents on a tour of a house for sale in Tucson.",
+      "Every agent saw the same house and got the same packet of information. Only the listed price changed between groups.",
+      "Agents were asked to appraise the home. Their values moved up and down with the listing price they had been shown.",
+      "Afterwards the agents said the listing price barely mattered to their judgment.",
+      "Student participants showed the same pull, so the experts were not immune."
+     ],
+     "lesson": "Experts feel immune to anchors. The data says they are not.",
+     "use_it": "Choose the first number carefully when you pitch a package or a commission structure, because it will colour the whole talk. Coach your BDMs to ask developers where a price expectation came from, not just what it is.",
+     "source_hint": "Northcraft and Neale, Experts, Amateurs, and Real Estate, Organizational Behavior and Human Decision Processes (1987)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' fill='none'><path d='M20 255H380'/><rect x='110' y='140' width='170' height='115' fill='#d8c39d'/><path d='M95 145L195 65L295 145Z' fill='#9c6b3f'/><rect x='175' y='195' width='40' height='60' fill='#6b4a2b'/><rect x='125' y='170' width='35' height='35' fill='#e9dcc3'/><rect x='230' y='170' width='35' height='35' fill='#e9dcc3'/><path d='M142 170V205M125 187H160M247 170V205M230 187H265'/><path d='M335 255V150'/><rect x='312' y='120' width='55' height='38' fill='#e9dcc3'/><path d='M322 140H357' stroke='#b5442e' stroke-width='5'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "loewenstein-analogical-encoding-1999",
+     "category": "Sales & Negotiation",
+     "hook": "Comparing two deals taught more than studying one",
+     "story": [
+      "In 1999 Jeffrey Loewenstein, Leigh Thompson and Dedre Gentner tested how people learn to negotiate.",
+      "Business students read two short cases that each showed the same negotiating idea.",
+      "One group studied each case separately. Another compared the two side by side and wrote down what they shared.",
+      "Later, in a live negotiation exercise, the comparers were roughly three times as likely to use the idea.",
+      "The cases were identical. Only the act of comparing changed."
+     ],
+     "lesson": "Do not just review one deal. Lay two side by side and ask what they share.",
+     "use_it": "In BDM coaching, put one won and one lost developer deal side by side and ask the team what pattern appears. Ten minutes of comparison can beat a long debrief of a single call.",
+     "source_hint": "Loewenstein, Thompson and Gentner, Analogical encoding facilitates knowledge transfer in negotiation, Psychonomic Bulletin and Review (1999)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' fill='none'><rect x='45' y='55' width='130' height='185' fill='#e9dcc3'/><rect x='225' y='55' width='130' height='185' fill='#e9dcc3'/><path d='M65 90H155M65 120H155M65 150H155M65 180H130M65 210H145'/><path d='M245 90H335M245 120H335M245 150H335M245 180H310M245 210H325'/><path d='M160 120H220M213 112L221 120L213 128M160 150H220M213 142L221 150L213 158' stroke='#b5442e' stroke-width='4'/><path d='M180 30Q200 10 220 30' /></g></svg>"
+     }
+    },
+    {
+     "topic_key": "kraut-social-labeling-1973",
+     "category": "Persuasion & Behavior",
+     "hook": "Calling people generous made them give more",
+     "story": [
+      "In 1973 psychologist Robert Kraut ran a field study on donations to charity.",
+      "Residents who gave were told by the collector that they seemed to be generous, charitable people.",
+      "Other donors got no such comment.",
+      "Later, when another person asked for a further donation, the labelled group gave more.",
+      "A label about who they were changed what they did next, with no bigger ask."
+     ],
+     "lesson": "Tell people who they are, and they tend to act like it.",
+     "use_it": "When a developer or agency does something helpful, name it: 'You are clearly a partner who moves fast.' With your BDMs, label the habit you want, such as 'you are the one who always follows up'.",
+     "source_hint": "Robert Kraut, Effects of social labeling on giving to charity, Journal of Experimental Social Psychology (1973)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' fill='none'><path d='M20 255H380'/><rect x='100' y='130' width='200' height='125' fill='#c49a6c'/><path d='M160 130H240' stroke-width='6'/><circle cx='200' cy='85' r='24' fill='#d8c39d'/><path d='M200 73V97M190 85H210'/><path d='M200 225C150 195 160 165 185 170C195 172 200 180 200 185C200 180 205 172 215 170C240 165 250 195 200 225Z' fill='#b5442e'/><path d='M305 95L295 140L320 125L345 140L335 95' fill='#d8c39d'/><circle cx='320' cy='70' r='28' fill='#e9dcc3'/><circle cx='320' cy='70' r='14' fill='#c49a6c'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "starbucks-milan-schultz-1983",
+     "category": "Business History",
+     "hook": "A trip to Milan turned Starbucks from beans into cafes",
+     "story": [
+      "Starbucks opened in Seattle in 1971 as a shop selling coffee beans and equipment, not drinks.",
+      "In 1983 Howard Schultz, then its marketing director, visited Milan and saw espresso bars that worked as daily meeting places.",
+      "He pushed the founders to serve drinks. They worried it would distract from selling beans.",
+      "Schultz left, opened his own coffee bars in 1986, and bought Starbucks in 1987.",
+      "He then grew the Starbucks name around the cafe."
+     ],
+     "lesson": "Sometimes the winning product is the experience around what you already sell.",
+     "use_it": "Watch what developers and agencies do around the platform, not only with it, and notice what they keep asking for. The room at an Invespy Broker Hub event can matter as much as the product itself.",
+     "source_hint": "Howard Schultz and Dori Jones Yang, Pour Your Heart Into It (1997)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' fill='none'><ellipse cx='200' cy='245' rx='115' ry='16' fill='#d8c39d'/><path d='M120 140H280L265 220Q260 240 235 240H165Q140 240 135 220Z' fill='#e9dcc3'/><path d='M280 155Q330 150 325 190Q320 215 268 215'/><ellipse cx='200' cy='140' rx='80' ry='12' fill='#6b4a2b'/><path d='M135 185H265' stroke='#b5442e' stroke-width='5'/><path d='M170 115Q150 90 175 70Q195 50 170 30M220 115Q200 90 225 70Q245 50 220 30'/><ellipse cx='55' cy='235' rx='16' ry='10' fill='#9c6b3f' transform='rotate(-20 55 235)'/><path d='M42 240Q55 230 68 230'/><ellipse cx='345' cy='60' rx='16' ry='10' fill='#9c6b3f' transform='rotate(25 345 60)'/><path d='M333 55Q346 62 358 66'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "dubai-tokenised-title-deeds-2025",
+     "category": "Real Estate & Dubai",
+     "hook": "Dubai tested slicing property ownership into digital tokens",
+     "story": [
+      "The Dubai Land Department is the body that records who owns property in Dubai.",
+      "In 2025 it announced a pilot to put title deeds on a blockchain and reportedly allow ownership to be split into digital tokens.",
+      "The idea is that a person could hold a small fraction of a property instead of a whole unit.",
+      "It was announced as a government-led pilot, so details and eligibility can still change.",
+      "Always check the current official rules before explaining it to a client."
+     ],
+     "lesson": "Technology is changing how ownership is recorded, while the official register still decides who owns what.",
+     "use_it": "Be ready for investor and agency questions about fractional ownership, and answer with the official source rather than hype. It is also a fresh, factual conversation opener with agencies.",
+     "source_hint": "Dubai Land Department and Dubai Media Office announcements on real estate tokenisation (2025)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' fill='none'><path d='M20 255H380'/><rect x='80' y='50' width='90' height='205' fill='#d8c39d'/><rect x='170' y='100' width='60' height='155' fill='#c49a6c'/><path d='M80 100H170M80 150H170M80 200H170M125 50V255M170 150H230M170 200H230M200 100V255'/><path d='M235 150Q275 135 300 165' stroke-dasharray='6 8'/><circle cx='300' cy='230' r='22' fill='#d8c39d'/><circle cx='345' cy='230' r='22' fill='#e9dcc3'/><circle cx='322' cy='192' r='22' fill='#b5442e'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "genesove-mayer-loss-aversion-2001",
+     "category": "Money & Investing",
+     "hook": "Sellers facing a loss priced their homes higher",
+     "story": [
+      "Christopher Mayer and David Genesove studied Boston condo sellers after prices fell in the early 1990s.",
+      "Owners who had bought high and now faced a paper loss set asking prices well above similar owners with no loss.",
+      "Roughly a quarter to a third of their expected loss showed up as extra on the asking price.",
+      "Those owners also tended to wait longer and sell less often.",
+      "The market did not care what they paid. They did."
+     ],
+     "lesson": "Your purchase price is a feeling, not the market. Price from today's buyer.",
+     "use_it": "When you advise a developer or investor who bought high, separate what they paid from what the market will pay now. For your own investing, ask whether you would buy it today at this price.",
+     "source_hint": "Genesove and Mayer, Loss Aversion and Seller Behavior: Evidence from the Housing Market, Quarterly Journal of Economics (2001)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' fill='none'><path d='M20 255H380'/><rect x='50' y='140' width='170' height='115' fill='#d8c39d'/><path d='M35 145L135 65L235 145Z' fill='#9c6b3f'/><rect x='115' y='195' width='40' height='60' fill='#6b4a2b'/><rect x='65' y='170' width='35' height='35' fill='#e9dcc3'/><rect x='170' y='170' width='35' height='35' fill='#e9dcc3'/><path d='M200 105Q245 80 282 120'/><path d='M270 90L330 90L350 120L330 150L270 150Z' fill='#e9dcc3'/><circle cx='282' cy='120' r='4' fill='#6b4a2b'/><path d='M355 175V245M340 230L355 247L370 230' stroke='#b5442e' stroke-width='5'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "deming-red-bead-experiment",
+     "category": "Leadership & Hiring",
+     "hook": "A box of beads showed why blaming workers fails",
+     "story": [
+      "W. Edwards Deming ran a famous classroom demo with a bowl of mostly white beads and some red ones.",
+      "Volunteer workers dipped a paddle with fifty holes and were told to produce only white beads.",
+      "Red beads were defects. Nobody could control what came up, yet a supervisor praised and scolded workers by results.",
+      "Some workers looked like stars and some like failures, purely by the luck of the draw.",
+      "Deming's point: most results come from the system, not the person."
+     ],
+     "lesson": "Before you blame the person, check whether the system produced the result.",
+     "use_it": "When a BDM misses numbers, check lead quality, territory and process before judging effort. Compare results over several months so one lucky or unlucky stretch does not drive your call.",
+     "source_hint": "W. Edwards Deming, Out of the Crisis (1982) and The New Economics (1993)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' fill='none'><rect x='130' y='35' width='140' height='55' fill='#d8c39d'/><path d='M270 62H370' stroke-width='8'/><path d='M60 150H340Q330 250 200 255Q70 250 60 150Z' fill='#c49a6c'/><g fill='#6b4a2b'><circle cx='148' cy='50' r='6'/><circle cx='168' cy='50' r='6'/><circle cx='188' cy='50' r='6'/><circle cx='208' cy='50' r='6'/><circle cx='228' cy='50' r='6'/><circle cx='248' cy='50' r='6'/><circle cx='148' cy='73' r='6'/><circle cx='168' cy='73' r='6'/><circle cx='188' cy='73' r='6'/><circle cx='208' cy='73' r='6'/><circle cx='228' cy='73' r='6'/><circle cx='248' cy='73' r='6'/></g><g fill='#e9dcc3'><circle cx='95' cy='175' r='10'/><circle cx='125' cy='175' r='10'/><circle cx='185' cy='175' r='10'/><circle cx='215' cy='175' r='10'/><circle cx='245' cy='175' r='10'/><circle cx='275' cy='175' r='10'/><circle cx='110' cy='200' r='10'/><circle cx='140' cy='200' r='10'/><circle cx='170' cy='200' r='10'/><circle cx='200' cy='200' r='10'/><circle cx='230' cy='200' r='10'/><circle cx='290' cy='200' r='10'/><circle cx='140' cy='225' r='10'/><circle cx='170' cy='225' r='10'/><circle cx='230' cy='225' r='10'/><circle cx='260' cy='225' r='10'/></g><g fill='#b5442e'><circle cx='155' cy='175' r='10'/><circle cx='305' cy='175' r='10'/><circle cx='260' cy='200' r='10'/><circle cx='200' cy='225' r='10'/></g></g></svg>"
+     }
+    },
+    {
+     "topic_key": "lustig-sells-eiffel-tower-1925",
+     "category": "History's Surprises",
+     "hook": "A con man sold the Eiffel Tower. Twice.",
+     "story": [
+      "In 1925 con man Victor Lustig read that the Eiffel Tower was costly to maintain, and saw an opening.",
+      "He posed as a government official and invited six scrap dealers to a Paris hotel.",
+      "He called the sale confidential, and one dealer, André Poisson, handed over payment.",
+      "Embarrassed, Poisson reportedly never went to the police, so Lustig tried a second round.",
+      "Details come from retellings, so treat the finer points as legend. The con itself is well recorded."
+     ],
+     "lesson": "Authority, secrecy and a deadline can make smart people skip basic checks.",
+     "use_it": "Verify who you are dealing with before sharing sensitive developer data or paying anyone, and teach your BDMs the same. Notice which of those three levers appear in your own pitches, and use them honestly.",
+     "source_hint": "Jeff Maysh, The Man Who Sold the Eiffel Tower, Smithsonian Magazine",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' fill='none'><path d='M20 255H380'/><path d='M200 30Q190 200 140 255H260Q210 200 200 30Z' fill='#9c6b3f'/><path d='M168 255Q200 190 232 255Z' fill='#e9dcc3'/><path d='M200 30V10M188 120H212M172 185H228M190 120L225 185M210 120L172 185'/><rect x='290' y='200' width='80' height='55' fill='#c49a6c'/><path d='M315 200V186H345V200'/><rect x='325' y='220' width='10' height='14' fill='#b5442e'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "nordic-hamstring-petersen-2011",
+     "category": "Science & Fitness",
+     "hook": "Slow hamstring curls cut injuries in Danish footballers",
+     "story": [
+      "In 2011 Jesper Petersen and colleagues ran a trial across 50 Danish football teams.",
+      "Some teams added the Nordic hamstring curl: kneel, have your feet held, and lower your body slowly forward.",
+      "The other teams trained as usual.",
+      "The teams that did the exercise had well over half fewer hamstring injuries.",
+      "The slow lowering phase loads the hamstrings while they lengthen, which is where they often fail."
+     ],
+     "lesson": "Train the lowering phase of leg work, not just the lifting.",
+     "use_it": "On leg day, add Nordic curls or slow-lowering hamstring curls after your main lifts, since hamstrings get skipped in quad-heavy sessions. Take about three seconds on the way down and stop well short of pain.",
+     "source_hint": "Petersen et al., Preventive effect of eccentric training on acute hamstring injuries in men's soccer, American Journal of Sports Medicine (2011)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' fill='none'><path d='M20 255H380'/><rect x='50' y='215' width='45' height='40' fill='#6b4a2b'/><path d='M75 232H175' stroke-width='22'/><path d='M75 232H175' stroke='#c49a6c' stroke-width='15'/><path d='M175 232L262 152' stroke-width='26'/><path d='M175 232L262 152' stroke='#d8c39d' stroke-width='19'/><circle cx='285' cy='132' r='17' fill='#e9dcc3'/><path d='M262 158L300 235' stroke-width='6'/><path d='M310 110Q350 150 320 215M320 215L318 195M320 215L338 205' stroke='#b5442e' stroke-width='4'/></g></svg>"
+     }
+    }
+   ]
+  },
   {
    "date": "2026-12-21",
    "cards": [
