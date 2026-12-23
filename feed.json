@@ -1,6 +1,374 @@
 {
- "generated": "2026-12-22T01:57:12+00:00",
+ "generated": "2026-12-23T01:58:48+00:00",
  "days": [
+  {
+   "date": "2026-12-23",
+   "cards": [
+    {
+     "topic_key": "convict-ships-pay-for-survivors",
+     "category": "Mental Models",
+     "hook": "Pay per prisoner loaded, and prisoners kept dying at sea",
+     "story": [
+      "From 1788, Britain shipped convicts to Australia on ships run by private contractors.",
+      "Captains were paid per convict put on board, not per convict who arrived alive.",
+      "On the notorious Second Fleet of 1790, roughly a quarter of the convicts died at sea.",
+      "Later, payment shifted toward convicts landed alive, and a naval surgeon sailed along. Deaths fell sharply.",
+      "Same ships, same ocean. The only thing that changed was what the contract rewarded."
+     ],
+     "lesson": "People optimise for what the contract pays, not for what you hoped for.",
+     "use_it": "Check your BDM pay plan and your developer deals. If you pay for meetings booked, you will get meetings, not closings. Reward the outcome you want, such as qualified deals signed.",
+     "source_hint": "Charles Bateson, The Convict Ships 1787 to 1868 (1959)",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M60 190 L340 190 L310 235 L95 235 Z' fill='#9c6b3f'/><path d='M200 190 V45'/><path d='M200 60 Q270 100 262 170 L200 170 Z' fill='#e9dcc3'/><path d='M200 75 Q135 110 140 170 L200 170 Z' fill='#d8c39d'/><path d='M200 45 L238 57 L200 70 Z' fill='#b5442e'/><circle cx='130' cy='212' r='7' fill='#e9dcc3'/><circle cx='170' cy='212' r='7' fill='#e9dcc3'/><circle cx='210' cy='212' r='7' fill='#e9dcc3'/><circle cx='250' cy='212' r='7' fill='#e9dcc3'/><path d='M20 258 Q50 243 80 258 T140 258 T200 258 T260 258 T320 258 T380 258'/><circle cx='340' cy='90' r='24' fill='#c49a6c'/><path d='M340 76 V104 M331 84 Q340 74 349 84'/></svg>"
+     }
+    },
+    {
+     "topic_key": "mithridates-hormesis",
+     "category": "Mental Models",
+     "hook": "A king who sipped poison daily, and the idea behind it",
+     "story": [
+      "Mithridates VI of Pontus ruled in the first century BC and feared being poisoned.",
+      "Ancient writers say he took tiny doses of poison daily to build immunity. Treat that as partly legend.",
+      "The science of small doses is real, though. In 1943, researchers Southam and Ehrlich coined the word hormesis.",
+      "Hormesis means a little stress can trigger adaptation, while the same stress in a large dose does harm.",
+      "Paracelsus put it simply in the 1500s: the dose makes the poison."
+     ],
+     "lesson": "The dose decides whether stress builds you or breaks you.",
+     "use_it": "Give new BDMs small, frequent doses of rejection, such as a fixed number of cold calls a day, instead of one brutal blitz that burns them out. Apply the same rule to your own training volume.",
+     "source_hint": "Adrienne Mayor, The Poison King (2010); Southam and Ehrlich (1943)",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M140 120 H260 Q260 195 200 205 Q140 195 140 120 Z' fill='#d8c39d'/><path d='M145 150 H255 Q250 185 200 195 Q150 185 145 150 Z' fill='#9c6b3f'/><path d='M200 205 V250 M155 258 H245 Q200 245 155 258 Z' fill='#c49a6c'/><path d='M150 112 L162 78 L182 102 L200 70 L218 102 L238 78 L250 112 Z' fill='#c49a6c'/><path d='M200 20 Q222 48 200 62 Q178 48 200 20 Z' fill='#b5442e'/><path d='M60 250 Q70 225 80 250 Z' fill='#e9dcc3'/><path d='M310 250 Q320 225 330 250 Z' fill='#e9dcc3'/></svg>"
+     }
+    },
+    {
+     "topic_key": "peltzman-effect-1975",
+     "category": "Economics",
+     "hook": "Safer cars, riskier drivers? A 1975 economist said yes",
+     "story": [
+      "In 1975, economist Sam Peltzman studied US car safety rules such as mandatory seat belts.",
+      "He argued drivers felt safer and drove a little more riskily, offsetting part of the benefit.",
+      "The idea is now called the Peltzman effect, a form of risk compensation.",
+      "The evidence is mixed. Many studies still find safety rules save lives overall, with some offset.",
+      "The useful point: protection can change behavior, so measure outcomes, not intentions."
+     ],
+     "lesson": "Safety nets change behavior, so test what people actually do.",
+     "use_it": "When you offer developers a guarantee or a trial, track whether engagement goes up or down afterwards. A safety net can lift commitment or quietly lower effort, so watch the numbers.",
+     "source_hint": "Sam Peltzman, 'The Effects of Automobile Safety Regulation', Journal of Political Economy (1975)",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M60 200 L60 168 Q70 152 105 147 L140 108 Q150 100 175 100 L255 100 Q275 100 290 120 L312 147 Q348 152 352 175 L352 200 Z' fill='#c49a6c'/><path d='M150 140 L175 114 H205 V140 Z M215 140 V114 H255 L280 140 Z' fill='#e9dcc3'/><path d='M178 114 L205 140' stroke='#b5442e' stroke-width='4'/><circle cx='120' cy='205' r='28' fill='#6b4a2b'/><circle cx='120' cy='205' r='10' fill='#d8c39d'/><circle cx='292' cy='205' r='28' fill='#6b4a2b'/><circle cx='292' cy='205' r='10' fill='#d8c39d'/><path d='M12 150 H42 M8 175 H36 M16 195 H40'/><path d='M10 240 H390'/></svg>"
+     }
+    },
+    {
+     "topic_key": "schroeder-handshake-negotiation-2019",
+     "category": "Sales & Negotiation",
+     "hook": "A handshake before bargaining changed how people negotiated",
+     "story": [
+      "In 2019, Schroeder, Risen, Gino and Norton tested handshakes in mock negotiations.",
+      "Some pairs shook hands before bargaining. Others did not.",
+      "In their lab studies, handshakers tended to share information more honestly and reach better joint outcomes.",
+      "The shake seemed to signal cooperative intent, not softness.",
+      "A small ritual set the tone before a single number was said."
+     ],
+     "lesson": "A simple opening ritual can signal cooperation before the haggling starts.",
+     "use_it": "Open developer and agency meetings with a real handshake, then share your goals first. On video calls, replace it with a warm, specific opening line that says you want a deal that works for both sides.",
+     "source_hint": "Schroeder, Risen, Gino and Norton, 'Handshaking Promotes Deal-Making by Signaling Cooperative Intent', Journal of Personality and Social Psychology (2019)",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M10 125 L90 105 L110 175 L30 195 Z' fill='#6b4a2b'/><path d='M390 125 L310 105 L290 175 L370 195 Z' fill='#d8c39d'/><path d='M95 115 L190 105 Q215 100 240 115 L305 115 L292 172 L235 188 Q200 202 170 188 L108 172 Z' fill='#c49a6c'/><path d='M170 188 L185 152 M195 192 L210 152 M220 190 L232 155 M150 178 L165 148'/><path d='M160 115 Q190 140 235 122'/><path d='M200 45 V75 M162 58 L178 82 M238 58 L222 82' stroke='#b5442e'/></svg>"
+     }
+    },
+    {
+     "topic_key": "garner-post-it-survey-2005",
+     "category": "Persuasion & Behavior",
+     "hook": "A handwritten sticky note lifted survey replies sharply",
+     "story": [
+      "In 2005, psychologist Randy Garner mailed surveys to professionals.",
+      "Some had a plain cover letter, some a handwritten note on it, and some a handwritten note on a Post-it.",
+      "Roughly three in four people with the Post-it replied, against roughly a third with no note.",
+      "The note felt like a personal favor, so people felt a pull to return it.",
+      "Visible effort makes a request feel human, and humans get answers."
+     ],
+     "lesson": "Visible personal effort turns a request into a favor.",
+     "use_it": "Add a short handwritten Post-it to printed proposals and partnership packs for developers. In digital outreach, make the effort visible with one specific line about their recent work.",
+     "source_hint": "Randy Garner, 'Post-It Note Persuasion: A Sticky Influence', Journal of Consumer Psychology (2005)",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='60' y='50' width='250' height='200' rx='6' fill='#e9dcc3' transform='rotate(-4 185 150)'/><path d='M95 105 H275 M95 135 H275 M95 165 H215 M95 195 H250'/><path d='M225 150 L350 145 L355 250 L230 255 Z' fill='#d8c39d'/><path d='M258 190 Q280 168 285 195 Q298 168 320 190 M258 222 H330' stroke='#b5442e'/><path d='M335 50 L375 100 L362 116 L322 66 Z' fill='#6b4a2b'/></svg>"
+     }
+    },
+    {
+     "topic_key": "airbnb-obama-os-2008",
+     "category": "Business History",
+     "hook": "Airbnb's founders kept their startup alive by selling cereal",
+     "story": [
+      "In 2008, Airbnb was nearly broke and its founders had maxed out their credit cards.",
+      "Around the Democratic National Convention in Denver, they designed election themed cereal boxes: Obama O's and Cap'n McCain's.",
+      "They sold the boxes for around 40 dollars each and raised roughly 30,000 dollars.",
+      "The cash helped, and the story caught attention, helping them win a place at Y Combinator.",
+      "A silly product funded a serious one."
+     ],
+     "lesson": "A memorable stunt can fund and market a young idea at once.",
+     "use_it": "When pitching a developer, a memorable small gesture beats a generic deck. Find one low-cost, distinctive move, such as a tailored market snapshot, that makes Invespy the one they remember.",
+     "source_hint": "Brian Chesky interviews; Paul Graham, Y Combinator essays",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M110 62 H260 V250 H110 Z' fill='#c49a6c'/><path d='M260 62 L305 38 V228 L260 250 Z' fill='#9c6b3f'/><path d='M110 62 L155 38 H305 L260 62 Z' fill='#d8c39d'/><path d='M185 105 L196 129 L222 132 L203 149 L209 175 L185 162 L161 175 L167 149 L148 132 L174 129 Z' fill='#b5442e'/><circle cx='145' cy='222' r='9' fill='#e9dcc3'/><circle cx='175' cy='228' r='9' fill='#e9dcc3'/><circle cx='205' cy='222' r='9' fill='#e9dcc3'/><circle cx='235' cy='228' r='9' fill='#e9dcc3'/><circle cx='345' cy='245' r='22' fill='#d8c39d'/><circle cx='345' cy='245' r='10'/><circle cx='60' cy='245' r='22' fill='#d8c39d'/><circle cx='60' cy='245' r='10'/></svg>"
+     }
+    },
+    {
+     "topic_key": "emaar-founded-1997-listed-2000",
+     "category": "Real Estate & Dubai",
+     "hook": "Dubai's freehold boom had a listed developer waiting",
+     "story": [
+      "Emaar Properties was founded in Dubai in 1997, years before foreigners could own freehold property.",
+      "It listed on the Dubai Financial Market around 2000, opening its ownership to public investors.",
+      "When the 2002 freehold decree arrived, a large, listed developer was ready to build at scale.",
+      "The law gave permission. A credible builder gave buyers a reason to believe.",
+      "Markets open with rules, but they grow with trust."
+     ],
+     "lesson": "Rules open the door, but credible players make buyers walk through.",
+     "use_it": "When you pitch developers, lead with how Invespy builds buyer trust, such as clear process and verified information. Credibility sells more than access alone.",
+     "source_hint": "Emaar Properties corporate history and annual reports; Dubai freehold decree (2002)",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M20 262 H385'/><rect x='45' y='150' width='55' height='112' fill='#9c6b3f'/><rect x='108' y='100' width='55' height='162' fill='#c49a6c'/><rect x='172' y='170' width='50' height='92' fill='#d8c39d'/><path d='M240 262 V80 L262 38 L284 80 V262 Z' fill='#6b4a2b'/><rect x='300' y='140' width='55' height='122' fill='#9c6b3f'/><path d='M62 170 V245 M82 170 V245 M125 120 V245 M145 120 V245 M190 190 V245 M312 160 V245 M335 160 V245' stroke-width='2'/><path d='M330 140 V70 M295 70 H390 M390 70 V95'/><path d='M390 95 V115' stroke='#b5442e'/></svg>"
+     }
+    },
+    {
+     "topic_key": "lottery-winners-bankruptcy-hankins-2011",
+     "category": "Money & Investing",
+     "hook": "Lottery winners going broke is mostly a myth",
+     "story": [
+      "A popular claim says most lottery winners go bankrupt within a few years. No solid source backs that number.",
+      "In 2011, Hankins, Hoekstra and Skiba studied Florida winners using real bankruptcy records.",
+      "Bigger prizes, roughly 50,000 to 150,000 dollars, delayed bankruptcy by a few years.",
+      "But the long run looked much the same. The windfall postponed trouble rather than preventing it.",
+      "Cash buys time. Habits and structure decide what happens next."
+     ],
+     "lesson": "A windfall buys time, not good habits.",
+     "use_it": "After a big commission, pay yourself on a plan: set aside tax and savings first, then invest on a fixed schedule before your lifestyle rises to meet the cheque.",
+     "source_hint": "Hankins, Hoekstra and Skiba, 'The Ticket to Easy Street?', Review of Economics and Statistics (2011)",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M50 85 H300 V125 Q280 145 300 165 V205 H50 V165 Q70 145 50 125 Z' fill='#d8c39d' transform='rotate(-5 175 145)'/><circle cx='110' cy='145' r='13' fill='#e9dcc3'/><circle cx='155' cy='140' r='13' fill='#e9dcc3'/><circle cx='200' cy='135' r='13' fill='#b5442e'/><circle cx='245' cy='130' r='13' fill='#e9dcc3'/><path d='M335 20 H375 L355 55 L375 90 H335 L355 55 Z' fill='#e9dcc3'/><path d='M346 82 H364 L355 70 Z' fill='#c49a6c'/><ellipse cx='170' cy='262' rx='50' ry='12' fill='#c49a6c'/><ellipse cx='170' cy='248' rx='50' ry='12' fill='#d8c39d'/><ellipse cx='270' cy='262' rx='40' ry='10' fill='#c49a6c'/></svg>"
+     }
+    },
+    {
+     "topic_key": "hammerstein-four-officer-types",
+     "category": "Leadership & Hiring",
+     "hook": "A general sorted his officers into four types",
+     "story": [
+      "General Kurt von Hammerstein-Equord is credited with a famous way to sort officers.",
+      "Two traits: clever or stupid, and lazy or industrious. That makes four types.",
+      "He reportedly kept the clever and lazy for top command, since they look for the simplest way to win.",
+      "The stupid and industrious, he said, were dangerous and should be removed at once.",
+      "The words are attributed to him and the exact origin is murky, so treat the quote as attributed."
+     ],
+     "lesson": "Busy is not the same as effective, and energy without judgment is risky.",
+     "use_it": "When you review BDMs, look past activity counts such as calls logged. Ask who finds the simplest path to a signed deal, and coach the busy but misdirected before their errors scale.",
+     "source_hint": "Attributed to Kurt von Hammerstein-Equord; see Quote Investigator on the origin of the four officer types",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><defs><g id='o'><path d='M25 255 Q25 195 50 190 Q75 195 75 255 Z' fill='#9c6b3f'/><circle cx='50' cy='160' r='20' fill='#e9dcc3'/><path d='M28 152 Q50 120 72 152 Z' fill='#6b4a2b'/></g></defs><use href='#o' x='0'/><use href='#o' x='95'/><use href='#o' x='190'/><use href='#o' x='285'/><path d='M10 258 H390'/><circle cx='50' cy='90' r='17' fill='#b5442e'/><path d='M43 109 H57 M45 115 H55'/><path d='M335 70 L355 105 H315 Z' fill='#d8c39d'/><path d='M335 82 V94'/></svg>"
+     }
+    },
+    {
+     "topic_key": "defenestration-of-prague-1618",
+     "category": "History's Surprises",
+     "hook": "Two officials fell from a Prague window and lived",
+     "story": [
+      "On 23 May 1618, angry Protestant nobles confronted royal governors in Prague Castle.",
+      "They threw two governors and a secretary out of a window, roughly 15 to 20 metres up.",
+      "All three survived. Catholics credited angels. Protestants pointed to a heap of rubbish below.",
+      "The revolt that followed grew into the Thirty Years' War, which devastated much of Central Europe.",
+      "Same fall, two stories. Who tells it shapes what people believe."
+     ],
+     "lesson": "Same facts, different story, and the story decides what people believe.",
+     "use_it": "When a developer and an agency read the same market data differently, back your case with facts but frame it in the story each side already tells itself about their goals.",
+     "source_hint": "Peter H. Wilson, Europe's Tragedy: A History of the Thirty Years War (2009)",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M20 25 H190 V268 H20 Z' fill='#c49a6c'/><path d='M75 50 H135 V125 H75 Z' fill='#e9dcc3'/><path d='M105 50 V125 M75 88 H135'/><path d='M200 55 V88 M222 50 V78' stroke='#b5442e'/><circle cx='235' cy='120' r='13' fill='#e9dcc3'/><path d='M241 131 L272 168 M250 142 L228 160 M256 146 L288 138 M272 168 L302 158 M272 168 L286 192'/><path d='M235 270 Q268 215 310 238 Q342 222 368 270 Z' fill='#6b4a2b'/><path d='M10 270 H390'/></svg>"
+     }
+    },
+    {
+     "topic_key": "schelling-segregation-model-1971",
+     "category": "Economics",
+     "hook": "A checkerboard and coins explained why groups sort themselves",
+     "story": [
+      "In 1971 economist Thomas Schelling sat down with a checkerboard, some pennies and some dimes.",
+      "Each coin got one simple rule: move if too few of your neighbours look like you.",
+      "Even a mild wish, like wanting about a third of neighbours alike, was enough to sort the board.",
+      "Nobody wanted the final pattern. It came from small choices stacking up, with no plan behind it.",
+      "His paper, 'Dynamic Models of Segregation', showed that big outcomes need not come from big intentions."
+     ],
+     "lesson": "Small individual preferences can add up to large group patterns that nobody chose.",
+     "use_it": "If your BDMs' pipelines or your agency partners cluster around the same two developers, ask which small incentives caused it before blaming people. Then change the incentive at the margin, such as a bonus for a first meeting with a new developer.",
+     "source_hint": "Thomas Schelling, 'Dynamic Models of Segregation', Journal of Mathematical Sociology (1971); Micromotives and Macrobehavior (1978)",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' fill='none'><rect x='70' y='60' width='260' height='180' fill='#e9dcc3'/><path d='M135 60V240M200 60V240M265 60V240M70 105H330M70 150H330M70 195H330'/><circle cx='102' cy='82' r='16' fill='#6b4a2b'/><circle cx='167' cy='82' r='16' fill='#6b4a2b'/><circle cx='232' cy='82' r='16' fill='#d8c39d'/><circle cx='297' cy='82' r='16' fill='#d8c39d'/><circle cx='102' cy='127' r='16' fill='#6b4a2b'/><circle cx='167' cy='127' r='16' fill='#6b4a2b'/><circle cx='297' cy='127' r='16' fill='#d8c39d'/><circle cx='102' cy='172' r='16' fill='#6b4a2b'/><circle cx='167' cy='172' r='16' fill='#b5442e'/><circle cx='232' cy='172' r='16' fill='#d8c39d'/><circle cx='297' cy='172' r='16' fill='#d8c39d'/><circle cx='102' cy='217' r='16' fill='#6b4a2b'/><circle cx='232' cy='217' r='16' fill='#d8c39d'/><circle cx='297' cy='217' r='16' fill='#d8c39d'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "mckinsey-one-percent-price-1992",
+     "category": "Sales & Negotiation",
+     "hook": "A 1% price lift beat a 1% volume lift by a mile",
+     "story": [
+      "In 1992 two McKinsey consultants, Michael Marn and Robert Rosiello, ran the numbers on a big sample of companies.",
+      "They asked a simple question: what happens to operating profit if one lever improves by just 1%?",
+      "A 1% better price lifted profit by roughly 11%, assuming volume held steady.",
+      "A 1% gain in volume lifted profit by roughly 3%, and a 1% cut in variable costs by roughly 8%.",
+      "So a quick discount to close a deal can cost far more profit than it feels like in the room."
+     ],
+     "lesson": "Small price slips cost far more profit than small volume gains earn back.",
+     "use_it": "Before giving a developer or agency a discount on an Invespy package, ask for something in return, such as a longer term or an introduction to a peer. Coach your BDMs to trade value, not price.",
+     "source_hint": "Michael Marn and Robert Rosiello, 'Managing Price, Gaining Profit', Harvard Business Review (September-October 1992)",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' fill='none'><path d='M60 120H190L240 170L190 220H60Z' fill='#d8c39d'/><circle cx='88' cy='170' r='10' fill='#e9dcc3'/><path d='M80 165C50 130 60 90 110 85'/><path d='M130 150H190M130 175H175'/><ellipse cx='310' cy='240' rx='40' ry='13' fill='#c49a6c'/><ellipse cx='310' cy='218' rx='40' ry='13' fill='#c49a6c'/><ellipse cx='310' cy='196' rx='40' ry='13' fill='#c49a6c'/><ellipse cx='310' cy='174' rx='40' ry='13' fill='#b5442e'/><path d='M310 145V70M288 92L310 66L332 92'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "waller-least-interest-1937",
+     "category": "Sales & Negotiation",
+     "hook": "A 1937 sociologist found power belongs to whoever cares less",
+     "story": [
+      "In 1937 sociologist Willard Waller studied dating among American college students.",
+      "He noticed that the partner less invested in the relationship tended to set the terms.",
+      "He called it the principle of least interest.",
+      "In 1962 Richard Emerson widened the idea into power-dependence theory: your power depends on how much the other side needs you.",
+      "That holds between any two parties, from couples to companies.",
+      "The flip side: showing how badly you need a yes hands the other side the pen."
+     ],
+     "lesson": "Leverage lives with the side that needs the deal less, so never look more desperate than you are.",
+     "use_it": "If a developer senses Invespy needs a signature before quarter end, the terms get harder. Keep other conversations visibly alive, and train your BDMs to stay warm but unhurried at month end.",
+     "source_hint": "Willard Waller, 'The Rating and Dating Complex', American Sociological Review (1937); Richard Emerson, 'Power-Dependence Relations' (1962)",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' fill='none'><circle cx='110' cy='110' r='22' fill='#c49a6c'/><path d='M110 132V210M110 150L170 140M110 210L90 255M110 210L130 255'/><path d='M190 142C168 126 172 108 190 120C208 108 212 126 190 142Z' fill='#b5442e'/><circle cx='290' cy='110' r='22' fill='#d8c39d'/><path d='M290 132V210M290 155L262 178M290 155L318 178M262 178L316 168M290 210L270 255M290 210L310 255'/><path d='M50 258H350'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "burger-birthday-similarity-2004",
+     "category": "Persuasion & Behavior",
+     "hook": "A shared birthday nearly doubled how many people said yes",
+     "story": [
+      "In 2004 psychologist Jerry Burger tested how much a tiny coincidence could matter.",
+      "Students filled in a short form. Then a stranger asked them to read and critique a long essay.",
+      "Some were told the requester shared their birthday. Others got no such link.",
+      "Roughly 60% of the shared-birthday group agreed. Only about a third of the others did.",
+      "The coincidence meant nothing. It still made the stranger feel like one of us."
+     ],
+     "lesson": "Real common ground, even a tiny one, makes a request much easier to accept.",
+     "use_it": "Before a first call with a developer or agency, find a genuine overlap such as a city, a school or a mutual contact, and mention it early. Never invent one, because fake similarity is easy to spot.",
+     "source_hint": "Burger, Messian, Patel, del Prado and Anderson, 'What a Coincidence! The Effects of Incidental Similarity on Compliance', Personality and Social Psychology Bulletin (2004)",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' fill='none'><rect x='50' y='80' width='120' height='130' fill='#e9dcc3'/><rect x='50' y='80' width='120' height='30' fill='#9c6b3f'/><path d='M80 68V92M140 68V92M50 150H170M50 180H170M90 110V210M130 110V210'/><rect x='90' y='150' width='40' height='30' fill='#b5442e'/><rect x='230' y='80' width='120' height='130' fill='#e9dcc3'/><rect x='230' y='80' width='120' height='30' fill='#9c6b3f'/><path d='M260 68V92M320 68V92M230 150H350M230 180H350M270 110V210M310 110V210'/><rect x='270' y='150' width='40' height='30' fill='#b5442e'/><path d='M185 135H215M185 155H215'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "ivory-soap-floats-1879",
+     "category": "Business History",
+     "hook": "A forgotten mixer gave Ivory soap its famous float",
+     "story": [
+      "In 1879 Procter & Gamble was selling a plain white soap that would soon be called Ivory.",
+      "By the company's own account, a worker left a soap mixer running over lunch. Treat the tale as company lore.",
+      "The extra air whipped into the batch made the finished bars float.",
+      "Customers reportedly began asking for more of the floating kind.",
+      "Ads soon pushed the float, along with the slogan '99 and 44/100 percent pure'."
+     ],
+     "lesson": "An accident turns into an advantage when someone notices what customers love about it.",
+     "use_it": "When prospects keep praising something you think is minor, such as a report or a response time, test it as the headline of your pitch. Ask your BDMs which side comment keeps coming up on calls.",
+     "source_hint": "Procter & Gamble company history of Ivory; Oscar Schisgall, Eyes on Tomorrow: The Evolution of Procter & Gamble (1981)",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' fill='none'><path d='M30 170C70 155 100 185 140 170S210 155 250 170S330 185 370 170V260H30Z' fill='#d8c39d'/><rect x='140' y='122' width='120' height='58' rx='14' fill='#e9dcc3'/><rect x='185' y='122' width='30' height='58' fill='#b5442e'/><circle cx='110' cy='110' r='8' fill='#e9dcc3'/><circle cx='300' cy='100' r='12' fill='#e9dcc3'/><circle cx='285' cy='68' r='6' fill='#e9dcc3'/><path d='M60 215C90 205 110 225 140 215M250 230C280 220 300 240 330 230'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "dubai-handover-snagging",
+     "category": "Real Estate & Dubai",
+     "hook": "In Dubai, handover day starts with a defect list",
+     "story": [
+      "Buying off plan means paying for a home you cannot walk through yet.",
+      "At handover the building becomes real for the first time.",
+      "Buyers, often with an inspector, walk it room by room and note every flaw. The trade calls this snagging.",
+      "Typical snags are unfinished paint, doors that stick, loose tiles or poor sealant.",
+      "Developers generally carry a defects liability period after handover, but the exact terms live in your sale contract.",
+      "So the real work is a dated, written list, not a handshake."
+     ],
+     "lesson": "Handover is a checkpoint: inspect, list the defects and put it in writing.",
+     "use_it": "Brokers and agencies who explain snagging before handover look like advisors, not order takers. Give your BDMs a plain-language handover checklist to share with agency partners, without quoting any specific terms.",
+     "source_hint": "Dubai Land Department and RERA buyer guidance; always check the sale and purchase agreement for the actual terms",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' fill='none'><rect x='90' y='140' width='220' height='110' fill='#e9dcc3'/><path d='M70 140L200 50L330 140Z' fill='#9c6b3f'/><rect x='175' y='180' width='50' height='70' fill='#c49a6c'/><rect x='115' y='165' width='40' height='40' fill='#d8c39d'/><circle cx='275' cy='185' r='28' fill='#e9dcc3'/><path d='M296 206L338 248' stroke-width='6'/><path d='M268 172L276 184L270 192L280 202L274 204L264 192L270 184Z' fill='#b5442e' stroke-width='2'/><path d='M40 252H360'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "keynes-beauty-contest-1936",
+     "category": "Money & Investing",
+     "hook": "Keynes compared the stock market to a newspaper beauty contest",
+     "story": [
+      "In 1936 John Maynard Keynes described a newspaper contest in his book The General Theory.",
+      "Readers picked the six prettiest faces from 100 photographs. Whoever matched the overall favourites won.",
+      "The smart entrant did not choose the face they liked. They chose the face others would choose.",
+      "Keynes said professional investors play the same game, guessing average opinion, then guessing what others guess.",
+      "He knew it first-hand, since he also managed money for King's College, Cambridge."
+     ],
+     "lesson": "In markets you are often betting on what other people will believe.",
+     "use_it": "Investors in off-plan property are also thinking about the next buyer. When you brief agencies, cover the asset and also what the next buyer will want to see.",
+     "source_hint": "John Maynard Keynes, The General Theory of Employment, Interest and Money (1936), chapter 12",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' fill='none'><rect x='50' y='70' width='80' height='110' fill='#e9dcc3'/><circle cx='90' cy='112' r='18' fill='#c49a6c'/><path d='M62 180C66 150 114 150 118 180'/><rect x='160' y='70' width='80' height='110' fill='#e9dcc3'/><circle cx='200' cy='112' r='18' fill='#c49a6c'/><path d='M172 180C176 150 224 150 228 180'/><rect x='270' y='70' width='80' height='110' fill='#b5442e'/><circle cx='310' cy='112' r='18' fill='#d8c39d'/><path d='M282 180C286 150 334 150 338 180' fill='#d8c39d'/><circle cx='78' cy='235' r='7' fill='#6b4a2b'/><circle cx='102' cy='235' r='7' fill='#6b4a2b'/><circle cx='200' cy='235' r='7' fill='#6b4a2b'/><circle cx='285' cy='235' r='7' fill='#6b4a2b'/><circle cx='310' cy='235' r='7' fill='#6b4a2b'/><circle cx='335' cy='235' r='7' fill='#6b4a2b'/><circle cx='297' cy='260' r='7' fill='#6b4a2b'/><circle cx='323' cy='260' r='7' fill='#6b4a2b'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "hawthorne-lighting-studies-1924",
+     "category": "Leadership & Hiring",
+     "hook": "Brighter or dimmer lights, output rose either way. Or did it?",
+     "story": [
+      "From 1924 the Western Electric Hawthorne Works near Chicago tested whether brighter light raised output.",
+      "Output rose when the lights went up. Reports say it also rose, or held, when they were dimmed.",
+      "Later researchers, including Elton Mayo's Harvard group, read it as people responding to being watched and valued.",
+      "The label 'Hawthorne effect' then stuck in management books for decades.",
+      "In 2011 economists Steven Levitt and John List re-examined the surviving lighting data and found little sign of the famous effect.",
+      "So treat the legend with care: attention can matter, but the original proof is thin."
+     ],
+     "lesson": "Attention may lift performance, but check the evidence behind a famous story.",
+     "use_it": "Give your BDMs regular one-to-ones and real interest in their pipelines. Judge any new routine by their numbers after a month, not by the buzz it creates in week one.",
+     "source_hint": "Steven Levitt and John List, 'Was There Really a Hawthorne Effect at the Hawthorne Plant?', American Economic Journal: Applied Economics (2011)",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' fill='none'><rect x='60' y='170' width='250' height='80' fill='#d8c39d'/><path d='M60 170V130L110 170V130L160 170V130L210 170V130L260 170V130L310 170Z' fill='#9c6b3f'/><rect x='315' y='110' width='25' height='140' fill='#6b4a2b'/><rect x='80' y='195' width='30' height='25' fill='#e9dcc3'/><rect x='130' y='195' width='30' height='25' fill='#e9dcc3'/><rect x='220' y='195' width='30' height='25' fill='#e9dcc3'/><rect x='175' y='205' width='34' height='45' fill='#c49a6c'/><path d='M200 32V10'/><circle cx='200' cy='60' r='28' fill='#e9dcc3'/><circle cx='200' cy='60' r='8' fill='#b5442e'/><rect x='188' y='88' width='24' height='14' fill='#9c6b3f'/><path d='M150 40L135 30M250 40L265 30M145 70L125 72M255 70L275 72'/><path d='M30 250H370'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "bbc-spaghetti-harvest-1957",
+     "category": "History's Surprises",
+     "hook": "The BBC once showed spaghetti growing on trees",
+     "story": [
+      "On 1 April 1957 the BBC's Panorama aired a short film from southern Switzerland.",
+      "It showed families pulling long strands of spaghetti from trees, narrated by the respected newsman Richard Dimbleby.",
+      "It was an April Fools joke. Spaghetti was still unfamiliar in many British kitchens then.",
+      "Viewers reportedly phoned in asking how to grow their own. The BBC reportedly suggested putting a sprig in tomato sauce and hoping for the best.",
+      "A calm voice, a trusted face and a plausible setting made a silly claim feel solid."
+     ],
+     "lesson": "A trusted voice makes any claim believable, so check the claim and not just the voice.",
+     "use_it": "Your credibility is only as good as the figures you can source. In pitches to developers and agencies, cite only facts you can trace, and say where they came from.",
+     "source_hint": "BBC archive, Panorama, 1 April 1957 (presented by Richard Dimbleby)",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' fill='none'><circle cx='60' cy='50' r='18' fill='#b5442e'/><path d='M185 270L190 160H210L215 270' fill='#9c6b3f'/><circle cx='150' cy='120' r='45' fill='#d8c39d'/><circle cx='255' cy='120' r='45' fill='#d8c39d'/><circle cx='200' cy='95' r='50' fill='#d8c39d'/><path d='M125 160C115 175 135 185 125 205M150 165C140 180 160 190 150 210M250 165C240 180 260 190 250 210M278 160C268 175 288 185 278 205' stroke-width='2'/><path d='M290 240H350L340 278H300Z' fill='#c49a6c'/><path d='M30 278H370'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "leong-grip-strength-lancet-2015",
+     "category": "Science & Fitness",
+     "hook": "Grip strength predicted who lived longer across 17 countries",
+     "story": [
+      "In 2015 The Lancet published findings from the PURE study, which covered adults in 17 countries.",
+      "Researchers measured grip strength with a hand device and followed roughly 140,000 people for about four years.",
+      "Each 5 kg drop in grip was linked to roughly 16% higher risk of death from any cause.",
+      "In this analysis, grip predicted death better than systolic blood pressure did.",
+      "It is observational. Grip is probably a marker of overall health, not a magic lever."
+     ],
+     "lesson": "Strong hands are a cheap marker of overall strength, so train them on purpose.",
+     "use_it": "On pull day, finish with heavy farmer carries or dead hangs, and skip straps on your lighter deadlift and row sets so your grip is trained and not just your back.",
+     "source_hint": "Leong et al., 'Prognostic value of grip strength: findings from the PURE study', The Lancet (2015)",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' fill='none'><path d='M40 175H360' stroke-width='6'/><rect x='60' y='125' width='22' height='100' rx='4' fill='#6b4a2b'/><rect x='88' y='140' width='16' height='70' rx='4' fill='#9c6b3f'/><rect x='318' y='125' width='22' height='100' rx='4' fill='#6b4a2b'/><rect x='296' y='140' width='16' height='70' rx='4' fill='#9c6b3f'/><rect x='155' y='120' width='90' height='50' rx='18' fill='#e9dcc3'/><rect x='160' y='150' width='20' height='55' rx='10' fill='#e9dcc3'/><rect x='182' y='150' width='20' height='55' rx='10' fill='#e9dcc3'/><rect x='204' y='150' width='20' height='55' rx='10' fill='#e9dcc3'/><rect x='226' y='150' width='20' height='55' rx='10' fill='#e9dcc3'/><path d='M250 140C275 140 275 165 250 168' fill='#e9dcc3'/><path d='M190 90L200 70L210 90' stroke-width='3'/></g></svg>"
+     }
+    }
+   ]
+  },
   {
    "date": "2026-12-22",
    "cards": [
