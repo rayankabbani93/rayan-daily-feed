@@ -1,6 +1,372 @@
 {
- "generated": "2026-12-23T01:58:48+00:00",
+ "generated": "2026-12-24T01:55:39+00:00",
  "days": [
+  {
+   "date": "2026-12-24",
+   "cards": [
+    {
+     "topic_key": "levitt-syverson-agents-own-homes",
+     "category": "Mental Models",
+     "hook": "Real estate agents sold their own homes differently",
+     "story": [
+      "Economists Steven Levitt and Chad Syverson studied roughly 100,000 home sales around Chicago.",
+      "They compared homes agents sold for clients with homes the agents owned themselves.",
+      "The agents' own homes stayed on the market roughly 10 days longer.",
+      "They also sold for roughly 3 to 4 percent more.",
+      "Why? An extra bit of price barely changes an agent's pay, but it changes the owner's bank balance."
+     ],
+     "lesson": "Whoever bears the cost of waiting behaves differently from whoever earns a small cut.",
+     "use_it": "When you design BDM targets, ask whose money is at stake in each choice. Reward outcomes the developer or agency also wants, such as qualified meetings and closed deals, not raw activity.",
+     "source_hint": "Steven Levitt and Chad Syverson, Review of Economics and Statistics (2008); Levitt and Dubner, Freakonomics (2005)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M30 250H370'/><rect x='120' y='135' width='140' height='115' fill='#e9dcc3'/><path d='M105 140L190 70L275 140Z' fill='#9c6b3f'/><rect x='175' y='185' width='30' height='65' fill='#6b4a2b'/><rect x='137' y='158' width='28' height='28' fill='#d8c39d'/><rect x='215' y='158' width='28' height='28' fill='#d8c39d'/><path d='M310 250V165'/><rect x='300' y='165' width='55' height='34' fill='#b5442e'/><ellipse cx='60' cy='243' rx='26' ry='7' fill='#c49a6c'/><ellipse cx='60' cy='229' rx='26' ry='7' fill='#c49a6c'/><ellipse cx='60' cy='215' rx='26' ry='7' fill='#d8c39d'/></svg>"
+     }
+    },
+    {
+     "topic_key": "texas-sharpshooter-fallacy",
+     "category": "Mental Models",
+     "hook": "The sharpshooter who painted the target after firing",
+     "story": [
+      "The parable is a teaching story, not a real Texan: a man fires at a barn, then paints a bullseye around the holes.",
+      "Now he looks like a marksman. But the target was drawn after the shots.",
+      "Statisticians use the image for patterns that are found first and explained second.",
+      "Health departments regularly receive reports of local cancer clusters from worried residents.",
+      "Random data makes clumps, and most investigated clusters are never traced to a shared cause."
+     ],
+     "lesson": "Decide what counts as a pattern before you look at the data.",
+     "use_it": "Before you declare that one lead source or one script converts better, write down the test first. Then check it on the next batch of leads.",
+     "source_hint": "CDC guidance on investigating suspected cancer clusters; the fallacy is described in standard statistics texts",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M30 255H370'/><rect x='70' y='105' width='260' height='150' fill='#c49a6c'/><path d='M50 110L200 40L350 110Z' fill='#6b4a2b'/><circle cx='200' cy='175' r='55' fill='#e9dcc3'/><circle cx='200' cy='175' r='37' fill='#d8c39d'/><circle cx='200' cy='175' r='18' fill='#b5442e'/><g fill='#3b2a1a' stroke-width='1'><circle cx='188' cy='168' r='3'/><circle cx='205' cy='180' r='3'/><circle cx='212' cy='165' r='3'/><circle cx='196' cy='186' r='3'/><circle cx='182' cy='180' r='3'/><circle cx='206' cy='170' r='3'/><circle cx='100' cy='130' r='3'/><circle cx='290' cy='220' r='3'/></g><path d='M300 255Q300 232 330 232Q360 232 360 255Z' fill='#6b4a2b'/></svg>"
+     }
+    },
+    {
+     "topic_key": "nrmp-medical-match-roth",
+     "category": "Economics",
+     "hook": "Hospitals were hiring doctors years before graduation",
+     "story": [
+      "In the early 1900s American hospitals fought over medical interns, so offers crept earlier each year.",
+      "By the 1940s many students were signing roughly two years before they would graduate.",
+      "Hospitals were choosing from students nobody could judge yet.",
+      "In 1952 a central matching program replaced the scramble, and a version of it still runs today.",
+      "Economist Alvin Roth later explained why it worked and shared the 2012 Nobel with Lloyd Shapley."
+     ],
+     "lesson": "When everyone races to commit early, fix the timing rules, not just the offers.",
+     "use_it": "When developers push agencies to commit before seeing real information, expect weak follow-through. Run Invespy Broker Hub sessions so brokers see the product first and choose second.",
+     "source_hint": "Alvin Roth, 'The Evolution of the Labor Market for Medical Interns and Residents', Journal of Political Economy (1984)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M20 250H380'/><rect x='40' y='120' width='110' height='130' fill='#d8c39d'/><rect x='88' y='140' width='14' height='42' fill='#b5442e'/><rect x='74' y='154' width='42' height='14' fill='#b5442e'/><rect x='80' y='205' width='30' height='45' fill='#6b4a2b'/><path d='M155 160C200 120 230 200 262 160'/><path d='M155 195C200 155 230 235 262 195'/><path d='M285 165V195Q320 215 355 195V165' fill='#6b4a2b'/><path d='M255 150L320 120L385 150L320 180Z' fill='#3b2a1a'/><path d='M385 150V200'/><circle cx='385' cy='205' r='5' fill='#c49a6c'/></svg>"
+     }
+    },
+    {
+     "topic_key": "precise-first-offers-mason-ames",
+     "category": "Sales & Negotiation",
+     "hook": "A precise opening number beat a round one",
+     "story": [
+      "Researchers had negotiators open with an asking price. Some prices were round, some were precise.",
+      "Picture 5,000 versus 4,985. Same size, different feel. This pair is only an illustration.",
+      "The precise offers pulled final prices closer to the opening ask.",
+      "Counteroffers also moved less, as if a precise number meant the seller had done their homework.",
+      "Earlier work by Janiszewski and Uy (2008) found round anchors get adjusted away more than precise ones."
+     ],
+     "lesson": "A precise number sounds researched, so it holds its ground.",
+     "use_it": "When you state a target or make an ask, build it from your own data instead of rounding it. Name the exact figure you can defend and say where it came from.",
+     "source_hint": "Mason, Lee, Wiley and Ames, Journal of Experimental Social Psychology (2013); Janiszewski and Uy, Psychological Science (2008)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='150' cy='70' r='14' fill='#d8c39d'/><path d='M150 84V230'/><path d='M115 110H185'/><path d='M90 190C100 245 200 245 210 190'/><path d='M90 190L82 168M210 190L218 168'/><path d='M264 150L270 110H335L365 150L335 190H270Z' fill='#e9dcc3'/><circle cx='282' cy='150' r='6' fill='#3b2a1a'/><path d='M282 150C250 100 205 70 164 70'/><path d='M300 140H338M300 160H326'/><rect x='318' y='122' width='14' height='10' fill='#b5442e'/></svg>"
+     }
+    },
+    {
+     "topic_key": "hovland-two-sided-messages-1949",
+     "category": "Persuasion & Behavior",
+     "hook": "Admitting the other side persuaded skeptics better",
+     "story": [
+      "Late in World War II, US Army researchers led by Carl Hovland tested radio arguments on soldiers.",
+      "The message said the war with Japan would be long. One version only made the case.",
+      "The other version also admitted the counterarguments, then answered them.",
+      "For soldiers who already agreed, the one-sided case worked fine.",
+      "For skeptics and better educated soldiers, the two-sided case moved opinions more."
+     ],
+     "lesson": "With a skeptical audience, name the objection before they do.",
+     "use_it": "In a developer pitch, raise the obvious worry yourself, such as lead quality or exclusivity, then answer it with evidence. Save the one-sided pitch for people who already want to buy.",
+     "source_hint": "Hovland, Lumsdaine and Sheffield, Experiments on Mass Communication (1949)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M30 230Q30 185 75 185Q120 185 120 230Z' fill='#6b4a2b'/><path d='M20 232H130'/><rect x='150' y='130' width='190' height='105' rx='12' fill='#c49a6c'/><circle cx='205' cy='182' r='34' fill='#e9dcc3'/><circle cx='205' cy='182' r='20' fill='#d8c39d'/><circle cx='205' cy='182' r='6' fill='#3b2a1a'/><rect x='262' y='150' width='60' height='24' fill='#e9dcc3'/><circle cx='277' cy='205' r='10' fill='#d8c39d'/><circle cx='307' cy='205' r='10' fill='#b5442e'/><path d='M320 130L360 55'/><path d='M370 78Q388 68 384 50'/><path d='M378 92Q398 80 394 58'/></svg>"
+     }
+    },
+    {
+     "topic_key": "marks-spencer-penny-bazaar-1884",
+     "category": "Business History",
+     "hook": "A Leeds market stall priced everything at one penny",
+     "story": [
+      "Michael Marks came to England from the Russian Empire in the 1880s and began as a peddler in northern towns.",
+      "Around 1884 he took a stall in Leeds market with a sign: Don't ask the price, it's a penny.",
+      "One price meant no haggling, fast serving and easy stock counts.",
+      "In 1894 he teamed up with Thomas Spencer, a cashier at his Leeds supplier.",
+      "Marks & Spencer grew into one of Britain's best-known retailers."
+     ],
+     "lesson": "One simple price rule can replace a hundred conversations.",
+     "use_it": "Boil your offer down to one sentence a developer or agency can repeat to a colleague. If it takes a menu and a call to explain, the decision will stall.",
+     "source_hint": "Marks & Spencer Company Archive (Leeds); Goronwy Rees, St Michael: A History of Marks and Spencer (1969)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M30 255H370'/><path d='M70 205V105M330 205V105'/><path d='M60 100H340L355 150H45Z' fill='#e9dcc3'/><path d='M100 100H140L131 150H89Z' fill='#b5442e'/><path d='M180 100H220L223 150H177Z' fill='#b5442e'/><path d='M260 100H300L311 150H269Z' fill='#b5442e'/><rect x='60' y='205' width='280' height='50' fill='#9c6b3f'/><circle cx='100' cy='193' r='12' fill='#d8c39d'/><circle cx='140' cy='193' r='12' fill='#c49a6c'/><circle cx='260' cy='193' r='12' fill='#d8c39d'/><circle cx='300' cy='193' r='12' fill='#e9dcc3'/><path d='M190 150L200 160M210 150L200 160'/><circle cx='200' cy='180' r='20' fill='#c49a6c'/><circle cx='200' cy='180' r='12'/></svg>"
+     }
+    },
+    {
+     "topic_key": "torrens-title-1858",
+     "category": "Real Estate & Dubai",
+     "hook": "A customs man made land as easy to prove as a ship",
+     "story": [
+      "In 1850s South Australia, proving you owned land meant tracing a long paper chain of deeds.",
+      "Robert Torrens noticed that ships were simpler: one official register said who owned each vessel.",
+      "His Real Property Act of 1858 applied that idea to land. The register itself became the proof.",
+      "The Torrens system spread across Australia and to many other places.",
+      "Today, official land registers are a big reason buyers can trust who really owns a property."
+     ],
+     "lesson": "Markets grow when ownership is easy to prove.",
+     "use_it": "When you speak to overseas agencies, lead with the official registration step and who stands behind it. For an international buyer, trust in the title is part of what you are selling.",
+     "source_hint": "Real Property Act 1858 (South Australia); S. R. Simpson, Land Law and Registration (1976)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M40 195H170L150 232H62Z' fill='#9c6b3f'/><path d='M105 195V70'/><path d='M105 78L158 188H105Z' fill='#e9dcc3'/><path d='M105 70L132 80L105 90Z' fill='#b5442e'/><path d='M20 245q15 -10 30 0t30 0t30 0t30 0t30 0t30 0'/><rect x='185' y='85' width='50' height='64' fill='#e9dcc3'/><path d='M195 100H225M195 113H225M195 126H212'/><circle cx='219' cy='139' r='8' fill='#b5442e'/><rect x='260' y='160' width='100' height='85' fill='#d8c39d'/><path d='M250 165L310 112L370 165Z' fill='#9c6b3f'/><rect x='298' y='200' width='24' height='45' fill='#6b4a2b'/><path d='M230 245H380'/></svg>"
+     }
+    },
+    {
+     "topic_key": "ponzi-reply-coupons-1920",
+     "category": "Money & Investing",
+     "hook": "A 1920 Boston scheme gave Ponzi schemes their name",
+     "story": [
+      "In 1919 and 1920, Charles Ponzi told Boston investors he could earn huge returns on international postal reply coupons.",
+      "The idea had a real kernel: coupons bought cheaply abroad could be swapped for stamps at a profit.",
+      "But the trade was far too small and clumsy to produce what he promised, roughly 50 percent in a few months.",
+      "Early investors were paid with new investors' money, which kept the story alive.",
+      "In 1920 newspaper scrutiny and a run on his company ended it, and Ponzi went to prison."
+     ],
+     "lesson": "A return far above the risk needs a source you can explain in one sentence.",
+     "use_it": "When any partner or investment pitch promises outsized returns, ask where the money comes from and who gets paid first. Apply the same test to your own pipeline forecasts.",
+     "source_hint": "Mitchell Zuckoff, Ponzi's Scheme (2005)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='35' y='150' width='115' height='80' fill='#e9dcc3'/><path d='M35 150L92 196L150 150'/><rect x='120' y='158' width='22' height='26' fill='#b5442e' stroke-width='2'/><path d='M160 190H195M185 180L196 190L185 200'/><g fill='#c49a6c'><circle cx='225' cy='230' r='20'/><circle cx='265' cy='230' r='20'/><circle cx='305' cy='230' r='20'/><circle cx='345' cy='230' r='20'/><circle cx='245' cy='192' r='20'/><circle cx='285' cy='192' r='20'/><circle cx='325' cy='192' r='20'/><circle cx='265' cy='154' r='20'/><circle cx='305' cy='154' r='20'/></g><circle cx='285' cy='116' r='20' fill='#b5442e'/><path d='M285 96L275 150L295 175L280 250'/></svg>"
+     }
+    },
+    {
+     "topic_key": "grant-gino-thank-you-2010",
+     "category": "Leadership & Hiring",
+     "hook": "One thank-you made fundraisers dial far more",
+     "story": [
+      "A university call center had fundraisers phoning alumni for donations, mostly hearing no.",
+      "Psychologists Adam Grant and Francesca Gino arranged for the director to visit one group.",
+      "The director simply said she was grateful for their work. A comparison group got no visit.",
+      "The next week, the thanked fundraisers made roughly 50 percent more calls.",
+      "No bonus and no new script. Just proof that someone noticed."
+     ],
+     "lesson": "A sincere thank-you can lift effort more than you would expect.",
+     "use_it": "BDMs hear no all day, so thank them for effort the same day, not only after a closing. Name what they did, such as a hard call block or a smart follow-up.",
+     "source_hint": "Adam Grant and Francesca Gino, Journal of Personality and Social Psychology (2010)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M30 250H370'/><path d='M170 105C140 70 100 105 170 150C240 105 200 70 170 105Z' fill='#b5442e'/><rect x='100' y='205' width='140' height='45' rx='8' fill='#9c6b3f'/><circle cx='135' cy='227' r='5' fill='#e9dcc3'/><circle cx='165' cy='227' r='5' fill='#e9dcc3'/><circle cx='195' cy='227' r='5' fill='#e9dcc3'/><path d='M95 190Q170 150 245 190Q252 205 235 205Q170 185 105 205Q88 205 95 190Z' fill='#6b4a2b'/><rect x='290' y='210' width='28' height='40' fill='#d8c39d'/><rect x='325' y='190' width='28' height='60' fill='#c49a6c'/></svg>"
+     }
+    },
+    {
+     "topic_key": "soccer-war-1969",
+     "category": "History's Surprises",
+     "hook": "A football qualifier helped start a real war",
+     "story": [
+      "In June 1969, El Salvador and Honduras met in three World Cup qualifying matches, with riots and violence around them.",
+      "Tension was already high: Honduras was pushing out many Salvadoran migrant farmers in a land dispute.",
+      "On 14 July 1969, Salvadoran forces invaded Honduras.",
+      "A ceasefire came after roughly 100 hours, but thousands of people were killed or displaced.",
+      "The football was a spark. Land, migration and politics were the fuel.",
+      "Journalist Ryszard Kapuściński covered it and later wrote The Soccer War."
+     ],
+     "lesson": "Triggers get the blame. Fix the fuel underneath them.",
+     "use_it": "When a deal blows up over a small issue like a commission or a deadline, ask what the real grievance is. The same goes for a BDM who snaps over something minor.",
+     "source_hint": "Ryszard Kapuściński, The Soccer War (1978); William Durham, Scarcity and Survival in Central America (1979)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M30 250H370'/><circle cx='200' cy='185' r='55' fill='#e9dcc3'/><path d='M200 165L219 179L212 202H188L181 179Z' fill='#3b2a1a'/><path d='M200 165V132M219 179L250 169M212 202L230 230M188 202L170 230M181 179L150 169'/><path d='M200 130Q212 105 196 85'/><circle cx='195' cy='72' r='10' fill='#b5442e'/><path d='M195 55V48M180 72H173M210 72H217'/><path d='M60 250V120'/><path d='M60 120L110 135L60 150Z' fill='#9c6b3f'/><path d='M340 250V120'/><path d='M340 120L290 135L340 150Z' fill='#6b4a2b'/></svg>"
+     }
+    },
+    {
+     "topic_key": "arrow-information-paradox-1962",
+     "category": "Economics",
+     "hook": "Information is hard to sell because showing it gives it away",
+     "story": [
+      "In 1962 economist Kenneth Arrow described a strange trap in selling ideas.",
+      "A buyer cannot value information until they have seen it.",
+      "But once they have seen it, they already own it and have no reason to pay.",
+      "So sellers hide the details, and buyers refuse to pay for a mystery.",
+      "Real markets patch this with trials, samples, reputations and contracts that limit how the information can be used."
+     ],
+     "lesson": "If buyers cannot judge it before buying, reduce their risk instead of hiding the value.",
+     "use_it": "When pitching developers on Invespy, show a real slice of proof, like a sample report or a short pilot, so they can judge value without getting everything free. A small taste usually beats a bigger slide deck.",
+     "source_hint": "Kenneth Arrow, 'Economic Welfare and the Allocation of Resources for Invention' (1962)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='110' y='110' width='180' height='120' fill='#e9dcc3'/><path d='M110 110 L200 180 L290 110' fill='#d8c39d'/><path d='M110 230 L170 170 M290 230 L230 170' fill='none'/><circle cx='200' cy='180' r='16' fill='#b5442e'/><path d='M80 60 q20 -30 50 -10 q-5 25 -30 30 z' fill='#c49a6c'/><circle cx='300' cy='70' r='24' fill='#d8c39d'/><path d='M300 58 v24 M290 70 h20' fill='none'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "saturn-no-haggle-1990",
+     "category": "Sales & Negotiation",
+     "hook": "Saturn sold cars by banning the haggle",
+     "story": [
+      "In 1990 General Motors launched Saturn with one posted price on every car.",
+      "No back room bargaining, no 'let me ask my manager'.",
+      "The bet: many buyers dread haggling more than they enjoy winning it.",
+      "Studies of dealer bargaining found identical cars sold at different prices to different buyers.",
+      "Saturn built a loyal following on the promise of a simple, fair price."
+     ],
+     "lesson": "Removing the dread of a deal can be worth more than winning the haggle.",
+     "use_it": "Offer developers and agencies clear, structured options so the first call is about fit, not fear of being played. Save the negotiation for scope and terms, where it adds real value.",
+     "source_hint": "Saturn Corporation launch coverage (1990); Ayres and Siegelman, American Economic Review (1995)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M60 195 L100 195 L130 150 L240 150 L275 195 L330 195 L330 230 L60 230 Z' fill='#c49a6c'/><path d='M140 158 L228 158 L255 195 L120 195 Z' fill='#e9dcc3'/><circle cx='125' cy='232' r='26' fill='#6b4a2b'/><circle cx='125' cy='232' r='10' fill='#d8c39d'/><circle cx='270' cy='232' r='26' fill='#6b4a2b'/><circle cx='270' cy='232' r='10' fill='#d8c39d'/><path d='M300 60 L352 60 L352 104 L300 104 L284 82 Z' fill='#b5442e'/><circle cx='299' cy='82' r='4' fill='#e9dcc3'/><path d='M312 74 h30 M312 90 h22' fill='none'/><path d='M284 82 Q250 100 240 150' fill='none'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "mlb-final-offer-arbitration-1974",
+     "category": "Sales & Negotiation",
+     "hook": "Baseball settles pay disputes by forcing a pick of one number",
+     "story": [
+      "Since 1974, Major League Baseball has used final offer arbitration for many salary disputes.",
+      "The player files a number. The team files a number.",
+      "The arbitrator must pick one of the two. No splitting the difference.",
+      "That punishes wild asks: an absurd number just hands the other side the win.",
+      "The idea came from economist Carl Stevens, who wrote about it in the 1960s for labor disputes."
+     ],
+     "lesson": "When a judge must choose, the reasonable offer wins.",
+     "use_it": "Before a fee or commission negotiation, ask which number a neutral third party would pick, then open near it. It builds credibility with developers and stops your BDMs from over asking.",
+     "source_hint": "Carl M. Stevens, 'Is Compulsory Arbitration Compatible with Bargaining?' (1966); MLB Basic Agreement (1973)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='140' cy='150' r='70' fill='#e9dcc3'/><path d='M105 105 q28 45 0 90 M175 105 q-28 45 0 90' fill='none'/><path d='M112 120 l12 -4 M114 140 l14 -2 M114 160 l14 2 M112 180 l12 4 M168 120 l-12 -4 M166 140 l-14 -2 M166 160 l-14 2 M168 180 l-12 4' fill='none'/><g transform='rotate(-30 300 120)'><rect x='255' y='90' width='90' height='40' rx='8' fill='#9c6b3f'/><rect x='292' y='90' width='16' height='40' fill='#b5442e'/><rect x='292' y='130' width='16' height='90' rx='6' fill='#c49a6c'/></g><rect x='245' y='245' width='115' height='20' rx='5' fill='#6b4a2b'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "sherif-robbers-cave-1954",
+     "category": "Persuasion & Behavior",
+     "hook": "Two camps of boys fought until a shared problem hit",
+     "story": [
+      "In 1954 psychologist Muzafer Sherif ran a summer camp study at Robbers Cave, Oklahoma.",
+      "Twenty two boys were split into two groups, later called the Rattlers and the Eagles.",
+      "Competitions turned into name calling, raids and flag burning.",
+      "Friendly mixing and pep talks barely helped.",
+      "What worked: staged shared problems, such as a stuck supply truck and a cut water supply, that both groups had to solve."
+     ],
+     "lesson": "Rivals cooperate when they share a goal neither can reach alone.",
+     "use_it": "If your BDMs compete over leads, set a team target that needs everyone, like total meetings booked. In deals, find the shared goal between a developer and an agency, such as selling out a launch.",
+     "source_hint": "Muzafer Sherif et al., The Robbers Cave Experiment (1961); later critiques exist, e.g. Gina Perry (2018)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M290 110 L330 60 L370 110 Z' fill='#b5442e'/><circle cx='60' cy='130' r='14' fill='#e9dcc3'/><path d='M60 144 L75 190 M75 190 L55 238 M75 190 L100 238 M68 155 L120 175' fill='none'/><circle cx='110' cy='135' r='14' fill='#d8c39d'/><path d='M110 149 L125 192 M125 192 L105 238 M125 192 L150 238 M118 160 L160 178' fill='none'/><path d='M120 175 L215 190' stroke-width='4' fill='none'/><rect x='215' y='165' width='90' height='55' fill='#c49a6c'/><path d='M305 180 L335 180 L352 205 L352 220 L305 220 Z' fill='#9c6b3f'/><circle cx='245' cy='224' r='16' fill='#6b4a2b'/><circle cx='330' cy='224' r='16' fill='#6b4a2b'/><path d='M30 241 L380 241' fill='none'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "hotmail-ps-i-love-you-1996",
+     "category": "Business History",
+     "hook": "A line at the bottom of every email built Hotmail",
+     "story": [
+      "Hotmail launched on 4 July 1996, founded by Sabeer Bhatia and Jack Smith.",
+      "Investor Tim Draper suggested a tiny edit: add a signature to every outgoing message.",
+      "It read roughly: 'PS: I love you. Get your free email at Hotmail.'",
+      "Every email became an ad, sent by a trusted friend, for free.",
+      "The service reportedly reached around 12 million users in about 18 months, then sold to Microsoft in 1997."
+     ],
+     "lesson": "The best channel is your product, used by someone your customer trusts.",
+     "use_it": "Build a referral loop into Invespy: every shared report or event invite should carry a quiet line pointing back. Ask each happy agency to pass it to one colleague.",
+     "source_hint": "Tim Draper and Sabeer Bhatia interviews; press coverage of Microsoft's 1997 Hotmail acquisition",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='90' y='100' width='220' height='150' fill='#e9dcc3'/><path d='M90 100 L200 180 L310 100' fill='#d8c39d'/><path d='M200 215 C160 185 165 150 190 152 C197 153 200 158 200 162 C200 158 203 153 210 152 C235 150 240 185 200 215 Z' fill='#b5442e'/><rect x='320' y='40' width='44' height='30' fill='#d8c39d'/><path d='M320 40 L342 58 L364 40' fill='none'/><rect x='40' y='60' width='44' height='30' fill='#c49a6c'/><path d='M40 60 L62 78 L84 60' fill='none'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "dubai-municipality-1954",
+     "category": "Real Estate & Dubai",
+     "hook": "Dubai had a city government in 1954, long before towers",
+     "story": [
+      "Dubai Municipality is commonly dated to 1954, when the town still centred on the Creek.",
+      "Its early work was basic city management: roads, land use and public services.",
+      "Orderly rules for who could build what, and where, came long before the towers.",
+      "Later plans, registries and regulators were added on top of that base.",
+      "Sources differ slightly on details, so treat 1954 as the commonly cited date."
+     ],
+     "lesson": "Buyers trust a market more when someone credible keeps the rules.",
+     "use_it": "Remind developers that buyer confidence rests on the rulebook, so being registered and compliant is part of the sales pitch. Use that angle when an agency asks why compliance matters.",
+     "source_hint": "Dubai Municipality, official history pages (dm.gov.ae)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M90 190 L310 190 Q290 235 240 238 L150 238 Q110 235 90 190 Z' fill='#9c6b3f'/><path d='M200 190 L200 50' fill='none'/><path d='M200 58 L200 182 L290 182 Z' fill='#e9dcc3'/><path d='M195 75 L195 182 L135 182 Z' fill='#d8c39d'/><path d='M200 50 L226 58 L200 66 Z' fill='#b5442e'/><path d='M30 262 q20 -12 40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0' fill='none'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "millionaire-next-door-1996",
+     "category": "Money & Investing",
+     "hook": "Many US millionaires lived like they were not rich",
+     "story": [
+      "Thomas Stanley and William Danko surveyed wealthy US households over many years.",
+      "Their 1996 book, The Millionaire Next Door, reported a surprise.",
+      "Many wealthy people were business owners, not celebrities, with modest homes and ordinary cars.",
+      "The common thread: spend well below income and invest the gap.",
+      "Critics note the data covers a specific US era and sample, so read it as a pattern, not a law."
+     ],
+     "lesson": "Wealth is what you keep and invest, not what you display.",
+     "use_it": "Commission income swings. Set a fixed lifestyle budget from your base pay and move the extra from each closing into investments before it feels spendable. Coach your BDMs to do the same.",
+     "source_hint": "Thomas J. Stanley and William D. Danko, The Millionaire Next Door (1996)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='80' y='145' width='130' height='95' fill='#d8c39d'/><path d='M62 150 L145 82 L228 150 Z' fill='#9c6b3f'/><rect x='125' y='190' width='40' height='50' fill='#6b4a2b'/><rect x='95' y='162' width='22' height='22' fill='#e9dcc3'/><ellipse cx='300' cy='236' rx='38' ry='12' fill='#c49a6c'/><ellipse cx='300' cy='216' rx='38' ry='12' fill='#d8c39d'/><ellipse cx='300' cy='196' rx='38' ry='12' fill='#c49a6c'/><ellipse cx='300' cy='176' rx='38' ry='12' fill='#b5442e'/><path d='M30 241 L370 241' fill='none'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "lincoln-unsent-meade-letter-1863",
+     "category": "Leadership & Hiring",
+     "hook": "Lincoln wrote an angry letter and never sent it",
+     "story": [
+      "In July 1863, Lee's army escaped across the Potomac after Gettysburg.",
+      "Lincoln believed General George Meade had missed the chance to end the war.",
+      "He wrote Meade a sharp letter of disappointment.",
+      "He never sent it. After his death it was found, marked 'To Gen. Meade, never sent, or signed.'",
+      "He wrote the feeling out, then chose not to deliver it."
+     ],
+     "lesson": "Write the angry draft. Then wait before you send it.",
+     "use_it": "When a BDM misses a target, draft your feedback straight away, but wait a night before delivering it. Then say it in person and focus on the next step.",
+     "source_hint": "Abraham Lincoln to George G. Meade, 14 July 1863 (Collected Works of Abraham Lincoln)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='100' y='60' width='190' height='180' fill='#e9dcc3'/><path d='M125 100 h140 M125 125 h140 M125 150 h140 M125 175 h100' fill='none'/><circle cx='245' cy='212' r='15' fill='#b5442e'/><path d='M305 50 Q350 95 280 205 L270 198 Q330 105 305 50 Z' fill='#d8c39d'/><path d='M280 205 L262 232' fill='none'/><rect x='312' y='215' width='50' height='40' rx='6' fill='#6b4a2b'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "toledo-war-1835",
+     "category": "History's Surprises",
+     "hook": "Ohio and Michigan nearly went to war over a strip of mud",
+     "story": [
+      "In 1835, Ohio and the Michigan Territory both claimed the Toledo Strip, a patch of land on their border.",
+      "Both sides raised militias and sent them to the border.",
+      "The main reported casualty was a deputy sheriff, stabbed with a penknife.",
+      "Congress offered Michigan statehood if it gave up Toledo and accepted the Upper Peninsula.",
+      "Michigan grumbled, then agreed in 1837. The Upper Peninsula later proved rich in copper and iron."
+     ],
+     "lesson": "The prize you fight for is not always the best prize on the table.",
+     "use_it": "In a stuck negotiation with a developer, ask what else you could trade, such as exclusivity, timing or marketing support, instead of fighting over one point. The consolation prize can be the real value.",
+     "source_hint": "Don Faber, The Toledo War (2008); Michigan historical society accounts",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M40 232 Q120 205 200 228 T360 224 L360 265 L40 265 Z' fill='#d8c39d'/><path d='M120 218 L120 90' fill='none'/><path d='M120 90 L182 106 L120 126 Z' fill='#e9dcc3'/><path d='M280 222 L280 90' fill='none'/><path d='M280 90 L218 106 L280 126 Z' fill='#b5442e'/><path d='M200 228 q12 16 -4 34' fill='none'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "schoenfeld-repetition-duration-2015",
+     "category": "Science & Fitness",
+     "hook": "Lifting slowly did not beat lifting at a normal pace",
+     "story": [
+      "In 2015 Brad Schoenfeld's team pooled studies on how long each rep lasts.",
+      "They compared reps from about half a second up to eight seconds.",
+      "Muscle growth looked similar across that whole range.",
+      "Very slow reps, roughly ten seconds or more, tended to do worse.",
+      "So tempo matters less than load, effort and total sets, as long as you control the weight."
+     ],
+     "lesson": "Control every rep, but do not slow it to a crawl for growth.",
+     "use_it": "On push, pull and legs days, lower the weight for about two to three seconds and drive up with control. Spend your energy on adding sets and load, and skip the ten second reps.",
+     "source_hint": "Schoenfeld, Ogborn and Krieger, 'Effect of repetition duration during resistance training on muscle hypertrophy', Sports Medicine (2015)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M40 230 L360 230' stroke-width='6' fill='none'/><rect x='70' y='190' width='20' height='80' fill='#6b4a2b'/><rect x='95' y='200' width='14' height='60' fill='#9c6b3f'/><rect x='310' y='190' width='20' height='80' fill='#6b4a2b'/><rect x='291' y='200' width='14' height='60' fill='#9c6b3f'/><circle cx='200' cy='120' r='55' fill='#e9dcc3'/><rect x='190' y='46' width='20' height='14' fill='#9c6b3f'/><path d='M200 120 L200 70 A50 50 0 0 1 245 100 Z' fill='#b5442e'/><path d='M200 120 L200 85 M200 120 L225 135' fill='none'/></g></svg>"
+     }
+    }
+   ]
+  },
   {
    "date": "2026-12-23",
    "cards": [
