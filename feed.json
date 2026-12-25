@@ -1,6 +1,371 @@
 {
- "generated": "2026-12-24T01:55:39+00:00",
+ "generated": "2026-12-25T02:01:55+00:00",
  "days": [
+  {
+   "date": "2026-12-25",
+   "cards": [
+    {
+     "topic_key": "cargo-cult-feynman-1974",
+     "category": "Mental Models",
+     "hook": "Islanders built fake runways. Feynman used it as a warning",
+     "story": [
+      "In World War II, Allied bases brought planes and endless supplies to Pacific islands.",
+      "After the war the soldiers left and the cargo stopped.",
+      "Some islanders, for example on Tanna, copied what they had seen: bamboo towers, drill lines, wooden headphones.",
+      "The planes did not come back. The form was copied, but not the cause.",
+      "In 1974 physicist Richard Feynman used the image at Caltech to describe 'cargo cult science': all the rituals, none of the results.",
+      "Anthropologists add that the real movements were far richer than the metaphor, so treat it as shorthand."
+     ],
+     "lesson": "Copying what a winner does, without knowing why it works, is only a ritual.",
+     "use_it": "Before you hand a BDM a top closer's script, find out which part of it actually moves the buyer. Test one element at a time, so the team copies the cause, not the costume.",
+     "source_hint": "Richard Feynman, 'Cargo Cult Science', Caltech commencement address (1974); Lamont Lindstrom, Cargo Cult (1993)",
+     "art": {
+      "scene": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\" fill=\"none\" stroke=\"#3b2a1a\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M15 245 L385 245\"/><path d=\"M30 275 L90 262 M130 275 L190 262 M230 275 L290 262 M330 275 L380 265\"/><rect x=\"255\" y=\"125\" width=\"64\" height=\"42\" fill=\"#d8c39d\"/><path d=\"M247 125 L287 98 L327 125 Z\" fill=\"#9c6b3f\"/><path d=\"M263 167 L255 245 M311 167 L319 245 M259 205 L315 205\"/><path d=\"M287 98 L287 76\"/><path d=\"M287 76 L309 83 L287 90 Z\" fill=\"#b5442e\"/><ellipse cx=\"120\" cy=\"85\" rx=\"48\" ry=\"13\" fill=\"#e9dcc3\"/><path d=\"M105 83 L78 48 L128 80 Z M112 91 L90 122 L135 94 Z\" fill=\"#d8c39d\"/><path d=\"M76 85 L58 66 L84 80 Z\" fill=\"#d8c39d\"/><path d=\"M175 80 L215 72 M180 95 L225 98\" stroke-dasharray=\"2 9\"/><circle cx=\"170\" cy=\"195\" r=\"10\" fill=\"#e9dcc3\"/><path d=\"M160 192 A10 10 0 0 1 180 192\"/><path d=\"M170 205 L170 235 M170 215 L150 195 M170 215 L190 200 M170 235 L160 245 M170 235 L182 245\"/></svg>"
+     }
+    },
+    {
+     "topic_key": "conways-law-1968",
+     "category": "Mental Models",
+     "hook": "Your product quietly copies your org chart",
+     "story": [
+      "In 1967 programmer Melvin Conway wrote a paper called 'How Do Committees Invent?'",
+      "His claim: an organisation that designs a system will produce a design that copies its own communication structure.",
+      "The popular version of the joke: four teams building a compiler will ship a four pass compiler.",
+      "Conway says Harvard Business Review rejected the paper because he had not proved his thesis. Datamation printed it in 1968.",
+      "Later studies of real software found the same mirroring between teams and code."
+     ],
+     "lesson": "Customers feel your org chart. Fix the handoffs, not just the product.",
+     "use_it": "If developers and agencies each deal with three different Invespy contacts, they will experience a fragmented platform. Map who talks to whom on your BDM team and align it with the journey you want partners to feel.",
+     "source_hint": "Melvin Conway, 'How Do Committees Invent?', Datamation (April 1968); MacCormack, Baldwin and Rusnak, Research Policy (2012)",
+     "art": {
+      "scene": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\" fill=\"none\" stroke=\"#3b2a1a\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"50\" y=\"40\" width=\"70\" height=\"40\" rx=\"6\" fill=\"#d8c39d\"/><rect x=\"10\" y=\"170\" width=\"70\" height=\"40\" rx=\"6\" fill=\"#e9dcc3\"/><rect x=\"100\" y=\"170\" width=\"70\" height=\"40\" rx=\"6\" fill=\"#e9dcc3\"/><path d=\"M85 80 L85 125 M45 125 L135 125 M45 125 L45 170 M135 125 L135 170\"/><circle cx=\"85\" cy=\"60\" r=\"7\" fill=\"#c49a6c\"/><circle cx=\"45\" cy=\"190\" r=\"7\" fill=\"#c49a6c\"/><circle cx=\"135\" cy=\"190\" r=\"7\" fill=\"#c49a6c\"/><rect x=\"270\" y=\"40\" width=\"70\" height=\"40\" rx=\"4\" fill=\"#9c6b3f\"/><rect x=\"230\" y=\"170\" width=\"70\" height=\"40\" rx=\"4\" fill=\"#c49a6c\"/><rect x=\"320\" y=\"170\" width=\"70\" height=\"40\" rx=\"4\" fill=\"#c49a6c\"/><path d=\"M305 80 L305 125 M265 125 L355 125 M265 125 L265 170 M355 125 L355 170\"/><path d=\"M285 60 L325 60 M245 190 L285 190 M335 190 L375 190\"/><path d=\"M180 110 L220 110 M208 98 L220 110 L208 122\" stroke=\"#b5442e\" stroke-width=\"4\"/><path d=\"M220 150 L180 150 M192 138 L180 150 L192 162\" stroke=\"#b5442e\" stroke-width=\"4\"/><path d=\"M20 255 L380 255\"/></svg>"
+     }
+    },
+    {
+     "topic_key": "smoot-hawley-economists-petition-1930",
+     "category": "Economics",
+     "hook": "1,028 economists begged Hoover to veto a tariff. He signed it.",
+     "story": [
+      "In 1930 the US Congress passed the Smoot-Hawley Tariff Act, raising duties on thousands of imported goods.",
+      "More than a thousand economists, 1,028 by the usual count, signed a petition urging President Hoover to veto it.",
+      "Their warning: higher tariffs would raise prices at home, hurt exporters and invite foreign retaliation.",
+      "Hoover signed it in June 1930. Canada and several European countries answered with tariffs of their own.",
+      "Economists still debate how much it deepened the Depression, but world trade fell sharply in the years after."
+     ],
+     "lesson": "Protecting one side of a market can start a fight that hurts everyone in it.",
+     "use_it": "Squeezing agencies on terms to win a short-term deal can push them to promote competitors, which hurts your developer side too. Check how a rule for one side of the platform will change behaviour on the other.",
+     "source_hint": "Douglas Irwin, Peddling Protectionism: Smoot-Hawley and the Great Depression (2011)",
+     "art": {
+      "scene": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\" fill=\"none\" stroke=\"#3b2a1a\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M30 200 L220 200 L190 240 L60 240 Z\" fill=\"#9c6b3f\"/><rect x=\"60\" y=\"165\" width=\"35\" height=\"35\" fill=\"#d8c39d\"/><rect x=\"100\" y=\"165\" width=\"35\" height=\"35\" fill=\"#d8c39d\"/><rect x=\"80\" y=\"130\" width=\"35\" height=\"35\" fill=\"#e9dcc3\"/><path d=\"M170 200 L170 105\"/><path d=\"M170 112 L215 190 L170 190 Z\" fill=\"#e9dcc3\"/><path d=\"M10 258 Q30 248 50 258 T90 258 T130 258 T170 258 T210 258\"/><rect x=\"320\" y=\"100\" width=\"60\" height=\"160\" fill=\"#c49a6c\"/><path d=\"M320 140 L380 140 M320 180 L380 180 M320 220 L380 220 M350 100 L350 140 M335 140 L335 180 M365 140 L365 180 M350 180 L350 220\"/><path d=\"M320 185 L250 185\" stroke=\"#b5442e\" stroke-width=\"7\"/><path d=\"M270 185 L280 185 M295 185 L305 185\" stroke=\"#e9dcc3\" stroke-width=\"7\"/><circle cx=\"320\" cy=\"185\" r=\"8\" fill=\"#6b4a2b\"/><path d=\"M240 175 L225 210\" stroke-width=\"2\"/></svg>"
+     }
+    },
+    {
+     "topic_key": "anger-in-negotiation-van-kleef-2004",
+     "category": "Sales & Negotiation",
+     "hook": "Angry negotiators won more, but only from people with no options",
+     "story": [
+      "In 2004 Gerben van Kleef and colleagues had people negotiate by computer against a simulated counterpart.",
+      "Some counterparts sent angry messages, others cheerful ones, with everything else controlled.",
+      "Angry counterparts won bigger concessions. People gave ground to avoid a blow-up.",
+      "In 2006 Marwan Sinaceur and Larissa Tiedens found the catch: anger paid off mainly when the other side had weak alternatives.",
+      "With a strong alternative in hand, the other side was not pushed around by the anger."
+     ],
+     "lesson": "Anger only bullies people who have nowhere else to go.",
+     "use_it": "Build your own alternatives before a tough developer call, so a loud counterpart cannot move you. And do not read a calm agency as a weak one; they may simply have other offers.",
+     "source_hint": "Van Kleef, De Dreu and Manstead, Journal of Personality and Social Psychology (2004); Sinaceur and Tiedens, Journal of Experimental Social Psychology (2006)",
+     "art": {
+      "scene": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\" fill=\"none\" stroke=\"#3b2a1a\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M65 215 Q65 185 110 178 Q155 185 155 215 Z\" fill=\"#c49a6c\"/><circle cx=\"110\" cy=\"130\" r=\"45\" fill=\"#d8c39d\"/><path d=\"M85 110 L105 122 M135 110 L115 122\"/><circle cx=\"97\" cy=\"133\" r=\"3\" fill=\"#3b2a1a\"/><circle cx=\"123\" cy=\"133\" r=\"3\" fill=\"#3b2a1a\"/><path d=\"M92 160 Q110 148 128 160\"/><path d=\"M95 55 L108 38 L104 58 L120 34\" stroke=\"#b5442e\" stroke-width=\"4\"/><path d=\"M250 215 Q250 188 290 182 Q330 188 330 215 Z\" fill=\"#9c6b3f\"/><circle cx=\"290\" cy=\"140\" r=\"40\" fill=\"#e9dcc3\"/><path d=\"M268 128 L285 120 M312 128 L295 120\"/><circle cx=\"278\" cy=\"140\" r=\"3\" fill=\"#3b2a1a\"/><circle cx=\"302\" cy=\"140\" r=\"3\" fill=\"#3b2a1a\"/><path d=\"M280 165 L300 165\"/><path d=\"M335 105 Q345 120 335 126 Q325 120 335 105 Z\" fill=\"#d8c39d\"/><rect x=\"40\" y=\"215\" width=\"320\" height=\"20\" fill=\"#6b4a2b\"/><path d=\"M60 235 L60 280 M340 235 L340 280\"/><ellipse cx=\"200\" cy=\"208\" rx=\"22\" ry=\"6\" fill=\"#d8c39d\"/><ellipse cx=\"200\" cy=\"198\" rx=\"22\" ry=\"6\" fill=\"#d8c39d\"/><ellipse cx=\"200\" cy=\"188\" rx=\"22\" ry=\"6\" fill=\"#d8c39d\"/></svg>"
+     }
+    },
+    {
+     "topic_key": "huang-follow-up-questions-2017",
+     "category": "Persuasion & Behavior",
+     "hook": "Speed daters who asked follow-up questions got more second dates",
+     "story": [
+      "In 2017 a team of Harvard researchers led by Karen Huang studied what makes people likeable in conversation.",
+      "They ran lab chats, online conversations and a real speed-dating event.",
+      "People who asked more questions were liked more, and follow-up questions mattered most.",
+      "At the speed-dating event, those who asked more follow-ups were more likely to get second dates.",
+      "A follow-up proves one thing: you were listening to the last answer."
+     ],
+     "lesson": "A follow-up question is the cheapest proof that you listened.",
+     "use_it": "On discovery calls with developers, drop one scripted question for a follow-up such as 'What made that hard?'. Coach your BDMs to count their follow-ups per call.",
+     "source_hint": "Huang, Yeomans, Brooks, Minson and Gino, 'It Doesn't Hurt to Ask: Question-Asking Increases Liking', Journal of Personality and Social Psychology (2017)",
+     "art": {
+      "scene": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\" fill=\"none\" stroke=\"#3b2a1a\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M40 290 Q40 245 90 240 Q140 245 140 290 Z\" fill=\"#c49a6c\"/><circle cx=\"90\" cy=\"205\" r=\"32\" fill=\"#d8c39d\"/><path d=\"M260 290 Q260 255 310 250 Q360 255 360 290 Z\" fill=\"#9c6b3f\"/><circle cx=\"310\" cy=\"215\" r=\"32\" fill=\"#e9dcc3\"/><circle cx=\"80\" cy=\"200\" r=\"3\" fill=\"#3b2a1a\"/><circle cx=\"102\" cy=\"200\" r=\"3\" fill=\"#3b2a1a\"/><path d=\"M80 216 Q91 224 102 216\"/><circle cx=\"300\" cy=\"210\" r=\"3\" fill=\"#3b2a1a\"/><circle cx=\"322\" cy=\"210\" r=\"3\" fill=\"#3b2a1a\"/><path d=\"M300 226 Q311 234 322 226\"/><rect x=\"40\" y=\"40\" width=\"130\" height=\"70\" rx=\"16\" fill=\"#e9dcc3\"/><path d=\"M80 110 L90 140 L105 110\" fill=\"#e9dcc3\"/><path d=\"M92 62 C92 46 118 46 118 62 C118 74 105 74 105 86\" stroke=\"#b5442e\" stroke-width=\"4\"/><circle cx=\"105\" cy=\"98\" r=\"3\" fill=\"#b5442e\"/><rect x=\"230\" y=\"70\" width=\"130\" height=\"65\" rx=\"16\" fill=\"#d8c39d\"/><path d=\"M335 135 L322 160 L305 135\" fill=\"#d8c39d\"/><path d=\"M295 118 C265 98 275 76 295 90 C315 76 325 98 295 118 Z\" fill=\"#b5442e\"/></svg>"
+     }
+    },
+    {
+     "topic_key": "coca-cola-bottling-rights-1899",
+     "category": "Business History",
+     "hook": "Coca-Cola sold its bottling rights for a dollar. Reportedly.",
+     "story": [
+      "In 1899 two Chattanooga lawyers, Benjamin Thomas and Joseph Whitehead, asked Coca-Cola owner Asa Candler for bottling rights.",
+      "Candler believed the real business was the soda fountain, so he agreed for a token dollar.",
+      "Legend adds that he never even collected it. Treat that detail with caution.",
+      "The pair sold local territories to independent bottlers, and Coke spread from fountains into stores and homes.",
+      "The contract fixed the syrup price with no end date, which caused a bitter fight decades later."
+     ],
+     "lesson": "Distribution partners can scale a brand fast, but terms that never change will hurt you later.",
+     "use_it": "Agency partnerships can multiply Invespy's reach. Put review dates and clear performance triggers into every partner agreement, so a good early deal is not frozen forever.",
+     "source_hint": "Mark Pendergrast, For God, Country and Coca-Cola (1993); The Coca-Cola Company heritage archives",
+     "art": {
+      "scene": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\" fill=\"none\" stroke=\"#3b2a1a\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M170 40 L200 40 L200 70 Q225 100 225 140 L225 250 Q225 265 210 265 L160 265 Q145 265 145 250 L145 140 Q145 100 170 70 Z\" fill=\"#c49a6c\"/><rect x=\"166\" y=\"28\" width=\"38\" height=\"12\" rx=\"3\" fill=\"#b5442e\"/><rect x=\"145\" y=\"165\" width=\"80\" height=\"50\" fill=\"#e9dcc3\"/><path d=\"M155 190 Q185 168 215 190\"/><path d=\"M165 100 L165 135\" stroke-width=\"2\"/><rect x=\"250\" y=\"45\" width=\"120\" height=\"80\" rx=\"6\" fill=\"#e9dcc3\"/><path d=\"M265 65 L350 65 M265 82 L350 82 M265 99 L325 99\"/><circle cx=\"345\" cy=\"110\" r=\"9\" fill=\"#b5442e\"/><circle cx=\"310\" cy=\"205\" r=\"45\" fill=\"#d8c39d\"/><circle cx=\"310\" cy=\"205\" r=\"32\"/><path d=\"M310 185 L310 225 M300 193 L310 185\"/><path d=\"M20 275 L380 275\"/><path d=\"M40 275 L40 230 Q40 220 50 220 L70 220 Q80 220 80 230 L80 275\" fill=\"#9c6b3f\"/></svg>"
+     }
+    },
+    {
+     "topic_key": "dubai-holiday-homes-permit",
+     "category": "Real Estate & Dubai",
+     "hook": "Renting a Dubai flat by the night needs its own permit",
+     "story": [
+      "Short-stay rentals in Dubai boomed alongside online booking platforms in the 2010s.",
+      "Around 2016 Dubai's tourism regulator set holiday home rules: operators need to be licensed and each unit needs to be registered.",
+      "That is a different regime from a normal long-term lease.",
+      "Community rules and the owners' association can add their own limits.",
+      "Rules change, so confirm the current requirements with the Dubai Department of Economy and Tourism."
+     ],
+     "lesson": "Before asking what a flat can earn, ask whether the way you plan to use it is permitted.",
+     "use_it": "When an agency pitches a short-stay income story to investors, ask for the permit status first. Keep Invespy copy about the process and never about promised returns.",
+     "source_hint": "Dubai Department of Economy and Tourism (formerly DTCM) holiday home guidelines; always check the current official rules",
+     "art": {
+      "scene": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\" fill=\"none\" stroke=\"#3b2a1a\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"60\" y=\"50\" width=\"110\" height=\"200\" fill=\"#d8c39d\"/><rect x=\"75\" y=\"70\" width=\"20\" height=\"22\" fill=\"#e9dcc3\"/><rect x=\"105\" y=\"70\" width=\"20\" height=\"22\" fill=\"#e9dcc3\"/><rect x=\"135\" y=\"70\" width=\"20\" height=\"22\" fill=\"#e9dcc3\"/><rect x=\"75\" y=\"105\" width=\"20\" height=\"22\" fill=\"#e9dcc3\"/><rect x=\"105\" y=\"105\" width=\"20\" height=\"22\" fill=\"#e9dcc3\"/><rect x=\"135\" y=\"105\" width=\"20\" height=\"22\" fill=\"#e9dcc3\"/><rect x=\"75\" y=\"140\" width=\"20\" height=\"22\" fill=\"#e9dcc3\"/><rect x=\"105\" y=\"140\" width=\"20\" height=\"22\" fill=\"#e9dcc3\"/><rect x=\"135\" y=\"140\" width=\"20\" height=\"22\" fill=\"#e9dcc3\"/><rect x=\"75\" y=\"175\" width=\"20\" height=\"22\" fill=\"#e9dcc3\"/><rect x=\"135\" y=\"175\" width=\"20\" height=\"22\" fill=\"#e9dcc3\"/><rect x=\"100\" y=\"215\" width=\"30\" height=\"35\" fill=\"#9c6b3f\"/><path d=\"M20 250 L385 250\"/><rect x=\"230\" y=\"70\" width=\"130\" height=\"170\" rx=\"6\" fill=\"#e9dcc3\"/><path d=\"M250 100 L340 100 M250 125 L340 125 M250 150 L320 150\"/><circle cx=\"320\" cy=\"200\" r=\"22\" fill=\"#b5442e\"/><path d=\"M310 200 L318 208 L332 192\" stroke=\"#e9dcc3\"/><circle cx=\"205\" cy=\"275\" r=\"10\" fill=\"#c49a6c\"/><path d=\"M215 275 L255 275 M240 275 L240 285 M248 275 L248 283\"/></svg>"
+     }
+    },
+    {
+     "topic_key": "buffett-berkshire-textile-mill-1962",
+     "category": "Money & Investing",
+     "hook": "Buffett's first Berkshire buy was a bargain that turned out a trap",
+     "story": [
+      "In 1962 a young Warren Buffett began buying Berkshire Hathaway, a New England textile maker trading for less than its assets were worth.",
+      "It was a Benjamin Graham style bargain: cheap on paper, like a cigar butt with one free puff left.",
+      "Buffett took control in 1965, but the mills kept losing ground to cheaper foreign competition.",
+      "The textile operation limped on for roughly twenty years before it closed in 1985.",
+      "Buffett later called staying in textiles a costly mistake, and used Berkshire as the shell to buy better businesses."
+     ],
+     "lesson": "A cheap price is not a good business. Cheap can simply mean broken.",
+     "use_it": "Do not chase the cheapest lead list or the cheapest property just because it looks like a bargain. Ask what is wrong with it, and whether the business behind it is improving or sliding.",
+     "source_hint": "Berkshire Hathaway shareholder letters (1985 and 2014); Alice Schroeder, The Snowball (2008)",
+     "art": {
+      "scene": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\" fill=\"none\" stroke=\"#3b2a1a\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"40\" y=\"140\" width=\"240\" height=\"110\" fill=\"#c49a6c\"/><path d=\"M40 140 L40 100 L90 140 L90 100 L140 140 L140 100 L190 140 L190 100 L240 140 L240 100 L280 140 Z\" fill=\"#9c6b3f\"/><rect x=\"285\" y=\"70\" width=\"30\" height=\"180\" fill=\"#6b4a2b\"/><path d=\"M300 60 Q285 45 305 35 Q325 25 305 10\" stroke-dasharray=\"3 7\"/><rect x=\"55\" y=\"170\" width=\"30\" height=\"30\" fill=\"#e9dcc3\"/><rect x=\"115\" y=\"170\" width=\"30\" height=\"30\" fill=\"#e9dcc3\"/><rect x=\"175\" y=\"170\" width=\"30\" height=\"30\" fill=\"#e9dcc3\"/><rect x=\"235\" y=\"200\" width=\"30\" height=\"50\" fill=\"#6b4a2b\"/><path d=\"M15 250 L385 250\"/><rect x=\"340\" y=\"205\" width=\"36\" height=\"40\" fill=\"#e9dcc3\"/><ellipse cx=\"358\" cy=\"205\" rx=\"20\" ry=\"6\" fill=\"#d8c39d\"/><ellipse cx=\"358\" cy=\"245\" rx=\"20\" ry=\"6\" fill=\"#d8c39d\"/><path d=\"M345 215 L371 225 M345 225 L371 235\"/><path d=\"M340 150 L370 150 L382 165 L370 180 L340 180 Z\" fill=\"#b5442e\"/><circle cx=\"368\" cy=\"165\" r=\"3\" fill=\"#e9dcc3\"/><path d=\"M345 180 L352 200\" stroke-width=\"2\"/></svg>"
+     }
+    },
+    {
+     "topic_key": "microsoft-stack-ranking-2013",
+     "category": "Leadership & Hiring",
+     "hook": "Microsoft ranked staff on a curve, then quietly killed it",
+     "story": [
+      "For years Microsoft used stack ranking: managers had to sort their team into top, middle and bottom performers.",
+      "Someone had to land at the bottom, however strong the group was.",
+      "In a 2012 Vanity Fair piece, Kurt Eichenwald reported that staff avoided working beside stars to protect their own ranking.",
+      "Those are reported employee accounts, but the incentive behind them is easy to see.",
+      "In November 2013 Microsoft announced it was dropping the forced curve."
+     ],
+     "lesson": "Rank people on a curve and they will compete with teammates, not the market.",
+     "use_it": "Leaderboards for BDMs are fine for visibility, but do not force a loser every month. Rate people against their own targets and reward shared pipeline, so your best reps coach instead of hoard.",
+     "source_hint": "Kurt Eichenwald, 'Microsoft's Lost Decade', Vanity Fair (2012); Microsoft internal memo reported by the press (November 2013)",
+     "art": {
+      "scene": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\" fill=\"none\" stroke=\"#3b2a1a\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M30 235 C90 235 130 70 200 70 C270 70 310 235 370 235 Z\" fill=\"#e9dcc3\"/><path d=\"M30 235 C55 235 80 200 95 170 L95 235 Z\" fill=\"#b5442e\"/><path d=\"M20 240 L380 240\"/><circle cx=\"60\" cy=\"262\" r=\"7\" fill=\"#b5442e\"/><path d=\"M60 269 L60 288\"/><circle cx=\"110\" cy=\"262\" r=\"7\" fill=\"#d8c39d\"/><path d=\"M110 269 L110 288\"/><circle cx=\"160\" cy=\"262\" r=\"7\" fill=\"#d8c39d\"/><path d=\"M160 269 L160 288\"/><circle cx=\"210\" cy=\"262\" r=\"7\" fill=\"#d8c39d\"/><path d=\"M210 269 L210 288\"/><circle cx=\"260\" cy=\"262\" r=\"7\" fill=\"#d8c39d\"/><path d=\"M260 269 L260 288\"/><circle cx=\"310\" cy=\"262\" r=\"7\" fill=\"#d8c39d\"/><path d=\"M310 269 L310 288\"/><circle cx=\"355\" cy=\"262\" r=\"7\" fill=\"#c49a6c\"/><path d=\"M355 269 L355 288\"/><path d=\"M185 40 L200 25 L215 40 L200 52 Z\" fill=\"#c49a6c\"/></svg>"
+     }
+    },
+    {
+     "topic_key": "cats-at-pelusium-525-bc",
+     "category": "History's Surprises",
+     "hook": "Did Persia win a battle by hiding behind cats?",
+     "story": [
+      "In 525 BC Persia's army met Egypt's Pharaoh Psamtik III at Pelusium, on the edge of the Nile Delta.",
+      "A later writer, Polyaenus, says the Persians painted cats on their shields and drove live animals ahead of them.",
+      "Egyptians held cats sacred, so the story says they would not shoot, and lost.",
+      "Caution: Polyaenus wrote roughly 700 years later, and earlier historians do not mention cats. It is probably legend.",
+      "The battle itself is real: Persia won, and Egypt became part of its empire."
+     ],
+     "lesson": "Know what the other side will not risk, and check the story before you repeat it.",
+     "use_it": "In a negotiation, learn what your counterpart cannot afford to risk, such as a launch date or their reputation, and build your proposal to protect it. Also verify any great sales story before telling it to a client.",
+     "source_hint": "Polyaenus, Stratagems, Book 7 (2nd century AD); Herodotus, Histories, Book 3",
+     "art": {
+      "scene": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\" fill=\"none\" stroke=\"#3b2a1a\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"200\" cy=\"150\" r=\"90\" fill=\"#d8c39d\"/><circle cx=\"200\" cy=\"150\" r=\"70\" fill=\"#e9dcc3\"/><path d=\"M168 135 L172 100 L196 125 Z M232 135 L228 100 L204 125 Z\" fill=\"#c49a6c\"/><circle cx=\"200\" cy=\"160\" r=\"38\" fill=\"#c49a6c\"/><ellipse cx=\"187\" cy=\"155\" rx=\"4\" ry=\"6\" fill=\"#3b2a1a\"/><ellipse cx=\"213\" cy=\"155\" rx=\"4\" ry=\"6\" fill=\"#3b2a1a\"/><path d=\"M196 168 L204 168 L200 174 Z\" fill=\"#b5442e\"/><path d=\"M200 174 Q194 182 188 178 M200 174 Q206 182 212 178\"/><path d=\"M160 165 L185 170 M160 177 L185 174 M240 165 L215 170 M240 177 L215 174\" stroke-width=\"2\"/><path d=\"M50 70 Q20 150 50 230 M50 70 L50 230\"/><path d=\"M75 115 L75 235 M66 223 L75 235 L84 223 M70 120 L66 112 M80 120 L84 112\"/><path d=\"M310 255 L350 190 L392 255 Z\" fill=\"#c49a6c\"/><path d=\"M10 255 L390 255\"/></svg>"
+     }
+    },
+    {
+     "topic_key": "monopoly-landlords-game-magie-1904",
+     "category": "Economics",
+     "hook": "Monopoly began as a protest against landlords",
+     "story": [
+      "In 1904, Lizzie Magie patented the Landlord's Game, a board game about owning land.",
+      "She followed Henry George, who argued that land rents should be taxed.",
+      "Her game came with two rule sets: one where everyone prospered, one where a monopolist won.",
+      "She meant it to show how rent enriches landlords and squeezes tenants.",
+      "In 1935 Parker Brothers bought her patent for $500 and sold Monopoly as Charles Darrow's invention."
+     ],
+     "lesson": "Design the rules, and you design the behavior.",
+     "use_it": "When you set partner terms, ask what behavior the rules reward. A commission scheme for agencies or BDMs will produce exactly the play it pays for.",
+     "source_hint": "Mary Pilon, The Monopolists (2015)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='40' y='50' width='320' height='200' fill='#e9dcc3'/><rect x='90' y='95' width='220' height='110' fill='#d8c39d'/><path d='M40 95H90M40 140H90M40 185H90M360 95H310M360 140H310M360 185H310M120 50V95M160 50V95M200 50V95M240 50V95M280 50V95M120 205V250M160 205V250M200 205V250M240 205V250M280 205V250'/><path d='M165 190V150H235V190Z' fill='#c49a6c'/><path d='M155 152L200 112L245 152Z' fill='#b5442e'/><rect x='190' y='160' width='20' height='30' fill='#6b4a2b'/><rect x='50' y='60' width='30' height='25' fill='#9c6b3f'/><circle cx='330' cy='225' r='10' fill='#c49a6c'/></svg>"
+     }
+    },
+    {
+     "topic_key": "maister-trust-equation-2000",
+     "category": "Sales & Negotiation",
+     "hook": "A trust formula that puts yourself in the denominator",
+     "story": [
+      "David Maister taught at Harvard Business School before advising professional firms.",
+      "In The Trusted Advisor (2000), with Charles Green and Robert Galford, he offered a trust equation.",
+      "Trust equals credibility plus reliability plus intimacy, divided by self-orientation.",
+      "Self-orientation is how much the other person feels you are focused on yourself.",
+      "Their point: experts pour effort into credibility, yet a self-serving vibe can still sink trust."
+     ],
+     "lesson": "Trust rises with credibility and falls with visible self-interest.",
+     "use_it": "Open the next developer or agency call with their problem, not your package. Coach BDMs to ask before they pitch, because a visible commission motive drags trust down.",
+     "source_hint": "David Maister, Charles Green and Robert Galford, The Trusted Advisor (2000)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M170 60H230V95Q230 115 200 125Q170 115 170 95Z' fill='#b5442e'/><path d='M20 150L110 130L190 150L190 200L110 210L20 200Z' fill='#9c6b3f'/><path d='M380 150L290 130L210 150L210 200L290 210L380 200Z' fill='#6b4a2b'/><ellipse cx='200' cy='175' rx='48' ry='36' fill='#d8c39d'/><path d='M172 160L188 190M198 154L206 192M226 160L222 190'/><path d='M110 130V210M290 130V210'/></svg>"
+     }
+    },
+    {
+     "topic_key": "axelrod-tit-for-tat-1980",
+     "category": "Sales & Negotiation",
+     "hook": "The simplest program in the tournament won",
+     "story": [
+      "In 1980, political scientist Robert Axelrod invited experts to enter a repeated-cooperation tournament.",
+      "Entrants included economists, mathematicians and psychologists, some with elaborate programs.",
+      "The winner was Tit for Tat, sent in by Anatol Rapoport, and it was the shortest entry.",
+      "It cooperated first, then simply copied the other side's last move.",
+      "Axelrod reran the contest with more entrants. Rapoport sent the same program and won again."
+     ],
+     "lesson": "Start friendly, answer in kind, forgive fast, stay clear.",
+     "use_it": "With agencies and developers you will deal with again, open with a real give, match a bad move once, then return to cooperation. Brief BDMs: no grudges after one slip, no free passes for repeat ones.",
+     "source_hint": "Robert Axelrod, The Evolution of Cooperation (1984)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='90' cy='150' r='45' fill='#d8c39d'/><circle cx='90' cy='150' r='25' fill='#b5442e'/><circle cx='310' cy='150' r='45' fill='#c49a6c'/><circle cx='310' cy='150' r='25' fill='#e9dcc3'/><path d='M135 120Q200 60 265 120'/><path d='M250 100L265 120L243 128'/><path d='M265 180Q200 240 135 180'/><path d='M150 160L135 180L157 190'/></svg>"
+     }
+    },
+    {
+     "topic_key": "mcglone-rhyme-as-reason-2000",
+     "category": "Persuasion & Behavior",
+     "hook": "A rhyme made the same claim feel more true",
+     "story": [
+      "In 2000, Matthew McGlone and Jessica Tofighbakhsh tested sayings in the journal Psychological Science.",
+      "They compared 'What sobriety conceals, alcohol reveals' with 'What sobriety conceals, alcohol unmasks'.",
+      "The meaning was the same, but people rated the rhyming version as the more accurate insight.",
+      "Lawyers know the trick. In 1995 Johnnie Cochran's 'If it doesn't fit, you must acquit' stuck with everyone."
+     ],
+     "lesson": "Fluent phrasing feels truer, so polish your key line, but keep it true.",
+     "use_it": "Give each BDM one short, memorable line for the core value to developers, and test it aloud. Never let polish stretch the truth, because listeners trust smooth lines more than they should.",
+     "source_hint": "McGlone and Tofighbakhsh, 'Birds of a Feather Flock Together? Rhyme as Reason in Aphorisms', Psychological Science (2000)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M60 50H340Q360 50 360 70V160Q360 180 340 180H190L130 230L140 180H60Q40 180 40 160V70Q40 50 60 50Z' fill='#e9dcc3'/><path d='M80 95Q110 75 140 95T200 95T260 95T320 95'/><path d='M80 140Q110 120 140 140T200 140T260 140T320 140'/><rect x='285' y='215' width='70' height='30' rx='6' fill='#9c6b3f' transform='rotate(-35 320 230)'/><path d='M300 280L345 235' stroke-width='6'/><ellipse cx='320' cy='285' rx='40' ry='8' fill='#c49a6c'/><circle cx='85' cy='250' r='14' fill='#b5442e'/></svg>"
+     }
+    },
+    {
+     "topic_key": "boeing-747-hump-freighter-1966",
+     "category": "Business History",
+     "hook": "The 747's hump exists because Boeing doubted its own plane",
+     "story": [
+      "In the 1960s, many planners expected supersonic jets to replace big passenger planes.",
+      "Pan Am's Juan Trippe pushed Boeing to build a plane far bigger than the 707, and Boeing bet its future on it.",
+      "Engineer Joe Sutter's team hedged: the 747 had to work as a freighter if passengers never filled it.",
+      "So the cockpit went upstairs, leaving the nose free to swing open for cargo.",
+      "Passenger demand stayed strong, and the hump became the plane's signature."
+     ],
+     "lesson": "Build a second use into a big bet, and the bet gets safer.",
+     "use_it": "When you pitch a developer a big commitment, show the fallback value: what the package still delivers if a launch slips. A safer bet closes faster.",
+     "source_hint": "Clive Irving, Wide-Body: The Triumph of the 747 (1993)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M345 155L368 108L385 108L378 160Z' fill='#9c6b3f'/><path d='M200 170L130 240L178 240L275 180Z' fill='#c49a6c'/><path d='M30 190Q30 170 70 165L110 158Q125 140 145 125Q175 112 195 130L215 150L335 150Q372 155 378 175Q372 196 340 198L70 200Q30 200 30 190Z' fill='#e9dcc3'/><circle cx='165' cy='138' r='5' fill='#b5442e'/><circle cx='150' cy='178' r='4' fill='#9c6b3f'/><circle cx='180' cy='178' r='4' fill='#9c6b3f'/><circle cx='210' cy='178' r='4' fill='#9c6b3f'/><circle cx='240' cy='178' r='4' fill='#9c6b3f'/><circle cx='270' cy='178' r='4' fill='#9c6b3f'/><circle cx='300' cy='178' r='4' fill='#9c6b3f'/></svg>"
+     }
+    },
+    {
+     "topic_key": "us-30-year-mortgage-new-deal-1930s",
+     "category": "Real Estate & Dubai",
+     "hook": "Before the 1930s, many home loans ended with one huge payment",
+     "story": [
+      "In the 1920s, a typical US home loan was short and needed a large down payment.",
+      "Borrowers often paid interest only, then owed the whole balance at the end.",
+      "When credit froze in the Depression, many could not refinance, and foreclosures piled up.",
+      "The New Deal created the Home Owners' Loan Corporation in 1933 and the FHA in 1934.",
+      "They pushed long loans repaid in steady installments, and that design became the norm."
+     ],
+     "lesson": "Financing terms can build a property market as much as the product does.",
+     "use_it": "Ask agencies how their buyers actually finance, since that shapes who can buy and how fast. Use the insight to help developers position a launch, without quoting terms in public copy.",
+     "source_hint": "Green and Wachter, 'The American Mortgage in Historical and International Context', Journal of Economic Perspectives (2005); Federal Reserve History",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='330' cy='70' r='25' fill='#b5442e'/><path d='M200 190L260 130L320 190Z' fill='#d8c39d'/><rect x='60' y='130' width='110' height='90' fill='#e9dcc3'/><path d='M45 135L115 80L185 135Z' fill='#9c6b3f'/><rect x='100' y='170' width='30' height='50' fill='#6b4a2b'/><rect x='72' y='150' width='22' height='22' fill='#c49a6c'/><path d='M115 225Q60 250 160 262Q320 280 270 245Q230 215 340 200' stroke-dasharray='2 10'/></svg>"
+     }
+    },
+    {
+     "topic_key": "ted-williams-strike-zone-fat-pitch",
+     "category": "Money & Investing",
+     "hook": "Ted Williams' strike zone chart is a Buffett favorite",
+     "story": [
+      "In The Science of Hitting (1970), Ted Williams split the strike zone into 77 baseball-sized cells.",
+      "He marked his batting average by cell: roughly.400 in the sweet spot, about.230 low and away.",
+      "His lesson: wait for your pitch, because swinging at the corner pitch costs you.",
+      "Warren Buffett has used the chart to explain patient investing, where you can wait for the right pitch."
+     ],
+     "lesson": "You do not have to swing at every pitch.",
+     "use_it": "Define your sweet spot for developer and agency targets, then pass on leads outside it. Teach BDMs that skipping a weak lead frees time for a strong one.",
+     "source_hint": "Ted Williams and John Underwood, The Science of Hitting (1970); Berkshire Hathaway shareholder letters",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='110' y='50' width='180' height='180' fill='#e9dcc3'/><rect x='170' y='110' width='60' height='60' fill='#b5442e'/><rect x='110' y='170' width='60' height='60' fill='#9c6b3f'/><path d='M170 50V230M230 50V230M110 110H290M110 170H290'/><circle cx='200' cy='140' r='22' fill='#e9dcc3'/><path d='M188 126Q198 140 188 154M212 126Q202 140 212 154'/><rect x='300' y='200' width='85' height='16' rx='8' fill='#c49a6c' transform='rotate(-40 340 208)'/></svg>"
+     }
+    },
+    {
+     "topic_key": "grove-managerial-leverage-1983",
+     "category": "Leadership & Hiring",
+     "hook": "Andy Grove: a manager's output is the team's output",
+     "story": [
+      "In High Output Management (1983), Intel's Andy Grove treated managing like running a factory.",
+      "His example was breakfast: eggs, toast and coffee, all needing to arrive hot at the same time.",
+      "From it he drew a rule: a manager's output is the output of their team plus nearby teams they influence.",
+      "So the real question is leverage: which activity moves the most output per hour?",
+      "He argued that coaching and one-on-ones often beat doing the work yourself."
+     ],
+     "lesson": "Judge your day by your team's output, not your own.",
+     "use_it": "Before you take a deal yourself, ask whether an hour coaching a BDM on that call would multiply results. Protect time for one-on-ones and call reviews.",
+     "source_hint": "Andrew S. Grove, High Output Management (1983)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M170 265L200 215L230 265Z' fill='#9c6b3f'/><rect x='40' y='215' width='320' height='14' fill='#c49a6c' transform='rotate(-8 200 222)'/><circle cx='325' cy='160' r='35' fill='#9c6b3f'/><path d='M305 150Q320 140 335 152'/><circle cx='70' cy='185' r='10' fill='#e9dcc3'/><path d='M70 195L75 232M70 205L95 232'/><path d='M60 150L40 130M60 150L40 165' stroke='#b5442e'/></svg>"
+     }
+    },
+    {
+     "topic_key": "zimmermann-telegram-1917",
+     "category": "History's Surprises",
+     "hook": "A secret German telegram was confirmed by its own author",
+     "story": [
+      "In January 1917, German foreign secretary Arthur Zimmermann cabled Mexico, proposing an alliance if the US joined the war.",
+      "British codebreakers in Room 40 decoded it, but sharing it risked exposing their codebreaking.",
+      "Britain passed it to Washington in late February, and the US released it on 1 March.",
+      "Many Americans suspected a British forgery.",
+      "On 3 March, Zimmermann told a journalist it was real.",
+      "The US declared war on Germany on 6 April 1917."
+     ],
+     "lesson": "The strongest proof was the other side's own words.",
+     "use_it": "When a buyer doubts a claim, let their own data or a client's words carry it. On calls, get the prospect to state the problem themselves.",
+     "source_hint": "Barbara Tuchman, The Zimmermann Telegram (1958); US National Archives",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M50 60V265M350 60V265'/><path d='M25 80H75M325 80H375'/><path d='M25 84Q200 150 375 84'/><rect x='90' y='115' width='220' height='145' fill='#e9dcc3'/><path d='M90 260L160 190M310 260L240 190'/><path d='M90 115L200 205L310 115' fill='#d8c39d'/><circle cx='200' cy='198' r='18' fill='#b5442e'/></svg>"
+     }
+    },
+    {
+     "topic_key": "maeo-overhead-triceps-2023",
+     "category": "Science & Fitness",
+     "hook": "Overhead triceps work beat pushdowns for muscle growth",
+     "story": [
+      "In 2023, Sumiaki Maeo and colleagues trained triceps for 12 weeks in two arm positions.",
+      "One was elbow extension with the arm overhead. The other was the same movement with the arm by the side.",
+      "The overhead position produced substantially greater triceps growth.",
+      "The likely reason is training the muscle at a longer, more stretched length.",
+      "It was a small study of young adults, so treat it as strong evidence, not law."
+     ],
+     "lesson": "Train triceps with the arm overhead for more growth.",
+     "use_it": "On push day, add an overhead cable or dumbbell extension and keep pushdowns as a finisher. Take the full stretch and track the load for progressive overload.",
+     "source_hint": "Maeo et al., European Journal of Sport Science (2023)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='200' cy='120' r='22' fill='#e9dcc3'/><path d='M200 142V215M200 215L175 270M200 215L225 270'/><path d='M185 160L165 95L180 48M215 160L235 95L220 48'/><ellipse cx='238' cy='110' rx='9' ry='20' fill='#b5442e'/><rect x='150' y='40' width='100' height='12' fill='#6b4a2b'/><rect x='146' y='28' width='14' height='36' fill='#9c6b3f'/><rect x='240' y='28' width='14' height='36' fill='#9c6b3f'/><path d='M100 272H300'/></svg>"
+     }
+    }
+   ]
+  },
   {
    "date": "2026-12-24",
    "cards": [
