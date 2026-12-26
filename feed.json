@@ -1,6 +1,361 @@
 {
- "generated": "2026-12-25T02:01:55+00:00",
+ "generated": "2026-12-26T01:53:58+00:00",
  "days": [
+  {
+   "date": "2026-12-26",
+   "cards": [
+    {
+     "topic_key": "eisenhower-urgent-important-1954",
+     "category": "Mental Models",
+     "hook": "Eisenhower's rule: the urgent is rarely the important",
+     "story": [
+      "In 1954, President Dwight Eisenhower spoke to a church assembly in Evanston, Illinois.",
+      "He passed on a line from a former university president, J. Roscoe Miller of Northwestern.",
+      "'I have two kinds of problems: the urgent and the important. The urgent are not important, and the important are never urgent.'",
+      "Decades later, Stephen Covey's books turned the idea into a four box grid, now called the Eisenhower Matrix."
+     ],
+     "lesson": "Urgent things shout. Important things wait. Decide which one you are serving.",
+     "use_it": "Each Monday, sort your tasks into urgent and important. Block time daily for the important ones, like partner outreach and BDM coaching, before inbox pings eat the day.",
+     "source_hint": "Eisenhower, address to the Second Assembly of the World Council of Churches, Evanston (1954); Stephen Covey, The 7 Habits of Highly Effective People (1989)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='80' y='40' width='240' height='220' rx='10' fill='#e9dcc3'/><rect x='200' y='40' width='120' height='110' fill='#d8c39d'/><rect x='80' y='150' width='120' height='110' fill='#c49a6c'/><path d='M200 40V260M80 150H320'/><circle cx='260' cy='95' r='28' fill='#b5442e'/><path d='M260 78V97L272 105'/><path d='M110 80h60M110 100h40M110 120h55'/><path d='M240 190l22 30 38-50' stroke-width='5'/><rect x='80' y='40' width='240' height='220' rx='10'/></svg>"
+     }
+    },
+    {
+     "topic_key": "fax-network-effect-bain-1843",
+     "category": "Mental Models",
+     "hook": "Fax was invented in 1843 and only boomed in the 1980s",
+     "story": [
+      "In 1843, Scottish inventor Alexander Bain patented a way to send images over telegraph wires.",
+      "Fax versions kept appearing over the next century, but they stayed rare and costly.",
+      "A fax machine is useless alone. Its value comes from how many other people own one.",
+      "In the 1980s, cheaper machines and shared standards pushed fax into offices worldwide.",
+      "Once enough firms had one, everyone else felt forced to buy one too, and adoption snowballed."
+     ],
+     "lesson": "A network is worthless until it reaches critical mass, then every new member makes it stronger.",
+     "use_it": "When pitching Invespy, show developers the agencies already on the platform, and show agencies the developers already listed. Each side joins for the other, so seed the thinner side first.",
+     "source_hint": "Alexander Bain's 1843 patent; Jonathan Coopersmith, Faxed: The Rise and Fall of the Fax Machine (2015)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M110 60L200 40L290 60M110 60L200 90L290 60M200 40V90'/><circle cx='110' cy='60' r='10' fill='#d8c39d'/><circle cx='200' cy='40' r='10' fill='#d8c39d'/><circle cx='290' cy='60' r='10' fill='#d8c39d'/><circle cx='200' cy='90' r='12' fill='#b5442e'/><rect x='30' y='170' width='110' height='70' rx='8' fill='#c49a6c'/><rect x='50' y='140' width='70' height='40' fill='#e9dcc3'/><path d='M60 154h50M60 166h35'/><circle cx='115' cy='210' r='6' fill='#e9dcc3'/><rect x='260' y='170' width='110' height='70' rx='8' fill='#c49a6c'/><rect x='280' y='230' width='70' height='45' fill='#e9dcc3'/><path d='M290 245h50M290 257h35'/><path d='M145 200C180 150 225 150 255 200' stroke-dasharray='2 9' stroke-width='4'/><path d='M243 185l14 16-20 4'/></svg>"
+     }
+    },
+    {
+     "topic_key": "acid-rain-so2-trading-1990",
+     "category": "Economics",
+     "hook": "A pollution market beat the rulebook on acid rain",
+     "story": [
+      "By the 1980s, sulfur dioxide from US power plants was a major cause of acid rain.",
+      "The 1990 Clean Air Act put a national cap on total power plant emissions.",
+      "Plants received allowances. Cleaner plants could sell spare allowances to dirtier ones.",
+      "Critics feared chaos. Instead, the program cut emissions at lower cost than most early estimates.",
+      "The idea came from economists such as J.H. Dales, who proposed tradable pollution rights in 1968."
+     ],
+     "lesson": "Fix the goal, then let a market find the cheapest road to it.",
+     "use_it": "When setting team targets, fix the outcome you need, such as a set number of qualified developer meetings, and let each BDM pick the cheapest route to it. Compare routes monthly and copy what works.",
+     "source_hint": "Schmalensee and Stavins, 'The SO2 Allowance Trading System', Journal of Economic Perspectives (2013); J.H. Dales, Pollution, Property and Prices (1968)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='93' cy='62' r='14' fill='#e9dcc3'/><circle cx='112' cy='38' r='18' fill='#e9dcc3'/><rect x='60' y='150' width='150' height='90' fill='#c49a6c'/><rect x='80' y='90' width='26' height='60' fill='#9c6b3f'/><rect x='130' y='110' width='26' height='40' fill='#9c6b3f'/><rect x='80' y='175' width='24' height='24' fill='#e9dcc3'/><rect x='120' y='175' width='24' height='24' fill='#e9dcc3'/><rect x='160' y='175' width='24' height='24' fill='#e9dcc3'/><path d='M40 240H230'/><circle cx='305' cy='140' r='45' fill='#d8c39d'/><circle cx='305' cy='140' r='30'/><path d='M295 140h20M305 128v24'/><path d='M235 200h70M293 188l14 12-14 12'/><path d='M305 250h-70M247 238l-14 12 14 12' fill='#b5442e'/></svg>"
+     }
+    },
+    {
+     "topic_key": "paris-peace-talks-table-1968",
+     "category": "Sales & Negotiation",
+     "hook": "Peace talks stalled for months over the shape of a table",
+     "story": [
+      "In 1968, delegations from the US, South Vietnam, North Vietnam and the National Liberation Front arrived in Paris.",
+      "Real talks could not start until they agreed who sat where, and at what kind of table.",
+      "North Vietnam and the NLF wanted the NLF treated as an equal party. Saigon refused.",
+      "In January 1969, after months of haggling, they settled on a large round table with two small side tables.",
+      "The shape stood in for status, and status was the real issue."
+     ],
+     "lesson": "Fights about process are often fights about respect. Settle the frame before the substance.",
+     "use_it": "Before a pricing talk with a developer, agree on who attends, the agenda and the decision date. If they push back on process, ask what status or risk it protects.",
+     "source_hint": "Henry Kissinger, Ending the Vietnam War (2003); Lien-Hang Nguyen, Hanoi's War (2012)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='200' cy='150' r='60' fill='#c49a6c'/><circle cx='200' cy='150' r='14' fill='#b5442e'/><rect x='28' y='130' width='42' height='42' fill='#d8c39d'/><rect x='330' y='130' width='42' height='42' fill='#d8c39d'/><circle cx='200' cy='65' r='11' fill='#6b4a2b'/><circle cx='260' cy='90' r='11' fill='#6b4a2b'/><circle cx='260' cy='210' r='11' fill='#6b4a2b'/><circle cx='140' cy='90' r='11' fill='#6b4a2b'/><circle cx='140' cy='210' r='11' fill='#6b4a2b'/><circle cx='200' cy='235' r='11' fill='#6b4a2b'/><circle cx='285' cy='150' r='11' fill='#6b4a2b'/><circle cx='115' cy='150' r='11' fill='#6b4a2b'/><circle cx='49' cy='100' r='11' fill='#6b4a2b'/><circle cx='351' cy='100' r='11' fill='#6b4a2b'/></svg>"
+     }
+    },
+    {
+     "topic_key": "dr-fox-lecture-naftulin-1973",
+     "category": "Persuasion & Behavior",
+     "hook": "A fake expert fooled a room of trained professionals",
+     "story": [
+      "Researchers at the University of Southern California School of Medicine hired an actor, Michael Fox.",
+      "They coached him to give a lecture on a topic he knew nothing about, with warmth, humour and confidence.",
+      "He was introduced as 'Dr. Myron L. Fox', an authority on applying mathematics to human behaviour.",
+      "The talk was packed with double talk and contradictions.",
+      "Audiences of educators and mental health professionals rated it highly, and most found it stimulating.",
+      "Critics later pointed out flaws in the study, but the 'Dr. Fox effect' stuck: charm can pass for content."
+     ],
+     "lesson": "Fluent delivery can pass for expertise. Judge the substance as hard as the style.",
+     "use_it": "Pair your confident pitch with proof a developer can verify, such as track record and references. When interviewing BDMs, ask for evidence and examples so charisma does not stand in for competence.",
+     "source_hint": "Naftulin, Ware and Donnelly, 'The Doctor Fox Lecture', Journal of Medical Education (1973)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M150 262L165 160H235L250 262Z' fill='#9c6b3f'/><path d='M158 160Q200 118 242 160Z' fill='#6b4a2b'/><circle cx='200' cy='100' r='28' fill='#e9dcc3'/><circle cx='190' cy='96' r='6'/><circle cx='210' cy='96' r='6'/><path d='M196 96h8M186 116q14 10 28 0'/><path d='M188 138l12 6 12-6v14l-12-6-12 6z' fill='#b5442e'/><path d='M270 45q50 -22 92 4q22 32 -14 52q-42 14 -78 -6z' fill='#e9dcc3'/><path d='M288 65q15 -12 30 0t30 0M292 82q15 -12 30 0t26 0'/><path d='M262 100l-20 18'/><circle cx='50' cy='272' r='16' fill='#6b4a2b'/><circle cx='95' cy='282' r='16' fill='#c49a6c'/><circle cx='310' cy='282' r='16' fill='#c49a6c'/><circle cx='355' cy='272' r='16' fill='#6b4a2b'/></svg>"
+     }
+    },
+    {
+     "topic_key": "walton-lost-lease-newport-1950",
+     "category": "Business History",
+     "hook": "Sam Walton lost his first big store over a lease clause",
+     "story": [
+      "In 1945, Sam Walton bought a Ben Franklin variety store in Newport, Arkansas.",
+      "He turned it into a standout, one of the best performers in his franchisor's network.",
+      "But his lease had no renewal option, a mistake he later admitted.",
+      "In 1950, the landlord refused to renew. The shop was so successful that he wanted it for his own son.",
+      "Walton, then about 32, moved to Bentonville and opened Walton's Five and Dime. Walmart followed in 1962."
+     ],
+     "lesson": "Read the exit clause before you fall in love with the deal.",
+     "use_it": "Before signing any partner or developer agreement, check renewal, exclusivity and termination terms. Ask what happens in year three if the other side holds all the leverage.",
+     "source_hint": "Sam Walton with John Huey, Made in America (1992)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='80' y='120' width='220' height='140' fill='#d8c39d'/><path d='M70 80H310L320 125H60Z' fill='#c49a6c'/><path d='M120 80L110 125M170 80L165 125M220 80L220 125M270 80L275 125'/><rect x='170' y='180' width='50' height='80' fill='#6b4a2b'/><rect x='100' y='160' width='50' height='50' fill='#e9dcc3'/><rect x='240' y='160' width='45' height='50' fill='#e9dcc3'/><circle cx='345' cy='200' r='14' fill='#b5442e'/><path d='M345 214V262M345 240h12M345 254h10'/><path d='M30 262H380'/></svg>"
+     }
+    },
+    {
+     "topic_key": "dubai-makani-smart-address",
+     "category": "Real Estate & Dubai",
+     "hook": "Dubai gave every building entrance its own 10 digit code",
+     "story": [
+      "In a fast growing city, 'near the big roundabout' makes a poor address.",
+      "In the early 2010s, Dubai Municipality introduced Makani, Arabic for 'my place'.",
+      "Each building entrance gets its own unique 10 digit number, often shown on a sign by the door.",
+      "Type the number into the Makani app and it can guide you to that exact entrance.",
+      "It is meant to help visitors, drivers and emergency services skip long phone calls."
+     ],
+     "lesson": "Clear identifiers make property easier to find, verify and trust.",
+     "use_it": "Ask agencies and developers to include the Makani number or exact location pin in every viewing invite and listing. It cuts wasted trips and shows your team handles detail.",
+     "source_hint": "Dubai Municipality, Makani Smart Address programme",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='90' y='90' width='120' height='172' fill='#d8c39d'/><rect x='108' y='108' width='24' height='24' fill='#e9dcc3'/><rect x='168' y='108' width='24' height='24' fill='#e9dcc3'/><rect x='108' y='150' width='24' height='24' fill='#e9dcc3'/><rect x='168' y='150' width='24' height='24' fill='#e9dcc3'/><rect x='108' y='192' width='24' height='24' fill='#e9dcc3'/><rect x='168' y='192' width='24' height='24' fill='#e9dcc3'/><rect x='134' y='222' width='32' height='40' fill='#6b4a2b'/><path d='M215 250C260 240 290 215 310 180' stroke-dasharray='2 9' stroke-width='4'/><path d='M310 60c-25 0-40 18-40 38 0 28 40 62 40 62s40-34 40-62c0-20-15-38-40-38z' fill='#b5442e'/><circle cx='310' cy='98' r='13' fill='#e9dcc3'/><path d='M40 262H370'/></svg>"
+     }
+    },
+    {
+     "topic_key": "money-illusion-shafir-1997",
+     "category": "Money & Investing",
+     "hook": "A raise that lost to inflation still felt like a win",
+     "story": [
+      "In 1997, economists Eldar Shafir, Peter Diamond and Amos Tversky studied 'money illusion'.",
+      "They described Ann, who got a 2 percent raise with no inflation.",
+      "And Barbara, who got a 5 percent raise while inflation ran at 4 percent.",
+      "In real terms, Ann was clearly better off. A majority of people agreed.",
+      "Yet a majority also guessed Barbara would be the happier one. Big nominal numbers feel good."
+     ],
+     "lesson": "Nominal numbers feel real. Always ask what they buy after inflation and costs.",
+     "use_it": "When an agency or developer celebrates a headline number, such as a higher commission rate or sales volume, ask what it is after costs, discounts and inflation. Apply the same test when you set BDM pay raises.",
+     "source_hint": "Shafir, Diamond and Tversky, 'Money Illusion', Quarterly Journal of Economics (1997)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='130' cy='170' r='65' fill='#d8c39d'/><circle cx='130' cy='170' r='46' fill='#e9dcc3'/><path d='M130 145V195M115 160q15 -12 30 0M115 182q15 12 30 0'/><path d='M230 240V110M205 138l25-32 25 32' stroke-width='5'/><circle cx='320' cy='95' r='40' fill='#b5442e'/><path d='M320 135q-10 30 5 55q8 14 -2 30'/><circle cx='322' cy='240' r='20' fill='#c49a6c'/><path d='M322 230v20'/></svg>"
+     }
+    },
+    {
+     "topic_key": "amazon-six-page-memo-2004",
+     "category": "Leadership & Hiring",
+     "hook": "Bezos banned PowerPoint and made meetings start in silence",
+     "story": [
+      "Around 2004, Jeff Bezos told his senior team to stop using PowerPoint in meetings.",
+      "Instead, the presenter writes a memo of up to six pages, in full sentences.",
+      "Meetings begin with everyone reading it in silence, like a study hall.",
+      "Bezos argued that bullet points can hide weak thinking, while full sentences expose it.",
+      "A good memo can take a week or more to write. That effort is the point."
+     ],
+     "lesson": "Full sentences force full thinking. Slides let you hide the gaps.",
+     "use_it": "Ask each BDM to write a one page deal memo before a big developer meeting: who decides, what they fear, and what we ask. Read it together in silence first, then talk.",
+     "source_hint": "Colin Bryar and Bill Carr, Working Backwards (2021)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='30' y='50' width='150' height='100' fill='#e9dcc3'/><path d='M50 75h70M50 95h50M50 115h60'/><path d='M50 62L160 138M160 62L50 138' stroke-width='5'/><circle cx='50' cy='62' r='6' fill='#b5442e'/><path d='M105 150V190M80 190h50'/><rect x='260' y='45' width='110' height='150' fill='#d8c39d'/><rect x='240' y='60' width='110' height='150' fill='#e9dcc3'/><path d='M255 90h80M255 108h80M255 126h80M255 144h60M255 162h75'/><path d='M30 272H370'/><circle cx='110' cy='235' r='16' fill='#c49a6c'/><circle cx='200' cy='240' r='16' fill='#c49a6c'/><circle cx='290' cy='235' r='16' fill='#c49a6c'/><path d='M60 262Q110 235 160 262M150 262Q200 240 250 262M240 262Q290 235 340 262'/></svg>"
+     }
+    },
+    {
+     "topic_key": "bat-bomb-project-x-ray-1943",
+     "category": "History's Surprises",
+     "hook": "The US once tried to bomb Japan with bats",
+     "story": [
+      "After Pearl Harbor, Pennsylvania dental surgeon Lytle Adams pitched a wild idea: bats carrying tiny incendiary bombs.",
+      "Many Japanese buildings were wooden, and bats roost in attics, so they could start many small fires at once.",
+      "The US Army tested the idea as Project X-Ray, reportedly with Roosevelt's blessing.",
+      "In a 1943 test in New Mexico, some bats escaped and burned down a hangar and a general's car.",
+      "The project cost roughly 2 million dollars and was dropped in 1944."
+     ],
+     "lesson": "A clever idea still needs a small field test before you bet the farm.",
+     "use_it": "Pilot any new outreach idea with two or three BDMs for two weeks before rolling it out to the whole team. Let the small fire happen in a hangar, not in the main pipeline.",
+     "source_hint": "Jack Couffer, Bat Bomb: World War II's Other Secret Weapon (1992)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M180 150C140 100 90 110 50 140C75 140 85 160 100 175C110 160 125 165 140 185C150 170 165 175 182 190Z' fill='#9c6b3f'/><path d='M220 150C260 100 310 110 350 140C325 140 315 160 300 175C290 160 275 165 260 185C250 170 235 175 218 190Z' fill='#9c6b3f'/><ellipse cx='200' cy='165' rx='24' ry='36' fill='#6b4a2b'/><circle cx='200' cy='118' r='19' fill='#6b4a2b'/><path d='M187 106l-7-24 17 13zM213 106l7-24-17 13z' fill='#6b4a2b'/><circle cx='193' cy='116' r='3' fill='#e9dcc3'/><circle cx='207' cy='116' r='3' fill='#e9dcc3'/><circle cx='200' cy='214' r='13' fill='#3b2a1a'/><path d='M200 227q-10 12 0 24q10 -12 0 -24z' fill='#b5442e'/></svg>"
+     }
+    },
+    {
+     "topic_key": "waldfogel-deadweight-loss-christmas",
+     "category": "Economics",
+     "hook": "An economist said Christmas gifts quietly destroy value",
+     "story": [
+      "In 1993, economist Joel Waldfogel asked Yale students what their Christmas gifts were worth to them.",
+      "He also asked what the givers had paid. Recipients valued gifts at roughly 10 to 33 percent less.",
+      "The reason: givers guess your taste and often miss, so money spent for you buys less than money you spend yourself.",
+      "He called the gap the deadweight loss of Christmas. The paper ran in the American Economic Review."
+     ],
+     "lesson": "Spending on someone's behalf destroys value whenever you guess what they want.",
+     "use_it": "Before you shape a package for a developer or agency, ask what they would actually value. A cheaper offer built around their stated need beats a bigger one you guessed.",
+     "source_hint": "Joel Waldfogel, 'The Deadweight Loss of Christmas', American Economic Review (1993)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='100' y='140' width='160' height='120' fill='#d8c39d'/><rect x='90' y='108' width='180' height='36' fill='#c49a6c'/><path d='M180 108V260' stroke='#b5442e' stroke-width='12'/><path d='M180 108C150 60 100 80 140 106M180 108C210 60 260 80 220 106' fill='#e9dcc3'/><circle cx='320' cy='230' r='28' fill='#e9dcc3'/><circle cx='320' cy='230' r='16' fill='#d8c39d'/><path d='M300 150L320 190M340 150L320 190M320 150V190'/></svg>"
+     }
+    },
+    {
+     "topic_key": "bunau-varilla-nicaragua-stamps-1902",
+     "category": "Sales & Negotiation",
+     "hook": "A volcano stamp helped decide where the canal went",
+     "story": [
+      "In 1902 the US Senate was torn between a canal through Nicaragua or through Panama.",
+      "Philippe Bunau-Varilla, a French engineer with Panama interests, mailed every senator a Nicaraguan stamp.",
+      "The stamp showed a smoking volcano. Its quiet message: Nicaragua is volcanic.",
+      "The Senate backed Panama in June 1902. Historians debate how much the stamps mattered, but he did use them."
+     ],
+     "lesson": "One simple visual can make an abstract risk feel real.",
+     "use_it": "When a developer or agency doubts a competing option, show one concrete picture of the risk instead of a long argument. Keep it factual and let them draw the conclusion.",
+     "source_hint": "David McCullough, The Path Between the Seas (1977)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='110' y='40' width='180' height='220' fill='#e9dcc3'/><rect x='130' y='60' width='140' height='180' fill='#d8c39d'/><path d='M140 230L200 120L260 230Z' fill='#9c6b3f'/><path d='M200 120C180 100 215 85 195 65' stroke='#b5442e' stroke-width='4'/><circle cx='125' cy='40' r='4'/><circle cx='155' cy='40' r='4'/><circle cx='185' cy='40' r='4'/><circle cx='215' cy='40' r='4'/><circle cx='245' cy='40' r='4'/><circle cx='275' cy='40' r='4'/><path d='M150 255H250'/></svg>"
+     }
+    },
+    {
+     "topic_key": "wanamaker-fixed-price-oak-hall-1861",
+     "category": "Sales & Negotiation",
+     "hook": "The price tag was once a radical sales idea",
+     "story": [
+      "For centuries, shop prices were negotiated, and the sharpest haggler got the best deal.",
+      "Some Quaker merchants already posted one price for everyone.",
+      "In 1861, John Wanamaker opened Oak Hall in Philadelphia with marked prices and a refund promise.",
+      "Buyers could trust the tag without a fight, and the business grew into a major department store."
+     ],
+     "lesson": "Removing the haggle can be a selling point when trust is the scarce thing.",
+     "use_it": "Make your offers easy to compare and explain how they are structured. Developers and agencies who feel no one is playing games with the terms move faster.",
+     "source_hint": "William Leach, Land of Desire (1993); Wanamaker biographies",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M90 100H250L320 160L250 220H90Z' fill='#d8c39d'/><circle cx='285' cy='160' r='9' fill='#e9dcc3'/><path d='M285 151C285 100 330 70 350 40' stroke-width='2'/><path d='M120 140H210M120 180H180' stroke='#b5442e' stroke-width='6'/><rect x='80' y='235' width='240' height='35' fill='#c49a6c'/><path d='M80 235L100 250L120 235L140 250L160 235L180 250L200 235L220 250L240 235L260 250L280 235L300 250L320 235'/></svg>"
+     }
+    },
+    {
+     "topic_key": "milgram-obedience-1961",
+     "category": "Persuasion & Behavior",
+     "hook": "Calm authority pushed ordinary people further than expected",
+     "story": [
+      "In 1961 at Yale, Stanley Milgram told volunteers to give a 'learner' shocks for wrong answers.",
+      "The shocks were fake and the learner was an actor, but the volunteers did not know.",
+      "A man in a grey lab coat answered doubts with: 'The experiment requires that you continue.'",
+      "In the best known version, 26 of 40 men went all the way to 450 volts."
+     ],
+     "lesson": "People follow calm authority further than they predict, so check who is giving the instruction.",
+     "use_it": "When you give your BDMs a script or target, invite pushback out loud and ask what feels off. Your tone and title carry more weight than you may notice.",
+     "source_hint": "Stanley Milgram, 'Behavioral Study of Obedience', Journal of Abnormal and Social Psychology (1963)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='170' y='150' width='200' height='110' fill='#c49a6c'/><path d='M200 200A40 40 0 0 1 280 200Z' fill='#e9dcc3'/><path d='M240 200L262 172' stroke='#b5442e' stroke-width='5'/><rect x='295' y='175' width='12' height='28' fill='#d8c39d'/><rect x='318' y='175' width='12' height='28' fill='#d8c39d'/><rect x='341' y='175' width='12' height='28' fill='#d8c39d'/><circle cx='80' cy='80' r='28' fill='#e9dcc3'/><path d='M50 260V160C50 135 110 135 110 160V260Z' fill='#d8c39d'/><path d='M110 180L170 195'/></svg>"
+     }
+    },
+    {
+     "topic_key": "pilkington-float-glass-1959",
+     "category": "Business History",
+     "hook": "Flat window glass came from molten glass floating on metal",
+     "story": [
+      "In the early 1950s, Britain's Pilkington Brothers wanted flat glass without costly grinding and polishing.",
+      "Alastair Pilkington's idea: float molten glass on a bath of molten tin. Legend says he got it while washing up.",
+      "Whether the dishes are true or not, the physics was real: liquid settles flat and glossy.",
+      "After years of expensive trials, the float process went commercial in 1959. Most flat glass is now made this way."
+     ],
+     "lesson": "Breakthroughs hide in long, boring experiments, so budget for the middle.",
+     "use_it": "A new developer partnership or BDM playbook will look clumsy for months. Fund the slow testing phase before you judge it.",
+     "source_hint": "Pilkington company history; Science Museum Group, float glass process",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='40' y='170' width='320' height='80' fill='#9c6b3f'/><rect x='40' y='150' width='320' height='24' fill='#e9dcc3'/><circle cx='70' cy='120' r='16' fill='#c49a6c'/><circle cx='120' cy='120' r='16' fill='#c49a6c'/><path d='M40 130H340'/><path d='M60 90C80 70 70 50 90 40M140 95C160 75 150 55 170 45' stroke='#b5442e' stroke-width='3'/><path d='M60 250V270M340 250V270'/></svg>"
+     }
+    },
+    {
+     "topic_key": "uae-weekend-change-2022",
+     "category": "Real Estate & Dubai",
+     "hook": "The UAE changed its working week in 2022",
+     "story": [
+      "On 1 January 2022 the UAE moved federal government work to a Monday to Friday week.",
+      "Friday became a half day, and Saturday and Sunday became the weekend.",
+      "The stated aim was to line up with global markets, banks and business partners.",
+      "Private companies set their own schedules, so counterparties can still differ."
+     ],
+     "lesson": "A shared calendar is a hidden piece of market infrastructure.",
+     "use_it": "When booking calls with developers, agencies and overseas partners, confirm their working days and Friday hours first. Do not assume everyone follows the same week.",
+     "source_hint": "UAE Government announcement, December 2021; u.ae official portal",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='60' y='50' width='280' height='210' fill='#e9dcc3'/><rect x='60' y='50' width='280' height='42' fill='#9c6b3f'/><path d='M100 92V260M140 92V260M180 92V260M220 92V260M260 92V260M300 92V260M60 140H340M60 190H340'/><rect x='260' y='140' width='80' height='50' fill='#b5442e'/><rect x='140' y='190' width='40' height='50' fill='#d8c39d'/><path d='M100 30V60M300 30V60'/></svg>"
+     }
+    },
+    {
+     "topic_key": "markopolos-madoff-too-smooth-2000",
+     "category": "Money & Investing",
+     "hook": "Returns that were too smooth exposed a giant fraud",
+     "story": [
+      "Bernie Madoff's fund reported small, steady gains almost every month for years.",
+      "Analyst Harry Markopolos studied the numbers and decided they could not be real.",
+      "He wrote to the SEC in 2000 and warned again in later years.",
+      "Madoff confessed in December 2008. Investors lost billions."
+     ],
+     "lesson": "Returns that look too smooth are a question, not a comfort.",
+     "use_it": "When a lead, a developer or an investment shows a perfect curve, ask how it is produced and ask for the raw numbers. Smooth in real markets usually means managed.",
+     "source_hint": "Harry Markopolos, No One Would Listen (2010); US SEC Inspector General report (2009)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='50' y='40' width='300' height='220' fill='#e9dcc3'/><path d='M70 240H330M70 240V60'/><path d='M80 220C110 170 130 230 160 160C190 100 210 170 240 120C270 80 290 130 320 90' stroke='#9c6b3f'/><path d='M80 230L320 80' stroke='#b5442e' stroke-width='5'/><circle cx='320' cy='80' r='8' fill='#d8c39d'/></svg>"
+     }
+    },
+    {
+     "topic_key": "washington-newburgh-address-1783",
+     "category": "Leadership & Hiring",
+     "hook": "Washington ended a revolt by fumbling for his glasses",
+     "story": [
+      "In March 1783, unpaid Continental Army officers were angry, and some talked of defying Congress.",
+      "At Newburgh, New York, General George Washington walked into their meeting uninvited and asked for patience.",
+      "Then he struggled to read a letter and pulled out glasses, saying he had grown not only gray but almost blind in their service.",
+      "Many officers wept, and the mood broke. The plot faded."
+     ],
+     "lesson": "One honest moment of weakness can reset a room faster than a speech.",
+     "use_it": "When your BDMs are tired or doubtful, show your own strain before you give a pep talk. Honest vulnerability buys more trust than a polished target slide.",
+     "source_hint": "Ron Chernow, Washington: A Life (2010); Newburgh Address, March 15, 1783",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='140' cy='110' r='36' fill='#e9dcc3'/><circle cx='260' cy='110' r='36' fill='#e9dcc3'/><path d='M176 110C190 95 210 95 224 110'/><path d='M104 110L60 90M296 110L340 90'/><rect x='90' y='190' width='220' height='70' fill='#d8c39d'/><path d='M110 210H290M110 230H240' stroke='#9c6b3f'/><circle cx='300' cy='235' r='10' fill='#b5442e'/></svg>"
+     }
+    },
+    {
+     "topic_key": "eyam-plague-village-1665",
+     "category": "History's Surprises",
+     "hook": "A village locked itself in to stop the plague",
+     "story": [
+      "In 1665 plague reached the English village of Eyam, reportedly in a bundle of cloth from London.",
+      "Rector William Mompesson and his predecessor Thomas Stanley urged villagers to stay inside the parish.",
+      "Neighbours left food at a boundary stone, and coins were dropped into vinegar for disinfection.",
+      "Many villagers died, but the plague did not spread widely to nearby towns. Historians debate the details."
+     ],
+     "lesson": "Costly rules work when people understand what they protect.",
+     "use_it": "When you ask your BDMs to follow an unpopular process, such as logging every call, explain what it protects. People keep hard rules when they see the reason.",
+     "source_hint": "Eyam Museum records; Patrick Wallis, 'A dreadful heritage', History Workshop Journal (2006)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='230' y='150' width='80' height='90' fill='#d8c39d'/><path d='M220 150L270 100L320 150Z' fill='#9c6b3f'/><rect x='255' y='195' width='26' height='45' fill='#6b4a2b'/><rect x='340' y='170' width='40' height='70' fill='#c49a6c'/><path d='M335 170L360 140L385 170Z' fill='#9c6b3f'/><circle cx='60' cy='245' r='14' fill='#e9dcc3'/><circle cx='100' cy='245' r='14' fill='#e9dcc3'/><circle cx='140' cy='245' r='14' fill='#e9dcc3'/><circle cx='180' cy='245' r='14' fill='#e9dcc3'/><path d='M40 270H200M270 90V70M262 78H278' stroke='#b5442e'/></svg>"
+     }
+    },
+    {
+     "topic_key": "roig-eccentric-training-2009",
+     "category": "Science & Fitness",
+     "hook": "Lowering the weight may build more than lifting it",
+     "story": [
+      "Muscles can handle more load while lengthening than while shortening. The lowering phase is called the eccentric.",
+      "In 2009, Marcel Roig and colleagues reviewed studies comparing eccentric and concentric training in the British Journal of Sports Medicine.",
+      "Eccentric work tended to beat concentric-only work for strength, and often for muscle size too.",
+      "The catch: heavy lowering can cause more soreness, so ease into it."
+     ],
+     "lesson": "Control the way down, because the lowering half of a rep pulls its weight.",
+     "use_it": "On push day, take about two to three seconds lowering the bench and overhead press. On legs, lower squats and Romanian deadlifts with control, and back off if soreness hurts your next session.",
+     "source_hint": "Roig et al., 'The effects of eccentric versus concentric resistance training', British Journal of Sports Medicine (2009)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M70 150H330' stroke-width='5'/><rect x='95' y='105' width='24' height='90' fill='#9c6b3f'/><rect x='125' y='120' width='18' height='60' fill='#c49a6c'/><rect x='281' y='105' width='24' height='90' fill='#9c6b3f'/><rect x='257' y='120' width='18' height='60' fill='#c49a6c'/><path d='M200 40V110' stroke='#b5442e' stroke-width='6'/><path d='M180 90L200 118L220 90' stroke='#b5442e' stroke-width='6'/><path d='M60 250H340' stroke-width='4'/></svg>"
+     }
+    }
+   ]
+  },
   {
    "date": "2026-12-25",
    "cards": [
