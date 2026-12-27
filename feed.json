@@ -1,6 +1,361 @@
 {
- "generated": "2026-12-26T01:53:58+00:00",
+ "generated": "2026-12-27T01:55:45+00:00",
  "days": [
+  {
+   "date": "2026-12-27",
+   "cards": [
+    {
+     "topic_key": "rawls-veil-of-ignorance-1971",
+     "category": "Mental Models",
+     "hook": "One question designs fairer deals: which chair do you get?",
+     "story": [
+      "Cutting a cake fairly is easy: let one child cut, and let the other choose first.",
+      "In 1971 the philosopher John Rawls turned that trick into a thought experiment.",
+      "Write the rules of a society without knowing if you will be rich or poor, strong or weak.",
+      "Rawls argued you would pick rules you could live with from any seat. He called it the veil of ignorance."
+     ],
+     "lesson": "Design every deal as if you might end up sitting on the other side.",
+     "use_it": "Before you send a developer package or a BDM commission plan, read it from the other chair. If you would refuse it as the recipient, rewrite it before anyone else has to.",
+     "source_hint": "John Rawls, A Theory of Justice (1971)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M45 205v38a75 26 0 0 0 150 0v-38z' fill='#c49a6c'/><ellipse cx='120' cy='205' rx='75' ry='26' fill='#e9dcc3'/><path d='M120 205l52-12M120 205l48 22'/><circle cx='120' cy='190' r='7' fill='#b5442e'/><path d='M210 150l28 62-12 6-26-58z' fill='#e9dcc3'/><path d='M238 212l8 20' stroke-width='6'/><path d='M240 275q4-62 50-66q46 4 50 66z' fill='#9c6b3f'/><circle cx='290' cy='150' r='26' fill='#e9dcc3'/><path d='M252 175q-4-62 38-64q42 2 38 64q-38 14-76 0z' fill='#d8c39d'/><path d='M270 140q20 8 40 0' stroke-width='2'/></svg>"
+     }
+    },
+    {
+     "topic_key": "abilene-paradox-harvey-1974",
+     "category": "Mental Models",
+     "hook": "A family drove 53 miles in the heat that nobody wanted",
+     "story": [
+      "Management professor Jerry Harvey told of a scorching July afternoon in Coleman, Texas.",
+      "His family was playing dominoes on the porch when someone suggested dinner in Abilene, 53 miles away.",
+      "Everyone said yes. The car had no air conditioning, the road was dusty, and the food was bad.",
+      "Back home, each person admitted they never wanted to go. They had agreed because they thought everyone else did.",
+      "Harvey called it the Abilene paradox: a group choosing what no member wants."
+     ],
+     "lesson": "Silent agreement is not agreement. Ask each person separately.",
+     "use_it": "In team meetings, have each BDM write their view before anyone speaks. With developer buying groups, a room full of nods can hide a no, so ask each stakeholder privately.",
+     "source_hint": "Jerry B. Harvey, 'The Abilene Paradox: The Management of Agreement', Organizational Dynamics (1974)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='330' cy='60' r='26' fill='#b5442e'/><path d='M330 20v-10M330 100v10M290 60h-10M370 60h10M302 32l-7-7M358 32l7-7M302 88l-7 7M358 88l7 7'/><path d='M95 190l22-48h98l32 48z' fill='#e9dcc3'/><rect x='45' y='188' width='262' height='46' rx='14' fill='#c49a6c'/><circle cx='140' cy='165' r='12' fill='#9c6b3f'/><circle cx='178' cy='165' r='12' fill='#9c6b3f'/><circle cx='212' cy='167' r='10' fill='#6b4a2b'/><circle cx='100' cy='236' r='22' fill='#6b4a2b'/><circle cx='250' cy='236' r='22' fill='#6b4a2b'/><path d='M15 266h370M25 286h40M120 286h50M30 205h-14M34 220h-20'/></svg>"
+     }
+    },
+    {
+     "topic_key": "cash-for-clunkers-mian-sufi-2009",
+     "category": "Economics",
+     "hook": "Paying people to scrap cars mostly moved sales forward in time",
+     "story": [
+      "In July 2009 the US offered $3,500 to $4,500 to people who scrapped an old car for a new one.",
+      "Roughly 680,000 cars were traded in, and dealers saw a rush.",
+      "Each old engine was destroyed on purpose, with a sodium silicate mix in the oil.",
+      "Economists Atif Mian and Amir Sufi tracked sales afterwards.",
+      "They found the boost was mostly borrowed from later months and was almost entirely gone within roughly seven months."
+     ],
+     "lesson": "A discount can buy a spike, not demand. Check what happens after it ends.",
+     "use_it": "When you offer a developer or agency a launch incentive, track the pipeline for three months after it ends. If deals only moved earlier, you paid to shift the calendar, not to grow.",
+     "source_hint": "Atif Mian and Amir Sufi, 'The Effects of Fiscal Stimulus: Evidence from the 2009 Cash for Clunkers Program', Quarterly Journal of Economics (2012)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M50 200l18-38h72l26 38z' fill='#e9dcc3'/><rect x='30' y='198' width='160' height='38' rx='10' fill='#9c6b3f'/><circle cx='70' cy='240' r='18' fill='#6b4a2b'/><circle cx='155' cy='240' r='18' fill='#6b4a2b'/><circle cx='28' cy='182' r='9' fill='#d8c39d'/><circle cx='16' cy='160' r='12' fill='#e9dcc3'/><circle cx='30' cy='134' r='14' fill='#d8c39d'/><ellipse cx='310' cy='244' rx='48' ry='12' fill='#d8c39d'/><ellipse cx='310' cy='226' rx='48' ry='12' fill='#c49a6c'/><ellipse cx='310' cy='208' rx='48' ry='12' fill='#d8c39d'/><ellipse cx='310' cy='190' rx='48' ry='12' fill='#b5442e'/><path d='M215 150q40-50 80-20M285 120l10 10-14 6'/></svg>"
+     }
+    },
+    {
+     "topic_key": "picasso-napkin-legend",
+     "category": "Sales & Negotiation",
+     "hook": "Legend: Picasso's napkin sketch took seconds and cost a fortune",
+     "story": [
+      "This is a legend, told in many versions, with no confirmed original.",
+      "A woman spots Picasso in a Paris cafe and asks for a quick sketch on a napkin.",
+      "He draws it in seconds, then names a high price.",
+      "She protests that it took him almost no time. He answers that it took him his whole life.",
+      "True or not, it survives because buyers recognize the logic."
+     ],
+     "lesson": "Price the result and the years behind it, not the minutes it took.",
+     "use_it": "When a developer says a subscription is expensive for what looks like a listing, anchor on the outcome: qualified broker demand and the network behind it. Never defend the price by counting your hours.",
+     "source_hint": "Folk anecdote with many variants and no verified origin; treat it as a parable",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M40 258h320'/><path d='M90 90l190-20 20 150-190 24z' fill='#e9dcc3'/><path d='M90 90l190-20'/><path d='M140 170q30-70 70-30t40-40M165 150q8-10 18 0M210 150q8-10 18 0M170 190q25 18 55 0'/><path d='M345 35l22 22-70 70-26 6 6-26z' fill='#c49a6c'/><circle cx='330' cy='235' r='22' fill='#b5442e'/><circle cx='330' cy='235' r='12'/></svg>"
+     }
+    },
+    {
+     "topic_key": "schultz-boomerang-effect-2007",
+     "category": "Persuasion & Behavior",
+     "hook": "Telling people they beat the average made them waste more power",
+     "story": [
+      "In 2007 researchers hung notes on doors in San Marcos, California.",
+      "Each note told a household how its electricity use compared with neighbors.",
+      "Heavy users cut back. Light users did the opposite and used more, as if the average gave them permission.",
+      "Researchers called it the boomerang effect.",
+      "Then they added a simple smiley face for the light users. The boomerang disappeared."
+     ],
+     "lesson": "Showing the average can pull everyone toward it. Add approval to protect your best.",
+     "use_it": "A BDM leaderboard can tempt your top performers to coast toward the middle. Pair any team average with personal recognition for those above it, so strong people feel seen.",
+     "source_hint": "P. Wesley Schultz et al., 'The Constructive, Destructive, and Reconstructive Power of Social Norms', Psychological Science (2007)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M10 232h380'/><path d='M20 232v-80l35-30 35 30v80z' fill='#d8c39d'/><path d='M310 232v-80l35-30 35 30v80z' fill='#d8c39d'/><path d='M110 232V142l90-70 90 70v90z' fill='#e9dcc3'/><rect x='170' y='172' width='60' height='60' fill='#9c6b3f'/><rect x='125' y='160' width='30' height='30' fill='#d8c39d'/><rect x='245' y='160' width='30' height='30' fill='#d8c39d'/><rect x='182' y='148' width='36' height='48' rx='6' fill='#b5442e'/><circle cx='200' cy='168' r='12' fill='#e9dcc3'/><path d='M195 165v1M205 165v1M194 172q6 6 12 0' stroke-width='2.5'/><path d='M200 28a14 14 0 0 1 8 25v8h-16v-8a14 14 0 0 1 8-25z' fill='#d8c39d'/></svg>"
+     }
+    },
+    {
+     "topic_key": "guinness-book-of-records-1955",
+     "category": "Business History",
+     "hook": "A bar argument about birds became a world famous book",
+     "story": [
+      "In 1951 Sir Hugh Beaver, managing director of Guinness, went on a shooting trip in Ireland.",
+      "He and his hosts argued over which European game bird was fastest. No book could settle it.",
+      "He realized pubs everywhere must host the same kind of argument.",
+      "Guinness hired twin brothers Norris and Ross McWhirter, who compiled the answers.",
+      "The first Guinness Book of Records came out in 1955 and was a best seller by Christmas."
+     ],
+     "lesson": "Own the answer to the question your market keeps arguing about.",
+     "use_it": "Publish the reference brokers keep asking each other about, such as how off-plan registration and escrow work in plain English, with no projects, prices or fees. Being the trusted source brings the meetings.",
+     "source_hint": "Guinness World Records company history; first edition of the Guinness Book of Records (1955)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M60 120l12 125h76l12-125z' fill='#6b4a2b'/><path d='M56 120q0-30 24-28q10-18 34-6q28-6 34 18q4 8 4 16z' fill='#e9dcc3'/><path d='M215 165l70-10 70 10v90l-70-10-70 10z' fill='#c49a6c'/><path d='M285 155v90'/><path d='M300 155v38l8-8 8 8v-36' fill='#b5442e'/><path d='M230 70q20-24 40 0q20-24 40 0'/><circle cx='270' cy='76' r='6' fill='#9c6b3f'/><path d='M205 62h-30M210 80h-36'/></svg>"
+     }
+    },
+    {
+     "topic_key": "dubai-district-cooling-charges",
+     "category": "Real Estate & Dubai",
+     "hook": "In many Dubai towers, the cold comes from a plant down the road",
+     "story": [
+      "Many Dubai towers do not cool themselves with their own plant.",
+      "Instead, chilled water arrives by underground pipe from a central district cooling plant.",
+      "Dubai has one of the largest district cooling networks in the world, and Empower says it is the biggest provider.",
+      "The cooling is often billed on its own line, apart from electricity and water.",
+      "A buyer who compares only rent or price can miss a real running cost."
+     ],
+     "lesson": "Compare running costs, not just the headline number.",
+     "use_it": "Coach agency brokers to ask every building how it is cooled and billed before they quote returns. Brokers who volunteer the full picture win repeat clients.",
+     "source_hint": "Empower public materials on district cooling in Dubai; always check each building's own terms",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M10 215h380'/><rect x='40' y='80' width='56' height='135' fill='#d8c39d'/><rect x='115' y='40' width='60' height='175' fill='#c49a6c'/><rect x='195' y='100' width='50' height='115' fill='#e9dcc3'/><path d='M54 100h28M54 125h28M54 150h28M54 175h28M130 62h30M130 90h30M130 118h30M130 146h30M130 174h30M208 120h24M208 145h24M208 170h24' stroke-width='2'/><rect x='285' y='150' width='90' height='65' fill='#9c6b3f'/><rect x='298' y='120' width='22' height='30' fill='#d8c39d'/><rect x='340' y='120' width='22' height='30' fill='#d8c39d'/><path d='M68 215v40h282v-40M145 215v40M220 215v40' stroke-width='5'/><path d='M330 40v40M310 60h40M316 46l28 28M344 46l-28 28' stroke='#b5442e'/></svg>"
+     }
+    },
+    {
+     "topic_key": "vw-porsche-short-squeeze-2008",
+     "category": "Money & Investing",
+     "hook": "Short sellers bet against VW and briefly made it the richest firm",
+     "story": [
+      "In 2008 Porsche quietly built up Volkswagen shares and options, aiming to take control.",
+      "Hedge funds bet VW's price would fall, borrowing shares to sell short.",
+      "On 26 October 2008 Porsche revealed it controlled, with options, about 74% of VW.",
+      "The state of Lower Saxony held roughly another 20%, so very few shares were left to trade.",
+      "Shorts rushed to buy back. The price spiked from roughly 200 euros to over 1,000 within days.",
+      "For a short moment VW was the most valuable listed company on Earth."
+     ],
+     "lesson": "A trade can be right on value and still be wrecked by who else holds the supply.",
+     "use_it": "Before you short or buy a thinly traded stock, check the free float and who holds options. Size every position so a squeeze cannot end you.",
+     "source_hint": "Porsche press release (26 Oct 2008); Financial Times and Reuters coverage, October 2008",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M40 30v230h200'/><path d='M55 225l40-10 35 8 40-15 30 5 25-12 15-150 25 150 40 20' stroke-width='4'/><circle cx='240' cy='51' r='9' fill='#b5442e'/><path d='M300 120l12-22h42l18 22z' fill='#e9dcc3'/><rect x='285' y='118' width='100' height='26' rx='8' fill='#c49a6c'/><circle cx='312' cy='146' r='11' fill='#6b4a2b'/><circle cx='360' cy='146' r='11' fill='#6b4a2b'/></svg>"
+     }
+    },
+    {
+     "topic_key": "roberge-hubspot-hiring-data",
+     "category": "Leadership & Hiring",
+     "hook": "HubSpot's first sales hire scored his hiring gut against results",
+     "story": [
+      "In 2007 Mark Roberge became HubSpot's first sales hire and later led its sales team.",
+      "He listed traits he thought mattered: coachability, curiosity, prior success, intelligence and work ethic.",
+      "He scored every candidate on them during interviews.",
+      "Then he tracked how each hire performed and checked which scores really predicted results.",
+      "He adjusted his hiring to match what the numbers showed, not what felt right."
+     ],
+     "lesson": "Treat your hiring gut as a hypothesis, then test it against results.",
+     "use_it": "Score every BDM candidate on the same few traits, then review those scores against their first six months of pipeline. After two or three hires you will know which questions actually predict a performer.",
+     "source_hint": "Mark Roberge, The Sales Acceleration Formula (2015)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='70' cy='120' r='24' fill='#d8c39d'/><path d='M35 215q0-45 35-45q35 0 35 45z' fill='#d8c39d'/><circle cx='170' cy='120' r='24' fill='#e9dcc3'/><path d='M135 215q0-45 35-45q35 0 35 45z' fill='#e9dcc3'/><circle cx='270' cy='120' r='24' fill='#c49a6c'/><path d='M235 215q0-45 35-45q35 0 35 45z' fill='#c49a6c'/><rect x='50' y='265' width='40' height='20' fill='#9c6b3f'/><rect x='150' y='235' width='40' height='50' fill='#b5442e'/><rect x='250' y='250' width='40' height='35' fill='#9c6b3f'/><circle cx='195' cy='105' r='34'/><path d='M219 130l32 34' stroke-width='7'/></svg>"
+     }
+    },
+    {
+     "topic_key": "henry-box-brown-1849",
+     "category": "History's Surprises",
+     "hook": "In 1849 a man mailed himself to freedom",
+     "story": [
+      "In 1849 Henry Brown, enslaved in Richmond, Virginia, wanted freedom in the North.",
+      "With help from friends, he was sealed into a wooden crate roughly three feet long and shipped by the Adams Express Company.",
+      "It was addressed to an anti-slavery office in Philadelphia, some 300 miles away.",
+      "The trip took about 27 hours, with the crate sometimes turned upside down.",
+      "He arrived alive and became known as Henry 'Box' Brown."
+     ],
+     "lesson": "The best route in is often a channel everyone already trusts.",
+     "use_it": "Skip cold approaches where you can. Ask existing developers and agencies for introductions: a trusted channel carries you past the gatekeeper faster than any clever pitch.",
+     "source_hint": "Narrative of the Life of Henry Box Brown (1851); William Still, The Underground Railroad (1872)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='110' y='110' width='150' height='100' fill='#c49a6c'/><path d='M110 143h150M110 176h150M135 110v100M235 110v100'/><circle cx='122' cy='127' r='3' fill='#3b2a1a'/><circle cx='248' cy='127' r='3' fill='#3b2a1a'/><path d='M260 125l30 10-6 26-30-6z' fill='#e9dcc3'/><circle cx='272' cy='141' r='5' fill='#b5442e'/><path d='M185 85v-45M173 54l12-14 12 14' stroke='#b5442e'/><rect x='95' y='210' width='180' height='16' fill='#9c6b3f'/><circle cx='130' cy='246' r='20' fill='#6b4a2b'/><circle cx='240' cy='246' r='20' fill='#6b4a2b'/><path d='M130 226v40M110 246h40M240 226v40M220 246h40'/><path d='M20 270h360'/></svg>"
+     }
+    },
+    {
+     "topic_key": "hardin-tragedy-of-the-commons-1968",
+     "category": "Economics",
+     "hook": "A 1968 essay made a cow pasture the symbol of overuse",
+     "story": [
+      "In 1968 ecologist Garrett Hardin published an essay in the journal Science. It opened with a pasture that every herder could use.",
+      "Each herder keeps the full gain from adding one more cow. The cost of overgrazing is shared by everyone.",
+      "So every herder adds a cow, then another, until the shared pasture is stripped bare.",
+      "Hardin called it the tragedy of the commons. He borrowed the setup from an 1833 pamphlet by the economist William Forster Lloyd."
+     ],
+     "lesson": "When the gain is private and the cost is shared, everyone has a reason to take too much.",
+     "use_it": "A shared lead list or one pool of developer contacts can get burned the same way across your BDMs. Give each BDM clear ownership of named accounts so nobody over-contacts a shared prospect.",
+     "source_hint": "Garrett Hardin, 'The Tragedy of the Commons', Science (1968); William Forster Lloyd, Two Lectures on the Checks to Population (1833)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='60' cy='50' r='22' fill='#d8c39d'/><path d='M10 235 Q100 220 200 232 T390 228' fill='none'/><rect x='85' y='110' width='90' height='50' rx='18' fill='#e9dcc3'/><rect x='55' y='115' width='35' height='30' rx='10' fill='#d8c39d'/><path d='M100 160V188M160 160V188M60 115L55 102M85 115L90 102' fill='none'/><circle cx='130' cy='128' r='9' fill='#3b2a1a'/><rect x='255' y='100' width='90' height='50' rx='18' fill='#e9dcc3'/><rect x='340' y='105' width='35' height='30' rx='10' fill='#d8c39d'/><path d='M270 150V180M330 150V180M370 105L375 92M345 105L340 92' fill='none'/><circle cx='295' cy='122' r='10' fill='#b5442e'/><path d='M20 195H380M20 218H380' fill='none'/><path d='M60 178V240M140 178V240M220 178V240M300 178V240M370 178V240' fill='none'/><path d='M30 262l4-10l4 10M200 268l4-10l4 10M340 262l4-10l4 10' fill='none'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "carnegie-roosevelt-prepared-visitors",
+     "category": "Sales & Negotiation",
+     "hook": "Roosevelt's sales secret was an evening of reading",
+     "story": [
+      "Dale Carnegie told this story in How to Win Friends and Influence People in 1936.",
+      "When Theodore Roosevelt expected a visitor, he reportedly stayed up late reading about that person's favorite subject.",
+      "The next day he could talk about what mattered to the visitor, and visitors left feeling understood.",
+      "It is an anecdote from Carnegie's book, not a controlled study, but the habit is easy to copy."
+     ],
+     "lesson": "Preparing for their world beats polishing your own pitch.",
+     "use_it": "Before every developer or agency meeting, spend ten minutes on their latest launch, their team and their stated goals, and open with that. Make it a pre-call rule for your BDMs.",
+     "source_hint": "Dale Carnegie, How to Win Friends and Influence People (1936)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='60' cy='60' r='18' fill='#e9dcc3'/><path d='M330 138L375 210H290Z' fill='#e9dcc3' stroke='none'/><path d='M70 212Q75 165 110 160Q145 165 150 212Z' fill='#6b4a2b'/><circle cx='110' cy='130' r='24' fill='#d8c39d'/><circle cx='101' cy='127' r='6' fill='none'/><circle cx='119' cy='127' r='6' fill='none'/><path d='M98 142Q110 148 122 142' fill='none'/><rect x='40' y='210' width='320' height='16' fill='#9c6b3f'/><path d='M70 226V275M330 226V275' fill='none'/><path d='M150 210Q180 190 205 205Q230 190 260 210Z' fill='#e9dcc3'/><path d='M205 205V210' fill='none'/><rect x='168' y='190' width='8' height='14' fill='#b5442e'/><path d='M310 210V150L330 120' fill='none'/><path d='M315 105L352 132L325 142Z' fill='#c49a6c'/><path d='M280 210H340' fill='none'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "nordstrom-tires-legend",
+     "category": "Sales & Negotiation",
+     "hook": "Did Nordstrom really take back tires it never sold?",
+     "story": [
+      "A famous service story says a customer brought snow tires to Nordstrom and left with a full refund.",
+      "The twist is that the store reportedly never sold tires. Treat this as a legend, not a verified event.",
+      "It has been retold in books and training rooms for decades, and it has never been well documented.",
+      "What is better documented is the company's tiny employee handbook, built around one rule: use your best judgment."
+     ],
+     "lesson": "Legend or not, a trusted rep with judgment beats a thick rulebook.",
+     "use_it": "Give your BDMs a clear principle and a small discretion limit, such as a thoughtful gesture to a developer without asking for approval. Loyalty is often built in one small moment.",
+     "source_hint": "Robert Spector and Patrick McCarthy, The Nordstrom Way (1995); story retold widely as a service legend",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='150' cy='150' r='78' fill='#6b4a2b'/><circle cx='150' cy='150' r='42' fill='#c49a6c'/><circle cx='150' cy='150' r='12' fill='#e9dcc3'/><path d='M150 62V72M150 228V238M62 150H72M228 150H238M88 88L95 95M212 88L205 95M88 212L95 205M212 212L205 205' fill='none'/><path d='M255 60H345V235L335 225L325 235L315 225L305 235L295 225L285 235L275 225L265 235L255 225Z' fill='#e9dcc3'/><path d='M272 95H328M272 120H328M272 145H310' fill='none'/><circle cx='305' cy='185' r='16' fill='#b5442e'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "song-schwarz-hard-to-read-2008",
+     "category": "Persuasion & Behavior",
+     "hook": "A harder font made an easy workout feel like a chore",
+     "story": [
+      "In 2008 psychologists Hyunjin Song and Norbert Schwarz handed people the same exercise routine and the same recipe.",
+      "One group read the instructions in a clear font. The other read them in a hard-to-read font.",
+      "The hard-font group guessed the task would take longer and were less willing to try it.",
+      "The task never changed. Only the effort of reading it did."
+     ],
+     "lesson": "If it looks hard to read, people assume it is hard to do.",
+     "use_it": "Keep proposals, follow-up emails and onboarding steps short, clean and easy to scan. A clear one-page summary makes saying yes feel like less work for a busy developer.",
+     "source_hint": "Hyunjin Song and Norbert Schwarz, 'If It's Hard to Read, It's Hard to Do', Psychological Science (2008)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='30' y='50' width='150' height='200' rx='6' fill='#e9dcc3'/><path d='M55 95H155M55 125H155M55 155H155M55 185H125' fill='none'/><path d='M120 215L135 230L165 200' fill='none'/><rect x='220' y='50' width='150' height='200' rx='6' fill='#d8c39d'/><path d='M240 95q8-12 16 0t16 0t16 0t16 0t16 0M240 125q8-12 16 0t16 0t16 0t16 0M240 155q8-12 16 0t16 0t16 0M240 185q8-12 16 0t16 0' fill='none'/><circle cx='345' cy='75' r='10' fill='#b5442e'/><path d='M195 150H205' fill='none'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "heinz-57-varieties-1896",
+     "category": "Business History",
+     "hook": "The 57 on Heinz bottles was never a product count",
+     "story": [
+      "In 1896 Henry J. Heinz noticed an ad for '21 styles' of shoes on a train in New York, as company history tells it.",
+      "He liked the idea of a number as a slogan and picked 57, reportedly because he liked the numbers 5 and 7.",
+      "His company already sold more than 57 products. The number was branding, not a tally.",
+      "More than a century later, the 57 is still on the bottle."
+     ],
+     "lesson": "A short, memorable number sticks. Make your real numbers easy to remember.",
+     "use_it": "Give your pitch one simple, verifiable phrase a developer can repeat to a colleague after the call. If a claim needs a paragraph to explain, it will not travel.",
+     "source_hint": "H.J. Heinz Company history; Heinz History Center, Pittsburgh",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='170' y='38' width='60' height='24' rx='5' fill='#3b2a1a'/><rect x='178' y='62' width='44' height='48' fill='#d8c39d'/><path d='M165 110H235V132Q262 148 262 185V255Q262 272 245 272H155Q138 272 138 255V185Q138 148 165 132Z' fill='#b5442e'/><rect x='155' y='170' width='90' height='70' rx='8' fill='#e9dcc3'/><text x='200' y='219' font-size='34' font-family='serif' font-weight='bold' text-anchor='middle' fill='#3b2a1a' stroke='none'>57</text><path d='M80 90L100 110M320 90L300 110M60 150H90M310 150H340' fill='none'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "hong-kong-first-land-sale-1841",
+     "category": "Real Estate & Dubai",
+     "hook": "Hong Kong sold land leases before it had a skyline",
+     "story": [
+      "In 1841 Britain took control of Hong Kong Island, and the new administration sold its first land leases at auction within months.",
+      "The government kept ownership of the land and sold the right to use it for a fixed term.",
+      "Over the next century and a half, land sales became a major source of public revenue.",
+      "That model tied the city's property market closely to how much land the government chose to release."
+     ],
+     "lesson": "Whoever controls land supply shapes the whole property market.",
+     "use_it": "When you talk to developers, remember that land rules, release timing and regulation drive their plans. Learn how those rules work in Dubai before you pitch, so you speak to their real constraints.",
+     "source_hint": "Hong Kong Lands Department, historical overview of land administration; Hong Kong land sale records (1841)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M0 200Q100 60 200 115T400 190V262H0Z' fill='#d8c39d'/><rect x='55' y='140' width='42' height='122' fill='#c49a6c'/><rect x='107' y='95' width='48' height='167' fill='#9c6b3f'/><rect x='165' y='155' width='40' height='107' fill='#e9dcc3'/><rect x='215' y='115' width='52' height='147' fill='#6b4a2b'/><rect x='277' y='165' width='42' height='97' fill='#c49a6c'/><path d='M120 120H142M120 150H142M120 180H142M228 140H254M228 170H254M228 200H254M68 170H86M68 200H86' fill='none'/><path d='M345 262V150' fill='none'/><path d='M345 150L380 165L345 180Z' fill='#b5442e'/><path d='M10 280q15-10 30 0t30 0t30 0t30 0t30 0t30 0t30 0t30 0t30 0t30 0' fill='none'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "nick-leeson-barings-1995",
+     "category": "Money & Investing",
+     "hook": "One hidden account sank a 233 year old British bank",
+     "story": [
+      "Nick Leeson was a young trader for Barings in Singapore in the early 1990s.",
+      "He hid growing losses in an error account numbered 88888 while reporting profits to London.",
+      "He ran both the trading and the back office, so nobody independent checked his work.",
+      "In 1995 the losses, roughly 800 million pounds, ended Barings. ING bought it for one pound."
+     ],
+     "lesson": "Never let the person making the numbers be the only one checking them.",
+     "use_it": "Have a manager confirm key deal stages with the client rather than relying on the BDM's CRM update alone. Apply the same rule to your own investments: verify claims independently.",
+     "source_hint": "Nick Leeson, Rogue Trader (1996); Bank of England, Board of Banking Supervision report on the collapse of Barings (1995)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M60 112L200 52L340 112Z' fill='#d8c39d'/><rect x='75' y='112' width='250' height='14' fill='#c49a6c'/><rect x='95' y='126' width='28' height='100' fill='#e9dcc3'/><rect x='150' y='126' width='28' height='100' fill='#e9dcc3'/><rect x='222' y='126' width='28' height='100' fill='#e9dcc3'/><rect x='277' y='126' width='28' height='100' fill='#e9dcc3'/><rect x='70' y='226' width='260' height='14' fill='#c49a6c'/><rect x='50' y='240' width='300' height='16' fill='#9c6b3f'/><path d='M205 55L194 95L210 122L192 170L206 205L214 170L200 125L216 95Z' fill='#b5442e'/><circle cx='360' cy='275' r='16' fill='#c49a6c'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "stockdale-paradox-collins",
+     "category": "Leadership & Hiring",
+     "hook": "Who died first in a POW camp? The optimists",
+     "story": [
+      "Admiral James Stockdale was a prisoner in Hanoi for about seven years, from 1965 to 1973.",
+      "Author Jim Collins asked him which prisoners did not make it out.",
+      "Stockdale said the optimists: the ones who said they would be home by Christmas, then Easter, then the next Christmas.",
+      "The survivors kept unshakable faith that they would prevail while facing the brutal facts of their situation."
+     ],
+     "lesson": "Keep faith that you will win, and confront the brutal facts today.",
+     "use_it": "In weekly pipeline reviews, ask your BDMs for the honest numbers first and the plan second. Reward the rep who flags a stalled deal early over the one who stays hopeful.",
+     "source_hint": "Jim Collins, Good to Great (2001), the Stockdale Paradox chapter",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='90' y='25' width='220' height='250' fill='#9c6b3f'/><rect x='140' y='65' width='120' height='140' fill='#e9dcc3'/><circle cx='200' cy='150' r='28' fill='#b5442e'/><path d='M165 65V205M200 65V205M235 65V205' fill='none'/><path d='M112 235V258M122 235V258M132 235V258M142 235V258M106 260L148 233' fill='none'/><path d='M180 235V258M190 235V258M200 235V258' fill='none'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "treaty-of-tordesillas-1494",
+     "category": "History's Surprises",
+     "hook": "In 1494 two kingdoms split the world with one line",
+     "story": [
+      "After Columbus's voyages, Spain and Portugal feared a war over the lands being found.",
+      "In 1494 they signed the Treaty of Tordesillas, building on earlier rulings by the Pope.",
+      "A line was drawn about 370 leagues west of the Cape Verde islands. East belonged to Portugal, west to Spain.",
+      "Other powers ignored it. Still, it helps explain why Brazil speaks Portuguese while most of Latin America speaks Spanish."
+     ],
+     "lesson": "A deal between two parties only holds if everyone else agrees to respect it.",
+     "use_it": "When you split territories among BDMs or agencies, write down the exact boundaries and think about who else could step in. Vague lines create overlap and arguments.",
+     "source_hint": "Treaty of Tordesillas (1494); Encyclopaedia Britannica and Library of Congress overviews",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='200' cy='140' r='95' fill='#e9dcc3'/><path d='M125 100Q160 80 182 115Q188 155 160 190Q132 170 125 100Z' fill='#c49a6c'/><path d='M225 95Q272 85 288 140Q276 190 236 202Q214 150 225 95Z' fill='#d8c39d'/><ellipse cx='200' cy='140' rx='95' ry='30' fill='none'/><rect x='196' y='45' width='8' height='190' fill='#b5442e'/><path d='M25 262Q60 288 105 262Z' fill='#6b4a2b'/><path d='M65 262V222' fill='none'/><path d='M65 225Q98 242 65 258Z' fill='#e9dcc3'/><path d='M295 262Q340 288 375 262Z' fill='#6b4a2b'/><path d='M335 262V222' fill='none'/><path d='M335 225Q302 242 335 258Z' fill='#e9dcc3'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "mah-sleep-extension-basketball-2011",
+     "category": "Science & Fitness",
+     "hook": "Extra sleep made Stanford basketball players shoot better",
+     "story": [
+      "In 2011 sleep researcher Cheri Mah and colleagues studied players on Stanford's men's basketball team.",
+      "For about five to seven weeks, the players aimed for ten hours in bed each night.",
+      "Sprint times dropped, and free throw and three point accuracy rose by roughly nine percent.",
+      "It was a small study with no control group, so treat it as a strong hint, not proof."
+     ],
+     "lesson": "Recovery is part of the program, and sleep is its cheapest part.",
+     "use_it": "On your push, pull, legs split, protect your sleep before leg day and your heaviest lifts. If a late meeting forces a trade, cut a junk set before you cut an hour of sleep.",
+     "source_hint": "Cheri Mah et al., 'The Effects of Sleep Extension on the Athletic Performance of Collegiate Basketball Players', Sleep (2011)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M318 55A36 36 0 1 0 356 108A28 28 0 1 1 318 55Z' fill='#d8c39d'/><path d='M60 70V84M53 77H67M120 40V50M115 45H125' fill='none'/><rect x='60' y='192' width='240' height='16' fill='#9c6b3f'/><path d='M72 208V245M288 208V245' fill='none'/><rect x='68' y='165' width='224' height='28' rx='8' fill='#e9dcc3'/><rect x='72' y='146' width='60' height='24' rx='10' fill='#d8c39d'/><path d='M150 165Q220 138 292 165V193H150Z' fill='#6b4a2b'/><circle cx='335' cy='225' r='28' fill='#b5442e'/><path d='M307 225H363M335 197V253M315 205Q335 225 315 245M355 205Q335 225 355 245' fill='none'/></g></svg>"
+     }
+    }
+   ]
+  },
   {
    "date": "2026-12-26",
    "cards": [
