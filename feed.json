@@ -1,6 +1,372 @@
 {
- "generated": "2026-12-27T01:55:45+00:00",
+ "generated": "2026-12-28T02:04:24+00:00",
  "days": [
+  {
+   "date": "2026-12-28",
+   "cards": [
+    {
+     "topic_key": "chessboard-rice-doubling-legend",
+     "category": "Mental Models",
+     "hook": "A chessboard legend shows why doubling beats your instincts",
+     "story": [
+      "Legend: the inventor of chess asked a king for rice, one grain on the first square.",
+      "Then two on the second, four on the third, doubling on every square after that.",
+      "The king laughed at such a small request, until his treasurers did the maths.",
+      "By square 64 the pile is about 18 quintillion grains, far more than any harvest.",
+      "Nobody knows if it happened. The arithmetic is real, and our gut still misses it."
+     ],
+     "lesson": "Exponential growth looks tiny for a long time, then it swallows everything.",
+     "use_it": "Referrals and word of mouth compound. Treat each early developer or agency partner as square one: small today, but every one brings the next.",
+     "source_hint": "Medieval Arabic and Persian retellings of the legend of the chess inventor; the maths is 2^64 minus 1",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='25' y='140' width='180' height='120' fill='#e9dcc3'/><path d='M25 140h30v30h-30z M85 140h30v30h-30z M145 140h30v30h-30z M55 170h30v30h-30z M115 170h30v30h-30z M175 170h30v30h-30z M25 200h30v30h-30z M85 200h30v30h-30z M145 200h30v30h-30z M55 230h30v30h-30z M115 230h30v30h-30z M175 230h30v30h-30z' fill='#9c6b3f' stroke-width='2'/><path d='M225 262 Q305 90 385 262 Z' fill='#d8c39d'/><path d='M270 235 l8 -3 M300 205 l8 -3 M322 238 l8 -3 M288 180 l8 -3 M348 252 l8 -3 M250 252 l8 -3' stroke-width='3'/><path d='M285 176 L290 145 L298 162 L305 140 L312 162 L320 145 L325 176 Z' fill='#b5442e'/><path d='M10 262 H390'/></svg>"
+     }
+    },
+    {
+     "topic_key": "resulting-pete-carroll-2015",
+     "category": "Mental Models",
+     "hook": "The Super Bowl call everyone called the dumbest ever",
+     "story": [
+      "Super Bowl XLIX, February 2015: Seattle trails New England 28 to 24.",
+      "Second down, one yard from the goal line, 26 seconds left. Everyone expects a run.",
+      "Coach Pete Carroll calls a pass. Malcolm Butler intercepts it and New England wins.",
+      "Headlines called it one of the worst calls ever. Had it worked, it would have been called genius.",
+      "Poker player Annie Duke calls this 'resulting': judging a decision only by its outcome."
+     ],
+     "lesson": "Judge a decision by the odds and information you had, not by how it turned out.",
+     "use_it": "After a lost deal, review the process first: was the stakeholder map, timing and pitch sound? Do the same with your BDMs so good calls that got unlucky are not punished.",
+     "source_hint": "Annie Duke, Thinking in Bets (2018)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M10 270 H390'/><path d='M60 270 L60 140 M25 140 L95 140 M25 140 L25 70 M95 140 L95 70' stroke-width='4'/><ellipse cx='240' cy='170' rx='80' ry='44' transform='rotate(-25 240 170)' fill='#c49a6c'/><path d='M200 190 L280 150' stroke-width='3'/><path d='M222 183 L230 165 M238 176 L246 158 M254 168 L262 150' stroke='#b5442e' stroke-width='4'/><path d='M180 205 Q240 240 300 215' stroke-width='2'/><path d='M110 90 Q180 20 270 80' stroke-dasharray='6 10' stroke-width='2'/></svg>"
+     }
+    },
+    {
+     "topic_key": "kremer-o-ring-theory-1993",
+     "category": "Economics",
+     "hook": "A shuttle disaster inspired a theory of why countries are poor",
+     "story": [
+      "In 1986 the Challenger shuttle broke apart after a cheap rubber O-ring failed.",
+      "Economist Michael Kremer later asked: what if most products work like that?",
+      "In his 1993 paper, a product is a chain of tasks, and one botched step ruins the value of the whole.",
+      "So firms pair top workers with top workers, and rich countries make complex goods well.",
+      "Small skill gaps then snowball into huge gaps in output and pay."
+     ],
+     "lesson": "In chain-like work, the weakest link sets the value of everything.",
+     "use_it": "One weak step, such as slow follow-up, or one weak hire can drag down an otherwise strong pipeline. Fix the weakest link before polishing your strongest.",
+     "source_hint": "Michael Kremer, 'The O-Ring Theory of Economic Development', Quarterly Journal of Economics (1993)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='10' y='128' width='80' height='44' rx='22' fill='#d8c39d'/><rect x='70' y='128' width='80' height='44' rx='22' fill='#c49a6c'/><path d='M170 128 L150 128 Q130 128 130 150 Q130 172 150 172 L170 172' fill='#d8c39d'/><path d='M180 128 L190 128 Q210 128 210 150 Q210 172 190 172 L180 172' fill='#d8c39d'/><path d='M168 118 L180 135 L170 150 L182 165 L168 182 L176 150 L166 135 Z' fill='#b5442e'/><rect x='190' y='128' width='80' height='44' rx='22' fill='#c49a6c'/><rect x='250' y='128' width='80' height='44' rx='22' fill='#d8c39d'/><path d='M20 128 L20 60 M320 128 L320 60'/><path d='M0 60 H60 M300 60 H360'/><path d='M200 190 L200 250 M175 250 H225 L215 275 H185 Z' fill='#6b4a2b'/></svg>"
+     }
+    },
+    {
+     "topic_key": "pennzoil-getty-texaco-1984",
+     "category": "Sales & Negotiation",
+     "hook": "A rival crashed a nearly closed deal and paid billions",
+     "story": [
+      "January 1984: Pennzoil and Getty Oil's key owners agreed a deal in principle, sealed with a memo.",
+      "The contracts were still unsigned. Texaco stepped in and bought Getty at a higher price.",
+      "Pennzoil sued for interfering with its deal. In 1985 a Texas jury awarded roughly 10 billion dollars.",
+      "Texaco filed for bankruptcy protection in 1987 and settled for roughly 3 billion dollars.",
+      "A deal is not closed when everyone is nodding. It is closed when it is signed."
+     ],
+     "lesson": "A deal is only safe on paper: sign fast before a competitor reopens it.",
+     "use_it": "When a developer or agency says yes verbally, send the written next step the same day. The gap between agreed and signed is where rivals and doubts move in.",
+     "source_hint": "Pennzoil v. Texaco (Texas, 1985; settlement 1987); Thomas Petzinger, Oil and Honor (1987)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='150' y='30' width='100' height='85' fill='#e9dcc3'/><path d='M165 52 H235 M165 68 H235 M165 84 H205'/><circle cx='225' cy='95' r='11' fill='#b5442e'/><path d='M10 180 L120 160 L140 215 L10 235 Z' fill='#6b4a2b'/><path d='M390 180 L280 160 L260 215 L390 235 Z' fill='#9c6b3f'/><ellipse cx='200' cy='195' rx='80' ry='36' fill='#e9dcc3'/><path d='M150 180 Q175 170 200 180 M165 200 Q190 190 215 200 M185 215 Q210 205 240 212'/><path d='M120 165 Q150 150 175 165 M280 165 Q250 150 225 165'/></svg>"
+     }
+    },
+    {
+     "topic_key": "kunz-christmas-cards-1974",
+     "category": "Persuasion & Behavior",
+     "hook": "He mailed Christmas cards to strangers. Hundreds wrote back.",
+     "story": [
+      "In 1974 sociologist Phillip Kunz picked roughly 600 strangers from a directory.",
+      "He mailed each a Christmas card with a short note. No ask and no reason.",
+      "A flood of replies came back, well over 100, many with long letters about families and jobs.",
+      "Most senders had no idea who he was. They simply felt a card deserved a card.",
+      "That pull to repay a favour, even from a stranger, is the rule of reciprocity."
+     ],
+     "lesson": "Give first, with no ask attached, and people feel a pull to give back.",
+     "use_it": "Before asking a developer for a meeting, send something genuinely useful, like a short market snapshot or a relevant broker introduction. A real gift opens the door for your request.",
+     "source_hint": "Phillip Kunz and Michael Woolcott, 'Season's Greetings: From My Status to Yours', Social Science Research (1976); Robert Cialdini, Influence",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='110' y='40' width='180' height='140' fill='#e9dcc3'/><path d='M200 65 L165 125 L235 125 Z M200 105 L155 160 L245 160 Z' fill='#6b4a2b'/><path d='M200 160 V175'/><path d='M200 52 l4 8 l8 1 l-6 6 l2 8 l-8 -4 l-8 4 l2 -8 l-6 -6 l8 -1 z' fill='#b5442e' stroke-width='2'/><rect x='70' y='150' width='260' height='120' fill='#d8c39d'/><path d='M70 150 L200 225 L330 150'/><rect x='285' y='215' width='32' height='40' fill='#c49a6c' stroke-width='2'/><path d='M70 270 L160 205 M330 270 L240 205' stroke-width='2'/></svg>"
+     }
+    },
+    {
+     "topic_key": "disney-oswald-lost-1928",
+     "category": "Business History",
+     "hook": "Disney lost his first star, so he invented a mouse",
+     "story": [
+      "1927: Walt Disney's cartoon Oswald the Lucky Rabbit is a hit for Universal.",
+      "In early 1928 he went to New York to ask distributor Charles Mintz for better terms.",
+      "Mintz refused, said Universal owned Oswald, and had quietly signed most of Walt's animators.",
+      "Disney walked away with almost nothing and soon sketched a mouse called Mickey.",
+      "Mickey Mouse debuted in Steamboat Willie in November 1928. Disney won Oswald back in 2006."
+     ],
+     "lesson": "Own what you create, or your partner owns your leverage too.",
+     "use_it": "In every partnership, check who owns the relationship, the leads and the data. Keep client contacts and records inside Invespy, not with one BDM or one channel partner.",
+     "source_hint": "Neal Gabler, Walt Disney: The Triumph of the American Imagination (2006); Bob Thomas, Walt Disney: An American Original (1976)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='140' cy='70' r='42' fill='#3b2a1a'/><circle cx='260' cy='70' r='42' fill='#3b2a1a'/><circle cx='200' cy='150' r='72' fill='#e9dcc3'/><ellipse cx='175' cy='140' rx='10' ry='18' fill='#3b2a1a'/><ellipse cx='225' cy='140' rx='10' ry='18' fill='#3b2a1a'/><ellipse cx='200' cy='172' rx='12' ry='9' fill='#3b2a1a'/><path d='M165 190 Q200 215 235 190'/><path d='M170 240 L200 255 L170 270 Z M230 240 L200 255 L230 270 Z' fill='#b5442e'/><circle cx='200' cy='255' r='7' fill='#d8c39d'/></svg>"
+     }
+    },
+    {
+     "topic_key": "singapore-hdb-home-ownership-1960",
+     "category": "Real Estate & Dubai",
+     "hook": "Singapore turned most of its people into flat owners",
+     "story": [
+      "In 1960 newly self-governing Singapore founded the Housing and Development Board.",
+      "Many families lived in crowded shophouses and squatter settlements, where fire was a constant risk.",
+      "A huge fire in 1961 left thousands homeless and sped up the flat building push.",
+      "In 1964 a scheme let residents buy their flats, and later pension savings could help pay.",
+      "Today roughly eight in ten residents live in HDB flats, mostly on 99 year leases."
+     ],
+     "lesson": "People who own a stake in a place behave differently from people who rent one.",
+     "use_it": "When talking to developers about end buyer demand, ask which barrier their campaign removes: finance, trust or clear title. Ownership grows where those three are solved.",
+     "source_hint": "Housing and Development Board history (hdb.gov.sg); Lee Kuan Yew, From Third World to First (2000)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M10 270 H390'/><rect x='35' y='110' width='85' height='160' fill='#d8c39d'/><rect x='140' y='60' width='95' height='210' fill='#c49a6c'/><rect x='255' y='130' width='105' height='140' fill='#e9dcc3'/><path d='M52 130h16v16h-16z M86 130h16v16h-16z M52 165h16v16h-16z M86 165h16v16h-16z M52 200h16v16h-16z M86 200h16v16h-16z M160 80h16v16h-16z M198 80h16v16h-16z M160 120h16v16h-16z M198 120h16v16h-16z M160 160h16v16h-16z M198 160h16v16h-16z M160 200h16v16h-16z M198 200h16v16h-16z M275 150h16v16h-16z M320 150h16v16h-16z M275 190h16v16h-16z M320 190h16v16h-16z' fill='#6b4a2b' stroke-width='2'/><circle cx='310' cy='55' r='18' fill='#b5442e'/><path d='M310 73 V105 M310 90 H324 M310 100 H321'/></svg>"
+     }
+    },
+    {
+     "topic_key": "simon-ehrlich-bet-1980",
+     "category": "Money & Investing",
+     "hook": "Two men bet on the future in 1980. One mailed a check.",
+     "story": [
+      "1980: biologist Paul Ehrlich warned that a growing population would make resources scarce.",
+      "Economist Julian Simon disagreed and offered a bet: pick raw materials and see if prices rise.",
+      "Ehrlich picked five metals, 200 dollars of each, to be priced again in 1990.",
+      "By 1990 prices had fallen, and Ehrlich mailed Simon a check for 576.07 dollars.",
+      "Simon's edge: scarcity lifts prices, and prices push people to find substitutes.",
+      "In fairness, a different decade could have gone Ehrlich's way."
+     ],
+     "lesson": "A forecast with money behind it is worth far more than one without.",
+     "use_it": "When a developer or analyst makes a bold forecast, ask what they would bet on it and what result would prove them wrong. Skin in the game filters out loud opinions.",
+     "source_hint": "Paul Sabin, The Bet (2013)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M200 70 V250 M150 255 H250 L240 270 H160 Z' fill='#9c6b3f'/><circle cx='200' cy='65' r='9' fill='#c49a6c'/><path d='M60 105 L340 85'/><path d='M60 105 L35 175 M60 105 L85 175 M340 85 L315 155 M340 85 L365 155'/><path d='M30 175 Q60 205 90 175 Z M310 155 Q340 185 370 155 Z' fill='#d8c39d'/><path d='M40 175 L48 150 H72 L80 175 Z' fill='#c49a6c'/><path d='M320 155 L328 130 H352 L360 155 Z' fill='#c49a6c'/><circle cx='340' cy='115' r='10' fill='#b5442e' stroke-width='2'/></svg>"
+     }
+    },
+    {
+     "topic_key": "antikythera-mechanism-1901",
+     "category": "History's Surprises",
+     "hook": "Sponge divers found a gear machine from 2,000 years ago",
+     "story": [
+      "In 1900 sponge divers sheltering from a storm found an ancient wreck off Antikythera, Greece.",
+      "A corroded bronze lump from it sat in a museum until 1902, when an archaeologist spotted a gear.",
+      "Later X-rays showed dozens of interlocking gears, made roughly two thousand years ago.",
+      "Turning a handle tracked the sun, moon and calendar cycles, and likely predicted eclipses.",
+      "Nothing this complex is known again until astronomical clocks in medieval Europe."
+     ],
+     "lesson": "Knowledge that is not recorded and passed on can vanish for a thousand years.",
+     "use_it": "Write down your playbooks, objection answers and deal lessons so your best BDM's craft survives their exit. If it lives in one head, it is a risk.",
+     "source_hint": "Tony Freeth et al., Nature (2006) and Scientific Reports (2021); Jo Marchant, Decoding the Heavens (2008)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='140' cy='150' r='66' stroke-width='12' stroke-dasharray='12 10'/><circle cx='140' cy='150' r='60' fill='#c49a6c'/><circle cx='140' cy='150' r='40' fill='#d8c39d'/><path d='M140 110 V190 M100 150 H180 M112 122 L168 178 M168 122 L112 178' stroke-width='2'/><circle cx='140' cy='150' r='9' fill='#6b4a2b'/><circle cx='265' cy='185' r='48' stroke-width='10' stroke-dasharray='10 8'/><circle cx='265' cy='185' r='43' fill='#9c6b3f'/><circle cx='265' cy='185' r='26' fill='#e9dcc3'/><circle cx='265' cy='185' r='8' fill='#b5442e'/><path d='M10 270 Q100 255 200 268 T390 265'/></svg>"
+     }
+    },
+    {
+     "topic_key": "kerr-folly-of-rewarding-a-1975",
+     "category": "Leadership & Hiring",
+     "hook": "A 1975 paper explains why bosses reward the wrong thing",
+     "story": [
+      "In 1975 management scholar Steven Kerr published a paper with an awkward title.",
+      "It was called 'On the Folly of Rewarding A, While Hoping for B'.",
+      "His examples ran from politics and war to universities and business.",
+      "Leaders hope for teamwork and long-term thinking, then pay for individual stars and quick wins.",
+      "People are not confused. They simply do what the reward system tells them to do."
+     ],
+     "lesson": "Whatever you pay for is what you get, whatever you say you want.",
+     "use_it": "Check your BDM commission and KPIs: reward meetings booked and you will get meetings, not closings. Pay for the outcome you actually want, such as signed partners and live results.",
+     "source_hint": "Steven Kerr, 'On the Folly of Rewarding A, While Hoping for B', Academy of Management Journal (1975)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M10 270 H390'/><ellipse cx='140' cy='190' rx='72' ry='38' fill='#c49a6c'/><path d='M195 172 L215 130 L255 138 L235 188 Z' fill='#c49a6c'/><ellipse cx='252' cy='152' rx='28' ry='22' fill='#d8c39d'/><path d='M228 132 L222 92 L242 128 M244 126 L258 94 L262 134' fill='#9c6b3f'/><circle cx='248' cy='146' r='3' fill='#3b2a1a'/><path d='M95 222 V268 M120 225 V268 M165 225 V268 M190 222 V268'/><path d='M72 180 Q48 190 52 228'/><path d='M165 150 L300 60 M300 60 V102'/><path d='M290 102 L310 102 L300 145 Z' fill='#b5442e'/></svg>"
+     }
+    },
+    {
+     "topic_key": "spence-job-market-signaling",
+     "category": "Economics",
+     "hook": "A degree may prove you are sharp, not make you sharp",
+     "story": [
+      "In 1973, economist Michael Spence asked why employers pay more for graduates.",
+      "His idea: school may mostly signal ability, not create it.",
+      "A hard degree is costly, and it costs less for people who are already capable.",
+      "So an employer can read the diploma as a clue to what they cannot see directly.",
+      "Spence shared the 2001 Nobel Prize in Economics for this work on signaling."
+     ],
+     "lesson": "When quality is hidden, costly signals do the talking.",
+     "use_it": "Developers and agencies cannot see your quality before they buy, so show costly proof: a contracted portfolio, real references, a team that shows up. When hiring BDMs, treat a polished CV as a signal, then test the actual skill.",
+     "source_hint": "Michael Spence, 'Job Market Signaling', Quarterly Journal of Economics (1973); 2001 Nobel Prize in Economics",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M130 148 V200 Q200 235 270 200 V148 L200 172 Z' fill='#9c6b3f'/><path d='M200 70 L330 120 L200 170 L70 120 Z' fill='#6b4a2b'/><path d='M320 126 V196' fill='none'/><circle cx='320' cy='204' r='9' fill='#b5442e'/><path d='M90 255 H310' fill='none'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "meddic-ptc-qualification",
+     "category": "Sales & Negotiation",
+     "hook": "Six letters that reportedly took a software firm to $1 billion",
+     "story": [
+      "In the 1990s, Parametric Technology Corporation sold complex software to large buyers.",
+      "Sales leaders including Jack Napoli and Dick Dunkel built a checklist to qualify deals.",
+      "It became MEDDIC: Metrics, Economic buyer, Decision criteria, Decision process, Identify pain, Champion.",
+      "Reportedly, revenue grew from roughly 300 million to about a billion dollars in a few years.",
+      "The method then spread across enterprise sales teams."
+     ],
+     "lesson": "If you cannot name the economic buyer and the champion, you do not have a deal.",
+     "use_it": "Before a developer deal enters your forecast, have each BDM name who signs, who pushes internally and what pain is costing the developer. If two of those are blank, it is a conversation, not a deal.",
+     "source_hint": "MEDDIC origins at Parametric Technology Corp (Napoli, Dunkel and colleagues), as described in sales methodology histories; revenue figures as commonly reported",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='50' y='220' width='50' height='30' fill='#e9dcc3'/><rect x='100' y='190' width='50' height='60' fill='#d8c39d'/><rect x='150' y='160' width='50' height='90' fill='#c49a6c'/><rect x='200' y='130' width='50' height='120' fill='#9c6b3f'/><rect x='250' y='100' width='50' height='150' fill='#6b4a2b'/><rect x='300' y='70' width='50' height='180' fill='#3b2a1a'/><path d='M325 70 V22' fill='none'/><path d='M325 22 L362 36 L325 50 Z' fill='#b5442e'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "sewell-customers-for-life",
+     "category": "Sales & Negotiation",
+     "hook": "A Dallas car dealer priced a customer as a lifetime",
+     "story": [
+      "Carl Sewell ran a Cadillac dealership in Dallas and wrote Customers for Life (1990).",
+      "His idea: do not count one sale. Count every car a buyer may purchase over decades.",
+      "Add servicing and referrals, and one customer is worth far more than one sticker price.",
+      "So he asked customers what annoyed them and fixed it, like picking up cars for service.",
+      "Small acts of care looked expensive per visit and cheap per lifetime."
+     ],
+     "lesson": "Price a customer by lifetime value, not by the first invoice.",
+     "use_it": "A developer or agency that renews and refers is worth many times its first subscription. Judge accounts by the years they stay, and put service effort where it protects renewals.",
+     "source_hint": "Carl Sewell and Paul B. Brown, Customers for Life (1990)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M60 200 L80 200 L100 150 Q110 135 130 135 H230 Q255 135 270 160 L295 185 Q330 190 335 200 V228 H60 Z' fill='#c49a6c'/><path d='M115 152 H170 V185 H100 Z' fill='#e9dcc3'/><path d='M182 152 H235 L260 185 H182 Z' fill='#e9dcc3'/><circle cx='120' cy='230' r='28' fill='#6b4a2b'/><circle cx='120' cy='230' r='10' fill='#d8c39d'/><circle cx='275' cy='230' r='28' fill='#6b4a2b'/><circle cx='275' cy='230' r='10' fill='#d8c39d'/><path d='M30 266 H370' fill='none'/><circle cx='320' cy='70' r='24' fill='#d8c39d'/><circle cx='320' cy='70' r='12' fill='#b5442e'/><circle cx='275' cy='88' r='20' fill='#d8c39d'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "sherman-self-prediction-1980",
+     "category": "Persuasion & Behavior",
+     "hook": "Asking people to predict their yes made them say yes",
+     "story": [
+      "In 1980, psychologist Steven Sherman phoned residents of Bloomington, Indiana.",
+      "He asked some to predict whether they would volunteer three hours for the American Cancer Society.",
+      "Many said yes. Later, a different person asked them to actually volunteer.",
+      "Among those who had made the prediction, roughly three in ten volunteered. Without it, about four in a hundred.",
+      "Saying yes out loud to your future self seems to turn it into a promise."
+     ],
+     "lesson": "A spoken prediction can turn into a commitment.",
+     "use_it": "On calls, ask 'Can you send me the signed form by Thursday?' and let them say the words. Coach BDMs to leave every call with a spoken next step, not a vague 'I will check'.",
+     "source_hint": "Steven J. Sherman, 'On the self-erasing nature of errors of prediction', Journal of Personality and Social Psychology (1980)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M70 70 H330 Q350 70 350 90 V180 Q350 200 330 200 H190 L140 245 L150 200 H90 Q70 200 70 180 V90 Q70 70 90 70 Z' fill='#e9dcc3'/><path d='M140 135 L185 170 L275 100' fill='none' stroke='#b5442e' stroke-width='9'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "hershey-sells-caramel-1900",
+     "category": "Business History",
+     "hook": "Hershey sold his caramel empire to bet on chocolate",
+     "story": [
+      "Milton Hershey made his first fortune with the Lancaster Caramel Company in Pennsylvania.",
+      "At the 1893 World's Columbian Exposition in Chicago he saw German chocolate machinery.",
+      "He bought it and began making chocolate coatings for his caramels.",
+      "In 1900 he sold the caramel business for a reported million dollars to go all in on chocolate.",
+      "Milk chocolate for ordinary people became the company that carried his name."
+     ],
+     "lesson": "Sell the business that works to fund the one that could be much bigger.",
+     "use_it": "Review where your team's hours go: protect the steady accounts, but move your best time toward the segment with the larger upside. Do not let a comfortable pipeline stop you from building the next one.",
+     "source_hint": "Michael D'Antonio, Hershey: Milton S. Hershey's Extraordinary Life of Wealth, Empire, and Utopian Dreams (2006)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='70' y='60' width='170' height='150' fill='#6b4a2b'/><path d='M112 60 V210 M155 60 V210 M197 60 V210 M70 98 H240 M70 135 H240 M70 172 H240' fill='none'/><path d='M70 60 L110 60 L70 100 Z' fill='#e9dcc3'/><ellipse cx='320' cy='250' rx='42' ry='13' fill='#d8c39d'/><ellipse cx='320' cy='232' rx='42' ry='13' fill='#d8c39d'/><ellipse cx='320' cy='214' rx='42' ry='13' fill='#d8c39d'/><ellipse cx='320' cy='196' rx='42' ry='13' fill='#c49a6c'/><circle cx='320' cy='196' r='5' fill='#b5442e'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "dubai-real-estate-institute-2006",
+     "category": "Real Estate & Dubai",
+     "hook": "Dubai built a school to make broker trust checkable",
+     "story": [
+      "A property market grows faster when buyers can trust the people who guide them.",
+      "Dubai's Land Department set up the Dubai Real Estate Institute around 2006.",
+      "Its job: train and certify people who work in real estate.",
+      "Brokers are expected to pass a certification and register before they can work in the market.",
+      "Requirements change over time, so always check current rules with the regulator."
+     ],
+     "lesson": "Markets scale when trust becomes something you can verify.",
+     "use_it": "Use broker certification and registration as a first trust check when you speak with agencies, and teach your BDMs to ask for it. Treat it as one sign of a serious partner, not the only one.",
+     "source_hint": "Dubai Land Department and Dubai Real Estate Institute (DREI) official pages; RERA broker registration guidance",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M70 120 L200 50 L330 120 Z' fill='#9c6b3f'/><rect x='80' y='120' width='240' height='20' fill='#d8c39d'/><rect x='100' y='140' width='24' height='82' fill='#e9dcc3'/><rect x='160' y='140' width='24' height='82' fill='#e9dcc3'/><rect x='216' y='140' width='24' height='82' fill='#e9dcc3'/><rect x='276' y='140' width='24' height='82' fill='#e9dcc3'/><rect x='70' y='222' width='260' height='24' fill='#d8c39d'/><rect x='55' y='246' width='290' height='20' fill='#c49a6c'/><circle cx='200' cy='98' r='14' fill='#b5442e'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "black-monday-portfolio-insurance-1987",
+     "category": "Money & Investing",
+     "hook": "A safety strategy helped crash markets on Black Monday",
+     "story": [
+      "On 19 October 1987 the Dow Jones fell roughly 22 percent in one day, its worst such fall on record.",
+      "Many big investors used portfolio insurance: sell futures automatically as prices drop.",
+      "Each one looked safe on paper. Together they were all selling into the same falling market.",
+      "The Brady Commission later named this selling as one major factor in the crash.",
+      "Insurance that everyone buys can become the thing that breaks the market."
+     ],
+     "lesson": "A hedge that everyone copies can turn into a stampede.",
+     "use_it": "Before following the crowd into an investment, ask what happens when everyone uses the same exit rule. In your own portfolio, vary your exit triggers and keep some cash so you are never forced to sell with the herd.",
+     "source_hint": "Report of the Presidential Task Force on Market Mechanisms (Brady Report, 1988)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M40 60 L95 80 L140 70 L180 125 L220 110 L265 195 L305 205 L350 255' fill='none' stroke-width='4'/><circle cx='350' cy='255' r='10' fill='#b5442e'/><path d='M50 235 Q110 150 170 235 Z' fill='#c49a6c'/><path d='M110 235 V268 Q110 282 97 277' fill='none'/><path d='M80 195 L74 215 M140 195 L146 215' fill='none'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "buffett-integrity-intelligence-energy",
+     "category": "Leadership & Hiring",
+     "hook": "Buffett's three hiring traits, and the one that matters most",
+     "story": [
+      "Warren Buffett has often said he looks for three traits when hiring: integrity, intelligence and energy.",
+      "The order is the point. Without the first, he warns, the other two make things worse.",
+      "A clever, energetic person with no integrity just does more damage, faster.",
+      "This is a paraphrase of remarks he has repeated in talks with students.",
+      "Skills can be trained. Character is much harder to repair."
+     ],
+     "lesson": "Hire integrity first, because brains and energy amplify whatever is already there.",
+     "use_it": "When interviewing BDMs, probe integrity with real situations: a deal they lost, a number they missed, a time they gave a client bad news. Weak answers on honesty should outweigh strong sales numbers.",
+     "source_hint": "Buffett's widely reported remarks to students, including a 1998 University of Florida session; wording here is paraphrased",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M112 138 L135 146 L105 258 L80 258 Z' fill='#6b4a2b'/><path d='M185 152 L215 152 L212 258 L188 258 Z' fill='#b5442e'/><path d='M265 146 L288 138 L322 258 L297 258 Z' fill='#6b4a2b'/><path d='M90 112 V132 Q200 172 310 132 V112 Z' fill='#9c6b3f'/><ellipse cx='200' cy='112' rx='110' ry='28' fill='#c49a6c'/><path d='M60 262 H340' fill='none'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "krakatoa-sound-1883",
+     "category": "History's Surprises",
+     "hook": "A volcano in 1883 was heard thousands of kilometres away",
+     "story": [
+      "On 27 August 1883, Krakatoa in Indonesia erupted in a series of huge explosions.",
+      "The loudest blast was reportedly heard on Rodrigues Island, roughly 4,800 km away.",
+      "People there thought they were hearing distant ship guns.",
+      "Pressure waves from the blast were recorded by instruments around the world.",
+      "The event reached places that never saw a single flake of ash."
+     ],
+     "lesson": "Big shocks travel much farther than the place they start.",
+     "use_it": "Dubai buyers and agencies react to events far from Dubai: interest rates, currencies, regional news. Watch those distant signals weekly so your BDMs can start conversations before the local market feels the echo.",
+     "source_hint": "Simon Winchester, Krakatoa: The Day the World Exploded (2003); Royal Society Krakatoa Committee report (1888)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M110 262 L170 135 L190 145 L210 130 L230 140 L290 262 Z' fill='#9c6b3f'/><path d='M190 145 L180 190' fill='none' stroke='#b5442e' stroke-width='5'/><circle cx='200' cy='100' r='24' fill='#d8c39d'/><circle cx='172' cy='108' r='19' fill='#e9dcc3'/><circle cx='230' cy='108' r='19' fill='#e9dcc3'/><path d='M310 90 Q352 150 310 210' fill='none'/><path d='M335 65 Q392 150 335 235' fill='none'/><path d='M90 90 Q48 150 90 210' fill='none'/><path d='M65 65 Q8 150 65 235' fill='none'/><path d='M30 266 H370' fill='none'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "cross-education-scripture-1894",
+     "category": "Science & Fitness",
+     "hook": "Training one arm can keep the other from fading",
+     "story": [
+      "In 1894, psychologist E. W. Scripture and colleagues reported something odd.",
+      "People who trained only their right hand also got better with their left.",
+      "Later research called it cross-education: the untrained limb gains some strength.",
+      "Most of the effect appears to come from the nervous system, not bigger muscles.",
+      "Studies suggest it may even limit strength loss in a limb kept in a cast."
+     ],
+     "lesson": "Your nervous system learns strength, and some of it carries across the body.",
+     "use_it": "If a shoulder is sore on push day, keep training the healthy side with heavy single-arm presses and rows instead of resting completely. It will not match a normal block, so check anything painful with a physio.",
+     "source_hint": "E. W. Scripture et al. (1894); Carroll, Herbert, Munn, Lee and Gandevia, Journal of Applied Physiology (2006), review of cross-education",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M40 190 H170' fill='none' stroke-width='5'/><rect x='55' y='150' width='24' height='80' fill='#6b4a2b'/><rect x='130' y='150' width='24' height='80' fill='#6b4a2b'/><path d='M230 190 H360' fill='none' stroke-width='5'/><rect x='245' y='150' width='24' height='80' fill='#e9dcc3'/><rect x='320' y='150' width='24' height='80' fill='#e9dcc3'/><path d='M105 120 Q200 30 295 120' fill='none' stroke='#b5442e' stroke-width='5'/><path d='M277 100 L297 122 L268 128' fill='none' stroke='#b5442e' stroke-width='5'/></g></svg>"
+     }
+    }
+   ]
+  },
   {
    "date": "2026-12-27",
    "cards": [
