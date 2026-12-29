@@ -1,6 +1,372 @@
 {
- "generated": "2026-12-28T02:04:24+00:00",
+ "generated": "2026-12-29T02:05:13+00:00",
  "days": [
+  {
+   "date": "2026-12-29",
+   "cards": [
+    {
+     "topic_key": "hammurabi-builder-law-skin-in-game",
+     "category": "Mental Models",
+     "hook": "A 3,700 year old law put builders' lives on the line",
+     "story": [
+      "Babylon, around 1754 BC. King Hammurabi had his laws carved on a stone pillar.",
+      "One law covered builders: if a house collapsed and killed its owner, the builder could be put to death.",
+      "If the collapse killed the owner's son, the builder's son could be put to death instead.",
+      "Brutal, yes. But it made sure the person who decided how to build shared the downside.",
+      "Today the idea is called skin in the game, and Nassim Taleb made the phrase famous."
+     ],
+     "lesson": "Trust the people who share your downside.",
+     "use_it": "When a developer pitches a launch, ask what they personally lose if it slips. With your BDMs, tie part of the reward to results they own, so the advice and the risk sit with the same person.",
+     "source_hint": "Code of Hammurabi, laws 229 to 233; Nassim Taleb, Skin in the Game (2018)",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M40 260V100Q40 50 90 50T140 100V260Z' fill='#d8c39d'/><path d='M62 105H118M62 130H118M62 155H118M62 180H100' stroke-width='2'/><path d='M20 260H380'/><path d='M190 260V175L255 135L320 175V260Z' fill='#e9dcc3' transform='rotate(9 255 260)'/><path d='M225 260V215H255V260' fill='#9c6b3f' transform='rotate(9 255 260)'/><path d='M250 140L262 168L246 190L260 222' stroke='#b5442e'/><circle cx='345' cy='248' r='8' fill='#c49a6c'/><circle cx='365' cy='252' r='6' fill='#9c6b3f'/><path d='M300 90L310 105M330 80L325 100M350 95L340 108' stroke-width='2'/></svg>"
+     }
+    },
+    {
+     "topic_key": "merton-matthew-effect-1968",
+     "category": "Mental Models",
+     "hook": "Why the famous get credit for work the unknown did",
+     "story": [
+      "In 1968 sociologist Robert Merton studied how credit is handed out in science.",
+      "He drew on interviews with Nobel laureates and the history of famous discoveries.",
+      "When a famous and an unknown scientist did similar work, the famous name tended to get the credit.",
+      "He called it the Matthew effect, after the Gospel line: to those who have, more will be given.",
+      "Early advantages compound. Visibility turns into trust, and trust turns into more visibility."
+     ],
+     "lesson": "Early visibility compounds, so earn your first proof points on purpose.",
+     "use_it": "One marquee developer on the Invespy platform makes the next ten conversations easier, so land a reference name first and use it well. Give each new BDM the same head start: one visible early win to build on.",
+     "source_hint": "Robert K. Merton, 'The Matthew Effect in Science', Science (1968)",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M20 260H380'/><rect x='40' y='220' width='50' height='40' fill='#e9dcc3'/><rect x='110' y='190' width='50' height='70' fill='#d8c39d'/><rect x='180' y='150' width='50' height='110' fill='#c49a6c'/><rect x='250' y='100' width='50' height='160' fill='#9c6b3f'/><circle cx='65' cy='205' r='10' fill='#e9dcc3'/><circle cx='135' cy='175' r='12' fill='#e9dcc3'/><circle cx='205' cy='135' r='14' fill='#e9dcc3'/><circle cx='275' cy='78' r='20' fill='#b5442e'/><path d='M275 40V30M305 52L312 45M245 52L238 45M320 80H332M230 80H218' stroke-width='2'/></svg>"
+     }
+    },
+    {
+     "topic_key": "nixon-shock-1971",
+     "category": "Economics",
+     "hook": "One TV speech in 1971 cut the dollar loose from gold",
+     "story": [
+      "Since 1944 the dollar was tied to gold at 35 dollars an ounce, and other currencies were tied to the dollar.",
+      "By 1971 foreign governments held far more dollars than the US had gold to cover, and some began asking for gold.",
+      "On Sunday 15 August 1971, President Nixon went on TV and suspended the dollar's convertibility into gold.",
+      "He called it temporary and added a 90 day wage and price freeze and a 10 percent import surcharge.",
+      "The gold link never returned. Within a couple of years, major currencies were floating."
+     ],
+     "lesson": "Every anchor feels permanent until someone cuts it.",
+     "use_it": "AED is pegged to the dollar, not to gold, so ask international developers and buyers which currency their budget really sits in before you price anything. A currency move at their end can change their appetite overnight.",
+     "source_hint": "Nixon address to the nation, 15 August 1971; Federal Reserve History, 'Nixon Ends Convertibility of US Dollars to Gold'",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M20 260H380'/><path d='M50 260L70 220H190L210 260Z' fill='#c49a6c'/><path d='M85 220L100 185H180L195 220Z' fill='#d8c39d'/><ellipse cx='235' cy='215' rx='20' ry='10' fill='none'/><ellipse cx='262' cy='200' rx='20' ry='10' transform='rotate(-20 262 200)'/><path d='M280 190L290 178L282 168L294 158' stroke='#b5442e'/><ellipse cx='312' cy='150' rx='16' ry='9' transform='rotate(-35 312 150)'/><circle cx='335' cy='225' r='32' fill='#e9dcc3'/><path d='M345 212Q322 208 324 221Q326 229 335 231Q346 234 343 245Q337 252 324 247' stroke-width='2.5'/></svg>"
+     }
+    },
+    {
+     "topic_key": "dominos-30-minute-guarantee",
+     "category": "Sales & Negotiation",
+     "hook": "Domino's promised 30 minutes or free, then had to retire it",
+     "story": [
+      "In the 1970s Domino's made a bold promise: your pizza in 30 minutes, or it was free.",
+      "Customers carried no risk. The company took it for them.",
+      "The promise helped build the chain's reputation for fast delivery.",
+      "But it rewarded speed above all, and drivers felt the pressure to hurry.",
+      "After a large jury award in a crash case, Domino's dropped the guarantee in 1993."
+     ],
+     "lesson": "Taking on the buyer's risk sells, if the promise cannot backfire.",
+     "use_it": "Offer developers a risk reversal that is measurable and fully in your control, such as a defined onboarding checklist delivered in the first weeks. Avoid promising a sales number, and never set a promise that pushes your team to cut corners.",
+     "source_hint": "Domino's company history; contemporary press coverage of the 1993 verdict and the end of the guarantee",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='130' cy='170' r='85' fill='#d8c39d'/><circle cx='130' cy='170' r='68' fill='#e9dcc3' stroke-width='2'/><path d='M130 170V102M130 170L190 205M130 170L70 205' stroke-width='2'/><circle cx='100' cy='140' r='8' fill='#b5442e'/><circle cx='160' cy='140' r='8' fill='#b5442e'/><circle cx='130' cy='205' r='8' fill='#b5442e'/><circle cx='165' cy='185' r='5' fill='#9c6b3f'/><circle cx='95' cy='185' r='5' fill='#9c6b3f'/><circle cx='305' cy='115' r='58' fill='#e9dcc3'/><path d='M305 115V57A58 58 0 0 1 305 173Z' fill='#b5442e' stroke-width='2'/><path d='M305 115V70M305 115L335 135' stroke-width='4'/><path d='M20 90H55M10 120H45M25 150H50' stroke-width='2'/></svg>"
+     }
+    },
+    {
+     "topic_key": "kidd-marshmallow-reliability-2013",
+     "category": "Persuasion & Behavior",
+     "hook": "Kids waited four times longer once an adult kept a promise",
+     "story": [
+      "The famous marshmallow test: wait and get two treats later, or eat one now.",
+      "For years it was read as a test of willpower that predicted later success.",
+      "In 2013, Celeste Kidd and colleagues at the University of Rochester added a twist.",
+      "First, each child met an adult who either kept a small promise or broke it.",
+      "Kids who had met the reliable adult waited roughly 12 minutes. The others waited roughly 3.",
+      "Waiting is only rational when you believe the promise will be kept."
+     ],
+     "lesson": "People wait only for those who have proven they deliver.",
+     "use_it": "Developers and agencies will be patient with you only after you have kept small promises. Call back when you said you would, and make your first deliverable something tiny that arrives on time.",
+     "source_hint": "Kidd, Palmeri and Aslin, Cognition (2013); Mischel, Ebbesen and Zeiss (1972)",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M20 235H380'/><ellipse cx='200' cy='228' rx='70' ry='12' fill='#e9dcc3'/><rect x='175' y='180' width='50' height='48' rx='14' fill='#e9dcc3'/><path d='M70 100H120L95 150L120 200H70L95 150Z' fill='#d8c39d'/><path d='M85 190H105L95 172Z' fill='#b5442e' stroke-width='2'/><path d='M65 100H125M65 200H125'/><circle cx='320' cy='170' r='38' fill='#d8c39d'/><path d='M285 160Q300 125 335 135Q352 145 355 165' fill='#6b4a2b'/><circle cx='308' cy='172' r='3' fill='#3b2a1a'/><circle cx='330' cy='172' r='3' fill='#3b2a1a'/><path d='M310 190Q320 196 330 190' stroke-width='2'/><path d='M290 208L260 232' stroke-width='3'/></svg>"
+     }
+    },
+    {
+     "topic_key": "kongo-gumi-578-property-bet",
+     "category": "Business History",
+     "hook": "A 1,400 year old family firm was undone by a property bet",
+     "story": [
+      "Kongo Gumi was founded in Osaka in 578 AD, when craftsmen were brought over to build a Buddhist temple.",
+      "Its carpenters built and repaired temples for about 1,400 years, passed down through roughly 40 generations.",
+      "In Japan's bubble years it also borrowed heavily to invest in real estate.",
+      "When the bubble burst, the debt stayed. In 2006 the firm was absorbed by Takamatsu Construction Group.",
+      "The temple work goes on, but the family firm's independence was gone."
+     ],
+     "lesson": "Surviving for centuries beats chasing one hot market.",
+     "use_it": "Treat Invespy's core subscription like the temple work: steady, repeatable and trusted. Do not bet next quarter's pipeline on a single hot developer launch or one market spike.",
+     "source_hint": "Kongo Gumi corporate history; Takamatsu Construction Group announcements (2006)",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M60 250H340'/><rect x='150' y='215' width='100' height='35' fill='#d8c39d'/><path d='M110 215H290L265 196H135Z' fill='#6b4a2b'/><rect x='158' y='178' width='84' height='18' fill='#d8c39d'/><path d='M128 178H272L254 160H146Z' fill='#6b4a2b'/><rect x='168' y='144' width='64' height='16' fill='#d8c39d'/><path d='M142 144H258L244 128H156Z' fill='#6b4a2b'/><rect x='178' y='112' width='44' height='16' fill='#d8c39d'/><path d='M158 112H242L232 98H168Z' fill='#6b4a2b'/><path d='M200 98V55M192 72H208M194 84H206'/><path d='M295 100L322 128L340 116L370 190' stroke='#b5442e'/><path d='M358 185L371 192L376 178' stroke='#b5442e'/></svg>"
+     }
+    },
+    {
+     "topic_key": "uae-midday-break-construction",
+     "category": "Real Estate & Dubai",
+     "hook": "UAE building sites stop at midday every summer, by law",
+     "story": [
+      "Summer afternoons in the UAE can climb past 45 C, and construction crews work outdoors.",
+      "Since 2005 the UAE has banned outdoor work during the hottest hours of summer.",
+      "The Midday Break runs roughly from 15 June to 15 September, between about 12:30 and 3 pm.",
+      "Employers must give crews shaded rest areas and cooling during the day.",
+      "So a realistic build schedule quietly includes the summer. A plan that ignores it is optimistic."
+     ],
+     "lesson": "Real timelines include the rules and weather nobody pitches.",
+     "use_it": "When a developer shares a handover timeline, ask how the summer break, permits and phase approvals are built in. It makes you sound like an insider and helps agency partners set honest expectations with buyers.",
+     "source_hint": "UAE Ministry of Human Resources and Emiratisation, annual Midday Break announcements (since 2005)",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M20 260H380'/><circle cx='85' cy='70' r='30' fill='#b5442e'/><path d='M85 25V15M85 125V115M40 70H30M140 70H130M52 37L45 30M118 37L125 30M52 103L45 110M118 103L125 110' stroke-width='2'/><path d='M200 260V140M240 260V140M280 260V140M320 260V140M200 220H320M200 180H320M200 140H320'/><path d='M355 260V60M355 60H215M355 60H390'/><path d='M240 60V110M236 110H244V118H236Z' fill='#c49a6c'/><path d='M50 260Q50 210 100 210Q150 210 150 260Z' fill='#c49a6c'/><path d='M40 260H160'/></svg>"
+     }
+    },
+    {
+     "topic_key": "black-wednesday-soros-1992",
+     "category": "Money & Investing",
+     "hook": "The 1992 trade that broke the Bank of England's peg",
+     "story": [
+      "In 1990 Britain joined the European exchange rate mechanism, promising to hold the pound close to the German mark.",
+      "By 1992 the economies of Britain and Germany were pulling in opposite directions, and the peg was costly to defend.",
+      "George Soros's Quantum Fund, with Stanley Druckenmiller, built a huge bet against the pound.",
+      "On 16 September 1992 the Bank of England announced rate rises to 12 percent, then 15 percent, and still gave up the peg by evening.",
+      "Soros reportedly made more than 1 billion dollars. His downside was small if the peg held, and huge upside if it broke."
+     ],
+     "lesson": "Look for bets where losing is small and winning is large.",
+     "use_it": "Test a new channel or developer segment with a small, capped cost and a large potential upside. Set the kill rule in advance, and cut the test fast when the thesis breaks.",
+     "source_hint": "Coverage of Black Wednesday, 16 September 1992; UK Treasury and Bank of England records; Soros on Soros (1995)",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M20 260H380'/><path d='M80 255V170M100 255V185' stroke-width='4'/><path d='M70 170L90 150L110 170' fill='#d8c39d'/><path d='M90 150L96 125L84 110' stroke='#b5442e'/><circle cx='150' cy='80' r='28' fill='#e9dcc3'/><path d='M143 66Q137 80 143 90H158' stroke-width='2.5'/><path d='M185 70L205 110M205 60L225 100' stroke-width='2'/><path d='M250 260V175H360V260' fill='#e9dcc3'/><path d='M240 175L305 130L370 175Z' fill='#d8c39d'/><path d='M270 260V195M305 260V195M340 260V195' stroke-width='2'/><path d='M310 135L300 160L312 175' stroke='#b5442e'/></svg>"
+     }
+    },
+    {
+     "topic_key": "amundsen-scott-south-pole-1911",
+     "category": "Leadership & Hiring",
+     "hook": "Amundsen won the Pole by hiring for the terrain",
+     "story": [
+      "In 1911 two expeditions raced for the South Pole. Roald Amundsen picked a small team built for ice and snow.",
+      "He chose skiers and dog drivers, including champion skier Olav Bjaaland and Arctic dog expert Helmer Hanssen.",
+      "He relied on dogs and laid supply depots in advance, so food waited along the route.",
+      "The Norwegians reached the Pole on 14 December 1911 and all came home safe.",
+      "Robert Scott's party arrived on 17 January 1912 and found they were second. Scott and his four companions died on the return."
+     ],
+     "lesson": "Hire for the terrain you will actually cross.",
+     "use_it": "Define the terrain before the job spec: for BDMs selling to UAE developers and agencies, that means relationship building, follow up and Dubai market fluency. Score candidates on that, not on a generic sales CV.",
+     "source_hint": "Roald Amundsen, The South Pole (1912); Robert Scott, Scott's Last Expedition (1913)",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M20 250H380'/><path d='M20 180L80 90L140 180' fill='#e9dcc3'/><path d='M110 180L180 105L250 180' fill='#d8c39d'/><path d='M300 250V110'/><path d='M300 110H352V140H300Z' fill='#b5442e'/><path d='M60 245H190Q200 245 198 235M65 238Q58 238 60 245'/><rect x='85' y='205' width='80' height='32' fill='#c49a6c'/><path d='M85 237V245M165 237V245'/><ellipse cx='240' cy='222' rx='24' ry='13' fill='#9c6b3f'/><circle cx='268' cy='210' r='10' fill='#9c6b3f'/><path d='M276 203L282 195M222 235V250M254 235V250M216 215Q205 205 210 195'/><path d='M198 230L216 226' stroke-width='2'/></svg>"
+     }
+    },
+    {
+     "topic_key": "giza-pyramid-builders-workers-town",
+     "category": "History's Surprises",
+     "hook": "The pyramid builders were fed, housed and proud",
+     "story": [
+      "Films love endless slaves hauling stone to build the pyramids. The evidence at Giza says otherwise.",
+      "From the 1990s, archaeologists including Mark Lehner and Zahi Hawass uncovered a workers' town near the pyramids.",
+      "They found bakeries, breweries and the bones of cattle, sheep and goats, so the crews ate well.",
+      "Workers were buried in tombs beside the royal pyramids, an honour that would be odd for slaves.",
+      "Crew graffiti shows gangs with names like Friends of Khufu. Most of the workforce looks organised and proud."
+     ],
+     "lesson": "Pride and good food beat the whip on big projects.",
+     "use_it": "Treat your BDMs like those Giza crews: give the team a name, good tools and visible respect. Teams that feel ownership of the mission outlast teams driven by pressure.",
+     "source_hint": "Mark Lehner, The Complete Pyramids (1997); excavations by Zahi Hawass and Mark Lehner at Giza",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M20 250H380'/><circle cx='340' cy='70' r='22' fill='#b5442e'/><path d='M70 250L200 70L330 250Z' fill='#d8c39d'/><path d='M95 215H305M120 180H280M148 145H252M175 105H225' stroke-width='2'/><path d='M150 215V250M220 215V250M200 180V215M170 145V180M235 145V180' stroke-width='2'/><ellipse cx='50' cy='238' rx='30' ry='13' fill='#9c6b3f'/><path d='M35 232L42 244M50 230L57 243M65 233L70 244' stroke-width='2'/><path d='M345 250V215Q345 200 360 200H372Q387 200 387 215V250Z' fill='#c49a6c'/><path d='M345 215H387' stroke-width='2'/></svg>"
+     }
+    },
+    {
+     "topic_key": "reinhart-rogoff-spreadsheet-2013",
+     "category": "Economics",
+     "hook": "A grad student's spreadsheet check shook the austerity debate",
+     "story": [
+      "In 2010, Harvard economists Carmen Reinhart and Kenneth Rogoff published a paper on public debt and economic growth.",
+      "Countries with debt above roughly 90% of GDP, it seemed, grew far more slowly. Politicians quoted that line.",
+      "In 2013, grad student Thomas Herndon tried to replicate it for a class and could not match the numbers.",
+      "He found a spreadsheet formula that left out several countries' rows. The authors admitted the coding error.",
+      "Corrected data still showed slower growth at high debt, but the sharp cliff at 90% largely disappeared."
+     ],
+     "lesson": "A famous number is only as good as the spreadsheet behind it.",
+     "use_it": "Before you quote a market statistic to a developer, or trust a BDM's pipeline sheet, ask for the source and spot-check the formulas. One wrong cell range can flip a forecast.",
+     "source_hint": "Herndon, Ash and Pollin, Cambridge Journal of Economics (2014); Reinhart and Rogoff, American Economic Review (2010)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' fill='none'><rect x='40' y='50' width='240' height='190' fill='#e9dcc3'/><rect x='40' y='130' width='240' height='38' fill='#b5442e'/><path d='M40 90H280M40 205H280M120 50V240M200 50V240'/><circle cx='290' cy='190' r='46' fill='#d8c39d'/><path d='M322 224L365 270' stroke-width='8'/><path d='M262 205L280 190L298 200L316 168'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "getty-ransom-negotiation-1973",
+     "category": "Sales & Negotiation",
+     "hook": "A billionaire cut a kidnap ransom demand by more than 80 percent",
+     "story": [
+      "In July 1973, John Paul Getty III, 16, was kidnapped in Rome. The gang first demanded roughly 17 million dollars.",
+      "His grandfather, oil billionaire J. Paul Getty, refused. He reportedly said paying would put his other grandchildren at risk.",
+      "Months passed. After a severed ear reached a newspaper, the family pushed harder to reach a deal.",
+      "He was freed in December for roughly 3 million dollars. The elder Getty paid only the tax deductible part and lent his son the rest.",
+      "The price fell by over 80 percent, but a teenager paid for the delay. Hardball has a human cost."
+     ],
+     "lesson": "A hard line can cut the price, but delay has a cost. Count it before you walk.",
+     "use_it": "When a developer or agency pushes terms you will not accept, hold the line by naming the precedent a yes would set for every future deal. Then check that waiting costs you less than the discount saves.",
+     "source_hint": "John Pearson, The Painfully Rich (1995)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' fill='none'><rect x='150' y='40' width='110' height='200' rx='14' fill='#c49a6c'/><rect x='168' y='58' width='74' height='40' rx='6' fill='#e9dcc3'/><rect x='195' y='108' width='20' height='6' fill='#b5442e'/><circle cx='205' cy='160' r='32' fill='#d8c39d'/><circle cx='205' cy='160' r='8' fill='#6b4a2b'/><path d='M205 134V138M205 182V186M179 160H183M227 160H231'/><rect x='108' y='70' width='28' height='110' rx='13' fill='#6b4a2b'/><path d='M122 180C108 215 150 215 160 238'/><rect x='290' y='200' width='60' height='36' fill='#d8c39d'/><path d='M290 212H350M290 224H350'/><ellipse cx='320' cy='200' rx='30' ry='9' fill='#e9dcc3'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "babcock-loewenstein-self-serving-bias-1997",
+     "category": "Sales & Negotiation",
+     "hook": "Both sides read the same file and saw different cases",
+     "story": [
+      "In the 1990s, economists Linda Babcock and George Loewenstein ran a mock lawsuit based on a real Texas court case.",
+      "Pairs of students got identical files. Roles of plaintiff and defendant were assigned at random.",
+      "Each side guessed what the judge had actually awarded. Plaintiffs guessed high. Defendants guessed low.",
+      "The wider the gap in their guesses, the more often the pair failed to settle and paid for a trial.",
+      "Asking people to list weaknesses in their own case later reduced the bias."
+     ],
+     "lesson": "Both sides read the same facts and honestly saw different cases.",
+     "use_it": "Before a pricing or terms call, write down the strongest argument for the developer's position and the weakest point in your own. It shows where a gap is real and where it is just bias.",
+     "source_hint": "Babcock and Loewenstein, Journal of Economic Perspectives (1997)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' fill='none'><path d='M200 60V240M150 240H250'/><path d='M100 80H300'/><path d='M100 80L72 140M100 80L128 140M300 80L272 140M300 80L328 140'/><path d='M62 140Q100 175 138 140Z' fill='#c49a6c'/><path d='M262 140Q300 175 338 140Z' fill='#c49a6c'/><circle cx='100' cy='126' r='10' fill='#b5442e'/><circle cx='86' cy='128' r='8' fill='#d8c39d'/><circle cx='300' cy='128' r='8' fill='#d8c39d'/><circle cx='50' cy='215' r='18' fill='#e9dcc3'/><path d='M20 270Q50 232 80 270Z' fill='#9c6b3f'/><circle cx='350' cy='215' r='18' fill='#e9dcc3'/><path d='M320 270Q350 232 380 270Z' fill='#9c6b3f'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "oppenheimer-erudite-vernacular-2006",
+     "category": "Persuasion & Behavior",
+     "hook": "Fancy words made writers look less smart, not more",
+     "story": [
+      "In 2006, Princeton psychologist Daniel Oppenheimer asked a simple question: do big words make you look smart?",
+      "He gave people texts with and without needless thesaurus swaps, then had them judge the author.",
+      "Authors who used needlessly complex words were rated as less intelligent, not more.",
+      "The pattern held across several kinds of text, including application essays. Hard writing read like a bluff.",
+      "The paper won an Ig Nobel Prize that year. Its title was deliberately wordy."
+     ],
+     "lesson": "Plain words signal confidence. Fancy words signal you are trying to impress.",
+     "use_it": "Rewrite your next developer proposal and your BDM outreach scripts in short, plain sentences. Cut every word you would not say aloud to a buyer.",
+     "source_hint": "Oppenheimer, Applied Cognitive Psychology (2006), 'Consequences of Erudite Vernacular Utilized Irrespective of Necessity'",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' fill='none'><path d='M50 100Q125 78 200 105V240Q125 215 50 240Z' fill='#e9dcc3'/><path d='M200 105Q275 78 350 100V240Q275 215 200 240Z' fill='#d8c39d'/><path d='M75 130C100 112 115 150 138 130S165 145 175 133M75 160C105 142 120 180 148 160S170 172 177 164M75 190C95 180 115 210 142 190'/><path d='M228 135H322M228 165H308M228 195H322'/><path d='M300 70L362 22L342 82Z' fill='#b5442e'/><path d='M300 70L286 92'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "american-express-travelers-cheque-1891",
+     "category": "Business History",
+     "hook": "American Express began as a parcel company",
+     "story": [
+      "In 1850 three rival express firms in upstate New York merged. American Express began as a freight and parcel company.",
+      "Its founders included Henry Wells, William Fargo and John Butterfield. Wells Fargo came later, as a separate firm out west.",
+      "It sold money orders by 1882. In 1891 its president, J.C. Fargo, struggled to cash letters of credit in Europe.",
+      "Per the company's own history, he complained, and employee Marcellus Berry designed the Travelers Cheque.",
+      "A parcel company became famous for payments because it kept solving its customers' small headaches."
+     ],
+     "lesson": "A company's real product can be the fix for its customers' biggest annoyance.",
+     "use_it": "Keep a running list of every small headache developers and agencies mention on calls. The next Invespy feature or package may be hiding in the most repeated one.",
+     "source_hint": "American Express company history; Peter Z. Grossman, American Express: The People Who Built the Great Financial Empire (1987)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' fill='none'><path d='M50 120L120 90L190 120V200L120 232L50 200Z' fill='#c49a6c'/><path d='M50 120L120 150L190 120M120 150V232'/><path d='M85 105L155 135V218' stroke='#6b4a2b'/><path d='M96 178L112 186V204L96 196Z' fill='#e9dcc3'/><g transform='rotate(-8 295 125)'><rect x='220' y='80' width='150' height='90' rx='6' fill='#e9dcc3'/><path d='M236 110H320M236 132H300M236 152H280'/><circle cx='342' cy='138' r='14' fill='#b5442e'/></g></g></svg>"
+     }
+    },
+    {
+     "topic_key": "dubai-developer-noc-resale",
+     "category": "Real Estate & Dubai",
+     "hook": "Why a Dubai resale often waits on a developer's NOC",
+     "story": [
+      "In Dubai, selling a flat is not just a buyer and a handshake. The paperwork has to be clean before the transfer.",
+      "For many resales, the developer is asked for a no objection certificate, usually called an NOC.",
+      "It generally confirms that service charges and agreed instalments are settled and that the developer allows the transfer.",
+      "Without it, a transfer can stall, and a buyer's money can sit waiting on one missing document.",
+      "Requirements differ by developer and project, and they change, so always check the current process."
+     ],
+     "lesson": "In Dubai resales, the paperwork path matters as much as the price.",
+     "use_it": "When agencies ask how fast a resale can close, name the developer NOC as an early checkpoint. It shows you know the process and helps them set realistic expectations with clients.",
+     "source_hint": "Dubai Land Department guidance on property transfers (dubailand.gov.ae)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' fill='none'><path d='M30 240H370'/><rect x='55' y='50' width='95' height='190' fill='#c49a6c'/><path d='M75 78H130M75 108H130M75 138H130M75 168H130'/><rect x='92' y='200' width='22' height='40' fill='#6b4a2b'/><rect x='195' y='70' width='150' height='170' fill='#e9dcc3'/><path d='M218 102H322M218 128H322M218 154H290'/><circle cx='298' cy='203' r='26' fill='#b5442e'/><path d='M286 203L295 213L312 192'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "gneezy-potters-evaluation-periods-1997",
+     "category": "Money & Investing",
+     "hook": "Checking less often made people take more risk",
+     "story": [
+      "In 1997, economists Uri Gneezy and Jan Potters gave students repeated chances to bet on a lottery that paid off on average.",
+      "One group saw results after every round. Another saw results only every few rounds.",
+      "The group that looked less often put significantly more into the risky bet.",
+      "Losses sting roughly twice as much as equal gains, so frequent checking made the same bet feel worse.",
+      "Benartzi and Thaler called this myopic loss aversion, one explanation for why people shy away from stocks."
+     ],
+     "lesson": "The more often you check, the more risk feels like loss.",
+     "use_it": "Review your investments on a fixed schedule, such as quarterly, instead of daily. Judge your BDMs the same way: weekly trends beat reacting to one slow day.",
+     "source_hint": "Gneezy and Potters, Quarterly Journal of Economics (1997); Benartzi and Thaler, Quarterly Journal of Economics (1995)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' fill='none'><path d='M50 40V240H360'/><rect x='70' y='50' width='70' height='60' fill='#e9dcc3'/><path d='M70 70H140'/><path d='M60 210L90 180L110 200L140 160L165 185L200 130L225 155L270 100L300 125L345 70' stroke-width='4'/><circle cx='110' cy='200' r='8' fill='#b5442e'/><circle cx='165' cy='185' r='8' fill='#b5442e'/><circle cx='225' cy='155' r='8' fill='#b5442e'/><circle cx='350' cy='62' r='14' fill='#d8c39d'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "united-173-crew-resource-management-1978",
+     "category": "Leadership & Hiring",
+     "hook": "A landing gear light and a full crew ran a jet out of fuel",
+     "story": [
+      "On 28 December 1978, United Flight 173 neared Portland with a gear light that would not confirm the wheels were locked.",
+      "The captain circled for roughly an hour while the crew worked the problem.",
+      "The flight engineer raised the low fuel concern, but his hints were soft and the captain stayed fixed on the gear.",
+      "The DC-8 ran out of fuel and crashed short of the airport. Ten people died, though most aboard survived.",
+      "The NTSB cited poor fuel monitoring and crew who did not speak up forcefully. Airlines built crew resource management training."
+     ],
+     "lesson": "Hint softly and the boss hears nothing. Build teams where blunt warnings are normal.",
+     "use_it": "Tell your BDMs to flag a stalled deal, a missed target or a bad lead source in plain words with a number, and thank them when they do. Ask yourself when you last acted on an uncomfortable warning.",
+     "source_hint": "NTSB Aircraft Accident Report NTSB-AAR-79-7 (1979)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' fill='none'><path d='M120 135L85 55H125L180 135Z' fill='#d8c39d'/><path d='M120 135L85 215H125L180 135Z' fill='#d8c39d'/><ellipse cx='150' cy='135' rx='110' ry='22' fill='#e9dcc3'/><path d='M60 130L35 90L68 105L80 128Z' fill='#c49a6c'/><circle cx='190' cy='132' r='4'/><circle cx='215' cy='132' r='4'/><circle cx='240' cy='132' r='4'/><circle cx='310' cy='215' r='60' fill='#e9dcc3'/><path d='M255 235A60 60 0 0 1 263 195L310 215Z' fill='#b5442e'/><path d='M310 215L272 240' stroke-width='5'/><circle cx='310' cy='215' r='6' fill='#3b2a1a'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "stray-dog-war-1925",
+     "category": "History's Surprises",
+     "hook": "A runaway dog started a war in 1925",
+     "story": [
+      "In October 1925, a Greek soldier chased his runaway dog across the Bulgarian border near Petrich.",
+      "A Bulgarian sentry shot him dead. Greece demanded an apology and compensation, and Bulgaria wanted an inquiry.",
+      "Days later Greek troops invaded. Roughly 50 people were reportedly killed before the fighting stopped.",
+      "Bulgaria appealed to the League of Nations, which ordered Greece to withdraw and pay compensation.",
+      "The League acted fast, an early success. Tension was already high, and a dog supplied the spark."
+     ],
+     "lesson": "Big conflicts need old tension. The small spark only picks the date.",
+     "use_it": "When a deal blows up over something small, ask what older grievance sits behind it. Fix the real issue, not just the trigger.",
+     "source_hint": "League of Nations records on the Greco-Bulgarian incident (1925)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' fill='none'><path d='M20 250H380'/><ellipse cx='150' cy='170' rx='55' ry='28' fill='#c49a6c'/><circle cx='215' cy='145' r='24' fill='#c49a6c'/><path d='M205 124L192 152L214 146Z' fill='#6b4a2b'/><ellipse cx='237' cy='152' rx='12' ry='8' fill='#d8c39d'/><circle cx='244' cy='150' r='3' fill='#3b2a1a'/><path d='M115 190L95 238M135 195L125 240M170 195L188 236M192 190L218 226' stroke-width='5'/><path d='M97 160Q68 135 80 108'/><rect x='312' y='80' width='20' height='40' fill='#b5442e'/><rect x='312' y='120' width='20' height='40' fill='#e9dcc3'/><rect x='312' y='160' width='20' height='40' fill='#b5442e'/><rect x='312' y='200' width='20' height='50' fill='#e9dcc3'/><path d='M332 100H388'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "levine-neat-overfeeding-1999",
+     "category": "Science & Fitness",
+     "hook": "Same extra calories, tenfold gap in fat gain",
+     "story": [
+      "In 1999, Mayo Clinic researcher James Levine overfed 16 volunteers by 1,000 calories a day for eight weeks.",
+      "Everyone ate the same extra amount. Fat gain still differed roughly tenfold between people.",
+      "Levine traced much of the gap to non-exercise movement: fidgeting, standing, pacing and posture.",
+      "He called it NEAT. A 2005 follow up found lean people moved about two hours more per day than the obese group.",
+      "Some bodies quietly burned off the surplus with no gym time at all."
+     ],
+     "lesson": "Your gym hour is small. Daily movement decides how much of a surplus turns into fat.",
+     "use_it": "On a lean bulk, keep daily steps steady, not just your push, pull and legs sessions. On rest days, walk and stand more so NEAT does not collapse and fat gain stays small.",
+     "source_hint": "Levine, Eberhardt and Jensen, Science (1999); Levine et al., Science (2005)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' fill='none'><path d='M20 255H380'/><circle cx='200' cy='70' r='22' fill='#e9dcc3'/><path d='M200 92L195 170' stroke-width='5'/><path d='M197 110L160 145L140 128M197 110L235 140L255 124'/><path d='M195 170L160 215L128 220M195 170L230 205L242 245'/><ellipse cx='122' cy='224' rx='14' ry='7' fill='#b5442e'/><ellipse cx='248' cy='249' rx='14' ry='7' fill='#6b4a2b'/><ellipse cx='70' cy='268' rx='10' ry='5' fill='#c49a6c'/><ellipse cx='100' cy='268' rx='10' ry='5' fill='#c49a6c'/><path d='M300 250H370'/><rect x='290' y='232' width='14' height='36' rx='4' fill='#6b4a2b'/><rect x='366' y='232' width='14' height='36' rx='4' fill='#6b4a2b'/></g></svg>"
+     }
+    }
+   ]
+  },
   {
    "date": "2026-12-28",
    "cards": [
