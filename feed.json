@@ -1,6 +1,374 @@
 {
- "generated": "2026-12-29T02:05:13+00:00",
+ "generated": "2026-12-30T01:57:18+00:00",
  "days": [
+  {
+   "date": "2026-12-30",
+   "cards": [
+    {
+     "topic_key": "bayes-essay-price-1763",
+     "category": "Mental Models",
+     "hook": "A minister's unpublished essay taught us to update beliefs",
+     "story": [
+      "Thomas Bayes was a Presbyterian minister in Tunbridge Wells who loved probability puzzles.",
+      "He never published his best essay. He died in 1761 and left it among his papers.",
+      "His friend Richard Price edited it and had it read to the Royal Society in 1763.",
+      "The idea: start with a best guess, then shift it by as much as new evidence justifies.",
+      "Laplace later developed the same logic on his own, and it now runs spam filters and medical tests."
+     ],
+     "lesson": "Hold beliefs loosely and update them in proportion to the evidence.",
+     "use_it": "After each call, restate your odds on the deal and name the evidence that moved them. A champion who shares budget details should shift your forecast more than a friendly tone does.",
+     "source_hint": "Thomas Bayes and Richard Price, 'An Essay towards solving a Problem in the Doctrine of Chances', Philosophical Transactions (1763)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M60 70 H300 V230 Q300 250 280 250 H80 Q60 250 60 230 Z' fill='#e9dcc3'/><path d='M60 70 Q40 70 40 90 Q40 110 60 110' fill='#d8c39d'/><path d='M85 215 C130 215 140 120 180 120 C220 120 230 215 275 215' fill='#d8c39d'/><path d='M85 215 H275'/><path d='M180 120 V215' stroke-dasharray='6 8'/><circle cx='180' cy='120' r='8' fill='#b5442e'/><path d='M360 40 C330 70 310 110 280 160 L270 150 C290 110 320 70 360 40 Z' fill='#c49a6c'/><path d='M280 160 L268 185 L272 160'/><path d='M100 150 H140 M100 170 H125'/></svg>"
+     }
+    },
+    {
+     "topic_key": "maslow-hammer-1966",
+     "category": "Mental Models",
+     "hook": "If your only tool is a hammer, everything looks like a nail",
+     "story": [
+      "In 1964 philosopher Abraham Kaplan joked that a boy given a hammer finds everything needs pounding.",
+      "Two years later psychologist Abraham Maslow put it in a book as a warning to scientists.",
+      "He wrote that it is tempting, if the only tool you have is a hammer, to treat everything as if it were a nail.",
+      "The idea is also called the law of the instrument, and it shows up in every profession."
+     ],
+     "lesson": "Your favorite method quietly decides which problems you notice.",
+     "use_it": "Notice which approach your BDMs reach for by default, whether cold calls, WhatsApp or events. Each month, ask whether the deal in front of them actually needs that tool.",
+     "source_hint": "Abraham Kaplan, The Conduct of Inquiry (1964); Abraham Maslow, The Psychology of Science (1966)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='40' y='215' width='320' height='40' rx='6' fill='#c49a6c'/><path d='M95 215 V165 M160 215 V165 M225 215 V165'/><path d='M85 162 H105 M150 162 H170 M215 162 H235' stroke-width='6'/><circle cx='305' cy='185' r='24' fill='#b5442e'/><path d='M291 185 H319'/><g transform='rotate(-30 190 90)'><rect x='150' y='40' width='90' height='44' rx='6' fill='#6b4a2b'/><rect x='185' y='84' width='16' height='110' rx='6' fill='#c49a6c'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "volcker-disinflation-1979",
+     "category": "Economics",
+     "hook": "A Fed chief accepted painful rates to kill inflation",
+     "story": [
+      "By 1979 US inflation was stubborn, and people expected prices to keep climbing.",
+      "Paul Volcker became Fed chair in August 1979 and pushed interest rates sharply higher.",
+      "Rates climbed to around 20 percent in 1981. Builders mailed him lumber in protest.",
+      "A deep recession followed, and unemployment passed 10 percent in 1982.",
+      "Inflation still fell from roughly 13 percent in 1980 to about 3 percent by 1983."
+     ],
+     "lesson": "Credibility comes from accepting short-term pain that people can see.",
+     "use_it": "The dirham is pegged to the dollar, so US rate moves feed into UAE borrowing costs. When buyers hesitate over rates, explain the cycle calmly and keep the pitch on long-term value, not rate hopes.",
+     "source_hint": "Federal Reserve History, 'The Great Inflation' and 'Volcker's Announcement of Anti-Inflation Measures'; US Bureau of Labor Statistics CPI data",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M70 130 L200 65 L330 130 Z' fill='#d8c39d'/><circle cx='200' cy='108' r='10' fill='#e9dcc3'/><rect x='70' y='130' width='260' height='16' fill='#9c6b3f'/><rect x='95' y='146' width='28' height='84' fill='#e9dcc3'/><rect x='155' y='146' width='28' height='84' fill='#e9dcc3'/><rect x='217' y='146' width='28' height='84' fill='#e9dcc3'/><rect x='277' y='146' width='28' height='84' fill='#e9dcc3'/><rect x='70' y='230' width='260' height='18' fill='#9c6b3f'/><rect x='55' y='248' width='290' height='14' fill='#6b4a2b'/><rect x='60' y='270' width='130' height='14' fill='#c49a6c'/><rect x='210' y='270' width='130' height='14' fill='#b5442e'/></svg>"
+     }
+    },
+    {
+     "topic_key": "treaty-of-kadesh-1259bc",
+     "category": "Sales & Negotiation",
+     "hook": "The oldest peace treaty we have was written twice",
+     "story": [
+      "Around 1274 BC, Egypt's Ramesses II and the Hittites fought the huge Battle of Kadesh. Both kings claimed victory.",
+      "Roughly 15 years later they signed a treaty, usually dated to about 1259 BC.",
+      "It promised peace, mutual defense and the return of fugitives. Each side kept its own version.",
+      "The Hittite clay tablet was dug up at Hattusa in 1906. The Egyptian text is carved on temple walls.",
+      "A replica of the tablet is displayed at the United Nations in New York."
+     ],
+     "lesson": "A deal that lets both sides save face tends to hold.",
+     "use_it": "When you close a developer or agency, write the summary so each side can present it to their boss as a win. Send it the same day so both versions match.",
+     "source_hint": "Treaty of Kadesh, Egyptian and Hittite versions; Trevor Bryce, The Kingdom of the Hittites (1998)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M50 100 Q50 85 65 85 H155 Q170 85 170 100 V215 Q170 230 155 230 H65 Q50 230 50 215 Z' fill='#d8c39d'/><path d='M70 115 H90 M80 105 V125 M110 115 H130 M70 145 H90 M80 135 V155 M110 145 H140 M70 175 H95 M105 175 H140 M70 200 H100'/><rect x='224' y='72' width='132' height='13' fill='#6b4a2b'/><rect x='230' y='85' width='120' height='145' fill='#c49a6c'/><path d='M245 110 q15 -12 30 0 q-15 12 -30 0 M290 105 v22 M305 105 q10 0 10 10 q0 10 -10 10 M245 150 h40 M300 150 h30 M250 180 q10 -14 20 0 M290 180 h45 M250 205 h30 M295 205 q10 -10 20 0'/><path d='M170 150 H178 M222 150 H230'/><circle cx='200' cy='150' r='22' fill='#b5442e'/><path d='M190 150 H210 M200 140 V160'/></svg>"
+     }
+    },
+    {
+     "topic_key": "asch-warm-cold-1946",
+     "category": "Persuasion & Behavior",
+     "hook": "One swapped word changed what people thought of a stranger",
+     "story": [
+      "In 1946 psychologist Solomon Asch read two groups the same list of traits describing a person.",
+      "Intelligent, skillful, industrious, determined, practical, cautious. Only one word differed: warm or cold.",
+      "Those who heard 'warm' pictured someone generous, wise and good-natured. The 'cold' group did not.",
+      "Asch called warm and cold central traits: they reshape how every other trait is read.",
+      "A 1950 MIT study by Harold Kelley found a guest lecturer introduced as 'warm' drew more student participation."
+     ],
+     "lesson": "Warmth is read first and colors everything that follows.",
+     "use_it": "Open every first call and intro email with a human, helpful line before any credentials. Teach your BDMs that a cold first impression makes even strong numbers sound pushy.",
+     "source_hint": "Solomon Asch, 'Forming Impressions of Personality', Journal of Abnormal and Social Psychology (1946); Harold Kelley (1950)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='105' cy='190' r='55' fill='#e9dcc3'/><circle cx='85' cy='180' r='4' fill='#3b2a1a'/><circle cx='125' cy='180' r='4' fill='#3b2a1a'/><path d='M85 210 Q105 225 125 210'/><circle cx='295' cy='190' r='55' fill='#e9dcc3'/><circle cx='275' cy='180' r='4' fill='#3b2a1a'/><circle cx='315' cy='180' r='4' fill='#3b2a1a'/><path d='M275 210 Q295 225 315 210'/><circle cx='105' cy='65' r='16' fill='#b5442e'/><path d='M105 38 V30 M105 92 V100 M78 65 H70 M132 65 H140 M86 46 L80 40 M124 46 L130 40 M86 84 L80 90 M124 84 L130 90'/><path d='M295 40 V90 M270 65 H320 M277 47 L313 83 M313 47 L277 83'/><path d='M185 185 H215 M185 200 H215'/></svg>"
+     }
+    },
+    {
+     "topic_key": "fujifilm-komori-pivot-2006",
+     "category": "Business History",
+     "hook": "Fujifilm outlived film by selling skincare",
+     "story": [
+      "Film was Fujifilm's profit engine until digital cameras crushed demand in the 2000s.",
+      "Rival Kodak clung to film and filed for bankruptcy in 2012.",
+      "Fujifilm CEO Shigetaka Komori took stock of what the company really knew: chemistry, collagen and antioxidants.",
+      "He reasoned that anti-fading know-how could work on skin, and in 2006 Fujifilm launched the Astalift line.",
+      "It also pushed into medical imaging and healthcare, and survived the film it started with."
+     ],
+     "lesson": "Don't ask what business you're in. Ask what you are uniquely good at.",
+     "use_it": "List what Invespy does that is hard to copy, such as broker reach, developer access and market insight. Use that list to design new offers for developers and agencies, not just repeat the core subscription pitch.",
+     "source_hint": "Shigetaka Komori, Innovating Out of Crisis (2015)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='30' y='80' width='120' height='140' rx='6' fill='#6b4a2b'/><path d='M38 94h10v12h-10z M38 124h10v12h-10z M38 154h10v12h-10z M38 184h10v12h-10z M132 94h10v12h-10z M132 124h10v12h-10z M132 154h10v12h-10z M132 184h10v12h-10z' fill='#e9dcc3' stroke-width='2'/><rect x='58' y='95' width='64' height='50' fill='#d8c39d'/><rect x='58' y='155' width='64' height='50' fill='#e9dcc3'/><path d='M165 150 H225 M205 130 L227 150 L205 170'/><rect x='250' y='150' width='90' height='80' rx='14' fill='#e9dcc3'/><rect x='255' y='120' width='80' height='32' rx='8' fill='#9c6b3f'/><path d='M262 190 H328'/><path d='M295 45 C275 75 270 90 295 95 C320 90 315 75 295 45 Z' fill='#b5442e'/></svg>"
+     }
+    },
+    {
+     "topic_key": "death-of-equities-1979",
+     "category": "Money & Investing",
+     "hook": "A magazine declared stocks dead just before a giant bull run",
+     "story": [
+      "On 13 August 1979, BusinessWeek ran a cover titled 'The Death of Equities'.",
+      "Inflation was high and stocks had gone nowhere for years, so the argument felt obvious.",
+      "Pessimism was the consensus view, and few wanted to be the lone buyer.",
+      "In August 1982 a long bull market began.",
+      "Stocks rose for most of the next two decades. The cover is now a textbook sign of peak gloom."
+     ],
+     "lesson": "The loudest headline is often written at the point of maximum fear.",
+     "use_it": "When developers or brokers say the market is finished, check official data before agreeing and note who is still buying. For your own money, write a plan in calm times so a scary headline cannot rewrite it.",
+     "source_hint": "BusinessWeek, 'The Death of Equities' (13 August 1979)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M70 250 V130 A55 55 0 0 1 180 130 V250 Z' fill='#d8c39d'/><path d='M95 125 Q85 100 105 92 M155 125 Q165 100 145 92'/><path d='M100 125 Q125 108 150 125 L140 160 Q125 170 110 160 Z' fill='#c49a6c'/><circle cx='115' cy='137' r='3' fill='#3b2a1a'/><circle cx='135' cy='137' r='3' fill='#3b2a1a'/><path d='M30 250 H370'/><path d='M240 250 Q270 232 300 250' fill='#9c6b3f'/><path d='M270 245 V190'/><path d='M270 210 C245 210 235 190 240 175 C262 177 272 193 270 210 Z' fill='#c49a6c'/><path d='M270 198 C295 198 305 178 300 163 C278 165 268 181 270 198 Z' fill='#b5442e'/></svg>"
+     }
+    },
+    {
+     "topic_key": "pronovost-checklist-2001",
+     "category": "Leadership & Hiring",
+     "hook": "A five-step checklist cut ICU infections sharply",
+     "story": [
+      "In 2001 Johns Hopkins doctor Peter Pronovost wrote five basic steps for inserting a central line.",
+      "Wash hands, clean the skin, cover the patient, wear sterile gear, dress the site. Nothing new, just often skipped.",
+      "He also let nurses stop any doctor who skipped a step.",
+      "In 2004 Michigan ICUs adopted it in the Keystone project, and infection rates fell by roughly two thirds.",
+      "The results were published in 2006, and Atul Gawande later made the idea famous."
+     ],
+     "lesson": "Most failures are skipped basics, not missing genius.",
+     "use_it": "Give your BDMs a short checklist for each stage, such as call prep and post-meeting follow-up. Invite them to flag a skipped step, including yours.",
+     "source_hint": "Pronovost et al., 'An Intervention to Decrease Catheter-Related Bloodstream Infections in the ICU', NEJM (2006); Atul Gawande, The Checklist Manifesto (2009)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='110' y='50' width='180' height='235' rx='12' fill='#e9dcc3'/><rect x='160' y='35' width='80' height='32' rx='8' fill='#9c6b3f'/><rect x='135' y='94' width='22' height='22'/><path d='M140 105 L146 111 L154 98' stroke='#b5442e'/><path d='M175 105 H265'/><rect x='135' y='129' width='22' height='22'/><path d='M140 140 L146 146 L154 133' stroke='#b5442e'/><path d='M175 140 H250'/><rect x='135' y='164' width='22' height='22'/><path d='M140 175 L146 181 L154 168' stroke='#b5442e'/><path d='M175 175 H260'/><rect x='135' y='199' width='22' height='22'/><path d='M140 210 L146 216 L154 203' stroke='#b5442e'/><path d='M175 210 H240'/><rect x='135' y='234' width='22' height='22'/><path d='M140 245 L146 251 L154 238' stroke='#b5442e'/><path d='M175 245 H255'/></svg>"
+     }
+    },
+    {
+     "topic_key": "nome-serum-run-1925",
+     "category": "History's Surprises",
+     "hook": "A dog relay beat a blizzard to save a town in 1925",
+     "story": [
+      "In January 1925 diphtheria hit Nome, Alaska, and the town's medicine had run out.",
+      "Serum was in Anchorage. A train could carry it to Nenana, but Nome was still about 674 miles away.",
+      "Roughly 20 mushers and their dogs passed it hand to hand through bitter cold and blizzards.",
+      "It arrived in about five and a half days. Seppala and his dog Togo ran the longest leg, Kaasen and Balto the last.",
+      "Balto got a statue in New York's Central Park, though many say Togo earned equal credit."
+     ],
+     "lesson": "The handoff is the mission. A relay is only as strong as its weakest leg.",
+     "use_it": "Map every handoff a lead goes through: marketing to BDM to you to the developer. Use one handover note format so the next person never starts cold.",
+     "source_hint": "Gay and Laney Salisbury, The Cruelest Miles (2003)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M20 190 L100 100 L150 160 L220 80 L300 170 L340 130 L385 190 Z' fill='#d8c39d'/><path d='M10 254 H390'/><circle cx='80' cy='50' r='2' fill='#3b2a1a'/><circle cx='200' cy='40' r='2' fill='#3b2a1a'/><circle cx='320' cy='60' r='2' fill='#3b2a1a'/><path d='M45 250 Q45 260 60 260 H185'/><rect x='60' y='218' width='120' height='20' fill='#c49a6c'/><path d='M75 238 V250 M165 238 V250 M60 218 L40 183'/><rect x='95' y='193' width='28' height='25' rx='4' fill='#b5442e'/><rect x='135' y='198' width='35' height='20' fill='#9c6b3f'/><path d='M180 225 H255'/><ellipse cx='290' cy='208' rx='35' ry='18' fill='#6b4a2b'/><circle cx='335' cy='193' r='14' fill='#6b4a2b'/><path d='M330 182 L334 168 L342 181 Z' fill='#6b4a2b'/><path d='M265 222 L257 250 M280 225 L276 250 M305 225 L312 250 M320 221 L335 248'/><path d='M255 202 Q238 182 245 170'/></svg>"
+     }
+    },
+    {
+     "topic_key": "dubai-data-law-2015",
+     "category": "Real Estate & Dubai",
+     "hook": "Dubai passed a data law, and official property data followed",
+     "story": [
+      "In 2015 Dubai issued Law No. 26 on how government data is shared and exchanged.",
+      "The goal was to make useful official data easier to find for residents, firms and researchers.",
+      "Dubai Land Department transaction data is shared through official channels such as the Dubai Pulse portal.",
+      "So a claim about what the market is doing can be checked against a government source, not just a broker's memory."
+     ],
+     "lesson": "In Dubai real estate, official data beats a confident rumor.",
+     "use_it": "Train your BDMs to name official sources when they talk about market activity, and to link them in follow-ups. A pitch that can be verified earns a developer's trust faster than one that cannot.",
+     "source_hint": "Dubai Law No. 26 of 2015 Regulating Data Dissemination and Exchange in the Emirate of Dubai; Dubai Pulse (dubaipulse.gov.ae)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='45' y='140' width='55' height='110' fill='#d8c39d'/><rect x='110' y='90' width='60' height='160' fill='#c49a6c'/><path d='M140 90 V45'/><rect x='180' y='120' width='50' height='130' fill='#e9dcc3'/><path d='M30 250 H240'/><path d='M60 165 H85 M60 195 H85 M125 115 H155 M125 140 H155 M125 165 H155 M125 190 H155 M193 145 H217 M193 175 H217'/><path d='M255 255 H375'/><rect x='260' y='215' width='22' height='40' fill='#9c6b3f'/><rect x='295' y='190' width='22' height='65' fill='#9c6b3f'/><rect x='330' y='160' width='22' height='95' fill='#b5442e'/><circle cx='300' cy='95' r='30' fill='#e9dcc3'/><path d='M322 117 L345 140'/><path d='M285 100 L295 90 L303 98 L315 82'/></svg>"
+     }
+    },
+    {
+     "topic_key": "diamond-dybvig-bank-run-1983",
+     "category": "Economics",
+     "hook": "A healthy bank can die just because people fear it will",
+     "story": [
+      "In 1983, economists Douglas Diamond and Philip Dybvig published a simple model of a bank run.",
+      "A bank lends money long, but promises you your cash on demand.",
+      "If you think others will withdraw, withdrawing first is the smart move, even if the bank is sound.",
+      "Fear alone can then drain a healthy bank. The belief becomes the cause.",
+      "Their fix was deposit insurance: if savers know they are covered, there is no reason to rush.",
+      "The US had set up the FDIC in 1933, after thousands of bank failures."
+     ],
+     "lesson": "Confidence can be the whole product, and fear can break a sound one.",
+     "use_it": "When a developer or agency hears a rumour about a delay or a rival, they may act first and check later. Share facts and proof early, so trust never depends on guessing what everyone else will do.",
+     "source_hint": "Diamond and Dybvig, 'Bank Runs, Deposit Insurance, and Liquidity', Journal of Political Economy (1983)",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><polygon points='70,120 200,50 330,120' fill='#d8c39d'/><rect x='85' y='120' width='230' height='14' fill='#c49a6c'/><rect x='100' y='134' width='24' height='80' fill='#e9dcc3'/><rect x='146' y='134' width='24' height='80' fill='#e9dcc3'/><rect x='230' y='134' width='24' height='80' fill='#e9dcc3'/><rect x='276' y='134' width='24' height='80' fill='#e9dcc3'/><rect x='180' y='150' width='40' height='64' fill='#6b4a2b'/><circle cx='200' cy='94' r='14' fill='#b5442e'/><rect x='70' y='214' width='260' height='14' fill='#c49a6c'/><rect x='55' y='228' width='290' height='14' fill='#9c6b3f'/><g fill='#e9dcc3'><circle cx='80' cy='260' r='9'/><circle cx='125' cy='260' r='9'/><circle cx='170' cy='260' r='9'/><circle cx='230' cy='260' r='9'/><circle cx='275' cy='260' r='9'/><circle cx='320' cy='260' r='9'/></g><path d='M80 269v20M125 269v20M170 269v20M230 269v20M275 269v20M320 269v20'/></svg>"
+     }
+    },
+    {
+     "topic_key": "alaska-purchase-1867",
+     "category": "Sales & Negotiation",
+     "hook": "Why Russia sold Alaska for roughly two cents an acre",
+     "story": [
+      "In 1867, US Secretary of State William Seward bought Alaska from Russia for 7.2 million dollars.",
+      "That works out to roughly two cents an acre.",
+      "Russia's fur trade there was fading, and the empire was short of money after the Crimean War.",
+      "It also feared Britain could take a colony it could not easily defend.",
+      "Russia's envoy Eduard de Stoeckl negotiated the deal, and the US Senate approved it 37 to 2.",
+      "Critics mocked it as 'Seward's Folly', until gold and oil changed the verdict."
+     ],
+     "lesson": "The price is rarely the real story. Find out why the seller needs to move.",
+     "use_it": "Before negotiating with a developer or agency owner, ask what is driving their timeline: a launch date, a sales target, a cash need. Their reason for moving shapes what they will trade for it.",
+     "source_hint": "US State Department, Office of the Historian, 'Purchase of Alaska, 1867'",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='315' cy='62' r='24' fill='#b5442e'/><polygon points='30,220 120,100 200,190 270,120 370,220' fill='#c49a6c'/><polygon points='120,100 98,134 118,124 140,136' fill='#e9dcc3'/><polygon points='270,120 250,150 268,142 288,154' fill='#e9dcc3'/><rect x='20' y='220' width='360' height='24' fill='#d8c39d'/><rect x='130' y='246' width='140' height='44' rx='6' fill='#e9dcc3'/><path d='M150 262h100M150 274h70'/><circle cx='240' cy='275' r='8' fill='#b5442e'/></svg>"
+     }
+    },
+    {
+     "topic_key": "radiohead-in-rainbows-pay-what-you-want-2007",
+     "category": "Sales & Negotiation",
+     "hook": "Radiohead let fans pick the price, including zero",
+     "story": [
+      "In October 2007, Radiohead released the album In Rainbows online with no set price.",
+      "Fans chose what to pay, and paying nothing was allowed.",
+      "Industry trackers reported that many downloaders paid nothing, while others paid real money.",
+      "The band then sold a deluxe box set and a standard CD, and the album went to number one.",
+      "The free choice acted as a price survey, and it built demand for the versions that did have a price."
+     ],
+     "lesson": "Letting buyers choose reveals what each one values, and builds demand for the paid version.",
+     "use_it": "When a developer or agency hesitates on one package, offer two or three structures and watch which one they lean toward. Their choice tells you their real budget and priorities.",
+     "source_hint": "Press coverage of In Rainbows (October 2007), including comScore's study of download payments reported by the BBC and Wired",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='130' cy='150' r='72' fill='#3b2a1a'/><circle cx='130' cy='150' r='50'/><circle cx='130' cy='150' r='24' fill='#b5442e'/><circle cx='130' cy='150' r='5' fill='#e9dcc3'/><rect x='250' y='112' width='96' height='128' rx='12' fill='#e9dcc3'/><rect x='244' y='96' width='108' height='18' rx='6' fill='#9c6b3f'/><path d='M270 130v90'/><circle cx='282' cy='222' r='13' fill='#d8c39d'/><circle cx='314' cy='222' r='13' fill='#d8c39d'/><circle cx='298' cy='198' r='13' fill='#c49a6c'/></svg>"
+     }
+    },
+    {
+     "topic_key": "fresh-start-effect-dai-milkman-2014",
+     "category": "Persuasion & Behavior",
+     "hook": "Why a new Monday makes people try again",
+     "story": [
+      "In 2014, researchers Hengchen Dai, Katherine Milkman and Jason Riis studied when people start goals.",
+      "Google searches for 'diet' and gym visits both jumped at the start of a week, a month or a year.",
+      "Commitment contracts on a goal site were also created more often after those dates.",
+      "They named it the fresh start effect: a date draws a clean line between the old you and the new you.",
+      "Past slip-ups get filed under the old self, so trying again feels believable."
+     ],
+     "lesson": "A date can reset motivation. Use the fresh start on purpose.",
+     "use_it": "Launch new BDM targets and call blocks on a Monday or the first of a month, and say out loud that last period is closed. Do the same with your own training: start a new block on a fresh date.",
+     "source_hint": "Dai, Milkman and Riis, 'The Fresh Start Effect', Management Science (2014)",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='90' y='50' width='220' height='215' rx='8' fill='#e9dcc3'/><rect x='90' y='50' width='220' height='42' rx='8' fill='#9c6b3f'/><path d='M135 38v26M200 38v26M265 38v26'/><path d='M145 92v173M200 92v173M255 92v173M90 140h220M90 188h220M90 228h220'/><rect x='97' y='98' width='41' height='36' fill='#b5442e'/><path d='M106 116l9 9 15-18'/><circle cx='228' cy='164' r='9' fill='#d8c39d'/><circle cx='172' cy='208' r='9' fill='#d8c39d'/></svg>"
+     }
+    },
+    {
+     "topic_key": "betamax-vhs-licensing-1976",
+     "category": "Business History",
+     "hook": "Sony kept Betamax close. JVC let everyone make VHS.",
+     "story": [
+      "Sony launched Betamax in 1975. JVC answered with VHS in 1976.",
+      "Sony licensed its format to few partners and kept tight control.",
+      "JVC licensed VHS widely, so many electronics makers built cheap machines.",
+      "Early Betamax tapes held about an hour, early VHS tapes about two, enough for a full film.",
+      "Video shops stocked what most people owned, which made more people buy it, and so on.",
+      "By the late 1980s, Sony was building VHS machines itself."
+     ],
+     "lesson": "In platform markets, the wider network beats the neater product.",
+     "use_it": "Invespy gets stronger as more developers, agencies and brokers live inside it. When you pitch, show how each new partner makes the platform more useful for everyone else already there.",
+     "source_hint": "Cusumano, Mylonadis and Rosenbloom, 'Strategic Maneuvering and Mass-Market Dynamics: The Triumph of VHS over Beta', Business History Review (1992)",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='40' y='60' width='130' height='84' rx='8' fill='#d8c39d'/><rect x='55' y='72' width='100' height='28' fill='#e9dcc3'/><circle cx='80' cy='122' r='11' fill='#9c6b3f'/><circle cx='130' cy='122' r='11' fill='#9c6b3f'/><rect x='215' y='50' width='150' height='96' rx='8' fill='#c49a6c'/><rect x='230' y='62' width='120' height='32' fill='#e9dcc3'/><rect x='240' y='68' width='40' height='20' fill='#b5442e'/><circle cx='260' cy='122' r='12' fill='#6b4a2b'/><circle cx='320' cy='122' r='12' fill='#6b4a2b'/><rect x='80' y='220' width='38' height='22' fill='#c49a6c'/><g fill='#9c6b3f'><rect x='210' y='200' width='38' height='22'/><rect x='256' y='200' width='38' height='22'/><rect x='302' y='200' width='38' height='22'/><rect x='210' y='230' width='38' height='22'/><rect x='256' y='230' width='38' height='22'/><rect x='302' y='230' width='38' height='22'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "dubai-registration-trustee-offices",
+     "category": "Real Estate & Dubai",
+     "hook": "A Dubai property deal is finished at a trustee office",
+     "story": [
+      "Dubai Land Department is the government body that registers property ownership in the emirate.",
+      "To handle the volume, it authorises private registration trustee offices to process transfers.",
+      "Buyer, seller and often their brokers meet there, and the trustee checks the documents and submits the transfer.",
+      "The outcome is a registered record, not just a signed agreement.",
+      "Rules and steps are updated over time, so always check the current process on the official Land Department site."
+     ],
+     "lesson": "A smooth deal is one where nobody is surprised by the steps at the end.",
+     "use_it": "Learn the closing steps well enough to explain them to a nervous agency or developer in two minutes. Being the person who removes closing anxiety makes you the partner they call first.",
+     "source_hint": "Dubai Land Department, official guidance on registration trustee offices (dubailand.gov.ae)",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><polygon points='150,70 200,30 250,70' fill='#c49a6c'/><rect x='160' y='70' width='80' height='56' fill='#e9dcc3'/><rect x='191' y='94' width='18' height='32' fill='#6b4a2b'/><rect x='50' y='200' width='300' height='18' fill='#9c6b3f'/><path d='M80 218v50M320 218v50'/><circle cx='90' cy='140' r='18' fill='#e9dcc3'/><path d='M60 200q0-40 30-40t30 40z' fill='#d8c39d'/><circle cx='310' cy='140' r='18' fill='#e9dcc3'/><path d='M280 200q0-40 30-40t30 40z' fill='#d8c39d'/><rect x='155' y='176' width='90' height='24' fill='#e9dcc3'/><circle cx='200' cy='188' r='8' fill='#b5442e'/></svg>"
+     }
+    },
+    {
+     "topic_key": "buffett-dale-carnegie-course",
+     "category": "Money & Investing",
+     "hook": "Buffett says his best investment was a speaking course",
+     "story": [
+      "As a young man, Warren Buffett was terrified of public speaking.",
+      "He once signed up for a Dale Carnegie course and backed out before it began.",
+      "In his early twenties he finally took one in Omaha, for roughly a hundred dollars.",
+      "He has said the certificate hangs in his office, not his university degrees.",
+      "He has told students that good communication can raise your value by around 50 percent, in his words."
+     ],
+     "lesson": "Your first compounding asset is a skill that lifts everything you earn.",
+     "use_it": "Treat speaking and listening as skills with reps: record one pitch call a week and review it. Ask your BDMs to do the same, and compare their first call to their fifth.",
+     "source_hint": "Roger Lowenstein, Buffett: The Making of an American Capitalist (1995); Alice Schroeder, The Snowball (2008)",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><polygon points='80,260 100,160 200,160 220,260' fill='#9c6b3f'/><path d='M100 160q50-40 100 0' fill='#d8c39d'/><circle cx='150' cy='110' r='28' fill='#e9dcc3'/><path d='M138 106h6M156 106h6M140 122q10-5 20 0'/><path d='M190 84q6 10 0 16q-6-6 0-16z' fill='#b5442e'/><rect x='250' y='50' width='110' height='84' fill='#e9dcc3'/><rect x='262' y='62' width='86' height='60' fill='#d8c39d'/><path d='M274 80h62M274 94h46'/><circle cx='305' cy='148' r='12' fill='#b5442e'/><path d='M298 158l-6 22l13-8l13 8l-6-22'/></svg>"
+     }
+    },
+    {
+     "topic_key": "automattic-paid-trial-hiring",
+     "category": "Leadership & Hiring",
+     "hook": "Automattic pays candidates to do the real job first",
+     "story": [
+      "Automattic, the company behind WordPress.com, hires through a paid trial project.",
+      "After the interviews, candidates work on a real task with the team, and are paid for their time.",
+      "Founder Matt Mullenweg has described the trial as a better signal than the interviews.",
+      "It shows how a person communicates, handles feedback and finishes work.",
+      "Candidates see the work too, so a poor fit can walk away before signing.",
+      "The company ran fully distributed, so many hires were made without ever meeting in person."
+     ],
+     "lesson": "Hire on a sample of real work, not on how well someone talks about it.",
+     "use_it": "Give BDM finalists a time-boxed task: research three agencies, then run a roleplay discovery call. Score every candidate with the same sheet, and pay for the time if it runs long.",
+     "source_hint": "Automattic's public hiring process page and Matt Mullenweg interviews on the paid trial",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='100' y='60' width='190' height='128' rx='8' fill='#e9dcc3'/><rect x='114' y='74' width='162' height='100' fill='#d8c39d'/><path d='M130 92h70M130 108h104M130 124h56'/><path d='M222 140l14 14l26-34' stroke='#b5442e'/><polygon points='80,188 310,188 330,220 60,220' fill='#9c6b3f'/><ellipse cx='350' cy='252' rx='28' ry='9' fill='#c49a6c'/><ellipse cx='350' cy='240' rx='28' ry='9' fill='#d8c39d'/><ellipse cx='350' cy='228' rx='28' ry='9' fill='#c49a6c'/></svg>"
+     }
+    },
+    {
+     "topic_key": "cottingley-fairies-1917",
+     "category": "History's Surprises",
+     "hook": "Two girls fooled Sherlock Holmes's creator with paper fairies",
+     "story": [
+      "In 1917, cousins Elsie Wright and Frances Griffiths photographed 'fairies' at Cottingley, England.",
+      "Elsie was 16 and Frances was 9. The photos showed tiny winged figures dancing in the grass.",
+      "Arthur Conan Doyle, a believer in spiritualism, backed them and wrote about them in The Strand in 1920.",
+      "A photo expert said he saw no sign of studio trickery.",
+      "In 1983, the women admitted that four photos used paper cutouts held up with hatpins.",
+      "Frances insisted the fifth photo was real."
+     ],
+     "lesson": "A famous name vouching for something is not evidence.",
+     "use_it": "When a developer sends a glowing claim or an agency promises a pipeline, ask for the underlying proof. Authority and enthusiasm are not data.",
+     "source_hint": "Joe Cooper, The Case of the Cottingley Fairies (1990); Arthur Conan Doyle, The Coming of the Fairies (1922)",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='30' y='150' width='80' height='54' rx='6' fill='#9c6b3f'/><circle cx='70' cy='177' r='17' fill='#d8c39d'/><circle cx='70' cy='177' r='6' fill='#3b2a1a'/><path d='M70 204l-26 70M70 204l26 70M70 204v70'/><circle cx='270' cy='110' r='13' fill='#e9dcc3'/><path d='M270 123l-20 50h40z' fill='#e9dcc3'/><path d='M262 135q-34-36-18 8z M278 135q34-36 18 8z' fill='#d8c39d'/><path d='M270 173v70' stroke='#b5442e'/><path d='M150 262l8-22l8 22M200 262l8-26l8 26M310 262l8-22l8 22M350 262l8-18l8 18'/><path d='M130 250h250'/></svg>"
+     }
+    },
+    {
+     "topic_key": "exercise-order-simao-nunes",
+     "category": "Science & Fitness",
+     "hook": "Exercise order decides which lift improves most",
+     "story": [
+      "Researchers have compared training the same exercises in different orders.",
+      "A 2012 review by Simão and colleagues found the exercise done first tends to gain the most strength.",
+      "Fatigue builds as you go, so later exercises usually lose a few reps.",
+      "A 2020 meta-analysis by Nunes and colleagues found little difference in muscle growth, with strength favouring the first lift.",
+      "So the lift you most want to improve should open the session."
+     ],
+     "lesson": "Spend your freshest energy on your top priority lift.",
+     "use_it": "On push day, open with the press you most want to move up, then do isolation work after. On leg day, squat before leg extensions, and rotate your priority lift each training block.",
+     "source_hint": "Simão et al., 'Exercise Order in Resistance Training', Sports Medicine (2012); Nunes et al., meta-analysis on resistance exercise order (2020)",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg' fill='none' stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M40 130h320'/><rect x='80' y='80' width='18' height='100' rx='4' fill='#6b4a2b'/><rect x='100' y='95' width='14' height='70' rx='4' fill='#9c6b3f'/><rect x='302' y='80' width='18' height='100' rx='4' fill='#6b4a2b'/><rect x='286' y='95' width='14' height='70' rx='4' fill='#9c6b3f'/><circle cx='110' cy='240' r='20' fill='#b5442e'/><circle cx='200' cy='240' r='16' fill='#c49a6c'/><circle cx='280' cy='240' r='12' fill='#d8c39d'/><path d='M140 240h30M225 240h28M300 240h20M310 232l10 8l-10 8'/></svg>"
+     }
+    }
+   ]
+  },
   {
    "date": "2026-12-29",
    "cards": [
