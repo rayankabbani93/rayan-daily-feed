@@ -1,6 +1,372 @@
 {
- "generated": "2026-12-30T01:57:18+00:00",
+ "generated": "2026-12-31T02:04:18+00:00",
  "days": [
+  {
+   "date": "2026-12-31",
+   "cards": [
+    {
+     "topic_key": "argyris-ladder-of-inference",
+     "category": "Mental Models",
+     "hook": "Smart managers climb a ladder in one second and never notice",
+     "story": [
+      "Harvard's Chris Argyris studied how clever people leap to wrong conclusions, and mapped the steps in the 1970s.",
+      "The climb: you see data, pick some of it, add meaning, make assumptions, reach a conclusion, then act.",
+      "Picture it: a BDM misses a Monday call. You notice only that, assume he is coasting, and decide he is disengaged.",
+      "The whole climb takes a second and feels like plain fact. Peter Senge made the ladder famous in The Fifth Discipline (1990).",
+      "Argyris's fix: walk back down, say what you actually saw, and ask the other person to check it."
+     ],
+     "lesson": "Before you act on a conclusion, walk back down to the raw facts.",
+     "use_it": "When a BDM's numbers dip or a developer goes quiet, write down only what you observed before deciding why. Then ask one question that tests your story.",
+     "source_hint": "Chris Argyris, Overcoming Organizational Defenses (1990); Peter Senge, The Fifth Discipline (1990)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' fill='none'><path d='M60 282H340'/><path d='M130 280L160 60M240 280L270 60'/><path d='M135 240H245M141 200H251M147 160H257M152 120H262M157 90H267'/><circle cx='205' cy='108' r='10' fill='#c49a6c'/><path d='M205 118V150M205 128L155 120M205 128L262 120' /><ellipse cx='215' cy='35' rx='42' ry='20' fill='#e9dcc3'/><circle cx='215' cy='35' r='10' fill='#b5442e'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "bezos-regret-minimization-1994",
+     "category": "Mental Models",
+     "hook": "Bezos left a hedge fund by imagining himself at 80",
+     "story": [
+      "In 1994 Jeff Bezos had a well-paid job at the hedge fund D. E. Shaw in New York.",
+      "He wanted to quit and sell books on the internet, a risky bet on a web few people used.",
+      "In Bezos's telling, his boss said it was a good idea, but better for someone without a good job.",
+      "So he pictured himself at 80 and asked which choice he would regret more. He called it a regret minimization framework.",
+      "He knew he could live with trying and failing. He could not live with never trying. He left and started Amazon in 1994."
+     ],
+     "lesson": "Ask which choice your 80 year old self would regret, not which is safer today.",
+     "use_it": "Use it on big calls where fear of a short-term loss is loud, like leaving a safe route for a bigger partnership play. Write down the regret in both directions before you decide.",
+     "source_hint": "Jeff Bezos, Princeton Baccalaureate speech (2010); Brad Stone, The Everything Store (2013)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='200' cy='105' r='34' fill='#b5442e'/><path d='M20 150L90 100L140 150M260 150L320 90L380 150' fill='#c49a6c'/><path d='M20 150H380' fill='none'/><path d='M150 290L190 150H210L250 290Z' fill='#d8c39d'/><path d='M200 175v12M200 215v18M200 255v22' fill='none'/><rect x='30' y='250' width='80' height='18' fill='#9c6b3f'/><rect x='40' y='230' width='64' height='20' fill='#6b4a2b'/><rect x='34' y='212' width='72' height='18' fill='#d8c39d'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "diners-club-two-sided-1950",
+     "category": "Economics",
+     "hook": "The first credit card needed two crowds at once",
+     "story": [
+      "In 1950, Diners Club launched in New York with a puzzle: restaurants wanted cardholders, and cardholders wanted restaurants.",
+      "Founders Frank McNamara and Ralph Schneider started small, signing a few restaurants and handing cards to friends and contacts.",
+      "The famous tale says McNamara forgot his wallet at dinner. Treat that as company legend.",
+      "Restaurants paid a percentage of each bill, and members got one simple monthly bill.",
+      "Economists later called this a two-sided market: each side joins only if the other side is there. Rivals such as American Express copied it by 1958."
+     ],
+     "lesson": "In a two-sided market you do not sell to one side. You build both at once.",
+     "use_it": "Invespy connects developers, agencies and brokers, so each side joins for the other. Land a few strong developers first, use them to pull agencies in, then use the agencies to attract more developers.",
+     "source_hint": "Jean-Charles Rochet and Jean Tirole, Platform Competition in Two-Sided Markets (2003); Diners Club company history",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='120' cy='170' r='62' fill='#e9dcc3'/><circle cx='120' cy='170' r='38' fill='#d8c39d'/><path d='M28 118v26q8 8 16 0v-26M36 144V232' fill='none'/><path d='M204 118q14 24 0 60v54' fill='#c49a6c'/><g transform='rotate(-8 290 145)'><rect x='215' y='95' width='150' height='95' rx='12' fill='#d8c39d'/><rect x='215' y='115' width='150' height='20' fill='#6b4a2b'/><rect x='230' y='150' width='34' height='24' rx='4' fill='#b5442e'/><path d='M280 160h70M280 175h45' fill='none'/></g></g></svg>"
+     }
+    },
+    {
+     "topic_key": "paris-1783-direct-talks",
+     "category": "Sales & Negotiation",
+     "hook": "Three Americans broke their orders and won a better peace",
+     "story": [
+      "In 1782, Congress told its peace envoys to take direction from France, America's ally and financial backer.",
+      "John Jay suspected France might bend American interests, such as western land, to suit its own aims.",
+      "So Jay, Benjamin Franklin and John Adams talked directly with a British envoy, Richard Oswald.",
+      "They signed preliminary terms on 30 November 1782, before telling the French foreign minister.",
+      "The final Treaty of Paris, signed in 1783, gave the US borders out to the Mississippi and fishing rights off Newfoundland."
+     ],
+     "lesson": "A friendly go-between has its own agenda. Talk to the real counterparty directly.",
+     "use_it": "When a gatekeeper, such as an agency head or an assistant, stands between you and the real decision-maker, find a respectful path to the decider. Keep the gatekeeper informed, but do not let their agenda set your terms.",
+     "source_hint": "Richard B. Morris, The Peacemakers (1965); Treaty of Paris (1783), US National Archives",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='90' y='50' width='200' height='200' rx='10' fill='#e9dcc3'/><path d='M120 95h140M120 125h140M120 155h140M120 185h80' fill='none'/><circle cx='255' cy='210' r='24' fill='#b5442e'/><circle cx='255' cy='210' r='10' fill='#9c6b3f'/><path d='M247 230l-8 34l17-9l11 14l3-34' fill='#c49a6c'/><path d='M350 40c20 36 6 96-34 156c-6-52 8-116 34-156z' fill='#c49a6c'/><path d='M316 196L302 268' fill='none'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "danziger-parole-judges-2011",
+     "category": "Persuasion & Behavior",
+     "hook": "Judges seemed kinder right after a break. Or were they?",
+     "story": [
+      "In 2011, researchers studied roughly 1,100 parole rulings by Israeli judges over ten months.",
+      "Early in a session, roughly 65 percent of requests were approved. Approvals sank toward zero before each break, then jumped back after food.",
+      "The authors pointed to mental fatigue, a version of decision fatigue.",
+      "Critics replied that case order was not random. Prisoners without lawyers were often scheduled last, which may explain much of the pattern.",
+      "So treat it as a warning, not a law. The true effect is probably smaller than the headline."
+     ],
+     "lesson": "Tired minds default to no, but check the study before you quote it.",
+     "use_it": "Book your biggest developer calls and negotiations early in the day, and do not stack five yes or no decisions for your BDMs on a Friday afternoon. Eat before the hard meeting.",
+     "source_hint": "Danziger, Levav and Avnaim-Pesso, PNAS (2011); reply by Weinshall-Margel and Shapard, PNAS (2011)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='40' y='258' width='160' height='22' rx='6' fill='#6b4a2b'/><g transform='rotate(-30 120 150)'><rect x='70' y='100' width='100' height='50' rx='8' fill='#9c6b3f'/><rect x='108' y='150' width='24' height='110' rx='8' fill='#c49a6c'/></g><circle cx='300' cy='120' r='70' fill='#e9dcc3'/><path d='M300 62v10M300 168v10M242 120h10M348 120h10' fill='none'/><path d='M300 120V80M300 120l32 18' fill='none'/><circle cx='300' cy='120' r='8' fill='#b5442e'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "pg-mcelroy-brand-memo-1931",
+     "category": "Business History",
+     "hook": "A young manager made P&G's own soaps compete",
+     "story": [
+      "In 1931, Procter & Gamble's Camay soap was struggling, and Neil McElroy was the promotion manager in charge of it.",
+      "On 13 May he wrote a memo asking for a dedicated brand man for each brand, owning its sales, ads and results.",
+      "Each brand team would compete with the others, including brands from its own company.",
+      "The idea grew into modern brand management, copied by firms for decades.",
+      "McElroy rose to become P&G president in 1948, and in 1957 he became US Secretary of Defense."
+     ],
+     "lesson": "Give one person full ownership of an outcome, and the results become clear.",
+     "use_it": "Give each BDM clear ownership of a defined segment or developer group, with their own numbers visible. Friendly internal competition works when everyone sees the same scoreboard.",
+     "source_hint": "Neil McElroy, Brand Men memo (13 May 1931); Dyer, Dalzell and Olegario, Rising Tide (2004)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='60' y='150' width='130' height='70' rx='18' fill='#d8c39d' transform='rotate(-8 125 185)'/><rect x='210' y='130' width='130' height='70' rx='18' fill='#c49a6c' transform='rotate(7 275 165)'/><rect x='140' y='220' width='120' height='58' rx='16' fill='#e9dcc3'/><circle cx='200' cy='249' r='12' fill='#b5442e'/><circle cx='110' cy='110' r='18' fill='#e9dcc3'/><circle cx='150' cy='78' r='12' fill='#e9dcc3'/><circle cx='300' cy='90' r='22' fill='#e9dcc3'/><circle cx='345' cy='50' r='10' fill='#e9dcc3'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "dubai-shopping-festival-1996",
+     "category": "Real Estate & Dubai",
+     "hook": "Dubai launched a shopping festival in 1996 to pull visitors in",
+     "story": [
+      "The first Dubai Shopping Festival ran in 1996: a month of discounts, raffles and events across the city.",
+      "It was a tourism and trade tool, giving regional shoppers a reason to come, stay in hotels and spend.",
+      "It built on Dubai's older bet that being an easy place to trade would draw people and capital.",
+      "Visitors who come for a festival see the city, and some later return to work, rent or buy.",
+      "Real estate demand rarely starts with buildings. It starts with a reason for people to show up."
+     ],
+     "lesson": "Property demand follows people, and people follow reasons to come.",
+     "use_it": "When you pitch a developer or agency, talk about the demand engine behind a location, such as events, jobs and tourism, not only the buildings. Ask what brings buyers to the area.",
+     "source_hint": "Dubai Festivals and Retail Establishment; Government of Dubai Media Office, Dubai Shopping Festival history",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M30 272V190h30v-30h30v112M310 272V180h28v-40h32v132' fill='#9c6b3f'/><path d='M20 272H380' fill='none'/><path d='M130 120h140l14 152H116z' fill='#d8c39d'/><path d='M165 120v-20a35 35 0 0 1 70 0v20' fill='none'/><path d='M300 40l8 22l22 8l-22 8l-8 22l-8-22l-22-8l22-8z' fill='#b5442e'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "dow-original-twelve-ge-2018",
+     "category": "Money & Investing",
+     "hook": "Only one of the original Dow stocks lasted until 2018",
+     "story": [
+      "In 1896, Charles Dow built his first industrial average from 12 big US companies.",
+      "Names like American Cotton Oil and Chicago Gas have long since vanished or been renamed.",
+      "Only General Electric lasted into the 21st century, though it briefly dropped out in the early years.",
+      "In June 2018 it was removed, replaced by Walgreens Boots Alliance, after years of weak share performance.",
+      "Even in an index built to hold the leaders, the leaders change."
+     ],
+     "lesson": "Today's giants are not guaranteed. Spread your bets.",
+     "use_it": "Do not let one or two big developers become your whole pipeline. Keep adding mid-size and emerging developers and agencies, so a single shift cannot dent your numbers.",
+     "source_hint": "S&P Dow Jones Indices, DJIA history and 2018 announcement; Wall Street Journal coverage, June 2018",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M10 272H390' fill='none'/><rect x='30' y='202' width='28' height='70' fill='#c49a6c' transform='rotate(80 58 272)'/><rect x='85' y='202' width='28' height='70' fill='#d8c39d' transform='rotate(70 113 272)'/><rect x='140' y='202' width='28' height='70' fill='#c49a6c' transform='rotate(58 168 272)'/><rect x='195' y='202' width='28' height='70' fill='#d8c39d' transform='rotate(42 223 272)'/><rect x='250' y='202' width='28' height='70' fill='#c49a6c' transform='rotate(22 278 272)'/><rect x='325' y='150' width='34' height='122' fill='#b5442e'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "collins-first-who-2001",
+     "category": "Leadership & Hiring",
+     "hook": "Great companies picked people first, then picked a direction",
+     "story": [
+      "Jim Collins's team spent roughly five years studying companies that beat the market for 15 years.",
+      "They expected leaders who set a bold vision, then rallied everyone behind it.",
+      "Instead, leaders described first getting the right people on the bus, and the wrong ones off it, then deciding where to drive.",
+      "Collins argues the right people adapt when the market shifts, so a perfect plan matters less.",
+      "Caution: some of the book's picks later struggled, Circuit City and Fannie Mae among them, and critics question the method."
+     ],
+     "lesson": "Hire for character and fit first, then decide the route together.",
+     "use_it": "When you hire BDMs, weigh drive, coachability and integrity above a perfect resume, then build the territory around them. Take longer to hire, and act quickly when someone is clearly a poor fit.",
+     "source_hint": "Jim Collins, Good to Great (2001); Phil Rosenzweig, The Halo Effect (2007)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='50' y='110' width='300' height='120' rx='20' fill='#d8c39d'/><rect x='70' y='128' width='55' height='46' rx='6' fill='#e9dcc3'/><rect x='140' y='128' width='55' height='46' rx='6' fill='#e9dcc3'/><rect x='210' y='128' width='55' height='46' rx='6' fill='#e9dcc3'/><rect x='285' y='128' width='45' height='46' rx='6' fill='#e9dcc3'/><circle cx='97' cy='152' r='12' fill='#c49a6c'/><circle cx='167' cy='152' r='12' fill='#9c6b3f'/><circle cx='237' cy='152' r='12' fill='#c49a6c'/><rect x='50' y='192' width='300' height='12' fill='#b5442e'/><circle cx='115' cy='236' r='26' fill='#6b4a2b'/><circle cx='285' cy='236' r='26' fill='#6b4a2b'/><path d='M20 266H380' fill='none'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "hopper-moth-bug-1947",
+     "category": "History's Surprises",
+     "hook": "The famous first computer bug was real, but not the first 'bug'",
+     "story": [
+      "On 9 September 1947, operators of the Harvard Mark II computer traced a fault to a relay.",
+      "Inside was a dead moth. They taped it into the logbook with the note: First actual case of bug being found.",
+      "Grace Hopper helped spread the story, though the team in the room found it.",
+      "The joke worked because engineers already called faults bugs. Thomas Edison used the word that way in 1878.",
+      "The moth is real. The claim that it started the word is the myth. The page now sits in the Smithsonian."
+     ],
+     "lesson": "Write down what you found and why. Records outlive memory.",
+     "use_it": "Log why each deal was won or lost in your CRM the same day, in plain words. Review those notes with your BDMs monthly and the real recurring bugs in your pipeline will show up.",
+     "source_hint": "Smithsonian National Museum of American History, Harvard Mark II logbook page (1947); Oxford English Dictionary, entry for bug",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M40 90Q120 70 200 100V250Q120 225 40 245Z' fill='#e9dcc3'/><path d='M360 90Q280 70 200 100V250Q280 225 360 245Z' fill='#e9dcc3'/><path d='M65 130q55-12 110 6M65 160q55-12 110 6M65 190q55-12 110 6' fill='none'/><rect x='230' y='125' width='100' height='80' fill='#d8c39d'/><ellipse cx='265' cy='160' rx='24' ry='14' fill='#c49a6c' transform='rotate(-20 265 160)'/><ellipse cx='295' cy='160' rx='24' ry='14' fill='#c49a6c' transform='rotate(20 295 160)'/><ellipse cx='280' cy='168' rx='6' ry='20' fill='#6b4a2b'/><circle cx='262' cy='158' r='5' fill='#b5442e'/><circle cx='298' cy='158' r='5' fill='#b5442e'/><path d='M277 148q-6-14-14-16M283 148q6-14 14-16' fill='none'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "jensen-meckling-agency-costs-1976",
+     "category": "Economics",
+     "hook": "Hiring someone to act for you has a price, said a 1976 paper",
+     "story": [
+      "In 1976 Michael Jensen and William Meckling asked what happens when an owner hands the work to an agent.",
+      "A manager who owns the whole firm pays for every perk. One who owns half pays for only half of them.",
+      "So owners pay to monitor, and managers pay to prove they behave. Neither is free.",
+      "They named the total loss from this gap agency costs: monitoring, bonding and whatever mismatch remains.",
+      "The paper became one of the most cited in finance and shaped how boards and pay are designed."
+     ],
+     "lesson": "Whenever someone acts for you, their interests and yours drift apart.",
+     "use_it": "When you design BDM pay, ask what the commission rewards when nobody is watching. Pair it with a few visible leading metrics so you are not paying for monitoring after the fact.",
+     "source_hint": "Jensen and Meckling, 'Theory of the Firm: Managerial Behavior, Agency Costs and Ownership Structure', Journal of Financial Economics (1976)",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' fill='none'><path d='M30 240 H370'/><circle cx='90' cy='100' r='22' fill='#e9dcc3'/><path d='M60 240 Q60 140 90 140 Q120 140 120 240 Z' fill='#9c6b3f'/><circle cx='310' cy='100' r='22' fill='#e9dcc3'/><path d='M280 240 Q280 140 310 140 Q340 140 340 240 Z' fill='#6b4a2b'/><path d='M180 225 Q160 195 185 170 L215 170 Q240 195 220 225 Z' fill='#d8c39d'/><path d='M185 170 L180 152 L220 152 L215 170' fill='#c49a6c'/><circle cx='200' cy='198' r='10' fill='#c49a6c'/><path d='M120 175 Q155 150 185 180' stroke-dasharray='2 8'/><path d='M280 175 Q245 150 215 180' stroke-dasharray='2 8'/><circle cx='150' cy='70' r='16' fill='#e9dcc3'/><path d='M162 82 L180 100'/><circle cx='255' cy='250' r='9' fill='#b5442e'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "moore-crossing-the-chasm-1991",
+     "category": "Sales & Negotiation",
+     "hook": "Early fans were not enough. One niche was the bridge across.",
+     "story": [
+      "In 1991 consultant Geoffrey Moore asked why tech products loved by early fans so often stalled.",
+      "He built on Everett Rogers' 1962 curve of adopters: innovators, early adopters, then the early majority.",
+      "Moore argued a gap sits between visionary buyers and pragmatic ones, who want proof from people like them.",
+      "His fix: pick one narrow niche, solve its whole problem, and become the reference there. He called it a beachhead.",
+      "From that foothold you expand into neighbouring niches that trust what they have already seen."
+     ],
+     "lesson": "Win one niche so completely that the next one calls you.",
+     "use_it": "Pick one developer segment or one agency cluster and make Invespy the obvious choice there. Then use their named results as proof when you approach the next group.",
+     "source_hint": "Geoffrey Moore, Crossing the Chasm (1991); Everett Rogers, Diffusion of Innovations (1962)",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' fill='none'><path d='M20 150 H140 L160 275 H20 Z' fill='#d8c39d'/><path d='M380 130 H260 L240 275 H380 Z' fill='#c49a6c'/><path d='M140 150 Q200 180 260 130'/><path d='M165 160 V172 M185 166 V178 M205 166 V176 M225 160 V168 M245 146 V152'/><path d='M170 250 Q200 240 230 250 M175 268 Q200 258 225 268' stroke-width='2'/><circle cx='50' cy='120' r='8' fill='#e9dcc3'/><path d='M50 128 V150'/><circle cx='80' cy='120' r='8' fill='#e9dcc3'/><path d='M80 128 V150'/><circle cx='110' cy='120' r='8' fill='#e9dcc3'/><path d='M110 128 V150'/><path d='M330 130 V75'/><path d='M330 75 L368 88 L330 101 Z' fill='#b5442e'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "dayton-accords-wright-patterson-1995",
+     "category": "Sales & Negotiation",
+     "hook": "Holbrooke took rival leaders to an Ohio air base to force a deal",
+     "story": [
+      "In November 1995 US envoy Richard Holbrooke gathered Balkan leaders at Wright-Patterson Air Force Base in Ohio.",
+      "The base was plain and cut off. The press was kept at a distance, so the leaders had less audience to play to.",
+      "Talks ran about three weeks, with maps spread on tables and aides carrying drafts between delegations.",
+      "The talks nearly collapsed more than once, mostly over territory, before the sides initialed a deal on 21 November.",
+      "The Dayton Agreement ended the Bosnian War and was formally signed in Paris that December."
+     ],
+     "lesson": "Control the room and the clock, and hard deals can close.",
+     "use_it": "For a big developer or agency deal, get every decision maker into one room, away from distractions, with a clear end time. Bring the maps, meaning the numbers and terms, already drafted.",
+     "source_hint": "Richard Holbrooke, To End a War (1998)",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' fill='none'><path d='M20 200 H380'/><path d='M50 200 V150 Q200 60 350 150 V200 Z' fill='#d8c39d'/><rect x='155' y='150' width='90' height='50' fill='#9c6b3f'/><path d='M200 150 V200'/><path d='M110 55 L185 60 L215 42 L224 48 L205 66 L185 70 L110 64 Z' fill='#e9dcc3'/><ellipse cx='200' cy='252' rx='72' ry='22' fill='#c49a6c'/><circle cx='115' cy='250' r='12' fill='#6b4a2b'/><circle cx='285' cy='250' r='12' fill='#6b4a2b'/><circle cx='200' cy='287' r='8' fill='#6b4a2b'/><rect x='185' y='244' width='30' height='16' fill='#e9dcc3'/><circle cx='200' cy='252' r='4' fill='#b5442e'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "small-loewenstein-rokia-2007",
+     "category": "Persuasion & Behavior",
+     "hook": "One girl in Mali raised more than a page of statistics",
+     "story": [
+      "In 2007 Deborah Small, George Loewenstein and Paul Slovic ran a donation experiment.",
+      "Participants earned five dollars for a survey, then could give some of it to Save the Children.",
+      "One group read about Rokia, a seven year old girl in Mali facing hunger. Another read statistics on millions at risk.",
+      "The Rokia group gave roughly twice as much as the statistics group.",
+      "A third group saw both. Adding the numbers to Rokia's story made people give less."
+     ],
+     "lesson": "One named person moves people. A pile of numbers often does not.",
+     "use_it": "When you pitch a developer or recruit a broker, open with one concrete story of a real client outcome, then add the data. Do not bury the story under a table of statistics.",
+     "source_hint": "Small, Loewenstein and Slovic, 'Sympathy and callousness', Organizational Behavior and Human Decision Processes (2007)",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' fill='none'><path d='M30 265 H370'/><path d='M150 62 C130 40 105 70 150 100 C195 70 170 40 150 62 Z' fill='#b5442e'/><circle cx='150' cy='135' r='26' fill='#e9dcc3'/><path d='M124 128 Q150 100 176 128 Q150 118 124 128 Z' fill='#3b2a1a'/><path d='M150 161 L108 262 H192 Z' fill='#c49a6c'/><path d='M128 190 L108 215 M172 190 L192 215'/><path d='M250 190 H370 M250 212 H370 M250 234 H370 M250 256 H370' stroke-width='7' stroke-dasharray='0 13'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "xerox-parc-apple-stock-1979",
+     "category": "Business History",
+     "hook": "Xerox traded Apple a look at the future for pre-IPO shares",
+     "story": [
+      "In late 1979 Xerox's venture arm wanted a stake in Apple before it went public.",
+      "Steve Jobs agreed to sell shares, roughly a million dollars' worth, and asked for a look inside Xerox's research lab.",
+      "At PARC in December 1979 his team saw a graphical screen, a mouse and networked computers.",
+      "Xerox's own Star workstation launched in 1981 but sold slowly. Apple's Lisa and Macintosh carried the ideas to the mass market.",
+      "Historians still argue about who borrowed what. Xerox held the invention, and Apple found the audience."
+     ],
+     "lesson": "Owning an invention is not the same as knowing how to sell it.",
+     "use_it": "In partnership talks, ask what the other side has built but is not commercialising. Your distribution to agencies and brokers may be the missing half of their asset.",
+     "source_hint": "Michael Hiltzik, Dealers of Lightning (1999); Walter Isaacson, Steve Jobs (2011)",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' fill='none'><rect x='90' y='40' width='220' height='160' rx='12' fill='#d8c39d'/><rect x='108' y='58' width='184' height='124' fill='#e9dcc3'/><rect x='122' y='74' width='90' height='62' fill='#c49a6c'/><path d='M122 90 H212'/><rect x='186' y='108' width='84' height='58' fill='#e9dcc3'/><path d='M186 122 H270'/><path d='M245 135 V160 L252 154 L257 166 L262 164 L257 152 L266 151 Z' fill='#b5442e' stroke-width='2'/><path d='M200 200 V235 M150 242 H250'/><rect x='312' y='228' width='36' height='52' rx='16' fill='#9c6b3f'/><path d='M330 228 V250'/><path d='M330 228 Q325 205 285 215'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "empire-state-building-empty-state-1931",
+     "category": "Real Estate & Dubai",
+     "hook": "The Empire State Building opened in 1931 and sat mostly empty",
+     "story": [
+      "The Empire State Building rose in roughly 13 months and opened on 1 May 1931.",
+      "It was the world's tallest building, but it opened in the Great Depression, when firms were shrinking.",
+      "Much of the space went unrented for years, and New Yorkers joked about the Empty State Building.",
+      "Its owners reportedly leaned on income from the observation deck to cover costs in those early years.",
+      "It is often said to have turned a profit only around 1950."
+     ],
+     "lesson": "A great building still needs a market ready to fill it.",
+     "use_it": "When you talk to developers, treat launch timing and absorption as part of the product, not an afterthought. Help them time releases to buyer demand, not just the construction schedule.",
+     "source_hint": "John Tauranac, The Empire State Building: The Making of a Landmark (1995)",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' fill='none'><path d='M20 270 H380'/><path d='M120 270 V190 H150 V150 H170 V110 H230 V150 H250 V190 H280 V270 Z' fill='#d8c39d'/><path d='M175 110 V82 H225 V110' fill='#c49a6c'/><path d='M185 82 V58 H215 V82' fill='#c49a6c'/><path d='M200 58 V14'/><rect x='135' y='208' width='12' height='14' fill='#6b4a2b' stroke-width='2'/><rect x='165' y='208' width='12' height='14' fill='#e9dcc3' stroke-width='2'/><rect x='195' y='208' width='12' height='14' fill='#6b4a2b' stroke-width='2'/><rect x='225' y='208' width='12' height='14' fill='#6b4a2b' stroke-width='2'/><rect x='255' y='208' width='12' height='14' fill='#6b4a2b' stroke-width='2'/><rect x='135' y='238' width='12' height='14' fill='#6b4a2b' stroke-width='2'/><rect x='165' y='238' width='12' height='14' fill='#6b4a2b' stroke-width='2'/><rect x='195' y='238' width='12' height='14' fill='#6b4a2b' stroke-width='2'/><rect x='225' y='238' width='12' height='14' fill='#e9dcc3' stroke-width='2'/><rect x='255' y='238' width='12' height='14' fill='#6b4a2b' stroke-width='2'/><rect x='186' y='122' width='10' height='12' fill='#6b4a2b' stroke-width='2'/><rect x='206' y='122' width='10' height='12' fill='#6b4a2b' stroke-width='2'/><path d='M70 270 V225'/><rect x='45' y='205' width='50' height='28' fill='#b5442e'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "ellsberg-ambiguity-aversion-1961",
+     "category": "Money & Investing",
+     "hook": "Two urns showed that people dislike not knowing the odds",
+     "story": [
+      "In 1961 Daniel Ellsberg, later famous for the Pentagon Papers, published a puzzle about risk.",
+      "One urn holds 50 red and 50 black balls. A second holds 100 balls in an unknown mix of red and black.",
+      "Offered a prize for drawing red, most people prefer the known urn. Offered a prize for black, they still prefer it.",
+      "No single belief about the hidden urn can explain both choices. People dislike not knowing the odds, not just losing.",
+      "Economists call this ambiguity aversion. It helps explain why investors flee markets that feel uncertain."
+     ],
+     "lesson": "People will pay to swap fuzzy odds for known ones.",
+     "use_it": "In a developer or investor conversation, replace vague promises with clear ranges and plain terms, because clarity itself has value. In your own investing, check whether you are skipping a good bet only because the odds feel fuzzy.",
+     "source_hint": "Daniel Ellsberg, 'Risk, Ambiguity, and the Savage Axioms', Quarterly Journal of Economics (1961)",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' fill='none'><path d='M20 270 H380'/><path d='M70 125 H170 Q185 190 165 255 Q120 275 75 255 Q55 190 70 125 Z' fill='#c49a6c'/><ellipse cx='120' cy='125' rx='50' ry='10' fill='#9c6b3f'/><circle cx='95' cy='105' r='12' fill='#b5442e'/><circle cx='120' cy='96' r='12' fill='#3b2a1a'/><circle cx='145' cy='105' r='12' fill='#b5442e'/><path d='M230 125 H330 Q345 190 325 255 Q280 275 235 255 Q215 190 230 125 Z' fill='#c49a6c'/><path d='M225 122 Q280 92 335 122 L338 142 Q280 128 222 142 Z' fill='#e9dcc3'/><path d='M268 190 Q268 172 282 172 Q297 172 297 187 Q297 198 282 203 V214'/><circle cx='282' cy='232' r='2'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "herzberg-hygiene-motivators-1968",
+     "category": "Leadership & Hiring",
+     "hook": "Pay stops people being unhappy. It does not make them driven.",
+     "story": [
+      "In the 1950s Frederick Herzberg asked roughly 200 Pittsburgh engineers and accountants about their best and worst days at work.",
+      "Bad days came from company policy, supervision, pay and working conditions.",
+      "Good days came from achievement, recognition, the work itself, responsibility and growth.",
+      "He called the first group hygiene factors and the second motivators. Fixing hygiene removes anger but does not create drive.",
+      "His 1968 Harvard Business Review article became one of the magazine's most requested reprints.",
+      "Critics say the method was too narrow, but the idea still shapes how people think about pay versus purpose."
+     ],
+     "lesson": "Fair pay prevents resentment. Meaningful progress creates motivation.",
+     "use_it": "With your BDMs, keep commission and tools fair and clear, then spend your coaching time on wins, growth and ownership of a segment. Recognise specific achievements publicly in the team channel.",
+     "source_hint": "Herzberg, Mausner and Snyderman, The Motivation to Work (1959); Herzberg, 'One More Time: How Do You Motivate Employees?', Harvard Business Review (1968)",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' fill='none'><path d='M20 270 H380'/><circle cx='105' cy='180' r='62' fill='#d8c39d'/><circle cx='105' cy='180' r='44' fill='#e9dcc3'/><path d='M105 155 V205 M90 165 Q105 150 120 165 M90 195 Q105 210 120 195'/><path d='M280 268 Q228 232 250 175 Q260 196 274 196 Q268 150 298 105 Q304 152 330 178 Q352 222 322 268 Z' fill='#b5442e'/><path d='M288 268 Q266 248 282 218 Q294 234 308 244 Q314 262 298 268 Z' fill='#e9dcc3'/><path d='M185 175 H215 M185 190 H215'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "mansa-musa-cairo-gold-1324",
+     "category": "History's Surprises",
+     "hook": "One king's pilgrimage dented Cairo's gold price for years",
+     "story": [
+      "In 1324 Mansa Musa, ruler of the Mali Empire, crossed the Sahara on a pilgrimage to Mecca with an enormous caravan.",
+      "Accounts say he gave away and spent so much gold in Cairo that its value fell.",
+      "The Arab historian al-Umari visited Cairo roughly twelve years later and heard the gold price had still not recovered.",
+      "Medieval figures are unreliable and exact amounts are unknown, but the flood of supply is well reported.",
+      "The Catalan Atlas of 1375 pictures him crowned and holding a gold nugget, showing how far his fame travelled."
+     ],
+     "lesson": "Even gold loses value when you flood the market with it.",
+     "use_it": "Be careful with blanket discounts and free trials: if everyone gets the offer, the product can look cheaper. Keep concessions targeted and conditional, tied to something you receive in return.",
+     "source_hint": "Al-Umari's account in Masalik al-Absar; Catalan Atlas (1375); Nehemia Levtzion, Ancient Ghana and Mali (1973)",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' fill='none'><path d='M20 262 H380'/><path d='M90 262 Q130 175 200 165 Q270 175 310 262 Z' fill='#d8c39d'/><circle cx='150' cy='228' r='14' fill='#c49a6c'/><circle cx='192' cy='212' r='14' fill='#c49a6c'/><circle cx='235' cy='228' r='14' fill='#c49a6c'/><circle cx='200' cy='245' r='14' fill='#c49a6c'/><circle cx='255' cy='250' r='12' fill='#c49a6c'/><circle cx='140' cy='252' r='12' fill='#c49a6c'/><path d='M165 165 L170 110 L185 132 L200 100 L215 132 L230 110 L235 165 Z' fill='#9c6b3f'/><circle cx='200' cy='96' r='5' fill='#b5442e'/><circle cx='170' cy='106' r='4' fill='#b5442e'/><circle cx='230' cy='106' r='4' fill='#b5442e'/><path d='M340 70 V160 M322 142 L340 164 L358 142'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "antagonist-paired-sets-robbins-2010",
+     "category": "Science & Fitness",
+     "hook": "Pairing opposite muscles saved time without dropping the work",
+     "story": [
+      "Antagonist paired sets mean doing one lift, then its opposite, before you rest. Think bench press, then row.",
+      "Researchers such as Robbins and colleagues reviewed this style in 2010, and later studies tested it.",
+      "The general finding: lifters did similar total work in less time, because one muscle recovers while the other works.",
+      "A 2017 study by Weakley and colleagues on supersets also found shorter sessions, though sets can feel more demanding.",
+      "Heavy compounds still deserve full rest, so this suits accessory work best."
+     ],
+     "lesson": "Rest one muscle by working its opposite, and the clock shrinks.",
+     "use_it": "On push day, pair lateral raises with face pulls. On leg day, pair leg extensions with leg curls, so your session fits around back to back meetings.",
+     "source_hint": "Robbins et al., Journal of Strength and Conditioning Research (2010); Weakley et al., European Journal of Applied Physiology (2017)",
+     "art": {
+      "scene": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' fill='none'><path d='M110 90 H290'/><rect x='80' y='62' width='30' height='56' rx='6' fill='#6b4a2b'/><rect x='290' y='62' width='30' height='56' rx='6' fill='#6b4a2b'/><path d='M110 215 H290'/><rect x='80' y='187' width='30' height='56' rx='6' fill='#9c6b3f'/><rect x='290' y='187' width='30' height='56' rx='6' fill='#9c6b3f'/><path d='M170 125 V180 M158 166 L170 182 L182 166'/><path d='M230 180 V125 M218 139 L230 123 L242 139'/><circle cx='345' cy='160' r='24' fill='#e9dcc3'/><path d='M345 160 V146 M345 160 L356 166'/><circle cx='345' cy='160' r='4' fill='#b5442e'/></g></svg>"
+     }
+    }
+   ]
+  },
   {
    "date": "2026-12-30",
    "cards": [
