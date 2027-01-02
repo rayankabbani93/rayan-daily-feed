@@ -1,6 +1,371 @@
 {
- "generated": "2027-01-01T02:01:51+00:00",
+ "generated": "2027-01-02T01:58:04+00:00",
  "days": [
+  {
+   "date": "2027-01-02",
+   "cards": [
+    {
+     "topic_key": "overton-window-mackinac",
+     "category": "Mental Models",
+     "hook": "The window that decides which ideas are allowed",
+     "story": [
+      "In the 1990s, Joseph P. Overton worked at the Mackinac Center, a Michigan policy think tank.",
+      "He noticed that at any moment only some ideas are politically safe to back.",
+      "Those ideas sit in a range, now called the Overton window, and politicians mostly stay inside it.",
+      "The window moves when fringe ideas get discussed until they feel less shocking.",
+      "Overton died in a 2003 plane accident, and colleagues spread the idea after his death."
+     ],
+     "lesson": "What feels unthinkable today can feel normal after enough small steps.",
+     "use_it": "When a developer says a new model is unrealistic, do not argue the big leap. Move the window with small steps: a pilot, a case study, then a package.",
+     "source_hint": "Mackinac Center for Public Policy, 'The Overton Window' (Joseph G. Lehman's account of Joseph P. Overton's idea)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='50' y='35' width='210' height='230' rx='8' fill='#d8c39d'/><rect x='75' y='60' width='160' height='180' fill='#e9dcc3'/><path d='M155 60V240M75 150H235' fill='none'/><rect x='190' y='85' width='160' height='130' fill='#c49a6c'/><path d='M270 85V215M190 150H350' fill='none'/><path d='M120 278H330' fill='none' stroke='#b5442e' stroke-width='4'/><path d='M313 265L330 278L313 291' fill='none' stroke='#b5442e' stroke-width='4'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "ipcha-mistabra-1973",
+     "category": "Mental Models",
+     "hook": "Israel built an office whose job is to say the opposite",
+     "story": [
+      "In October 1973, Egypt and Syria attacked Israel on Yom Kippur, and Israeli intelligence was caught off guard.",
+      "A shared assumption, that Egypt would not attack without certain air power, had gone largely unchallenged.",
+      "The Agranat Commission investigated in 1974 and criticised the intelligence assessment process.",
+      "Israeli military intelligence later set up a devil's advocate unit called Ipcha Mistabra.",
+      "The name is Aramaic for roughly 'on the contrary', and its job is to argue against the consensus."
+     ],
+     "lesson": "A formal devil's advocate protects a team from its own comfortable consensus.",
+     "use_it": "In pipeline reviews, make one BDM argue why each hot deal will not close. It exposes missing decision makers before the forecast does.",
+     "source_hint": "Agranat Commission report (1974); Uri Bar-Joseph, The Watchman Fell Asleep (2005)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='170' cy='170' r='70' fill='#e9dcc3'/><path d='M120 120L108 62L148 98Z' fill='#b5442e'/><path d='M220 120L232 62L192 98Z' fill='#b5442e'/><path d='M142 155Q152 145 162 155M178 155Q188 145 198 155' fill='none'/><path d='M145 200Q170 222 200 198' fill='none'/><path d='M255 115Q285 92 330 110Q350 135 330 160Q305 180 290 175L272 192L276 168Q250 145 255 115Z' fill='#d8c39d'/><path d='M290 125Q310 122 308 140Q305 150 297 154' fill='none'/><path d='M297 165V167' fill='none'/><path d='M100 250H250' fill='none'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "cantillon-effect",
+     "category": "Economics",
+     "hook": "Who gets new money first decides who wins from it",
+     "story": [
+      "Richard Cantillon, an Irish-born banker working in early 1700s France, studied how new money enters an economy.",
+      "He argued it does not reach everyone at once. It lands in someone's hands first.",
+      "Those first receivers spend it while prices are still old, so they gain.",
+      "As the money spreads, prices rise, and people paid last pay more for the same things.",
+      "His Essay on the Nature of Trade in General was published in 1755, after his death in 1734."
+     ],
+     "lesson": "New money moves in order, and the first in line gets the best prices.",
+     "use_it": "When a developer has just closed funding or had a strong launch, they hold cash before the market reprices. Reach out then, while budget is fresh and rivals have not.",
+     "source_hint": "Richard Cantillon, Essai sur la nature du commerce en general (1755)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M55 65Q40 105 55 130Q85 145 115 130Q130 105 115 65Z' fill='#c49a6c'/><path d='M65 65L55 42L72 52L85 38L98 52L115 42L105 65' fill='#d8c39d'/><path d='M70 68H100' fill='none'/><path d='M140 125H210V165H270V205H330V245H385V275H140Z' fill='#d8c39d'/><circle cx='175' cy='108' r='15' fill='#e9dcc3'/><circle cx='240' cy='148' r='12' fill='#e9dcc3'/><circle cx='300' cy='188' r='9' fill='#e9dcc3'/><circle cx='357' cy='228' r='6' fill='#e9dcc3'/><path d='M125 70Q145 60 160 80' fill='none' stroke='#b5442e' stroke-width='4'/><path d='M150 68L161 81L144 85' fill='none' stroke='#b5442e' stroke-width='4'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "un-resolution-242-ambiguity-1967",
+     "category": "Sales & Negotiation",
+     "hook": "One missing word in 1967 let everyone say yes",
+     "story": [
+      "After the Six-Day War in 1967, the UN Security Council needed a text both sides would accept.",
+      "Resolution 242, largely drafted by British diplomat Lord Caradon, passed unanimously in November 1967.",
+      "The English text calls for withdrawal 'from territories occupied', with no 'the' and no 'all'.",
+      "Other official language versions read differently, so each side could point to the text it liked.",
+      "That vagueness won a yes that day. The argument over its meaning has lasted decades."
+     ],
+     "lesson": "Deliberate vagueness can win today's yes and buy tomorrow's fight.",
+     "use_it": "In terms with developers or agencies, define words like 'exclusive', 'featured' and 'lead' in writing. Leave vagueness only for small points you are happy to revisit.",
+     "source_hint": "UN Security Council Resolution 242 (22 November 1967); diplomatic histories citing Lord Caradon",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M90 35H310V250H90Z' fill='#e9dcc3'/><path d='M115 75H285M115 105H285M115 135H180' fill='none'/><rect x='195' y='122' width='80' height='22' fill='#b5442e'/><path d='M235 152L165 212M235 152L315 212' fill='none' stroke-width='4'/><path d='M165 190V212H187M293 205L315 212L308 190' fill='none' stroke-width='4'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "febreze-nose-blindness-duhigg",
+     "category": "Persuasion & Behavior",
+     "hook": "Febreze failed because buyers could not smell the problem",
+     "story": [
+      "In the late 1990s, Procter & Gamble launched Febreze as a spray that removes bad odors.",
+      "It flopped. People who live with a smell stop noticing it, so they saw no problem to fix.",
+      "Researchers watched people clean and spotted a habit: a final touch to signal the room was done.",
+      "P&G relaunched it as the finishing spritz, with pleasant scents, after the cleaning.",
+      "Sales then took off, according to Charles Duhigg's account, and Febreze became a major product line."
+     ],
+     "lesson": "People do not buy a fix for a pain they cannot feel.",
+     "use_it": "Many developers do not feel weak broker reach until a launch underperforms. Open with a moment they do feel, like a quiet launch weekend, not with a feature list.",
+     "source_hint": "Charles Duhigg, The Power of Habit (2012)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M130 145H210V265H130Z' fill='#d8c39d'/><rect x='155' y='115' width='30' height='30' fill='#9c6b3f'/><path d='M140 115H225L215 88H160Z' fill='#6b4a2b'/><path d='M195 145L235 145L235 185Q212 185 195 165' fill='#c49a6c'/><path d='M225 95H250' fill='none'/><circle cx='275' cy='92' r='9' fill='#e9dcc3'/><circle cx='305' cy='72' r='7' fill='#e9dcc3'/><circle cx='305' cy='108' r='8' fill='#e9dcc3'/><circle cx='335' cy='90' r='5' fill='#e9dcc3'/><path d='M150 190H190M150 215H190' fill='none'/><path d='M330 40V62M319 51H341' fill='none' stroke='#b5442e' stroke-width='4'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "carrier-air-conditioning-1902",
+     "category": "Business History",
+     "hook": "Air conditioning was invented to save paper, not people",
+     "story": [
+      "In 1902, a Brooklyn printing company had a problem: humid summers warped its paper.",
+      "Colors printed on swollen sheets did not line up, and jobs were ruined.",
+      "A young engineer, Willis Carrier, designed a machine that cooled air and controlled its moisture.",
+      "It was built for paper, not people. Comfort cooling for theaters and shops came years later.",
+      "Carrier patented an 'apparatus for treating air' in 1906 and later built a company around it."
+     ],
+     "lesson": "Win a narrow, paying pain first. The bigger market often walks in later.",
+     "use_it": "Do not pitch every benefit to every developer. Lead with the one sharp pain you can prove, like qualified agency reach, then expand the relationship.",
+     "source_hint": "Salvatore Basile, Cool: How Air Conditioning Changed Everything (2014); Carrier Corporation history",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='115' cy='160' r='70' fill='#e9dcc3'/><path d='M115 160Q135 95 165 118Q155 150 115 160Z' fill='#c49a6c'/><path d='M115 160Q135 95 165 118Q155 150 115 160Z' fill='#c49a6c' transform='rotate(90 115 160)'/><path d='M115 160Q135 95 165 118Q155 150 115 160Z' fill='#c49a6c' transform='rotate(180 115 160)'/><path d='M115 160Q135 95 165 118Q155 150 115 160Z' fill='#c49a6c' transform='rotate(270 115 160)'/><circle cx='115' cy='160' r='10' fill='#6b4a2b'/><path d='M235 70H345V220Q322 240 300 220T256 220T235 232Z' fill='#e9dcc3'/><path d='M258 100H322M258 125H322M258 150H300' fill='none'/><path d='M205 30V75M183 42L227 63M183 63L227 42' fill='none' stroke='#b5442e' stroke-width='4'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "dubai-official-area-names",
+     "category": "Real Estate & Dubai",
+     "hook": "Dubai Marina is filed under a different name",
+     "story": [
+      "On a listing portal, a flat may say 'Dubai Marina'. In Dubai Land Department records, the area is 'Marsa Dubai'.",
+      "Jumeirah Lakes Towers appears in official data as 'Al Thanyah Fifth'.",
+      "Marketing names often differ from the official area names used by the government.",
+      "A search or CRM match on the friendly name can return nothing, or the wrong thing.",
+      "Anyone working with transaction data learns to keep a translation table."
+     ],
+     "lesson": "Check the official area name before you trust any data match.",
+     "use_it": "When matching developer or agency lists to Dubai Land Department data, build a map of marketing names to official area names first. It keeps your market reports and targeting accurate.",
+     "source_hint": "Dubai Land Department open data via Dubai Pulse; Dubai Municipality community names",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M40 232L120 215L200 240L280 220L360 240V278H40Z' fill='#d8c39d'/><path d='M130 35Q80 35 80 92Q80 132 130 195Q180 132 180 92Q180 35 130 35Z' fill='#b5442e'/><circle cx='130' cy='90' r='18' fill='#e9dcc3'/><path d='M290 100Q255 100 255 140Q255 168 290 212Q325 168 325 140Q325 100 290 100Z' fill='#c49a6c'/><circle cx='290' cy='138' r='12' fill='#e9dcc3'/><path d='M190 115Q225 85 252 122' fill='none' stroke-dasharray='8 8'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "yield-curve-harvey-1986",
+     "category": "Money & Investing",
+     "hook": "A student noticed bonds flashing before recessions",
+     "story": [
+      "A yield curve compares interest rates on short and long government bonds.",
+      "Normally long rates are higher. Sometimes short rates rise above them: an inverted curve.",
+      "Campbell Harvey, then a PhD student at the University of Chicago, studied this link in the mid 1980s.",
+      "He found inversions had tended to come before US recessions, and published his work in 1988.",
+      "The signal is imperfect and the timing varies from months to a year or more, so it is a warning light, not a calendar."
+     ],
+     "lesson": "An inverted yield curve is a warning light, not a forecast.",
+     "use_it": "The dirham is pegged to the dollar, so US rate shifts feed into Dubai borrowing costs. Watch the curve as one input when discussing launch timing with developers, never as a prediction.",
+     "source_hint": "Campbell R. Harvey, 'The Real Term Structure and Consumption Growth', Journal of Financial Economics (1988)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M60 30V250H360' fill='none'/><path d='M75 220Q160 195 220 165T350 115' fill='none' stroke-dasharray='3 10'/><path d='M75 100Q160 90 220 140T350 212' fill='none' stroke='#b5442e' stroke-width='4'/><path d='M280 60Q268 38 295 38Q305 22 325 34Q352 32 348 55Q360 74 335 76H290Q268 76 280 60Z' fill='#d8c39d'/><path d='M300 88L295 104M320 88L315 104M338 88L333 104' fill='none'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "marshall-black-book",
+     "category": "Leadership & Hiring",
+     "hook": "Marshall hired from a notebook he kept for years",
+     "story": [
+      "George C. Marshall taught at the US Army Infantry School at Fort Benning in the late 1920s.",
+      "He reportedly kept a small notebook of officers who impressed him, with notes on their strengths.",
+      "When he became Army Chief of Staff in 1939, the Army was small and promotions ran on seniority.",
+      "Marshall drew on what he had observed, and moved proven talent ahead of older names.",
+      "Officers such as Omar Bradley and Dwight Eisenhower rose fast in the war that followed."
+     ],
+     "lesson": "Build your bench before you need it, by writing down what you see.",
+     "use_it": "Keep a private file on strong BDM candidates and rising people at agencies. Note what you saw them do, then hire or partner from evidence, not from a last-minute CV rush.",
+     "source_hint": "Forrest Pogue, George C. Marshall: Education of a General (1963); Thomas Ricks, The Generals (2012)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M110 105Q110 50 190 50Q270 50 270 105Z' fill='#6b4a2b'/><path d='M100 105H285Q285 122 268 122H117Q100 122 100 105Z' fill='#3b2a1a'/><circle cx='190' cy='82' r='9' fill='#b5442e'/><rect x='110' y='140' width='160' height='130' rx='8' fill='#9c6b3f'/><rect x='125' y='155' width='130' height='100' fill='#e9dcc3'/><path d='M140 178H240M140 202H240M140 226H200' fill='none'/><path d='M228 222l5 12 13 1-10 8 4 13-12-7-12 7 4-13-10-8 13-1z' fill='#b5442e'/><path d='M300 150L335 115L350 130L315 165L298 168Z' fill='#d8c39d'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "war-of-the-worlds-panic-myth-1938",
+     "category": "History's Surprises",
+     "hook": "The famous radio panic was mostly a newspaper story",
+     "story": [
+      "On 30 October 1938, Orson Welles' radio drama of The War of the Worlds aired on CBS.",
+      "Next-day newspapers told of mass panic, with listeners fleeing their homes.",
+      "Historians such as Jefferson Pooley and Michael Socolow found the panic was far smaller than reported.",
+      "Few people were even tuned in, and newspapers had reasons to make radio look reckless.",
+      "A great story about panic spread faster than any actual panic."
+     ],
+     "lesson": "A story that fits what we expect spreads even when the facts are thin.",
+     "use_it": "Before you quote a market stat or a famous case in a pitch, trace it to the source. A confident claim that turns out to be a myth costs you credibility with developers.",
+     "source_hint": "Jefferson Pooley and Michael Socolow, 'The Myth of the War of the Worlds Panic', Slate (2013); Hadley Cantril, The Invasion from Mars (1940)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='90' y='145' width='220' height='120' rx='14' fill='#c49a6c'/><circle cx='150' cy='205' r='38' fill='#e9dcc3'/><path d='M125 190H175M120 205H180M125 220H175' fill='none'/><circle cx='250' cy='185' r='20' fill='#e9dcc3'/><path d='M250 185L262 175' fill='none'/><circle cx='250' cy='235' r='8' fill='#6b4a2b'/><ellipse cx='200' cy='65' rx='60' ry='16' fill='#d8c39d'/><path d='M165 58Q200 15 235 58Z' fill='#e9dcc3'/><path d='M165 85L140 135M235 85L260 135' fill='none' stroke='#b5442e' stroke-width='4' stroke-dasharray='8 8'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "bretton-woods-keynes-bancor-1944",
+     "category": "Economics",
+     "hook": "Keynes lost the argument that rebuilt the world's money",
+     "story": [
+      "July 1944: delegates from 44 Allied nations gathered at a hotel in Bretton Woods, New Hampshire.",
+      "World War II was not over. They wanted stable money to avoid the currency wars of the 1930s.",
+      "Britain's John Maynard Keynes pushed a neutral world currency called the bancor.",
+      "America's Harry Dexter White pushed a plan built around the dollar. The US held most of the gold.",
+      "White's plan won. Currencies were tied to the dollar, the dollar to gold, and the IMF and World Bank were born."
+     ],
+     "lesson": "The side with the most leverage writes the rules, even against the best argument.",
+     "use_it": "Before a partnership talk with a developer, map who holds leverage and who drafts the first framework. Bring your own term outline, because the first draft on the table shapes the rest.",
+     "source_hint": "Benn Steil, The Battle of Bretton Woods (2013); IMF history of the Bretton Woods conference",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M20 250H380' fill='none'/><rect x='50' y='130' width='200' height='120' fill='#e9dcc3'/><path d='M40 130L150 70L260 130Z' fill='#9c6b3f'/><path d='M150 70V40' fill='none'/><path d='M150 40L180 50L150 60Z' fill='#b5442e'/><path d='M80 130V250M120 130V250M180 130V250M220 130V250' fill='none'/><rect x='130' y='200' width='40' height='50' fill='#6b4a2b'/><rect x='90' y='155' width='20' height='25' fill='#d8c39d'/><rect x='190' y='155' width='20' height='25' fill='#d8c39d'/><circle cx='320' cy='205' r='45' fill='#d8c39d'/><circle cx='320' cy='205' r='32' fill='#c49a6c'/><path d='M320 188V222M310 198H330M310 212H330' fill='none'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "ury-golden-bridge-sun-tzu",
+     "category": "Sales & Negotiation",
+     "hook": "Sun Tzu said to leave a trapped enemy a way out",
+     "story": [
+      "In The Art of War, Sun Tzu warns against fully surrounding an enemy. Leave them an opening.",
+      "A cornered army has nothing to lose, so it fights to the last.",
+      "Negotiation scholar William Ury carried the idea into deal making in Getting Past No (1991).",
+      "His advice: build them a golden bridge, so they can step back without looking like they lost.",
+      "People rarely say yes while they feel cornered or embarrassed. A face saving path makes yes easy."
+     ],
+     "lesson": "Make it easy for the other side to say yes without losing face.",
+     "use_it": "When a developer or agency pushes back, offer a small, low risk next step such as a short pilot or a phased start, framed as their smart move. Never force a public climbdown.",
+     "source_hint": "William Ury, Getting Past No (1991); Sun Tzu, The Art of War",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M0 140H110L140 180V260H0Z' fill='#9c6b3f'/><path d='M400 140H290L260 180V260H400Z' fill='#9c6b3f'/><path d='M135 170Q200 120 265 170L265 185Q200 135 135 185Z' fill='#d8c39d'/><path d='M165 160V185M200 146V170M235 160V185' fill='none'/><path d='M145 250Q160 240 175 250T205 250T235 250T255 250' fill='none'/><circle cx='60' cy='108' r='10' fill='#e9dcc3'/><path d='M60 118V132M60 132L52 140M60 132L68 140M60 122L78 128' fill='none'/><circle cx='340' cy='108' r='10' fill='#b5442e'/><path d='M340 118V132M340 132L332 140M340 132L348 140M340 122L322 128' fill='none'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "stew-leonards-rock-rule",
+     "category": "Sales & Negotiation",
+     "hook": "A granite rock at the door sets this store's rules",
+     "story": [
+      "Stew Leonard's is a family grocery chain that began as a small dairy store in Norwalk, Connecticut, in 1969.",
+      "A large stone stands at the entrance, engraved with two rules.",
+      "Rule 1: The customer is always right. Rule 2: If the customer is ever wrong, re-read Rule 1.",
+      "Company lore says it began after a shopper complained about the eggnog, left unhappy and never returned.",
+      "Carving the rule in stone meant every employee walked past it every day."
+     ],
+     "lesson": "Put your service promise where every employee sees it daily.",
+     "use_it": "Write one non negotiable client promise for your BDM team, such as replying within the hour, and pin it at the top of the team channel. Make the first slip a coaching moment, not a shrug.",
+     "source_hint": "Stew Leonard's company history; Harvard Business School case study on Stew Leonard's",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M20 250H380' fill='none'/><path d='M110 250C90 200 100 130 150 100C190 70 250 80 280 120C310 160 310 220 290 250Z' fill='#c49a6c'/><path d='M150 135H250M150 155H235M150 190H245M150 210H220' fill='none'/><path d='M40 250L35 232M50 250L52 234M350 250L355 240' fill='none'/><path d='M315 200H375L365 238H325Z' fill='#e9dcc3'/><path d='M315 200L305 185H292' fill='none'/><circle cx='345' cy='191' r='10' fill='#b5442e'/><circle cx='333' cy='248' r='6' fill='#6b4a2b'/><circle cx='358' cy='248' r='6' fill='#6b4a2b'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "goal-gradient-hull-kivetz",
+     "category": "Persuasion & Behavior",
+     "hook": "Rats ran faster as dinner got closer",
+     "story": [
+      "In 1932 psychologist Clark Hull watched rats run down a straight alley toward food.",
+      "They sped up as they neared the end. Hull called it the goal gradient: effort rises as the finish nears.",
+      "In 2006, Ran Kivetz and colleagues studied a coffee loyalty card that paid out a free coffee after ten purchases.",
+      "Customers bought faster the closer they got to the free cup.",
+      "Progress you can see pulls people forward, even toward a small prize."
+     ],
+     "lesson": "Effort speeds up near the finish line, so make the finish line visible.",
+     "use_it": "Give each BDM a visible weekly meeting target with a tracker that fills as they progress. For developers onboarding to the platform, show a short checklist so the last steps feel close.",
+     "source_hint": "Clark Hull (1932), Psychological Review; Kivetz, Urminsky and Zheng (2006), Journal of Marketing Research",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M10 235H390' fill='none'/><path d='M60 170H100M45 195H90M55 220H95' fill='none'/><ellipse cx='165' cy='205' rx='45' ry='24' fill='#c49a6c'/><ellipse cx='215' cy='198' rx='22' ry='15' fill='#c49a6c'/><circle cx='200' cy='178' r='8' fill='#d8c39d'/><circle cx='222' cy='194' r='2.5' fill='#3b2a1a'/><path d='M236 200L246 203' fill='none'/><path d='M120 210Q90 230 105 190' fill='none'/><path d='M150 225L140 235M185 226L195 235' fill='none'/><path d='M285 235L355 235L355 190Z' fill='#d8c39d'/><circle cx='330' cy='222' r='4' fill='#c49a6c'/><circle cx='345' cy='208' r='3' fill='#c49a6c'/><path d='M385 235V150' fill='none'/><path d='M385 150L360 162L385 174Z' fill='#b5442e'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "brannan-gold-rush-shovels-1848",
+     "category": "Business History",
+     "hook": "The first gold rush millionaire sold shovels, not gold",
+     "story": [
+      "In 1848 gold turned up at Sutter's Mill, California, and at first few people believed it.",
+      "Sam Brannan ran a store near the site. By most accounts he quietly stocked up on picks, pans and shovels.",
+      "Then he walked the streets of San Francisco waving a bottle of gold dust, shouting that gold had been found.",
+      "The rush began and miners needed tools. His store sold them, and he is often called California's first millionaire.",
+      "The exact markups in famous tales are debated, but the pattern is clear."
+     ],
+     "lesson": "In a gold rush, the surest money often goes to whoever sells the tools.",
+     "use_it": "Invespy serves brokers and developers racing for Dubai demand. Pitch the platform as the toolkit that helps them win that race, not as another bet on the market.",
+     "source_hint": "Paul Bailey, Sam Brannan and the California Mormons (1943); California State Library",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M70 50L120 190' fill='none'/><path d='M105 185L145 195L140 240L100 230Z' fill='#c49a6c'/><path d='M320 60L285 215' fill='none'/><path d='M250 80Q320 30 370 90' fill='none' stroke-width='4'/><ellipse cx='200' cy='225' rx='90' ry='25' fill='#9c6b3f'/><ellipse cx='200' cy='218' rx='70' ry='15' fill='#6b4a2b'/><circle cx='170' cy='208' r='10' fill='#d8c39d'/><circle cx='205' cy='203' r='12' fill='#d8c39d'/><circle cx='237' cy='210' r='9' fill='#d8c39d'/><rect x='185' y='90' width='26' height='50' rx='6' fill='#e9dcc3'/><rect x='189' y='75' width='18' height='15' fill='#b5442e'/><path d='M187 115H209' fill='none'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "emirates-reit-nasdaq-dubai-2010",
+     "category": "Real Estate & Dubai",
+     "hook": "You can own a slice of Dubai property without a title deed",
+     "story": [
+      "A REIT is a company that owns income producing buildings and sells shares in them.",
+      "Investors get a share of the rent, and can usually sell shares on an exchange instead of selling a flat.",
+      "Emirates REIT listed on Nasdaq Dubai in 2010, an unusual route to Dubai property through a stock exchange.",
+      "It is regulated as a fund, so rules, disclosures and risks differ from buying a unit directly.",
+      "Shares move in price every day. A flat has no daily price, but it can take months to sell."
+     ],
+     "lesson": "Property exposure comes in more than one wrapper, each with its own trade offs.",
+     "use_it": "When a prospect asks how investors can get Dubai exposure without buying a unit, explain the options clearly and say what each costs in liquidity and control. Clear explanations build trust with brokers and investors alike.",
+     "source_hint": "Nasdaq Dubai listing records; Dubai Financial Services Authority rules for real estate investment trusts",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M15 250H385' fill='none'/><rect x='30' y='120' width='50' height='130' fill='#d8c39d'/><rect x='90' y='80' width='60' height='170' fill='#c49a6c'/><rect x='160' y='140' width='45' height='110' fill='#e9dcc3'/><path d='M45 150H65M45 175H65M45 200H65M105 110H135M105 140H135M105 170H135M105 200H135M172 170H192M172 200H192' fill='none'/><circle cx='310' cy='170' r='60' fill='#e9dcc3'/><path d='M310 170L310 110A60 60 0 0 1 362 200Z' fill='#b5442e'/><path d='M310 170L258 200' fill='none'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "swensen-yale-model-advice-2005",
+     "category": "Money & Investing",
+     "hook": "Yale's star investor told ordinary people not to copy him",
+     "story": [
+      "In 1985 David Swensen became chief investment officer of Yale's endowment.",
+      "He cut its reliance on US stocks and bonds and moved into private equity, venture capital and real assets.",
+      "The endowment grew from roughly 1 billion dollars to over 40 billion by 2021, helped by gifts as well as returns.",
+      "Then, in Unconventional Success (2005), he told individual investors to skip the model.",
+      "His advice for most people: low cost, diversified index funds, because private deals are out of reach and fees eat returns."
+     ],
+     "lesson": "A strategy that works at one scale can fail at another. Copy the logic, not the tactics.",
+     "use_it": "When judging an investment, or copying a top competitor's sales playbook, ask whether you have their scale, access and time. Keep your own portfolio simple and low cost unless you have a real edge.",
+     "source_hint": "David Swensen, Unconventional Success (2005); Yale Investments Office annual reports",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M15 250H385' fill='none'/><rect x='60' y='100' width='70' height='150' fill='#d8c39d'/><path d='M55 100L95 40L135 100Z' fill='#6b4a2b'/><path d='M80 250V215Q95 195 110 215V250' fill='#6b4a2b'/><path d='M85 135V155M105 135V155M85 175V190M105 175V190' fill='none'/><rect x='130' y='160' width='100' height='90' fill='#e9dcc3'/><path d='M150 185V205M180 185V205M210 185V205' fill='none'/><rect x='255' y='225' width='30' height='25' fill='#d8c39d'/><rect x='300' y='190' width='30' height='60' fill='#d8c39d'/><rect x='345' y='140' width='30' height='110' fill='#d8c39d'/><path d='M255 237H285M300 205H330M300 220H330M300 235H330M345 160H375M345 180H375M345 200H375M345 220H375' fill='none'/><path d='M360 70L382 105H338Z' fill='#b5442e'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "hoffman-tours-of-duty-alliance-2014",
+     "category": "Leadership & Hiring",
+     "hook": "LinkedIn's founder says treat each job as a tour of duty",
+     "story": [
+      "Reid Hoffman, LinkedIn's co founder, and two co authors wrote The Alliance in 2014.",
+      "Their idea: the old promise of a job for life is gone, and pretending otherwise breeds distrust.",
+      "Instead, a manager and employee agree a tour of duty: a defined period with a clear mission.",
+      "They describe three kinds: rotational, transformational and foundational.",
+      "Each tour ends with a choice: renew, move on or change roles, and both sides part on good terms."
+     ],
+     "lesson": "Name the mission and the timeline, and both sides stay honest.",
+     "use_it": "With each BDM, agree a 12 month tour: one clear mission, the skills they will gain and what success unlocks next. Review at the end and renew, promote or part well.",
+     "source_hint": "Reid Hoffman, Ben Casnocha and Chris Yeh, The Alliance (2014)",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M15 260H385' fill='none'/><rect x='40' y='220' width='90' height='40' fill='#e9dcc3'/><rect x='130' y='180' width='90' height='80' fill='#d8c39d'/><rect x='220' y='140' width='90' height='120' fill='#c49a6c'/><circle cx='70' cy='180' r='9' fill='#e9dcc3'/><path d='M70 189V210M70 210L62 220M70 210L78 220M70 195L85 203' fill='none'/><rect x='72' y='191' width='12' height='16' fill='#9c6b3f'/><path d='M190 180V140' fill='none'/><path d='M190 140L215 150L190 160Z' fill='#d8c39d'/><path d='M280 140V90' fill='none'/><path d='M280 90L310 102L280 114Z' fill='#b5442e'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "washington-wooden-teeth-myth",
+     "category": "History's Surprises",
+     "hook": "George Washington never wore wooden teeth",
+     "story": [
+      "Washington lost teeth through most of adult life. By his 1789 inauguration he had just one of his own left.",
+      "His dentures used human teeth, animal teeth and hippopotamus ivory, held with metal springs.",
+      "Not wood. Ivory stains over time, which is likely why the wooden story stuck.",
+      "Mount Vernon ledgers also record that in 1784 Washington paid enslaved people for teeth.",
+      "The myth lasted because it was simple. The true story is stranger."
+     ],
+     "lesson": "Tidy legends spread faster than facts, so check the source before you repeat one.",
+     "use_it": "Before quoting a market stat or a famous story to a developer or agency, trace it to a primary source. One checkable fact builds more trust than three impressive ones that fall apart.",
+     "source_hint": "George Washington's Mount Vernon, research on Washington's teeth and household ledger records",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M80 150Q200 40 320 150L300 165Q200 90 100 165Z' fill='#c49a6c'/><rect x='112' y='150' width='16' height='30' rx='5' fill='#e9dcc3'/><rect x='132' y='139' width='16' height='30' rx='5' fill='#e9dcc3'/><rect x='152' y='131' width='16' height='30' rx='5' fill='#e9dcc3'/><rect x='172' y='127' width='16' height='30' rx='5' fill='#e9dcc3'/><rect x='192' y='125' width='16' height='30' rx='5' fill='#e9dcc3'/><rect x='212' y='127' width='16' height='30' rx='5' fill='#e9dcc3'/><rect x='232' y='131' width='16' height='30' rx='5' fill='#e9dcc3'/><rect x='252' y='139' width='16' height='30' rx='5' fill='#e9dcc3'/><rect x='272' y='150' width='16' height='30' rx='5' fill='#e9dcc3'/><rect x='120' y='228' width='160' height='34' fill='#9c6b3f'/><path d='M135 240H260M140 252H250' fill='none'/><rect x='170' y='241' width='60' height='8' fill='#b5442e' transform='rotate(45 200 245)'/><rect x='170' y='241' width='60' height='8' fill='#b5442e' transform='rotate(-45 200 245)'/></g></svg>"
+     }
+    },
+    {
+     "topic_key": "areta-protein-distribution-2013",
+     "category": "Science & Fitness",
+     "hook": "Four small protein meals beat two big ones after lifting",
+     "story": [
+      "In 2013, Jose Areta and colleagues in Australia tested how to space protein after leg training.",
+      "Eight men did a leg workout, then received 80 grams of whey protein over 12 hours.",
+      "Some got 10 grams eight times, some 40 grams twice, and some 20 grams four times, every three hours.",
+      "The 20 gram every three hours pattern gave the biggest rise in muscle protein building.",
+      "It was a small study measuring building signals, not muscle size, so treat it as a useful nudge."
+     ],
+     "lesson": "Spread protein across the day rather than cramming it into one or two meals.",
+     "use_it": "On push, pull and legs days, aim for a protein serving of roughly 20 to 40 grams at each of three or four meals. Your total daily protein still comes first.",
+     "source_hint": "Areta et al., Journal of Physiology (2013), timing and distribution of protein ingestion after resistance exercise",
+     "art": {
+      "scene": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'><g stroke='#3b2a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M40 90H360' fill='none'/><rect x='70' y='50' width='16' height='80' fill='#6b4a2b'/><rect x='90' y='60' width='12' height='60' fill='#9c6b3f'/><rect x='314' y='50' width='16' height='80' fill='#6b4a2b'/><rect x='298' y='60' width='12' height='60' fill='#9c6b3f'/><circle cx='200' cy='140' r='22' fill='#e9dcc3'/><path d='M200 140V125M200 140L210 146' fill='none'/><circle cx='200' cy='140' r='4' fill='#b5442e'/><path d='M55 185H103L97 250H61Z' fill='#e9dcc3'/><path d='M58 205H100L97 250H61Z' fill='#d8c39d'/><path d='M135 185H183L177 250H141Z' fill='#e9dcc3'/><path d='M138 205H180L177 250H141Z' fill='#d8c39d'/><path d='M215 185H263L257 250H221Z' fill='#e9dcc3'/><path d='M218 205H260L257 250H221Z' fill='#d8c39d'/><path d='M295 185H343L337 250H301Z' fill='#e9dcc3'/><path d='M298 205H340L337 250H301Z' fill='#d8c39d'/></g></svg>"
+     }
+    }
+   ]
+  },
   {
    "date": "2027-01-01",
    "cards": [
